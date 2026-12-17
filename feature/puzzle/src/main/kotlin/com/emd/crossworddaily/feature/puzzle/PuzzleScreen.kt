@@ -15,7 +15,11 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.lifecycle.compose.LifecycleResumeEffect
+import com.emd.crossworddaily.core.data.HintBalance
+import com.emd.crossworddaily.core.data.HintRepository
 import com.emd.crossworddaily.core.puzzle.Clue
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.TextButton
 import androidx.compose.foundation.focusable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -63,6 +67,7 @@ internal fun PuzzleRoute(onBack: () -> Unit, viewModel: PuzzleViewModel = hiltVi
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     val elapsed by viewModel.elapsedMillis.collectAsStateWithLifecycle()
     val settings by viewModel.settings.collectAsStateWithLifecycle()
+    val hintBalance by viewModel.hintBalance.collectAsStateWithLifecycle()
 
     // The timer runs only while the screen is visible; leaving it also saves.
     LifecycleResumeEffect(viewModel) {
@@ -74,6 +79,7 @@ internal fun PuzzleRoute(onBack: () -> Unit, viewModel: PuzzleViewModel = hiltVi
         state = state,
         elapsedMillis = elapsed,
         showTimer = settings.showTimer,
+        hintBalance = hintBalance,
         actions = PuzzleActions(
             onBack = onBack,
             onCellTapped = viewModel::onCellTapped,
@@ -83,7 +89,13 @@ internal fun PuzzleRoute(onBack: () -> Unit, viewModel: PuzzleViewModel = hiltVi
             onNextClue = viewModel::onNextClue,
             onPreviousClue = viewModel::onPreviousClue,
             onClueSelected = viewModel::onClueSelected,
-            onNoticeShown = viewModel::onNoticeShown,
+            onMessageShown = viewModel::onMessageShown,
+            onExplanationDismissed = viewModel::onExplanationDismissed,
+            onCheckSquare = viewModel::onCheckSquare,
+            onCheckWord = viewModel::onCheckWord,
+            onCheckPuzzle = viewModel::onCheckPuzzle,
+            onRevealSquare = viewModel::onRevealSquare,
+            onRevealWord = viewModel::onRevealWord,
             onShowCompletion = viewModel::onShowCompletion,
             onDismissCompletion = viewModel::onDismissCompletion,
         ),
@@ -100,7 +112,14 @@ data class PuzzleActions(
     val onNextClue: () -> Unit = {},
     val onPreviousClue: () -> Unit = {},
     val onClueSelected: (Clue) -> Unit = {},
-    val onNoticeShown: () -> Unit = {},
+    val onMessageShown: () -> Unit = {},
+    val onExplanationDismissed: () -> Unit = {},
+    val onCheckSquare: () -> Unit = {},
+    val onCheckWord: () -> Unit = {},
+    val onCheckPuzzle: () -> Unit = {},
+    val onRevealSquare: () -> Unit = {},
+    val onRevealWord: () -> Unit = {},
+    val onWatchAdForHints: () -> Unit = {},
     val onShowCompletion: () -> Unit = {},
     val onDismissCompletion: () -> Unit = {},
 )
@@ -116,6 +135,8 @@ fun PuzzleScreen(
     actions: PuzzleActions,
     elapsedMillis: Long = 0,
     showTimer: Boolean = true,
+    hintBalance: HintBalance = HintBalance(HintRepository.DAILY_FREE, unlimited = false),
+    canWatchAdForHints: Boolean = false,
 ) {
     val playing = state as? PuzzleUiState.Playing
     if (playing != null && playing.showCompletion) {
@@ -133,12 +154,12 @@ fun PuzzleScreen(
     }
 
     var showClueList by rememberSaveable { mutableStateOf(false) }
+    var showHints by rememberSaveable { mutableStateOf(false) }
     val snackbar = remember { SnackbarHostState() }
-    LaunchedEffect(playing?.showNotQuiteNotice) {
-        if (playing?.showNotQuiteNotice == true) {
-            actions.onNoticeShown()
-            snackbar.showSnackbar("Not quite – some squares are wrong.")
-        }
+    LaunchedEffect(playing?.message) {
+        val message = playing?.message ?: return@LaunchedEffect
+        actions.onMessageShown()
+        snackbar.showSnackbar(message.text)
     }
 
     Scaffold(
@@ -167,6 +188,11 @@ fun PuzzleScreen(
                                 modifier = Modifier.padding(horizontal = 8.dp).testTag("timer"),
                             )
                         }
+                        if (!playing.solved) {
+                            IconButton(onClick = { showHints = true }) {
+                                Icon(painterResource(R.drawable.ic_lightbulb), contentDescription = "Hints")
+                            }
+                        }
                         IconButton(onClick = { showClueList = true }) {
                             Icon(painterResource(R.drawable.ic_list), contentDescription = "All clues")
                         }
@@ -182,6 +208,24 @@ fun PuzzleScreen(
                 is PuzzleUiState.Playing -> PlayingContent(state, elapsedMillis, actions)
             }
         }
+    }
+
+    if (playing != null && showHints) {
+        HintSheet(
+            balance = hintBalance,
+            actions = actions,
+            canWatchAdForHints = canWatchAdForHints,
+            onDismiss = { showHints = false },
+        )
+    }
+
+    playing?.explanation?.let { clue ->
+        AlertDialog(
+            onDismissRequest = actions.onExplanationDismissed,
+            confirmButton = { TextButton(onClick = actions.onExplanationDismissed) { Text("Got it") } },
+            title = { Text("${clue.label}: ${clue.answer}") },
+            text = { Text(clue.explanation) },
+        )
     }
 
     if (playing != null && showClueList) {

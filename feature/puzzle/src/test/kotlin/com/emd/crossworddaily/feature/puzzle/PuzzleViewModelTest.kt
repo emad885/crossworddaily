@@ -25,6 +25,7 @@ class PuzzleViewModelTest {
     private val puzzle = TestPuzzles.sample // TRY# / HOOF / YOGI / #MAX
     private val settings = FakeSettingsRepository()
     private val progress = FakeProgressRepository()
+    private val hints = FakeHintRepository(tokens = 3)
     private val solutions = puzzle.grid.letterPositions.associateWith { (puzzle.grid[it] as Cell.Letter).solution }
 
     private fun TestScope.viewModel(id: String = puzzle.id) = PuzzleViewModel(
@@ -32,6 +33,7 @@ class PuzzleViewModelTest {
         FakePuzzleRepository(puzzle),
         progress,
         settings,
+        hints,
         testScheduler.timeSource, // virtual time: delays and the timer move together
     )
 
@@ -223,10 +225,79 @@ class PuzzleViewModelTest {
         vm.fillAllButLast()
 
         vm.onLetter('Q') // wrong last letter
-        assertThat(vm.playing.showNotQuiteNotice).isTrue()
+        assertThat(vm.playing.message).isEqualTo(PuzzleMessage.NOT_QUITE)
         assertThat(vm.playing.solved).isFalse()
 
-        vm.onNoticeShown()
-        assertThat(vm.playing.showNotQuiteNotice).isFalse()
+        vm.onMessageShown()
+        assertThat(vm.playing.message).isNull()
+    }
+
+    // --- Hints --------------------------------------------------------------------------
+
+    @Test
+    fun `checking is free and marks wrong squares`() = test {
+        val vm = viewModel()
+        vm.onLetter('X') // wrong: should be T
+
+        vm.onCheckWord()
+
+        assertThat(vm.game.markedWrong).containsExactly(Position(0, 0))
+        assertThat(vm.playing.hintsUsed).isEqualTo(1)
+        assertThat(hints.state.value.tokens).isEqualTo(3)
+    }
+
+    @Test
+    fun `checking with no mistakes says so`() = test {
+        val vm = viewModel()
+        vm.onLetter('T')
+        vm.onCheckPuzzle()
+
+        assertThat(vm.playing.message).isEqualTo(PuzzleMessage.ALL_CORRECT_SO_FAR)
+    }
+
+    @Test
+    fun `revealing a word spends tokens, fills it and explains it`() = test {
+        val vm = viewModel()
+
+        vm.onRevealWord()
+
+        assertThat(hints.state.value.tokens).isEqualTo(1)
+        assertThat(vm.game.revealed).containsExactly(Position(0, 0), Position(0, 1), Position(0, 2))
+        assertThat(vm.playing.explanation?.answer).isEqualTo("TRY")
+        assertThat(vm.playing.hintsUsed).isEqualTo(1)
+    }
+
+    @Test
+    fun `revealing without enough tokens does nothing but explain why`() = test {
+        hints.state.value = hints.state.value.copy(tokens = 1)
+        val vm = viewModel()
+
+        vm.onRevealWord()
+
+        assertThat(vm.game.revealed).isEmpty()
+        assertThat(vm.playing.message).isEqualTo(PuzzleMessage.OUT_OF_HINTS)
+        assertThat(hints.state.value.tokens).isEqualTo(1)
+    }
+
+    @Test
+    fun `revealing what's already correct costs nothing`() = test {
+        val vm = viewModel()
+        vm.onLetter('T')
+        vm.onCellTapped(Position(0, 0))
+
+        vm.onRevealSquare()
+
+        assertThat(vm.playing.message).isEqualTo(PuzzleMessage.ALREADY_CORRECT)
+        assertThat(hints.state.value.tokens).isEqualTo(3)
+    }
+
+    @Test
+    fun `revealed squares are saved`() = test {
+        val vm = viewModel()
+        vm.onRevealSquare()
+        advanceTimeBy(600)
+
+        assertThat(progress.saves.getValue(puzzle.id).revealed).containsExactly(Position(0, 0))
+        assertThat(progress.saves.getValue(puzzle.id).hintsUsed).isEqualTo(1)
     }
 }

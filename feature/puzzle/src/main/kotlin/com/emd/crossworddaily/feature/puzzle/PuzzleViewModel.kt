@@ -3,6 +3,8 @@ package com.emd.crossworddaily.feature.puzzle
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.emd.crossworddaily.core.data.HintBalance
+import com.emd.crossworddaily.core.data.HintRepository
 import com.emd.crossworddaily.core.data.ProgressRepository
 import com.emd.crossworddaily.core.data.PuzzleRepository
 import com.emd.crossworddaily.core.data.settings.Settings
@@ -43,9 +45,18 @@ sealed interface PuzzleUiState {
         val solved: Boolean = false,
         /** The completion screen is showing. */
         val showCompletion: Boolean = false,
-        /** Every square is filled but something is wrong: tell the player once. */
-        val showNotQuiteNotice: Boolean = false,
+        /** A one-off message to show (snackbar), cleared with onMessageShown(). */
+        val message: PuzzleMessage? = null,
+        /** After revealing a word: the clue whose explanation to show. */
+        val explanation: Clue? = null,
     ) : PuzzleUiState
+}
+
+enum class PuzzleMessage(val text: String) {
+    NOT_QUITE("Not quite – some squares are wrong."),
+    ALL_CORRECT_SO_FAR("Everything you've entered is correct so far."),
+    ALREADY_CORRECT("That's already correct."),
+    OUT_OF_HINTS("You're out of hints for today."),
 }
 
 /**
@@ -61,6 +72,7 @@ class PuzzleViewModel @Inject constructor(
     private val puzzleRepository: PuzzleRepository,
     private val progressRepository: ProgressRepository,
     settingsRepository: SettingsRepository,
+    private val hintRepository: HintRepository,
     private val timeSource: TimeSource,
 ) : ViewModel() {
 
@@ -72,6 +84,9 @@ class PuzzleViewModel @Inject constructor(
 
     val settings: StateFlow<Settings> = settingsRepository.settings
         .stateIn(viewModelScope, SharingStarted.Eagerly, Settings())
+
+    val hintBalance: StateFlow<HintBalance> = hintRepository.balance
+        .stateIn(viewModelScope, SharingStarted.Eagerly, HintBalance(0, unlimited = false))
 
     // --- Timer --------------------------------------------------------------------------
     // Kept apart from uiState so the once-a-second tick only redraws the timer text.
@@ -140,7 +155,46 @@ class PuzzleViewModel @Inject constructor(
     fun onLetter(letter: Char) = updateGame(edits = true) { it.type(letter, settings.value.skipFilledSquares) }
     fun onBackspace() = updateGame(edits = true) { it.backspace() }
 
-    fun onNoticeShown() = updatePlaying { it.copy(showNotQuiteNotice = false) }
+    fun onMessageShown() = updatePlaying { it.copy(message = null) }
+    fun onExplanationDismissed() = updatePlaying { it.copy(explanation = null) }
+
+    // --- Hints --------------------------------------------------------------------------
+    // Checking is free; reveals cost tokens. Every hint counts towards "hints used".
+
+    fun onCheckSquare() = check { it.checkSquare() to listOf(it.cursor) }
+    fun onCheckWord() = check { it.checkWord() to it.currentClue.cells }
+    fun onCheckPuzzle() = check { it.checkPuzzle() to it.puzzle.grid.letterPositions }
+
+    fun onRevealSquare() = reveal(HintRepository.REVEAL_SQUARE_COST, explain = false) { listOf(it.cursor) to it.revealSquare() }
+    fun onRevealWord() = reveal(HintRepository.REVEAL_WORD_COST, explain = true) { it.currentClue.cells to it.revealWord() }
+
+    private fun check(action: (PlayState) -> Pair<PlayState, Collection<Position>>) {
+        val before = _uiState.value as? PuzzleUiState.Playing ?: return
+        if (before.solved) return
+        val (game, checked) = action(before.game)
+        val message = if (before.game.wrongAmong(checked).isEmpty()) PuzzleMessage.ALL_CORRECT_SO_FAR else null
+        applyChange(before, game, hintUsed = true, message = message)
+    }
+
+    private fun reveal(cost: Int, explain: Boolean, action: (PlayState) -> Pair<Collection<Position>, PlayState>) {
+        val before = _uiState.value as? PuzzleUiState.Playing ?: return
+        if (before.solved) return
+        val (positions, game) = action(before.game)
+        if (positions.all { before.game.entries[it] == game.entries[it] }) {
+            updatePlaying { it.copy(message = PuzzleMessage.ALREADY_CORRECT) }
+            return
+        }
+        val clue = before.game.currentClue
+        viewModelScope.launch {
+            if (!hintRepository.spend(cost)) {
+                updatePlaying { it.copy(message = PuzzleMessage.OUT_OF_HINTS) }
+                return@launch
+            }
+            // Re-apply to the latest state: the player may have typed while we were spending.
+            val current = _uiState.value as? PuzzleUiState.Playing ?: return@launch
+            applyChange(current, action(current.game).second, hintUsed = true, explanation = clue.takeIf { explain })
+        }
+    }
     fun onShowCompletion() = updatePlaying { it.copy(showCompletion = true) }
     fun onDismissCompletion() = updatePlaying { it.copy(showCompletion = false) }
 
@@ -149,22 +203,35 @@ class PuzzleViewModel @Inject constructor(
     private fun updateGame(edits: Boolean, action: (PlayState) -> PlayState) {
         val before = _uiState.value as? PuzzleUiState.Playing ?: return
         if (edits && before.solved) return // the grid is read-only once solved
-
         val game = action(before.game)
         if (game == before.game) return
-        var next = before.copy(game = game)
-        if (edits && !before.solved && game.isSolved) {
+        if (edits) applyChange(before, game) else _uiState.value = before.copy(game = game)
+    }
+
+    /** Applies a change to the letters: detects solving / a full-but-wrong grid, then saves. */
+    private fun applyChange(
+        before: PuzzleUiState.Playing,
+        game: PlayState,
+        hintUsed: Boolean = false,
+        message: PuzzleMessage? = null,
+        explanation: Clue? = null,
+    ) {
+        var next = before.copy(
+            game = game,
+            hintsUsed = before.hintsUsed + if (hintUsed) 1 else 0,
+            message = message ?: before.message,
+            explanation = explanation ?: before.explanation,
+        )
+        if (!before.solved && game.isSolved) {
             stopTimer()
-            next = next.copy(solved = true, showCompletion = true)
-        } else if (edits && game.isFilled && !game.isSolved && !before.game.isFilled) {
-            next = next.copy(showNotQuiteNotice = true)
+            next = next.copy(solved = true, showCompletion = explanation == null)
+        } else if (game.isFilled && !game.isSolved && !before.game.isFilled) {
+            next = next.copy(message = PuzzleMessage.NOT_QUITE)
         }
         _uiState.value = next
 
-        if (edits) {
-            hasSave = true
-            if (next.solved) viewModelScope.launch { persist() } else saveRequests.tryEmit(Unit)
-        }
+        hasSave = true
+        if (next.solved) viewModelScope.launch { persist() } else saveRequests.tryEmit(Unit)
     }
 
     private fun updatePlaying(change: (PuzzleUiState.Playing) -> PuzzleUiState.Playing) =

@@ -21,12 +21,7 @@ interface ProgressRepository {
      * Saves [state]. The first save records the start time; the first save in which the
      * puzzle is solved records the completion time, which never changes afterwards.
      */
-    suspend fun save(
-        state: PlayState,
-        elapsedMillis: Long,
-        hintsUsed: Int = 0,
-        revealed: Set<Position> = emptySet(),
-    )
+    suspend fun save(state: PlayState, elapsedMillis: Long, hintsUsed: Int = 0)
 
     /** Forget all progress on a puzzle, e.g. when the player restarts it. */
     suspend fun reset(puzzleId: String)
@@ -53,7 +48,7 @@ class LocalProgressRepository @Inject constructor(
         )
     }
 
-    override suspend fun save(state: PlayState, elapsedMillis: Long, hintsUsed: Int, revealed: Set<Position>) {
+    override suspend fun save(state: PlayState, elapsedMillis: Long, hintsUsed: Int) {
         val puzzle = state.puzzle
         val now = clock.millis()
         val existing = dao.get(puzzle.id)
@@ -61,7 +56,7 @@ class LocalProgressRepository @Inject constructor(
             ProgressEntity(
                 puzzleId = puzzle.id,
                 entries = GridCodec.encodeEntries(puzzle.grid, state.entries),
-                revealed = GridCodec.encodeMask(puzzle.grid, revealed),
+                revealed = GridCodec.encodeMask(puzzle.grid, state.revealed),
                 cursorRow = state.cursor.row,
                 cursorCol = state.cursor.col,
                 direction = state.direction.name,
@@ -84,8 +79,8 @@ class LocalProgressRepository @Inject constructor(
 fun SavedGame.toPlayState(puzzle: Puzzle): PlayState {
     val start = PlayState.start(puzzle)
     return if (cursor in puzzle.grid && puzzle.clueAt(cursor, direction) != null) {
-        start.copy(cursor = cursor, direction = direction, entries = entries)
+        start.copy(cursor = cursor, direction = direction, entries = entries, revealed = revealed)
     } else {
-        start.copy(entries = entries)
+        start.copy(entries = entries, revealed = revealed)
     }
 }

@@ -47,6 +47,8 @@ class PuzzleScreenTest {
                         onNextClue = { game = game.nextClue() },
                         onPreviousClue = { game = game.previousClue() },
                         onClueSelected = { game = game.selectClue(it) },
+                        onCheckWord = { game = game.checkWord() },
+                        onRevealSquare = { game = game.revealSquare() },
                     ),
                 )
             }
@@ -106,5 +108,19 @@ class PuzzleScreenTest {
 
         compose.onNodeWithTag("clue-bar").assertTextContains("Repair")
         cell(1, 3).assertIsSelected()
+    }
+
+    @Test
+    fun `hints from the hint sheet mark and reveal squares`() {
+        compose.onNodeWithTag("key-X").performClick() // wrong letter in the T square
+        cell(0, 0).performClick() // back to it
+
+        compose.onNodeWithContentDescription("Hints").performClick()
+        compose.onNodeWithTag("hint-Check word").performClick()
+        cell(0, 0).assertContentDescriptionContains("Marked wrong", substring = true)
+
+        compose.onNodeWithContentDescription("Hints").performClick()
+        compose.onNodeWithTag("hint-Reveal square").performClick()
+        cell(0, 0).assertContentDescriptionContains("T. Revealed", substring = true)
     }
 }

@@ -13,6 +13,9 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
@@ -91,6 +94,8 @@ private fun GridSquare(
     }
 
     val entry = game.entries[position]
+    val isRevealed = position in game.revealed
+    val isWrong = position in game.markedWrong
     val density = LocalDensity.current
     val background = when (highlight) {
         Highlight.CURSOR -> colors.cursor
@@ -102,12 +107,30 @@ private fun GridSquare(
             .size(size)
             .background(background)
             .border(0.5.dp, colors.gridLine)
+            .drawBehind {
+                if (isRevealed) { // small triangle in the top-right corner
+                    val corner = this.size.width * 0.3f
+                    drawPath(
+                        Path().apply {
+                            moveTo(this@drawBehind.size.width - corner, 0f)
+                            lineTo(this@drawBehind.size.width, 0f)
+                            lineTo(this@drawBehind.size.width, corner)
+                            close()
+                        },
+                        colors.revealed,
+                    )
+                }
+                if (isWrong) { // diagonal slash through the square
+                    drawLine(colors.wrong, Offset(0f, this.size.height), Offset(this.size.width, 0f), strokeWidth = 1.5.dp.toPx())
+                }
+            }
             .testTag(tag)
             .clickable(interactionSource = null, indication = null, onClick = onClick)
             .semantics(mergeDescendants = true) {
                 role = Role.Button
                 selected = highlight == Highlight.CURSOR
-                contentDescription = describe(game, position, entry)
+                contentDescription = describe(game, position, entry) +
+                    (if (isRevealed) ". Revealed" else "") + (if (isWrong) ". Marked wrong" else "")
             },
     ) {
         cell.number?.let { number ->
@@ -122,7 +145,7 @@ private fun GridSquare(
         if (entry != null) {
             Text(
                 text = entry.toString(),
-                color = colors.letter,
+                color = if (isWrong) colors.wrong else colors.letter,
                 fontWeight = FontWeight.Medium,
                 fontSize = with(density) { (size * 0.58f).toSp() },
                 lineHeight = with(density) { (size * 0.58f).toSp() },

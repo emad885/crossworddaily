@@ -29,12 +29,13 @@ class ProgressRepositoryTest {
 
     @Test
     fun `a game round-trips through the database`() = runTest {
-        val state = PlayState.start(puzzle).type('T').type('R').select(Position(2, 2))
+        val state = PlayState.start(puzzle).type('T').type('R').select(Position(1, 1)).revealSquare().select(Position(2, 2))
 
-        repository.save(state, elapsedMillis = 42_000, hintsUsed = 2, revealed = setOf(Position(1, 1)))
+        repository.save(state, elapsedMillis = 42_000, hintsUsed = 2)
         val saved = repository.load(puzzle)!!
 
         assertThat(saved.entries).isEqualTo(state.entries)
+        assertThat(saved.entries[Position(1, 1)]).isEqualTo('O')
         assertThat(saved.cursor).isEqualTo(Position(2, 2))
         assertThat(saved.direction).isEqualTo(Direction.ACROSS)
         assertThat(saved.elapsedMillis).isEqualTo(42_000)

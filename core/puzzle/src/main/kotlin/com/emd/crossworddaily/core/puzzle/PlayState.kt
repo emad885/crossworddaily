@@ -15,6 +15,10 @@ data class PlayState(
     val direction: Direction,
     /** Letters the player has entered, by square. Missing means empty. */
     val entries: Map<Position, Char> = emptyMap(),
+    /** Squares filled in by a reveal hint. They are always correct and can't be changed. */
+    val revealed: Set<Position> = emptySet(),
+    /** Squares a check hint found wrong. A mark clears when that square is changed. */
+    val markedWrong: Set<Position> = emptySet(),
 ) {
     init {
         require(puzzle.clueAt(cursor, direction) != null) { "No $direction clue at $cursor" }
@@ -67,7 +71,8 @@ data class PlayState(
     fun type(letter: Char, skipFilled: Boolean = false): PlayState {
         val upper = letter.uppercaseChar()
         if (upper !in 'A'..'Z') return this
-        val typed = copy(entries = entries + (cursor to upper))
+        // A revealed square keeps its letter; typing just moves past it.
+        val typed = if (cursor in revealed) this else copy(entries = entries + (cursor to upper), markedWrong = markedWrong - cursor)
         if (typed.isFilled) return typed
 
         val cells = currentClue.cells
@@ -83,16 +88,50 @@ data class PlayState(
     /**
      * Delete. If the cursor's square has a letter, clear it and stay. If it is empty, step
      * back one square (into the previous answer if at the start of this one) and clear that.
+     * Revealed squares are never cleared: the cursor just moves onto them.
      */
     fun backspace(): PlayState {
-        if (cursor in entries) return copy(entries = entries - cursor)
+        if (cursor in entries && cursor !in revealed) return clear(cursor)
         val cells = currentClue.cells
         val previousSquare = cells.getOrNull(cells.indexOf(cursor) - 1)
-        if (previousSquare != null) return copy(cursor = previousSquare, entries = entries - previousSquare)
+        if (previousSquare != null) return copy(cursor = previousSquare).clear(previousSquare)
         val previous = clueAfter(currentClue, step = -1)
         val last = previous.cells.last()
-        return copy(cursor = last, direction = previous.direction, entries = entries - last)
+        return copy(cursor = last, direction = previous.direction).clear(last)
     }
+
+    // --- Hints --------------------------------------------------------------------------
+
+    /** Mark wrong letters in the cursor's square. Empty squares are never marked. */
+    fun checkSquare(): PlayState = check(listOf(cursor))
+
+    /** Mark wrong letters in the current answer. */
+    fun checkWord(): PlayState = check(currentClue.cells)
+
+    /** Mark every wrong letter in the grid. */
+    fun checkPuzzle(): PlayState = check(puzzle.grid.letterPositions)
+
+    /** Fill the cursor's square with the correct letter and lock it. */
+    fun revealSquare(): PlayState = reveal(listOf(cursor))
+
+    /** Fill the current answer with the correct letters and lock them. */
+    fun revealWord(): PlayState = reveal(currentClue.cells)
+
+    /** Squares in [positions] whose letter is wrong. */
+    fun wrongAmong(positions: Collection<Position>): Set<Position> =
+        positions.filter { p -> entries[p]?.let { it != solutionAt(p) } == true }.toSet()
+
+    private fun check(positions: Collection<Position>): PlayState =
+        copy(markedWrong = markedWrong + wrongAmong(positions))
+
+    private fun reveal(positions: Collection<Position>): PlayState = copy(
+        entries = entries + positions.associateWith { solutionAt(it)!! },
+        revealed = revealed + positions,
+        markedWrong = markedWrong - positions.toSet(),
+    )
+
+    private fun clear(position: Position): PlayState =
+        if (position in revealed) this else copy(entries = entries - position, markedWrong = markedWrong - position)
 
     private fun solutionAt(position: Position): Char? = (puzzle.grid[position] as? Cell.Letter)?.solution
 

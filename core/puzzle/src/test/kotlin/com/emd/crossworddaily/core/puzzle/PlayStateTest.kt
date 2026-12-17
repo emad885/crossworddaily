@@ -186,3 +186,59 @@ class PlayStateTest {
         assertThat(done.cursor).isEqualTo(Position(3, 3))
     }
 }
+
+class PlayStateHintsTest {
+    private val puzzle = TestPuzzles.sample // TRY# / HOOF / YOGI / #MAX
+    private val start = PlayState.start(puzzle)
+
+    @Test
+    fun `checking marks only wrong letters, never empty squares`() {
+        val state = start.copy(entries = mapOf(Position(0, 0) to 'T', Position(0, 1) to 'X'))
+
+        assertThat(state.checkWord().markedWrong).containsExactly(Position(0, 1))
+        assertThat(state.checkSquare().markedWrong).isEmpty() // cursor is on the correct T
+        assertThat(state.checkPuzzle().markedWrong).containsExactly(Position(0, 1))
+    }
+
+    @Test
+    fun `changing a marked square clears its mark`() {
+        val marked = start.copy(entries = mapOf(Position(0, 0) to 'X')).checkSquare()
+        assertThat(marked.markedWrong).containsExactly(Position(0, 0))
+
+        assertThat(marked.type('T').markedWrong).isEmpty()
+        assertThat(marked.backspace().markedWrong).isEmpty()
+    }
+
+    @Test
+    fun `revealing a square fills the right letter and locks it`() {
+        val state = start.copy(entries = mapOf(Position(0, 0) to 'X')).checkSquare().revealSquare()
+
+        assertThat(state.entries[Position(0, 0)]).isEqualTo('T')
+        assertThat(state.revealed).containsExactly(Position(0, 0))
+        assertThat(state.markedWrong).isEmpty()
+
+        val typedOver = state.type('Q')
+        assertThat(typedOver.entries[Position(0, 0)]).isEqualTo('T') // unchanged
+        assertThat(typedOver.cursor).isEqualTo(Position(0, 1)) // but the cursor moves on
+    }
+
+    @Test
+    fun `revealing a word fills the whole answer`() {
+        val state = start.selectClue(puzzle.downClues.single { it.number == 2 }).revealWord()
+
+        assertThat(state.currentClue.cells.map { state.entries[it] }).containsExactly('R', 'O', 'O', 'M').inOrder()
+        assertThat(state.revealed).hasSize(4)
+    }
+
+    @Test
+    fun `backspace never clears a revealed square`() {
+        val state = start.revealSquare()
+
+        assertThat(state.backspace().entries[Position(0, 0)]).isEqualTo('T')
+
+        // From the empty next square, backspace moves onto the revealed one without clearing it.
+        val after = state.select(Position(0, 1)).backspace()
+        assertThat(after.cursor).isEqualTo(Position(0, 0))
+        assertThat(after.entries[Position(0, 0)]).isEqualTo('T')
+    }
+}

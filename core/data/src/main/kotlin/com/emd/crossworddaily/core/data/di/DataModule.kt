@@ -6,8 +6,12 @@ import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.preferencesDataStoreFile
 import androidx.room.Room
+import com.emd.crossworddaily.core.data.DataStoreHintRepository
+import com.emd.crossworddaily.core.data.DataStorePremiumRepository
+import com.emd.crossworddaily.core.data.HintRepository
 import com.emd.crossworddaily.core.data.LocalProgressRepository
 import com.emd.crossworddaily.core.data.LocalPuzzleRepository
+import com.emd.crossworddaily.core.data.PremiumRepository
 import com.emd.crossworddaily.core.data.ProgressRepository
 import com.emd.crossworddaily.core.data.PuzzleRepository
 import com.emd.crossworddaily.core.data.content.AssetBundledPuzzleSource
@@ -71,6 +75,12 @@ abstract class DataBindings {
 
     @Binds
     abstract fun progressRepository(impl: LocalProgressRepository): ProgressRepository
+
+    @Binds
+    abstract fun premiumRepository(impl: DataStorePremiumRepository): PremiumRepository
+
+    @Binds
+    abstract fun hintRepository(impl: DataStoreHintRepository): HintRepository
 
     // One DataStore-backed object serves both roles.
     @Binds

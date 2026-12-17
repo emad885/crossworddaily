@@ -41,6 +41,10 @@ data class GridColors(
     val letter: Color,
     val number: Color,
     val gridLine: Color,
+    /** Letters (and the slash) on squares a check found wrong. */
+    val wrong: Color,
+    /** Corner marker on squares filled by a reveal hint. */
+    val revealed: Color,
 )
 
 private val LightGridColors = GridColors(
@@ -51,6 +55,8 @@ private val LightGridColors = GridColors(
     letter = Color(0xFF1B1B1F),
     number = Color(0xFF44474F),
     gridLine = Color(0xFF74777F),
+    wrong = Color(0xFFC62828),
+    revealed = Color(0xFF1F4E8C),
 )
 
 private val DarkGridColors = GridColors(
@@ -61,6 +67,8 @@ private val DarkGridColors = GridColors(
     letter = Color(0xFFE3E2E6),
     number = Color(0xFFC4C6D0),
     gridLine = Color(0xFF8E9099),
+    wrong = Color(0xFFFF8A80),
+    revealed = Color(0xFFA8C7FA),
 )
 
 private val LocalGridColors = staticCompositionLocalOf { LightGridColors }

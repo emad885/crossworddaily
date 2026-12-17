@@ -1,5 +1,7 @@
 package com.emd.crossworddaily.feature.puzzle
 
+import com.emd.crossworddaily.core.data.HintBalance
+import com.emd.crossworddaily.core.data.HintRepository
 import com.emd.crossworddaily.core.data.ProgressRepository
 import com.emd.crossworddaily.core.data.PuzzleRepository
 import com.emd.crossworddaily.core.data.model.SavedGame
@@ -38,13 +40,13 @@ class FakeProgressRepository : ProgressRepository {
 
     override suspend fun load(puzzle: Puzzle): SavedGame? = saves[puzzle.id]
 
-    override suspend fun save(state: PlayState, elapsedMillis: Long, hintsUsed: Int, revealed: Set<Position>) {
+    override suspend fun save(state: PlayState, elapsedMillis: Long, hintsUsed: Int) {
         saveCount++
         val previous = saves[state.puzzle.id]
         saves[state.puzzle.id] = SavedGame(
             puzzleId = state.puzzle.id,
             entries = state.entries,
-            revealed = revealed,
+            revealed = state.revealed,
             cursor = state.cursor,
             direction = state.direction,
             elapsedMillis = elapsedMillis,
@@ -56,6 +58,18 @@ class FakeProgressRepository : ProgressRepository {
     override suspend fun reset(puzzleId: String) {
         saves.remove(puzzleId)
     }
+}
+
+class FakeHintRepository(tokens: Int = 3, unlimited: Boolean = false) : HintRepository {
+    val state = MutableStateFlow(HintBalance(tokens, unlimited))
+    override val balance: Flow<HintBalance> = state
+    override suspend fun spend(cost: Int): Boolean {
+        val current = state.value
+        if (!current.canAfford(cost)) return false
+        if (!current.unlimited) state.value = current.copy(tokens = current.tokens - cost)
+        return true
+    }
+    override suspend fun grant(tokens: Int) = state.update { it.copy(tokens = it.tokens + tokens) }
 }
 
 class FakeSettingsRepository(initial: Settings = Settings()) : SettingsRepository {
