@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-14-easy",
+  "title": "Easy · Sunday 14 February 2027",
+  "date": "2027-02-14",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ALL#",
+    "GLOAT",
+    "ATONE",
+    "PENCE",
+    "#RYE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Everything",
+      "explanation": "All means the whole amount."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALTER",
+      "clue": "Change",
+      "explanation": "To alter is to change something, like the fit of clothes."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LOONY",
+      "clue": "Crazy, informally",
+      "explanation": "Loony means crazy or silly."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LANCE",
+      "clue": "Knight's long spear",
+      "explanation": "A lance is a long spear used by knights on horseback."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GLOAT",
+      "clue": "Show smug delight",
+      "explanation": "To gloat is to take pleasure in someone else's misfortune."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ATONE",
+      "clue": "Make up for a wrong",
+      "explanation": "To atone is to make amends for something you did wrong."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PENCE",
+      "clue": "Small British coins",
+      "explanation": "Pence is the plural of penny."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    }
+  ]
+}

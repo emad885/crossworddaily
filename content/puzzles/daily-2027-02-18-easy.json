@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-18-easy",
+  "title": "Easy · Thursday 18 February 2027",
+  "date": "2027-02-18",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#DUE#",
+    "PENAL",
+    "ALIVE",
+    "DATED",
+    "#YES#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DUE",
+      "clue": "Owed",
+      "explanation": "Due means owed or expected."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DELAY",
+      "clue": "Hold-up",
+      "explanation": "A delay is a wait longer than expected."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "UNITE",
+      "clue": "Join together",
+      "explanation": "To unite is to come together."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EAVES",
+      "clue": "Roof edges",
+      "explanation": "Eaves are the edges of a roof that overhang the walls."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PENAL",
+      "clue": "Of punishment",
+      "explanation": "Penal relates to punishment, as in penal code."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PAD",
+      "clue": "Writing tablet",
+      "explanation": "A pad is a block of paper, or a cushion."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Guided",
+      "explanation": "Led is the past of lead."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ALIVE",
+      "clue": "Living, not dead",
+      "explanation": "Something alive is living."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DATED",
+      "clue": "Old-fashioned",
+      "explanation": "Dated means no longer modern."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    }
+  ]
+}

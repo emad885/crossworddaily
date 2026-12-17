@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-26-hard",
+  "title": "Hard · Friday 26 February 2027",
+  "date": "2027-02-26",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ARM#RAPS#HIMS",
+    "RUE#ABLE#ANEW",
+    "END#SEAT#RUDE",
+    "#NIGHTS#STRIP",
+    "VICE##MAW#EAT",
+    "INANE#ALE####",
+    "AGLEAM#LAMBDA",
+    "####RAN#RELIC",
+    "OAR#TRY##NEST",
+    "FLASH#MUTUAL#",
+    "FIVE#APSE#TIP",
+    "EVEN#SHES#EKE",
+    "REND#PSST#DEN"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARM",
+      "clue": "Branch of a company",
+      "explanation": "An arm is a limb or a division of an organisation."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RUNNING",
+      "clue": "Managing",
+      "explanation": "Running means operating, or jogging."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MEDICAL",
+      "clue": "Check-up",
+      "explanation": "A medical is a health examination."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "RAPS",
+      "clue": "Knocks",
+      "explanation": "Raps are sharp knocks, or rhymes over a beat."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "RASH",
+      "clue": "Hasty",
+      "explanation": "Rash means reckless."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ABET",
+      "clue": "Help with a crime",
+      "explanation": "To abet is to help or encourage someone to do wrong."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "PLASMA",
+      "clue": "Blood's liquid part",
+      "explanation": "Plasma is the pale liquid that carries blood cells around the body."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "HIMS",
+      "clue": "Males, informally",
+      "explanation": "Hims is a playful plural of him."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "HART",
+      "clue": "Male deer",
+      "explanation": "A hart is a stag."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "INURE",
+      "clue": "Harden",
+      "explanation": "To inure is to accustom to hardship."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "MEDIA",
+      "clue": "Press and TV",
+      "explanation": "The media are news outlets."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "SWEPT",
+      "clue": "Brushed",
+      "explanation": "Swept is the past of sweep."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "RUE",
+      "clue": "Regret",
+      "explanation": "To rue is to be sorry about something."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ABLE",
+      "clue": "Competent",
+      "explanation": "Able means having the skill or power to do something."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ANEW",
+      "clue": "Once more, from the start",
+      "explanation": "Anew means afresh, in a new way."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "SEAT",
+      "clue": "Parliamentary constituency",
+      "explanation": "A seat is a chair, or a place in parliament."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "RUDE",
+      "clue": "Impolite",
+      "explanation": "Rude means discourteous."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "NIGHTS",
+      "clue": "Evenings out",
+      "explanation": "Nights are the hours of darkness."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "GENE",
+      "clue": "Unit of heredity",
+      "explanation": "Genes are passed from parents to children and shape traits."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "STRIP",
+      "clue": "Comic panel series",
+      "explanation": "A strip is a long narrow piece, or a comic."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "SWEAR",
+      "clue": "Take an oath",
+      "explanation": "To swear is to promise solemnly."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "VICE",
+      "clue": "Bad habit",
+      "explanation": "A vice is a fault; also a clamping tool."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "MAW",
+      "clue": "Gaping mouth",
+      "explanation": "A maw is an animal's jaws."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "INANE",
+      "clue": "Silly",
+      "explanation": "Inane means senseless."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "EARTH",
+      "clue": "Third rock from the Sun",
+      "explanation": "Earth is the third planet."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "AGLEAM",
+      "clue": "Shining",
+      "explanation": "Agleam means gleaming."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "MAR",
+      "clue": "Spoil",
+      "explanation": "To mar is to damage."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "LAMBDA",
+      "clue": "Greek letter L",
+      "explanation": "Lambda is the Greek letter for L."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "MENU",
+      "clue": "Restaurant list",
+      "explanation": "A menu lists the dishes available."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "BLEATED",
+      "clue": "Whined",
+      "explanation": "Bleated means made a weak complaint, or baaed."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "DISLIKE",
+      "clue": "Aversion",
+      "explanation": "Dislike is a feeling of not liking."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "RAN",
+      "clue": "Sprinted",
+      "explanation": "Ran is the past tense of run."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "NYMPHS",
+      "clue": "Mythical maidens",
+      "explanation": "Nymphs are nature spirits in myth; also young insects."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "RELIC",
+      "clue": "Ancient artefact",
+      "explanation": "A relic survives from the past."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "OAR",
+      "clue": "Rowing blade",
+      "explanation": "An oar propels a rowing boat."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "OFFER",
+      "clue": "Bid",
+      "explanation": "An offer is a proposal or price."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ALIVE",
+      "clue": "Living, not dead",
+      "explanation": "Something alive is living."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "RAVEN",
+      "clue": "Black bird",
+      "explanation": "A raven is a large crow."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "NEST",
+      "clue": "Bird's home",
+      "explanation": "Birds build nests to lay eggs in."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "FLASH",
+      "clue": "Instant",
+      "explanation": "A flash is a moment, or a burst of light."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "SEND",
+      "clue": "Dispatch",
+      "explanation": "To send is to cause to go."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "MUTUAL",
+      "clue": "Shared",
+      "explanation": "Mutual means felt by both."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "USES",
+      "clue": "Puts to work",
+      "explanation": "To use is to employ for a purpose."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "TEST",
+      "clue": "Exam",
+      "explanation": "A test, like an exam, checks what you know."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "FIVE",
+      "clue": "Number of fingers on a hand",
+      "explanation": "Five is one more than four."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "APSE",
+      "clue": "Church recess",
+      "explanation": "An apse is a semicircular recess, often behind the altar."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "ASP",
+      "clue": "Cleopatra's undoing",
+      "explanation": "An asp is a venomous snake; legend says one killed Cleopatra."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "TIP",
+      "clue": "Waiter's reward",
+      "explanation": "A tip is extra money given to say thanks for good service."
+    },
+    {
+      "number": 51,
+      "direction": "DOWN",
+      "answer": "PEN",
+      "clue": "Writing tool",
+      "explanation": "A pen writes in ink."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "EVEN",
+      "clue": "Like 2, 4 or 6",
+      "explanation": "Even numbers can be divided exactly by two."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "SHES",
+      "clue": "Female animals",
+      "explanation": "She is the female pronoun."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "EKE",
+      "clue": "Make (out) a living, barely",
+      "explanation": "To eke out a living is to just about get by."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "REND",
+      "clue": "Tear apart",
+      "explanation": "To rend is to rip."
+    },
+    {
+      "number": 56,
+      "direction": "ACROSS",
+      "answer": "PSST",
+      "clue": "\"Over here, quietly!\"",
+      "explanation": "Psst is used to get attention discreetly."
+    },
+    {
+      "number": 57,
+      "direction": "ACROSS",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    }
+  ]
+}

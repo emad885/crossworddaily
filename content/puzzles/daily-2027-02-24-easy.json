@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-24-easy",
+  "title": "Easy · Wednesday 24 February 2027",
+  "date": "2027-02-24",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "GOT##",
+    "INEPT",
+    "STALE",
+    "TOMES",
+    "##SAT"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "GOT",
+      "clue": "Received",
+      "explanation": "Got is the past of get."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "GIST",
+      "clue": "Main point",
+      "explanation": "The gist is the essential meaning."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ONTO",
+      "clue": "Up and on top of",
+      "explanation": "Onto means moving to a position on something."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TEAMS",
+      "clue": "Sides in a football match",
+      "explanation": "Each side in a match is a team."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "INEPT",
+      "clue": "Clumsy and unskilled",
+      "explanation": "Inept means lacking skill or ability."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TEST",
+      "clue": "Exam",
+      "explanation": "A test, like an exam, checks what you know."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "STALE",
+      "clue": "No longer fresh, like old bread",
+      "explanation": "Bread that is stale has gone dry and hard."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TOMES",
+      "clue": "Big books",
+      "explanation": "Tomes are large, heavy books."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    }
+  ]
+}

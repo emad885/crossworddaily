@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-05-easy",
+  "title": "Easy · Friday 5 February 2027",
+  "date": "2027-02-05",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "CLAP#",
+    "ALSO#",
+    "RAPID",
+    "#MENU",
+    "#ANTE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CLAP",
+      "clue": "Applaud",
+      "explanation": "To clap is to strike your hands together."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a motor vehicle for carrying people."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LLAMA",
+      "clue": "Woolly South American animal",
+      "explanation": "A llama is a woolly animal from the Andes, related to the camel."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ASPEN",
+      "clue": "Tree with trembling leaves",
+      "explanation": "The aspen is a tree whose leaves flutter in the wind."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "POINT",
+      "clue": "Tip",
+      "explanation": "A point is a sharp end, or a unit of score."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ALSO",
+      "clue": "As well",
+      "explanation": "Also means too."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "RAPID",
+      "clue": "Fast",
+      "explanation": "Rapid means very quick."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DUE",
+      "clue": "Owed",
+      "explanation": "Due means owed or expected."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "MENU",
+      "clue": "List of dishes",
+      "explanation": "A menu lists the food available in a restaurant."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "ANTE",
+      "clue": "Poker opening bet",
+      "explanation": "The ante is paid before cards are dealt."
+    }
+  ]
+}

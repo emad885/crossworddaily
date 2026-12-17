@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-16-easy",
+  "title": "Easy · Tuesday 16 February 2027",
+  "date": "2027-02-16",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ARE##",
+    "REALM",
+    "EERIE",
+    "AFTER",
+    "##HUE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "REEF",
+      "clue": "Coral ridge",
+      "explanation": "A reef is a ridge of coral or rock in the sea."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EARTH",
+      "clue": "Third planet from the sun",
+      "explanation": "Earth is our planet."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "REALM",
+      "clue": "Kingdom",
+      "explanation": "A realm is a kingdom or field."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LIEU",
+      "clue": "In ___ of (instead of)",
+      "explanation": "In lieu of means instead of."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "MERE",
+      "clue": "Only",
+      "explanation": "Mere means nothing more than."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "EERIE",
+      "clue": "Spooky",
+      "explanation": "Eerie means strange and frightening."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "AFTER",
+      "clue": "Later than",
+      "explanation": "After means following in time or place."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "HUE",
+      "clue": "Shade of colour",
+      "explanation": "A hue is a colour."
+    }
+  ]
+}

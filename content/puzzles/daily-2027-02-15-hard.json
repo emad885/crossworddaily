@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-15-hard",
+  "title": "Hard · Monday 15 February 2027",
+  "date": "2027-02-15",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ALBUM##VAN##",
+    "TROUPE#SENATE",
+    "ARISEN#PETREL",
+    "BAT#NUMERICAL",
+    "#NEED#ACES###",
+    "OGRES#RID#IRE",
+    "HEEL#EKE#FRAY",
+    "ODD#LEI#ALONE",
+    "###MORN#SYNC#",
+    "PARADIGMS#CHI",
+    "ORANGE#OUTLET",
+    "LESSER#SMEARS",
+    "##PER##TENDS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALBUM",
+      "clue": "Collection of songs or photos",
+      "explanation": "An album is a set of recordings, or a book for photographs."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARRANGED",
+      "clue": "Organised",
+      "explanation": "Arranged means put in order."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LOITERED",
+      "clue": "Hung around",
+      "explanation": "Loitered means lingered aimlessly."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "BUS",
+      "clue": "Double-decker, for one",
+      "explanation": "A bus is a large road vehicle for passengers."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "UPENDS",
+      "clue": "Overturns",
+      "explanation": "To upend is to turn upside down."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "MENU",
+      "clue": "Restaurant list",
+      "explanation": "A menu lists the dishes available."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "VAN",
+      "clue": "Delivery vehicle",
+      "explanation": "A van carries goods."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "VEERED",
+      "clue": "Swerved",
+      "explanation": "Veered means changed direction."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ANTIS",
+      "clue": "Opponents",
+      "explanation": "Antis are people against something."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "NARC",
+      "clue": "Drug agent, informally",
+      "explanation": "A narc is a narcotics officer."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "TROUPE",
+      "clue": "Company of actors",
+      "explanation": "A troupe is a group of performers."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "TAB",
+      "clue": "Bill at a bar",
+      "explanation": "A tab is a bill; also a small flap or a browser page."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "SENATE",
+      "clue": "Upper house",
+      "explanation": "A senate is a legislative assembly."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SPECIE",
+      "clue": "Coins",
+      "explanation": "Specie is money in coin."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ELL",
+      "clue": "Building wing at a right angle",
+      "explanation": "An ell is an extension at right angles; also an old length."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ARISEN",
+      "clue": "Come up",
+      "explanation": "Arisen is the past participle of arise."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "PETREL",
+      "clue": "Storm-loving seabird",
+      "explanation": "A petrel is a seabird."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "BAT",
+      "clue": "Cricket club",
+      "explanation": "A bat hits the ball; it's also a flying mammal."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "NUMERICAL",
+      "clue": "Expressed in figures",
+      "explanation": "Numerical means relating to numbers."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "MARKING",
+      "clue": "Grading",
+      "explanation": "Marking is grading work, or a pattern."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "NEED",
+      "clue": "Necessity",
+      "explanation": "A need is something required."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ACES",
+      "clue": "Top cards in a deck",
+      "explanation": "Aces are the highest-ranking cards in many card games."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "OGRES",
+      "clue": "Fairy-tale brutes",
+      "explanation": "Ogres are giants that eat people in stories."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "OHO",
+      "clue": "\"Caught you!\"",
+      "explanation": "Oho expresses surprise or triumph."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "RID",
+      "clue": "Free (of)",
+      "explanation": "To be rid of something is to be free of it."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "IRONCLAD",
+      "clue": "Unbreakable, as a promise",
+      "explanation": "Ironclad means very strong."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "RANCHERS",
+      "clue": "Cattle farmers",
+      "explanation": "Ranchers run ranches."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "HEEL",
+      "clue": "Back of the foot",
+      "explanation": "The heel is the back of the foot."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "EKE",
+      "clue": "Make (out) a living, barely",
+      "explanation": "To eke out a living is to just about get by."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "EERIER",
+      "clue": "More uncanny",
+      "explanation": "Eerier means stranger and spookier."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "FRAY",
+      "clue": "Fight",
+      "explanation": "A fray is a brawl; to fray is to unravel."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "FLY",
+      "clue": "Zip on trousers",
+      "explanation": "A fly is an insect or a trouser opening."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "LEI",
+      "clue": "Hawaiian garland",
+      "explanation": "A lei is a flower necklace."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "LODGER",
+      "clue": "Boarder",
+      "explanation": "A lodger rents a room."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ALONE",
+      "clue": "On your own",
+      "explanation": "Alone means without anyone else."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "ASSUME",
+      "clue": "Take for granted",
+      "explanation": "To assume is to suppose something without proof."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "MORN",
+      "clue": "Dawn, poetically",
+      "explanation": "Morn means morning."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "MANSE",
+      "clue": "Minister's house",
+      "explanation": "A manse is a minister's home."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "SYNC",
+      "clue": "In ___ (aligned)",
+      "explanation": "Sync means synchronisation."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "PARADIGMS",
+      "clue": "Models",
+      "explanation": "Paradigms are typical patterns."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "POL",
+      "clue": "Politician, informally",
+      "explanation": "A pol is a politician."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "RASP",
+      "clue": "Coarse file",
+      "explanation": "A rasp is a rough file."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "MOST",
+      "clue": "Majority",
+      "explanation": "Most means the greatest amount."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ORANGE",
+      "clue": "Citrus fruit",
+      "explanation": "An orange is a citrus fruit and a colour."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "OUTLET",
+      "clue": "Plug socket, in the US",
+      "explanation": "An outlet is a socket, or a shop."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "LESSER",
+      "clue": "Minor",
+      "explanation": "Lesser means smaller or less important."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "SMEARS",
+      "clue": "Slanders",
+      "explanation": "Smears are damaging accusations."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "TENDS",
+      "clue": "Nurses",
+      "explanation": "To tend is to care for."
+    }
+  ]
+}

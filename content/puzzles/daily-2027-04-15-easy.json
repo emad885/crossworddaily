@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-15-easy",
+  "title": "Easy · Thursday 15 April 2027",
+  "date": "2027-04-15",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "BOY##",
+    "ROOTS",
+    "AZURE",
+    "GENIE",
+    "##GOD"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BOY",
+      "clue": "Young lad",
+      "explanation": "A boy is a male child."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BRAG",
+      "clue": "Boast",
+      "explanation": "To brag is to boast."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "OOZE",
+      "clue": "Seep slowly",
+      "explanation": "To ooze is to flow out slowly."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YOUNG",
+      "clue": "Not old",
+      "explanation": "Young means at an early stage of life."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ROOTS",
+      "clue": "Plant parts underground",
+      "explanation": "Roots anchor a plant and take in water."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TRIO",
+      "clue": "Group of three",
+      "explanation": "A trio is a group of three people or things."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SEED",
+      "clue": "Plant starter",
+      "explanation": "A seed grows into a plant."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AZURE",
+      "clue": "Sky blue",
+      "explanation": "Azure is a bright blue colour."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "GENIE",
+      "clue": "Granter of three wishes",
+      "explanation": "A genie is a spirit, often from a lamp, who grants wishes."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "GOD",
+      "clue": "Zeus, for one",
+      "explanation": "Zeus was the king of the Greek gods."
+    }
+  ]
+}

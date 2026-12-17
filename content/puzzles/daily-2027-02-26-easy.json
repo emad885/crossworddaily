@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-26-easy",
+  "title": "Easy · Friday 26 February 2027",
+  "date": "2027-02-26",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "EYE##",
+    "ROVES",
+    "AGILE",
+    "SALSA",
+    "##SET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Window to the soul",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ERAS",
+      "clue": "Long periods of time",
+      "explanation": "An era is a period in history."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "YOGA",
+      "clue": "Stretching practice",
+      "explanation": "Yoga is exercise with poses and breathing."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EVILS",
+      "clue": "Wicked deeds",
+      "explanation": "Evils are very bad or harmful things."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ROVES",
+      "clue": "Wanders",
+      "explanation": "To rove is to wander."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SEAT",
+      "clue": "Chair",
+      "explanation": "A seat is something to sit on."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AGILE",
+      "clue": "Nimble",
+      "explanation": "Agile means able to move quickly and easily."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SALSA",
+      "clue": "Spicy dip",
+      "explanation": "Salsa is a sauce of tomatoes and chillies; also a dance."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    }
+  ]
+}

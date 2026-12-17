@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-28-easy",
+  "title": "Easy · Sunday 28 February 2027",
+  "date": "2027-02-28",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "LIE##",
+    "ADMIT",
+    "TEASE",
+    "HAILS",
+    "##LET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "LIE",
+      "clue": "Fib",
+      "explanation": "A lie is a false statement."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "LATH",
+      "clue": "Thin wooden strip",
+      "explanation": "A lath is a thin strip of wood."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Thought or plan",
+      "explanation": "An idea is a thought or suggestion."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EMAIL",
+      "clue": "Inbox message",
+      "explanation": "An email is an electronic message."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ADMIT",
+      "clue": "Confess",
+      "explanation": "To admit is to agree something is true, or to let in."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ISLE",
+      "clue": "Small island",
+      "explanation": "An isle is an island, usually a small one."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TEST",
+      "clue": "Exam",
+      "explanation": "A test, like an exam, checks what you know."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TEASE",
+      "clue": "Mock playfully",
+      "explanation": "To tease is to make fun of someone."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "HAILS",
+      "clue": "Calls for, as a taxi",
+      "explanation": "To hail is to call out to; hail is also icy rain."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    }
+  ]
+}

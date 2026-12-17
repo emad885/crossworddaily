@@ -6,224 +6,210 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "DRUG##HEY",
-    "IOTAS#AGE",
-    "CLIPPINGS",
-    "EEL#OLD##",
-    "##IDOLS##",
-    "##TON#HIM",
-    "REITERATE",
-    "ARE#DIKES",
-    "WAS##GEMS"
+    "NOW###DOT",
+    "OVA#GLIDE",
+    "TAR#RISEN",
+    "ELEGANT##",
+    "#SHAVERS#",
+    "##OBESITY",
+    "HAULS#COO",
+    "ASSET#TOG",
+    "THE###SPA"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "DRUG",
+      "answer": "NOW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "DICE",
+      "answer": "NOTE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ROLE",
+      "answer": "OVALS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "UTILITIES",
+      "answer": "WAREHOUSE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DOT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "GAP",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 5,
-      "direction": "ACROSS",
-      "answer": "HEY",
+      "answer": "DISTRICTS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "HANDSHAKE",
+      "answer": "ODE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "EGG",
+      "answer": "TEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
-      "direction": "DOWN",
-      "answer": "YES",
+      "direction": "ACROSS",
+      "answer": "OVA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "IOTAS",
+      "answer": "GLIDE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "GRAVEST",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "SPOONED",
+      "answer": "LINES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "AGE",
+      "answer": "TAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "CLIPPINGS",
+      "answer": "RISEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
-      "direction": "DOWN",
-      "answer": "ILL",
+      "direction": "ACROSS",
+      "answer": "ELEGANT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
-      "direction": "ACROSS",
-      "answer": "EEL",
+      "direction": "DOWN",
+      "answer": "GABLE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "OLD",
+      "answer": "SHAVERS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
-      "direction": "ACROSS",
-      "answer": "IDOLS",
+      "direction": "DOWN",
+      "answer": "STOOP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
-      "direction": "DOWN",
-      "answer": "DOT",
+      "direction": "ACROSS",
+      "answer": "OBESITY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
-      "direction": "ACROSS",
-      "answer": "TON",
+      "direction": "DOWN",
+      "answer": "YOGA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "HIM",
+      "answer": "HAULS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "HAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "ITEM",
+      "answer": "ASH",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "DOWN",
-      "answer": "MESS",
+      "direction": "ACROSS",
+      "answer": "COO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "ACROSS",
-      "answer": "REITERATE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 21,
-      "direction": "DOWN",
-      "answer": "RAW",
+      "answer": "ASSET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
-      "direction": "DOWN",
-      "answer": "ERA",
+      "direction": "ACROSS",
+      "answer": "TOG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
-      "direction": "DOWN",
-      "answer": "RIG",
+      "direction": "ACROSS",
+      "answer": "THE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "ARE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 25,
-      "direction": "ACROSS",
-      "answer": "DIKES",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "WAS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 27,
-      "direction": "ACROSS",
-      "answer": "GEMS",
+      "answer": "SPA",
       "clue": "",
       "explanation": ""
     }

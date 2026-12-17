@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-18-hard",
+  "title": "Hard · Thursday 18 February 2027",
+  "date": "2027-02-18",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "HOOKS##DEDUCE",
+    "INVITE#ORATOR",
+    "TEETER#GALENA",
+    "##REIGN#SEND#",
+    "####NOISE#SEA",
+    "#TIPS#BUSTING",
+    "GENE#EBB#ELSE",
+    "UNSNARL#EASE#",
+    "NOT#BREED####",
+    "#NAPS#SAINT##",
+    "LINEUP#STORED",
+    "ENCORE#TONIER",
+    "AGENDA##REPLY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HOOKS",
+      "clue": "Catchy bits of songs",
+      "explanation": "Hooks are curved pins, or catchy riffs."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HIT",
+      "clue": "Chart-topper",
+      "explanation": "A hit is a successful song, film or show."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "OVER",
+      "clue": "Finished",
+      "explanation": "Over means ended; in cricket, it's six balls."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "KITE",
+      "clue": "Flying toy",
+      "explanation": "A kite flies on a string; also a bird of prey."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "STEINS",
+      "clue": "Beer mugs",
+      "explanation": "Steins are large German beer mugs."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "DEDUCE",
+      "clue": "Work out, like Holmes",
+      "explanation": "To deduce is to reason to a conclusion."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "DOG",
+      "clue": "Man's best friend",
+      "explanation": "The dog is a loyal pet."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ERASES",
+      "clue": "Wipes",
+      "explanation": "To erase is to rub out."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "DALE",
+      "clue": "Yorkshire valley",
+      "explanation": "A dale is a valley, especially in northern England."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "UTENSILS",
+      "clue": "Spatulas and ladles",
+      "explanation": "Utensils are kitchen tools."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "CONDENSE",
+      "clue": "Shorten",
+      "explanation": "To condense is to make shorter or denser."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "INVITE",
+      "clue": "Ask over",
+      "explanation": "To invite is to request someone's presence."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "ERGO",
+      "clue": "Therefore, in Latin",
+      "explanation": "Ergo means \"therefore\", as in \"I think, ergo I am\"."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ORATOR",
+      "clue": "Speechmaker",
+      "explanation": "An orator gives speeches."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "TEETER",
+      "clue": "Wobble",
+      "explanation": "To teeter is to sway unsteadily."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "GALENA",
+      "clue": "Lead ore",
+      "explanation": "Galena is the main ore of lead."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "REIGN",
+      "clue": "Rule",
+      "explanation": "To reign is to rule as a monarch."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "NIBBLES",
+      "clue": "Party snacks",
+      "explanation": "Nibbles are small snacks; to nibble is to take small bites."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SEND",
+      "clue": "Dispatch",
+      "explanation": "To send is to cause to go."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "NOISE",
+      "clue": "Loud sound",
+      "explanation": "Noise is sound, especially an unpleasant one."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "SUB",
+      "clue": "Substitute",
+      "explanation": "A sub is a replacement player."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "TIPS",
+      "clue": "Gratuities",
+      "explanation": "Tips are extra payments, or hints."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "TENONING",
+      "clue": "Cutting joints",
+      "explanation": "Tenoning means making tenon joints."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "INSTANCE",
+      "clue": "Example",
+      "explanation": "An instance is a case."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "PEN",
+      "clue": "Writing tool",
+      "explanation": "A pen writes in ink."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "BUSTING",
+      "clue": "Bursting",
+      "explanation": "Busting means breaking, informally."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "GENE",
+      "clue": "Unit of heredity",
+      "explanation": "Genes are passed from parents to children and shape traits."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "GUN",
+      "clue": "Starting pistol at a race, say",
+      "explanation": "A starting gun signals the beginning of a race."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "EBB",
+      "clue": "Recede",
+      "explanation": "The ebb tide flows out."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "UNSNARL",
+      "clue": "Untangle",
+      "explanation": "To unsnarl is to free from a tangle."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ABSURD",
+      "clue": "Like a fish riding a bicycle",
+      "explanation": "Something absurd is ridiculous or makes no sense."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "EASE",
+      "clue": "Comfort",
+      "explanation": "Ease is freedom from difficulty."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "EDITOR",
+      "clue": "Newspaper boss",
+      "explanation": "An editor oversees content."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "NOT",
+      "clue": "Negative word",
+      "explanation": "Not makes a statement negative."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "BREED",
+      "clue": "Type of dog, such as a poodle",
+      "explanation": "A breed is a particular kind of animal."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "EAST",
+      "clue": "Where the sun rises",
+      "explanation": "The sun rises in the east."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "NAPS",
+      "clue": "Short sleeps",
+      "explanation": "Naps are short sleeps."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "PEON",
+      "clue": "Lowly worker",
+      "explanation": "A peon is an unskilled labourer."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "SAINT",
+      "clue": "Holy person",
+      "explanation": "A saint is a very good or holy person."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "NONE",
+      "clue": "Not any",
+      "explanation": "None means not one."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "TRIP",
+      "clue": "Journey",
+      "explanation": "A trip is a journey; to trip is to stumble."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "LINEUP",
+      "clue": "Team list",
+      "explanation": "A lineup is the players chosen."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "LEA",
+      "clue": "Meadow, poetically",
+      "explanation": "A lea is open grassland."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "STORED",
+      "clue": "Kept",
+      "explanation": "Stored means put away."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ENCORE",
+      "clue": "\"More!\" at a concert",
+      "explanation": "An encore is an extra performance demanded by the audience."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "TONIER",
+      "clue": "More upmarket",
+      "explanation": "Tonier means more stylish."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "AGENDA",
+      "clue": "Meeting order",
+      "explanation": "An agenda lists items to discuss."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "REPLY",
+      "clue": "Answer",
+      "explanation": "A reply is a response."
+    }
+  ]
+}

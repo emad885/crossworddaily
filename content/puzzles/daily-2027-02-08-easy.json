@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-08-easy",
+  "title": "Easy · Monday 8 February 2027",
+  "date": "2027-02-08",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#HERB",
+    "#AREA",
+    "GRAND",
+    "NEST#",
+    "USES#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HERB",
+      "clue": "Basil or mint",
+      "explanation": "A herb is a plant used for flavour."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HARES",
+      "clue": "Long-eared runners",
+      "explanation": "Hares are like large, fast rabbits."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ERASE",
+      "clue": "Rub out",
+      "explanation": "To erase is to remove completely."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RENTS",
+      "clue": "Pays to use",
+      "explanation": "To rent is to pay to use something."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BAD",
+      "clue": "Not good",
+      "explanation": "Bad is the opposite of good."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "GRAND",
+      "clue": "Magnificent",
+      "explanation": "Grand means impressive; also a kind of piano."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "GNU",
+      "clue": "Wildebeest",
+      "explanation": "A gnu is a large African antelope."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "NEST",
+      "clue": "Bird's home",
+      "explanation": "A nest is where birds lay eggs."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "USES",
+      "clue": "Puts to work",
+      "explanation": "To use is to employ for a purpose."
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-05-hard",
+  "title": "Hard · Friday 5 February 2027",
+  "date": "2027-02-05",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "CASE#MAD#EGO#",
+    "AIMS#OLIGARCH",
+    "TROT#MEDITATE",
+    "#FLEW###GIVEN",
+    "MADRIGAL#NET#",
+    "ERE#DOPING###",
+    "HER#ERASE#CHI",
+    "###ERECTS#HAT",
+    "#GUN#DESTROYS",
+    "PUNTS###SECS#",
+    "RADIATED#EKED",
+    "OVERTIME#VEER",
+    "#ARE#NOW#EDDY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CASE",
+      "clue": "Lawsuit",
+      "explanation": "A case is a container, or a matter for a court."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CAT",
+      "clue": "Purring pet",
+      "explanation": "A cat is a small furry pet."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AIRFARE",
+      "clue": "Ticket price for a flight",
+      "explanation": "Airfare is the cost of a plane ticket."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "SMOLDER",
+      "clue": "Burn without flame, in the US",
+      "explanation": "To smolder is to burn slowly."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ESTER",
+      "clue": "Fruity-smelling compound",
+      "explanation": "An ester is a chemical compound, often with a fruity smell."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "MAD",
+      "clue": "Angry, informally",
+      "explanation": "Mad means insane, or angry."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "MOM",
+      "clue": "Mum, in America",
+      "explanation": "Mom is the American word for mum."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DID",
+      "clue": "Performed",
+      "explanation": "Did is the past tense of do."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "EATING",
+      "clue": "Dining",
+      "explanation": "Eating means having food."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "GRAVE",
+      "clue": "Serious",
+      "explanation": "Grave means solemn; also a burial place."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "OCTET",
+      "clue": "Group of eight",
+      "explanation": "An octet is eight musicians or eight bits."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "AIMS",
+      "clue": "Points, as a camera",
+      "explanation": "To aim is to direct at a target."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "OLIGARCH",
+      "clue": "Member of a ruling few",
+      "explanation": "An oligarch is one of a small powerful group."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "GIG",
+      "clue": "Concert",
+      "explanation": "A gig is a live music performance."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "HEN",
+      "clue": "Female chicken",
+      "explanation": "A hen is a female bird, especially a chicken."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "TROT",
+      "clue": "Jog",
+      "explanation": "To trot is to move at a jog."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "MEDITATE",
+      "clue": "Contemplate",
+      "explanation": "To meditate is to reflect calmly."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "FLEW",
+      "clue": "Winged it",
+      "explanation": "Flew is the past of fly."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "WIDER",
+      "clue": "Broader",
+      "explanation": "Wider means broader."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "GIVEN",
+      "clue": "Presented as a gift",
+      "explanation": "Given is the past participle of give."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "MADRIGAL",
+      "clue": "Part-song",
+      "explanation": "A madrigal is a song for several voices."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "MEH",
+      "clue": "Unenthusiastic grunt",
+      "explanation": "Meh expresses indifference."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "GORED",
+      "clue": "Pierced with a horn",
+      "explanation": "Gored means stabbed by a horn."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "APACE",
+      "clue": "Swiftly",
+      "explanation": "Apace means quickly."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "LISTS",
+      "clue": "Rosters",
+      "explanation": "Lists are written series of items."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "DOPING",
+      "clue": "Drug cheating in sport",
+      "explanation": "Doping is using banned performance-enhancing drugs."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "NESTS",
+      "clue": "Fits one inside another",
+      "explanation": "To nest is to fit inside; nests are birds' homes."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her is a pronoun."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ERASE",
+      "clue": "Rub out",
+      "explanation": "To erase is to remove."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "CHOCKED",
+      "clue": "Wedged, as wheels",
+      "explanation": "Chocked means blocked with a wedge."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "HAYSEED",
+      "clue": "Bumpkin",
+      "explanation": "A hayseed is an unsophisticated country person."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ERECTS",
+      "clue": "Puts up",
+      "explanation": "To erect is to build."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ENTIRE",
+      "clue": "Whole",
+      "explanation": "Entire means complete."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "HAT",
+      "clue": "Bowler or beret",
+      "explanation": "A hat is a covering for the head."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "GUN",
+      "clue": "Starting pistol at a race, say",
+      "explanation": "A starting gun signals the beginning of a race."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "GUAVA",
+      "clue": "Tropical fruit",
+      "explanation": "A guava is a tropical fruit."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "UNDER",
+      "clue": "Below",
+      "explanation": "Under means beneath."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "DESTROYS",
+      "clue": "Wrecks",
+      "explanation": "To destroy is to ruin."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "REEVE",
+      "clue": "Old local official",
+      "explanation": "A reeve was a medieval official."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "PUNTS",
+      "clue": "Flat-bottomed boats",
+      "explanation": "Punts are boats pushed with a pole."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "SECS",
+      "clue": "Moments, briefly",
+      "explanation": "Secs is short for seconds."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "RADIATED",
+      "clue": "Gave off",
+      "explanation": "Radiated means spread out from a centre."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "TIN",
+      "clue": "Can",
+      "explanation": "Tin is a metal and a food container."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "DEW",
+      "clue": "Morning moisture",
+      "explanation": "Dew forms on grass overnight."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "EKED",
+      "clue": "Scraped (out)",
+      "explanation": "To eke out is to make last."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "OVERTIME",
+      "clue": "Extra hours",
+      "explanation": "Overtime is work beyond normal hours."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "VEER",
+      "clue": "Swerve",
+      "explanation": "To veer is to change direction suddenly."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "NOW",
+      "clue": "At once",
+      "explanation": "Now means at this moment."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "EDDY",
+      "clue": "Little whirlpool",
+      "explanation": "An eddy is a circular current of water."
+    }
+  ]
+}

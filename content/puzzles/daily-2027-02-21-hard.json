@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-21-hard",
+  "title": "Hard · Sunday 21 February 2027",
+  "date": "2027-02-21",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#OTHERS###DEN",
+    "PRAIRIES#TORE",
+    "EDITABLE#OGRE",
+    "WEN##SLALOMED",
+    "EATER#SLY#ADS",
+    "ELEVEN#ERG###",
+    "##DICE#RIND##",
+    "###LAG#SCARFS",
+    "TEA#LAY#STALE",
+    "RESULTED##FOE",
+    "IRIS#ELEVATOR",
+    "AIDE#SPLICERS",
+    "LEE###SLATES#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "OTHERS",
+      "clue": "The rest",
+      "explanation": "Others means the remaining ones."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ORDEAL",
+      "clue": "Trial",
+      "explanation": "An ordeal is a painful experience."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TAINTED",
+      "clue": "Contaminated",
+      "explanation": "Tainted means spoiled."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "HIT",
+      "clue": "Chart-topper",
+      "explanation": "A hit is a successful song, film or show."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RIBS",
+      "clue": "Teases",
+      "explanation": "To rib is to tease; ribs are also chest bones."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SELLS",
+      "clue": "Swaps for money",
+      "explanation": "To sell is to give something in exchange for money."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DOGMA",
+      "clue": "Unquestioned belief",
+      "explanation": "Dogma is a set of firmly held beliefs."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ERRED",
+      "clue": "Slipped up",
+      "explanation": "Erred means made a mistake."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "NEEDS",
+      "clue": "Requirements",
+      "explanation": "Needs are things you must have."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "PRAIRIES",
+      "clue": "Grasslands",
+      "explanation": "Prairies are large flat grasslands."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "PEWEE",
+      "clue": "Small flycatcher",
+      "explanation": "A pewee is a bird."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "SEALERS",
+      "clue": "Waterproofing coats",
+      "explanation": "Sealers make surfaces airtight."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "TORE",
+      "clue": "Ripped",
+      "explanation": "Tore is the past of tear."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "EDITABLE",
+      "clue": "Open to change, as a document",
+      "explanation": "Editable means able to be edited."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "OGRE",
+      "clue": "Fairy-tale brute",
+      "explanation": "An ogre is a man-eating giant in stories."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "WEN",
+      "clue": "Cyst",
+      "explanation": "A wen is a benign growth; London was \"the great wen\"."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "SLALOMED",
+      "clue": "Zigzagged downhill",
+      "explanation": "Slalomed means skied between gates."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "LYRICS",
+      "clue": "Song words",
+      "explanation": "Lyrics are the words of a song."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "EATER",
+      "clue": "Diner",
+      "explanation": "An eater consumes food."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "EVIL",
+      "clue": "Wickedness",
+      "explanation": "Evil is profound wrongness."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "RECALL",
+      "clue": "Remember",
+      "explanation": "To recall is to remember, or call back."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ELEVEN",
+      "clue": "Football team",
+      "explanation": "A team of eleven plays football or cricket."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "NEGATES",
+      "clue": "Cancels",
+      "explanation": "To negate is to nullify."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "GNAT",
+      "clue": "Small biting fly",
+      "explanation": "A gnat is a tiny fly."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "DICE",
+      "clue": "Chop finely, or game cubes",
+      "explanation": "To dice is to cut into cubes; dice are rolled in games."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "RIND",
+      "clue": "Peel",
+      "explanation": "A rind is the tough outer layer of fruit or cheese."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "DRAFTEE",
+      "clue": "Conscript",
+      "explanation": "A draftee is called up for military service."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "LAG",
+      "clue": "Fall behind",
+      "explanation": "To lag is to fall behind; jet lag is tiredness after a flight."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "SCARFS",
+      "clue": "Neckwear",
+      "explanation": "Scarfs (scarves) are worn round the neck."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "FLOORS",
+      "clue": "Stuns",
+      "explanation": "To floor is to astonish; floors are also storeys."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "SEERS",
+      "clue": "Clairvoyants",
+      "explanation": "Seers predict the future."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "TRIAL",
+      "clue": "Court case",
+      "explanation": "A trial is a court hearing, or a test."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "EERIE",
+      "clue": "Spooky",
+      "explanation": "Eerie means strange and frightening."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "ASIDE",
+      "clue": "Remark to the audience",
+      "explanation": "An aside is a comment not meant for everyone."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "LAY",
+      "clue": "Put down",
+      "explanation": "To lay is to place."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "YELPS",
+      "clue": "Sharp cries",
+      "explanation": "Yelps are short high cries."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "STALE",
+      "clue": "No longer fresh, like old bread",
+      "explanation": "Bread that is stale has gone dry and hard."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "RESULTED",
+      "clue": "Followed as a consequence",
+      "explanation": "Resulted means came about."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "DELL",
+      "clue": "Small wooded valley",
+      "explanation": "A dell is a small hollow with trees."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "FOE",
+      "clue": "Enemy",
+      "explanation": "A foe is an opponent."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "IRIS",
+      "clue": "Coloured part of the eye",
+      "explanation": "The iris controls the size of the pupil; also a flower."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ELEVATOR",
+      "clue": "Lift, in the US",
+      "explanation": "An elevator carries people between floors."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "AIDE",
+      "clue": "Assistant to an official",
+      "explanation": "An aide helps a person in an important job."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "SPLICERS",
+      "clue": "Film editors' tools",
+      "explanation": "Splicers join pieces of film or rope."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "SLATES",
+      "clue": "Lists of candidates",
+      "explanation": "Slates are lists, or roofing stones."
+    }
+  ]
+}

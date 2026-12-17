@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-18-easy",
+  "title": "Easy · Thursday 18 March 2027",
+  "date": "2027-03-18",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##DOG",
+    "GRIME",
+    "LEGIT",
+    "EDITS",
+    "NOT##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DOG",
+      "clue": "Pet that barks",
+      "explanation": "A dog is a pet known for barking and loyalty."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DIGIT",
+      "clue": "Any number from 0 to 9",
+      "explanation": "A digit is a single numeral; it can also mean a finger or toe."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "OMIT",
+      "clue": "Leave out",
+      "explanation": "To omit is to leave something out."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "GETS",
+      "clue": "Obtains",
+      "explanation": "To get is to receive or obtain."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GRIME",
+      "clue": "Dirt",
+      "explanation": "Grime is ingrained dirt."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GLEN",
+      "clue": "Scottish valley",
+      "explanation": "A glen is a narrow valley in Scotland."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "REDO",
+      "clue": "Do over",
+      "explanation": "To redo is to do again."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "LEGIT",
+      "clue": "Genuine, in slang",
+      "explanation": "Legit is short for legitimate."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "EDITS",
+      "clue": "Corrects",
+      "explanation": "To edit is to change and improve writing."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "NOT",
+      "clue": "Word of refusal",
+      "explanation": "Not makes a statement negative."
+    }
+  ]
+}

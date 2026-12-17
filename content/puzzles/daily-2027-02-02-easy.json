@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-02-easy",
+  "title": "Easy · Tuesday 2 February 2027",
+  "date": "2027-02-02",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ERR",
+    "MANIA",
+    "ARTSY",
+    "LEEKS",
+    "EAR##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ENTER",
+      "clue": "Go in",
+      "explanation": "To enter is to come or go into a place."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RISK",
+      "clue": "Danger",
+      "explanation": "A risk is a chance of harm."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RAYS",
+      "clue": "Beams of light",
+      "explanation": "Rays are lines of light; also flat fish."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "MANIA",
+      "clue": "Craze",
+      "explanation": "A mania is a wild enthusiasm."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MALE",
+      "clue": "Masculine",
+      "explanation": "Male means of the sex that does not bear young."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ARTSY",
+      "clue": "Arty, in the US",
+      "explanation": "Artsy means interested in the arts."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "LEEKS",
+      "clue": "Welsh vegetable emblems",
+      "explanation": "The leek is a national symbol of Wales."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EAR",
+      "clue": "Organ of hearing",
+      "explanation": "You hear with your ears."
+    }
+  ]
+}

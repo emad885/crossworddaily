@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-06-easy",
+  "title": "Easy · Saturday 6 February 2027",
+  "date": "2027-02-06",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ACTS#",
+    "ROAM#",
+    "ERROR",
+    "#POKE",
+    "#STEP"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CORPS",
+      "clue": "Army unit",
+      "explanation": "A corps is a group within an army."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TAROT",
+      "clue": "Fortune-telling cards",
+      "explanation": "Tarot cards are used for fortune telling."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SMOKE",
+      "clue": "Fire's sign",
+      "explanation": "Smoke rises from fire."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ROAM",
+      "clue": "Wander",
+      "explanation": "To roam is to travel without a fixed plan."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ERROR",
+      "clue": "Mistake",
+      "explanation": "An error is something done wrongly."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "REP",
+      "clue": "Sales person, for short",
+      "explanation": "A rep is a representative."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "POKE",
+      "clue": "Prod",
+      "explanation": "To poke is to push with a finger."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "STEP",
+      "clue": "Stair",
+      "explanation": "A step is a stair, or a pace."
+    }
+  ]
+}

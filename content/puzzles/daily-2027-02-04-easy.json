@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-04-easy",
+  "title": "Easy · Thursday 4 February 2027",
+  "date": "2027-02-04",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ACT##",
+    "GAUNT",
+    "ERROR",
+    "DENSE",
+    "##SEE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AGED",
+      "clue": "Grew older",
+      "explanation": "To have aged is to have become older."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CARE",
+      "clue": "Concern",
+      "explanation": "Care is attention and concern."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TURNS",
+      "clue": "Rotates",
+      "explanation": "To turn is to rotate or change direction."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GAUNT",
+      "clue": "Thin and bony",
+      "explanation": "Gaunt means very thin, as from illness."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "NOSE",
+      "clue": "Smelling organ",
+      "explanation": "Your nose is for smelling and breathing."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TREE",
+      "clue": "Oak or elm",
+      "explanation": "A tree is a large woody plant."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ERROR",
+      "clue": "Mistake",
+      "explanation": "An error is something done wrongly."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DENSE",
+      "clue": "Thick, as fog",
+      "explanation": "Dense means closely packed."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    }
+  ]
+}

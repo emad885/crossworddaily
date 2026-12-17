@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-02-hard",
+  "title": "Hard · Tuesday 2 February 2027",
+  "date": "2027-02-02",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "FANS##MOB#SIC",
+    "UPON##EXAMINE",
+    "NOMAD#TENONED",
+    "#LICIT#NATURE",
+    "MONKEY##NESTS",
+    "AGES#PHIAL###",
+    "DYE##EAT##PRO",
+    "###WASTE#AREA",
+    "ACTOR##MYSELF",
+    "CLIMES#SASSY#",
+    "RIPENED#MUSIC",
+    "ENSNARE##MENU",
+    "SKY#SEW##EDGE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FANS",
+      "clue": "Supporters",
+      "explanation": "Fans are enthusiasts."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FUN",
+      "clue": "Enjoyment",
+      "explanation": "Fun is amusement."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "APOLOGY",
+      "clue": "Expression of regret",
+      "explanation": "An apology says sorry."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NOMINEE",
+      "clue": "Oscar hopeful",
+      "explanation": "A nominee is proposed for an award."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SNACKS",
+      "clue": "Nibbles",
+      "explanation": "Snacks are small meals."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "MOB",
+      "clue": "Unruly crowd",
+      "explanation": "A mob is a large disorderly crowd."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "MET",
+      "clue": "Came across",
+      "explanation": "Met is the past tense of meet."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "OXEN",
+      "clue": "Yoked beasts",
+      "explanation": "Oxen are cattle used for pulling."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "BANANA",
+      "clue": "Fruit in a bunch",
+      "explanation": "A banana is a curved yellow fruit."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SIC",
+      "clue": "Thus, in a quote",
+      "explanation": "Sic marks an error copied exactly."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SINUS",
+      "clue": "Nasal cavity",
+      "explanation": "A sinus is a cavity in the skull."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "INERT",
+      "clue": "Motionless",
+      "explanation": "Inert means not moving or not reactive."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "CEDES",
+      "clue": "Gives up",
+      "explanation": "To cede is to surrender."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "UPON",
+      "clue": "On top of",
+      "explanation": "Upon means on."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "EXAMINE",
+      "clue": "Inspect",
+      "explanation": "To examine is to look at carefully."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "MOTEL",
+      "clue": "Roadside inn",
+      "explanation": "A motel is a hotel for motorists."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "NOMAD",
+      "clue": "Wanderer",
+      "explanation": "A nomad moves from place to place."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "DIE",
+      "clue": "One of a pair of dice",
+      "explanation": "DIE is the singular of 'dice'."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "TENONED",
+      "clue": "Joined with a projecting tongue",
+      "explanation": "Tenoned means fitted with a tenon."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "LICIT",
+      "clue": "Lawful",
+      "explanation": "Licit means allowed."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "TYPES",
+      "clue": "Sorts",
+      "explanation": "Types are kinds."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "NATURE",
+      "clue": "Character",
+      "explanation": "Nature is the natural world, or someone's character."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "MONKEY",
+      "clue": "Mischievous child",
+      "explanation": "A monkey is a primate, or a scamp."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "MAD",
+      "clue": "Angry, informally",
+      "explanation": "Mad means insane, or angry."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "NESTS",
+      "clue": "Fits one inside another",
+      "explanation": "To nest is to fit inside; nests are birds' homes."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "AGES",
+      "clue": "A very long time, informally",
+      "explanation": "\"It took ages\" means it took a very long time."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "PHIAL",
+      "clue": "Small bottle",
+      "explanation": "A phial is a small glass vial."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "HAT",
+      "clue": "Bowler or beret",
+      "explanation": "A hat is a covering for the head."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ITEMS",
+      "clue": "Things on a list",
+      "explanation": "Each thing on a list is an item."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "PRESSED",
+      "clue": "Ironed",
+      "explanation": "Pressed means ironed, or squeezed."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "RELYING",
+      "clue": "Depending",
+      "explanation": "Relying means trusting."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "OAF",
+      "clue": "Clumsy lout",
+      "explanation": "An oaf is a clumsy person."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "WASTE",
+      "clue": "Rubbish",
+      "explanation": "Waste is unwanted material."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "WOMEN",
+      "clue": "Ladies",
+      "explanation": "Women are adult females."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ARENAS",
+      "clue": "Stadiums",
+      "explanation": "Arenas are venues for sport or shows."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ASSUME",
+      "clue": "Take for granted",
+      "explanation": "To assume is to suppose something without proof."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "ACTOR",
+      "clue": "Player on stage",
+      "explanation": "An actor performs in plays or films."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "ACRES",
+      "clue": "Units of land area",
+      "explanation": "An acre is a unit for measuring land, about 4,047 square metres."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "CLINK",
+      "clue": "Glass sound",
+      "explanation": "A clink is a light ringing sound."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "TIPSY",
+      "clue": "Slightly drunk",
+      "explanation": "Tipsy means a little drunk."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "MYSELF",
+      "clue": "Me, reflexively",
+      "explanation": "Myself refers back to \"I\"."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "YAM",
+      "clue": "Sweet potato-like tuber",
+      "explanation": "A yam is a starchy root vegetable."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "CLIMES",
+      "clue": "Regions",
+      "explanation": "Climes are climates or places."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "SERE",
+      "clue": "Withered",
+      "explanation": "Sere means dry."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "SASSY",
+      "clue": "Cheeky",
+      "explanation": "Sassy means bold and lively."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "RIPENED",
+      "clue": "Matured",
+      "explanation": "Ripened means became ripe."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "DEW",
+      "clue": "Morning moisture",
+      "explanation": "Dew forms on grass overnight."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "MUSIC",
+      "clue": "Melody",
+      "explanation": "Music is organised sound."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "CUE",
+      "clue": "Snooker stick",
+      "explanation": "A cue is a stick in snooker, or a signal."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ENSNARE",
+      "clue": "Trap",
+      "explanation": "To ensnare is to catch in a snare."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "MENU",
+      "clue": "Restaurant list",
+      "explanation": "A menu lists the dishes available."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "SKY",
+      "clue": "Where clouds float",
+      "explanation": "The sky is the space above the Earth."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "SEW",
+      "clue": "Stitch",
+      "explanation": "To sew is to join fabric with a needle and thread."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    }
+  ]
+}

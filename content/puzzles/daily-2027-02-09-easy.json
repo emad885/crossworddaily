@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-09-easy",
+  "title": "Easy · Tuesday 9 February 2027",
+  "date": "2027-02-09",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##BET",
+    "GRAVE",
+    "RISEN",
+    "OPENS",
+    "WED##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BET",
+      "clue": "Wager",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BASED",
+      "clue": "Founded (on)",
+      "explanation": "A film based on a book takes its story from it."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EVEN",
+      "clue": "Like 2, 4 or 6",
+      "explanation": "Even numbers can be divided exactly by two."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TENS",
+      "clue": "Ten-pound notes",
+      "explanation": "Tens are groups of ten, or banknotes."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GRAVE",
+      "clue": "Serious",
+      "explanation": "Grave means serious; it is also a burial place."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GROW",
+      "clue": "Get bigger",
+      "explanation": "To grow is to increase in size."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RIPE",
+      "clue": "Ready to eat, as fruit",
+      "explanation": "Ripe means fully grown and ready."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "RISEN",
+      "clue": "Got up, like the sun",
+      "explanation": "Risen is the past participle of rise."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "OPENS",
+      "clue": "Unlocks",
+      "explanation": "To open is to unlock or unfasten."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "WED",
+      "clue": "Marry",
+      "explanation": "To wed is to marry."
+    }
+  ]
+}

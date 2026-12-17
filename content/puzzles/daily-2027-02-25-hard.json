@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-25-hard",
+  "title": "Hard · Thursday 25 February 2027",
+  "date": "2027-02-25",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ATE###BUY#MEG",
+    "CRAM#SORE#ERA",
+    "CESAREANS#RAM",
+    "EMINENT##RISE",
+    "POLYPS##TENET",
+    "TRY##OMNIVORE",
+    "###STRAINS###",
+    "AMETHYST##RAT",
+    "VALUE##RAVAGE",
+    "ANON##BASEMEN",
+    "TAP#SOUTHERNS",
+    "AGE#EDGE#RODE",
+    "RED#ADS###DAD"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACCEPT",
+      "clue": "Take on board",
+      "explanation": "To accept is to receive or agree to."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TREMOR",
+      "clue": "Quake",
+      "explanation": "A tremor is a shaking."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EASILY",
+      "clue": "Hands down",
+      "explanation": "Easily means without difficulty."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "BUY",
+      "clue": "Purchase",
+      "explanation": "To buy is to pay for."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BOAT",
+      "clue": "Vessel",
+      "explanation": "A boat travels on water."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "URN",
+      "clue": "Tea dispenser",
+      "explanation": "An urn is a large container for hot drinks or ashes."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "MEG",
+      "clue": "Through the legs, in football slang",
+      "explanation": "A meg (nutmeg) is kicking the ball between an opponent's legs."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "MERINO",
+      "clue": "Fine-wooled sheep",
+      "explanation": "Merino sheep give soft wool."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ERASER",
+      "clue": "Pencil's partner",
+      "explanation": "An eraser rubs out pencil marks."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "GAMETE",
+      "clue": "Sex cell",
+      "explanation": "A gamete is an egg or sperm cell."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "CRAM",
+      "clue": "Study hard at the last minute",
+      "explanation": "To cram is to revise intensively."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "MANY",
+      "clue": "Numerous",
+      "explanation": "Many means a large number."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "SORE",
+      "clue": "Aching",
+      "explanation": "Sore means painful."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "SENSORY",
+      "clue": "Of the senses",
+      "explanation": "Sensory relates to sight, hearing and the others."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "CESAREANS",
+      "clue": "Some deliveries",
+      "explanation": "Caesareans are births by surgical incision."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "REP",
+      "clue": "Sales person, for short",
+      "explanation": "A rep is a representative."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "RAM",
+      "clue": "Male sheep",
+      "explanation": "A ram is a male sheep; a female is a ewe."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "EMINENT",
+      "clue": "Distinguished",
+      "explanation": "Eminent means famous and respected."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "RISE",
+      "clue": "Go up",
+      "explanation": "To rise is to move upward."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "REVS",
+      "clue": "Engine speeds",
+      "explanation": "Revs are engine revolutions per minute."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "POLYPS",
+      "clue": "Coral builders",
+      "explanation": "Polyps are tiny sea creatures, or small growths."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "TENET",
+      "clue": "Principle",
+      "explanation": "A tenet is a core belief."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TIN",
+      "clue": "Can",
+      "explanation": "Tin is a metal and a food container."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "OMNIVORE",
+      "clue": "Eater of everything",
+      "explanation": "An omnivore eats plants and meat."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "MAS",
+      "clue": "Mums, informally",
+      "explanation": "Mas is the plural of ma."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "NITRATE",
+      "clue": "Fertiliser salt",
+      "explanation": "A nitrate is a compound containing nitrogen and oxygen."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "STRAINS",
+      "clue": "Melodies",
+      "explanation": "Strains are tunes, or stresses."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "STUN",
+      "clue": "Daze",
+      "explanation": "To stun is to shock."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "AMETHYST",
+      "clue": "Purple quartz",
+      "explanation": "An amethyst is a violet gemstone."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "AVATAR",
+      "clue": "Online alter ego",
+      "explanation": "An avatar is a figure representing you in a game or online."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "MANAGE",
+      "clue": "Cope",
+      "explanation": "To manage is to cope, or be in charge of."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "ELOPED",
+      "clue": "Ran off to wed",
+      "explanation": "Eloped means left secretly to marry."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "RAT",
+      "clue": "Rodent",
+      "explanation": "A rat is a large rodent."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "RAMROD",
+      "clue": "Stiffly upright",
+      "explanation": "A ramrod pushes in a charge; ramrod straight means very upright."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "AGENDA",
+      "clue": "Meeting order",
+      "explanation": "An agenda lists items to discuss."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "TENSED",
+      "clue": "Tightened up",
+      "explanation": "Tensed means stiffened."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "VALUE",
+      "clue": "Worth",
+      "explanation": "Value is importance or price."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "RAVAGE",
+      "clue": "Devastate",
+      "explanation": "To ravage is to cause great damage."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "VEER",
+      "clue": "Swerve",
+      "explanation": "To veer is to change direction suddenly."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ANON",
+      "clue": "Soon, poetically",
+      "explanation": "Anon means shortly; it's also short for anonymous."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "BASEMEN",
+      "clue": "First-base players, e.g.",
+      "explanation": "Basemen guard bases in baseball."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "BUGS",
+      "clue": "Hidden microphones",
+      "explanation": "Bugs are insects, software errors, or listening devices."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "TAP",
+      "clue": "Faucet",
+      "explanation": "A tap controls water flow; to tap is to knock lightly."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "SOUTHERNS",
+      "clue": "Southern dialects",
+      "explanation": "Southerns are things of the south."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "RODE",
+      "clue": "Went by horse",
+      "explanation": "Rode is the past of ride."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "DAD",
+      "clue": "Father, informally",
+      "explanation": "DAD is an everyday word for father."
+    }
+  ]
+}

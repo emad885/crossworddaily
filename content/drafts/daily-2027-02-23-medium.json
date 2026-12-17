@@ -6,224 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "AIR##ATE#",
-    "ITINERANT",
-    "DETECTIVE",
-    "#MEAL#LYE",
-    "###RID###",
-    "SAP#PREY#",
-    "PLEASURED",
-    "AGGREGATE",
-    "#ASK##SIN"
+    "#ATE##CHI",
+    "EVER##OUR",
+    "REARRANGE",
+    "ARK#HID##",
+    "STERILIZE",
+    "##TON#TOG",
+    "TATTOOING",
+    "OIL##WOES",
+    "ORE##END#"
   ],
   "clues": [
     {
       "number": 1,
-      "direction": "ACROSS",
-      "answer": "AIR",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 1,
-      "direction": "DOWN",
-      "answer": "AID",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 2,
-      "direction": "DOWN",
-      "answer": "ITEM",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 3,
-      "direction": "DOWN",
-      "answer": "RITE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 4,
       "direction": "ACROSS",
       "answer": "ATE",
       "clue": "",
       "explanation": ""
     },
     {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AVERT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TEAKETTLE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "CHI",
+      "clue": "",
+      "explanation": ""
+    },
+    {
       "number": 4,
       "direction": "DOWN",
-      "answer": "ART",
+      "answer": "CONDITION",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "TAIL",
+      "answer": "HUG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "ENVY",
+      "answer": "IRE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "ITINERANT",
+      "answer": "EVER",
       "clue": "",
       "explanation": ""
     },
     {
-      "number": 8,
-      "direction": "DOWN",
-      "answer": "NEAR",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 9,
-      "direction": "DOWN",
-      "answer": "ECLIPSE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 10,
-      "direction": "DOWN",
-      "answer": "TEE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 11,
-      "direction": "ACROSS",
-      "answer": "DETECTIVE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 12,
-      "direction": "ACROSS",
-      "answer": "MEAL",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 13,
-      "direction": "ACROSS",
-      "answer": "LYE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 14,
-      "direction": "ACROSS",
-      "answer": "RID",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 15,
-      "direction": "DOWN",
-      "answer": "DRUG",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 16,
-      "direction": "ACROSS",
-      "answer": "SAP",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 16,
-      "direction": "DOWN",
-      "answer": "SPA",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 17,
-      "direction": "DOWN",
-      "answer": "ALGA",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 18,
-      "direction": "DOWN",
-      "answer": "PEGS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 19,
-      "direction": "ACROSS",
-      "answer": "PREY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 20,
+      "number": 7,
       "direction": "DOWN",
       "answer": "ERAS",
       "clue": "",
       "explanation": ""
     },
     {
-      "number": 21,
-      "direction": "DOWN",
-      "answer": "YETI",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 22,
+      "number": 8,
       "direction": "ACROSS",
-      "answer": "PLEASURED",
+      "answer": "OUR",
       "clue": "",
       "explanation": ""
     },
     {
-      "number": 23,
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "REARRANGE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 10,
       "direction": "DOWN",
+      "answer": "RHINO",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "AIL",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
       "answer": "ARK",
       "clue": "",
       "explanation": ""
     },
     {
-      "number": 24,
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "HID",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "STERILIZE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 15,
       "direction": "DOWN",
-      "answer": "DEN",
+      "answer": "ROT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "ZONED",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "EGGS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "TON",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "TOG",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "TATTOOING",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TOO",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "AIR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "OWE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "OIL",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "WOES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "AGGREGATE",
+      "answer": "ORE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "ASK",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 27,
-      "direction": "ACROSS",
-      "answer": "SIN",
+      "answer": "END",
       "clue": "",
       "explanation": ""
     }

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-25-easy",
+  "title": "Easy · Thursday 25 March 2027",
+  "date": "2027-03-25",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BUS#",
+    "AUNTS",
+    "TRIAL",
+    "ENTRY",
+    "#SET#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BUS",
+      "clue": "Vehicle with a route",
+      "explanation": "A bus carries passengers along a fixed route."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BURNS",
+      "clue": "Is on fire",
+      "explanation": "To burn is to be on fire; burns are also injuries."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "UNITE",
+      "clue": "Join together",
+      "explanation": "To unite is to come together."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "START",
+      "clue": "Begin",
+      "explanation": "To start is to begin."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AUNTS",
+      "clue": "Parents' sisters",
+      "explanation": "Your aunts are your parents' sisters."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had a meal",
+      "explanation": "Ate is the past tense of eat."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning",
+      "explanation": "Sly means clever in a sneaky way, like a fox."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "TRIAL",
+      "clue": "Court case",
+      "explanation": "A trial is a court hearing, or a test."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ENTRY",
+      "clue": "Way in",
+      "explanation": "An entry is a way in, or an item in a list or diary."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-25-easy",
+  "title": "Easy · Thursday 25 February 2027",
+  "date": "2027-02-25",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "MART#",
+    "AWAY#",
+    "PATIO",
+    "#REND",
+    "#EDGE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "MART",
+      "clue": "Market",
+      "explanation": "A mart is a shop or market."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "MAP",
+      "clue": "Atlas page",
+      "explanation": "A map shows the layout of an area."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AWARE",
+      "clue": "Conscious (of)",
+      "explanation": "Aware means knowing about something."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RATED",
+      "clue": "Graded",
+      "explanation": "Rated means judged on a scale."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TYING",
+      "clue": "Knotting",
+      "explanation": "Tying means fastening with a knot."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "AWAY",
+      "clue": "Not at home",
+      "explanation": "Away means absent or at a distance."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "PATIO",
+      "clue": "Paved outdoor area",
+      "explanation": "A patio is a paved area next to a house."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "REND",
+      "clue": "Tear apart",
+      "explanation": "To rend is to tear apart."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    }
+  ]
+}

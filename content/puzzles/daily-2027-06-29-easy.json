@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-29-easy",
+  "title": "Easy · Tuesday 29 June 2027",
+  "date": "2027-06-29",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ART#",
+    "CREED",
+    "HIPPO",
+    "ISLES",
+    "#EYE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Painting or sculpture",
+      "explanation": "Art is creative work like painting, drawing or sculpture."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARISE",
+      "clue": "Get up; come about",
+      "explanation": "To arise is to stand up, or for something to happen."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "REPLY",
+      "clue": "Answer",
+      "explanation": "A reply is a response."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TEPEE",
+      "clue": "Cone-shaped tent",
+      "explanation": "A tepee is a cone-shaped tent of the Plains peoples."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "CREED",
+      "clue": "Set of beliefs",
+      "explanation": "A creed is a statement of beliefs."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "CHI",
+      "clue": "Greek letter like an X",
+      "explanation": "Chi is a Greek letter; in Chinese thought, chi is life energy."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DOS",
+      "clue": "Parties",
+      "explanation": "Dos are social events."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "HIPPO",
+      "clue": "River horse",
+      "explanation": "A hippo (hippopotamus) is a large African animal."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ISLES",
+      "clue": "Small islands",
+      "explanation": "Isles are islands."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Window to the soul",
+      "explanation": "You see with your eyes."
+    }
+  ]
+}

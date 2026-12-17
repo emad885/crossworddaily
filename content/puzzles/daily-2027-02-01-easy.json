@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-01-easy",
+  "title": "Easy · Monday 1 February 2027",
+  "date": "2027-02-01",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ART#",
+    "AWAIT",
+    "CATCH",
+    "TRIKE",
+    "#DOS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Painting or sculpture",
+      "explanation": "Art is creative work like painting, drawing or sculpture."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AWARD",
+      "clue": "Prize",
+      "explanation": "An award is a prize for achievement."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RATIO",
+      "clue": "Proportion",
+      "explanation": "A ratio compares two amounts, like 2 to 1."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TICKS",
+      "clue": "Clock sounds",
+      "explanation": "Ticks are clock sounds; also check marks."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AWAIT",
+      "clue": "Wait for",
+      "explanation": "To await is to wait for something."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "CATCH",
+      "clue": "Grab, as a ball",
+      "explanation": "To catch is to seize something moving."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TRIKE",
+      "clue": "Three-wheeler",
+      "explanation": "A trike is a tricycle."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DOS",
+      "clue": "Parties",
+      "explanation": "Dos are social events."
+    }
+  ]
+}

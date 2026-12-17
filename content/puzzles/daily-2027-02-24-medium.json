@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-24-medium",
+  "title": "Medium · Wednesday 24 February 2027",
+  "date": "2027-02-24",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "##BAR#BOY",
+    "MARIA#AWE",
+    "OVERRIDES",
+    "MOW#ELM##",
+    "#WET#LIT#",
+    "##RID#NEW",
+    "EPICENTER",
+    "GEE#LOONY",
+    "GAS#INN##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAR",
+      "clue": "Chocolate unit",
+      "explanation": "A bar is a solid block, like chocolate; it is also a pub counter."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BREWERIES",
+      "clue": "Beer makers",
+      "explanation": "Breweries make beer."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RARE",
+      "clue": "Uncommon",
+      "explanation": "Rare means unusual; rare steak is lightly cooked."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "BOY",
+      "clue": "Young lad",
+      "explanation": "A boy is a male child."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BADMINTON",
+      "clue": "Shuttlecock sport",
+      "explanation": "Badminton is played with rackets and a shuttlecock."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "OWE",
+      "clue": "Be in debt",
+      "explanation": "To owe is to have to pay."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "MARIA",
+      "clue": "\"West Side Story\" heroine",
+      "explanation": "Maria is the heroine of West Side Story."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "MOM",
+      "clue": "Mum, in America",
+      "explanation": "Mom is the American word for mum."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "AVOW",
+      "clue": "Declare openly",
+      "explanation": "To avow is to state openly."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "AWE",
+      "clue": "Wonder mixed with respect",
+      "explanation": "Awe is a feeling of amazement."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "OVERRIDES",
+      "clue": "Cancels",
+      "explanation": "To override is to overrule."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "MOW",
+      "clue": "Cut, as grass",
+      "explanation": "To mow is to cut grass."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ELM",
+      "clue": "Shade tree",
+      "explanation": "The elm is a tall tree with saw-edged leaves."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "WET",
+      "clue": "Soaked",
+      "explanation": "Wet means covered in water."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "TIC",
+      "clue": "Twitch",
+      "explanation": "A tic is an involuntary movement."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "LIT",
+      "clue": "Set alight",
+      "explanation": "Lit is the past tense of light."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "TEEN",
+      "clue": "Adolescent",
+      "explanation": "A teen is aged 13 to 19."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "RID",
+      "clue": "Get ___ of (throw away)",
+      "explanation": "To get rid of something is to remove it."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "DELI",
+      "clue": "Sandwich shop",
+      "explanation": "A deli sells cold meats and cheeses."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "WRY",
+      "clue": "Dryly amused",
+      "explanation": "Wry means mocking in a dry way."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "EPICENTER",
+      "clue": "Quake's focus, in the US",
+      "explanation": "The epicenter (epicentre) is the point above an earthquake."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "NON",
+      "clue": "Not, as a prefix",
+      "explanation": "Non- means not, as in nonsense."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "LOONY",
+      "clue": "Crazy, informally",
+      "explanation": "Loony means crazy or silly."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "INN",
+      "clue": "Country pub with rooms",
+      "explanation": "An inn offers food, drink and lodging."
+    }
+  ]
+}

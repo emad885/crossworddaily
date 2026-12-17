@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-17-hard",
+  "title": "Hard · Wednesday 17 February 2027",
+  "date": "2027-02-17",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "DOE##WRAP#TOO",
+    "END#ORATE#HID",
+    "FLU#DETERMINE",
+    "TYCOONS##ASKS",
+    "##AIMS#SIR###",
+    "TITLE#YANKING",
+    "ACE#TEETH#TEA",
+    "PESTERS#ABETS",
+    "###ARE#SLIM##",
+    "ATOP##NEEDING",
+    "BELEAGUER#ZOO",
+    "LEE#PALMS#ETA",
+    "EMO#ELLS##SET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DEFT",
+      "clue": "Nimble-fingered",
+      "explanation": "Deft means skilful."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ONLY",
+      "clue": "Sole",
+      "explanation": "Only means alone."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EDUCATES",
+      "clue": "Teaches",
+      "explanation": "To educate is to teach."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "WRAP",
+      "clue": "Tortilla sandwich",
+      "explanation": "A wrap is a rolled sandwich; to wrap is to cover."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "WRENS",
+      "clue": "Tiny songbirds",
+      "explanation": "Wrens are small brown birds."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RATS",
+      "clue": "Rodents",
+      "explanation": "Rats are large rodents."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "THIS",
+      "clue": "The one here",
+      "explanation": "This refers to something close."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "OINK",
+      "clue": "Sty sound",
+      "explanation": "Oink is the sound a pig makes."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ODES",
+      "clue": "Keats works",
+      "explanation": "Odes are lyrical poems."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ORATE",
+      "clue": "Speechify",
+      "explanation": "To orate is to give a formal speech."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ODOMETER",
+      "clue": "Mileage counter",
+      "explanation": "An odometer records distance travelled."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "HID",
+      "clue": "Concealed",
+      "explanation": "Hid is the past of hide."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "FLU",
+      "clue": "Winter illness",
+      "explanation": "Flu (influenza) is a viral infection."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "DETERMINE",
+      "clue": "Settle",
+      "explanation": "To determine is to decide or find out."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "MARK",
+      "clue": "Grade",
+      "explanation": "A mark is a score or a stain."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "TYCOONS",
+      "clue": "Business magnates",
+      "explanation": "Tycoons are wealthy businesspeople."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ASKS",
+      "clue": "Questions",
+      "explanation": "To ask is to put a question to someone."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "AIMS",
+      "clue": "Points, as a camera",
+      "explanation": "To aim is to direct at a target."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "SIR",
+      "clue": "Knight's title",
+      "explanation": "Sir is the title of a knight."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "INHALERS",
+      "clue": "Asthma relievers",
+      "explanation": "Inhalers deliver medicine you breathe in."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "TITLE",
+      "clue": "Championship",
+      "explanation": "A title is a name, or a championship."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "TAP",
+      "clue": "Faucet",
+      "explanation": "A tap controls water flow; to tap is to knock lightly."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "YANKING",
+      "clue": "Tugging",
+      "explanation": "Yanking means pulling sharply."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ITEMIZES",
+      "clue": "Lists one by one",
+      "explanation": "To itemize is to list individually."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "TEETH",
+      "clue": "Molars, e.g.",
+      "explanation": "Teeth are used for biting."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "PESTERS",
+      "clue": "Badgers",
+      "explanation": "To pester is to annoy persistently."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "TAPE",
+      "clue": "Sticky strip",
+      "explanation": "Tape sticks things together."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "ABETS",
+      "clue": "Aids in wrongdoing",
+      "explanation": "To abet is to help someone commit a crime."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "BID",
+      "clue": "Offer at an auction",
+      "explanation": "A bid is an offer of a price."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "SLIM",
+      "clue": "Slender",
+      "explanation": "Slim means thin."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "SEEMS",
+      "clue": "Appears",
+      "explanation": "To seem is to appear to be."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ATOP",
+      "clue": "Perched on",
+      "explanation": "Atop means on top of."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ABLE",
+      "clue": "Competent",
+      "explanation": "Able means having the skill or power to do something."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "TEEM",
+      "clue": "Swarm",
+      "explanation": "To teem is to be full of."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "OLEO",
+      "clue": "Margarine, in old US slang",
+      "explanation": "Oleo is short for oleomargarine."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "NEEDING",
+      "clue": "Requiring",
+      "explanation": "Needing means lacking something essential."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "NULL",
+      "clue": "___ and void",
+      "explanation": "Null means having no legal force."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "NOTE",
+      "clue": "Memo",
+      "explanation": "A note is a short message or a musical sound."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "GOAT",
+      "clue": "Billy or nanny",
+      "explanation": "A goat is a horned farm animal."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "BELEAGUER",
+      "clue": "Besiege",
+      "explanation": "To beleaguer is to surround or harass."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "GAL",
+      "clue": "Girl, informally",
+      "explanation": "Gal is a casual word for a woman."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ZOO",
+      "clue": "Menagerie",
+      "explanation": "A zoo keeps wild animals."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "PALMS",
+      "clue": "Hides in one's hand",
+      "explanation": "To palm is to conceal; palms are also trees."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "ELLS",
+      "clue": "Old cloth measures",
+      "explanation": "An ell was a unit of length for cloth."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    }
+  ]
+}

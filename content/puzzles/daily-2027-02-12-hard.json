@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-12-hard",
+  "title": "Hard · Friday 12 February 2027",
+  "date": "2027-02-12",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ALIBI##SHOPS",
+    "PRESIDE#CADET",
+    "REMODEL#ADIEU",
+    "ONUS#AFAR#OWN",
+    "FARCE##SEGUES",
+    "##SERIES#USE#",
+    "###LANTERN###",
+    "#TIE#NATURE##",
+    "HASSLE##NURSE",
+    "ILL#ORBS#NAPE",
+    "PLAIN#UTENSIL",
+    "PENCE#TUREENS",
+    "ORDER##BERRY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALIBI",
+      "clue": "Proof you were elsewhere",
+      "explanation": "An alibi shows you weren't at the scene of a crime."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARENA",
+      "clue": "Stadium for sports or concerts",
+      "explanation": "An arena is a large enclosed space for events."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LEMURS",
+      "clue": "Madagascar primates",
+      "explanation": "Lemurs live in Madagascar."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ISOSCELES",
+      "clue": "Triangle with two equal sides",
+      "explanation": "An isosceles triangle has two equal sides."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BID",
+      "clue": "Offer at an auction",
+      "explanation": "A bid is an offer of a price."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "SHOPS",
+      "clue": "Stores",
+      "explanation": "Shops sell goods."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SCARE",
+      "clue": "Fright",
+      "explanation": "A scare is a sudden fear."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "HAD",
+      "clue": "Owned",
+      "explanation": "Had is the past of have."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ODIOUS",
+      "clue": "Hateful",
+      "explanation": "Odious means extremely unpleasant."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "PEEWEE",
+      "clue": "Small fry",
+      "explanation": "A peewee is a small person or thing."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "STUNS",
+      "clue": "Amazes",
+      "explanation": "To stun is to astonish."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "PRESIDE",
+      "clue": "Chair",
+      "explanation": "To preside is to be in charge of a meeting."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "PROF",
+      "clue": "Lecturer, informally",
+      "explanation": "Prof is short for professor."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ELF",
+      "clue": "Santa's helper",
+      "explanation": "An elf is a small magical being."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "CADET",
+      "clue": "Trainee officer",
+      "explanation": "A cadet trains for military service."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "REMODEL",
+      "clue": "Renovate",
+      "explanation": "To remodel is to restructure."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ADIEU",
+      "clue": "Farewell, in French",
+      "explanation": "Adieu means goodbye."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ONUS",
+      "clue": "Responsibility",
+      "explanation": "The onus is the burden or duty."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "AFAR",
+      "clue": "From a distance",
+      "explanation": "Afar means far away."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ASSET",
+      "clue": "Valuable resource",
+      "explanation": "An asset is something useful or valuable."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "OWN",
+      "clue": "Possess",
+      "explanation": "To own is to have something as yours."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "FARCE",
+      "clue": "Ridiculous situation",
+      "explanation": "A farce is a comedy of absurd events, or a sham."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "SEGUES",
+      "clue": "Smooth transitions",
+      "explanation": "Segues move from one topic to another."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "GUNRUNNER",
+      "clue": "Arms smuggler",
+      "explanation": "A gunrunner smuggles weapons."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "SERIES",
+      "clue": "Sequence",
+      "explanation": "A series is a set of things in order."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "INNER",
+      "clue": "Interior",
+      "explanation": "Inner means inside."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "LANTERN",
+      "clue": "Portable light",
+      "explanation": "A lantern is a lamp with a case."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "RUN",
+      "clue": "Jog",
+      "explanation": "To run is to move fast on foot."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "TALLER",
+      "clue": "Higher",
+      "explanation": "Taller means of greater height."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "ISLAND",
+      "clue": "Land surrounded by water",
+      "explanation": "An island is land in water."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "NATURE",
+      "clue": "Character",
+      "explanation": "Nature is the natural world, or someone's character."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ERASER",
+      "clue": "Pencil's partner",
+      "explanation": "An eraser rubs out pencil marks."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "HASSLE",
+      "clue": "Bother",
+      "explanation": "A hassle is annoying trouble."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "HIPPO",
+      "clue": "River horse",
+      "explanation": "A hippo (hippopotamus) is a large African animal."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "LONER",
+      "clue": "One who prefers solitude",
+      "explanation": "A loner likes to be alone."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "NURSE",
+      "clue": "Sip slowly, as a drink",
+      "explanation": "To nurse a drink is to make it last a long time."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "SPINY",
+      "clue": "Prickly",
+      "explanation": "Spiny means covered in spines."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "EELS",
+      "clue": "Snakelike swimmers",
+      "explanation": "Eels are long, slippery fish."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ORBS",
+      "clue": "Spheres",
+      "explanation": "Orbs are globes."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "BUT",
+      "clue": "However",
+      "explanation": "But introduces a contrast."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "STUB",
+      "clue": "Ticket remnant",
+      "explanation": "A stub is the leftover part."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "NAPE",
+      "clue": "Back of the neck",
+      "explanation": "The nape is the back of the neck."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "PLAIN",
+      "clue": "Simple",
+      "explanation": "Plain means simple, with no decoration."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "UTENSIL",
+      "clue": "Kitchen tool",
+      "explanation": "A utensil is a cooking tool."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "PENCE",
+      "clue": "Pennies",
+      "explanation": "Pence is the plural of penny."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "TUREENS",
+      "clue": "Soup bowls",
+      "explanation": "Tureens are deep serving dishes."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ORDER",
+      "clue": "Ask for a meal",
+      "explanation": "To order is to request food, or to give a command."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "BERRY",
+      "clue": "Strawberry or blackberry",
+      "explanation": "A berry is a small juicy fruit."
+    }
+  ]
+}

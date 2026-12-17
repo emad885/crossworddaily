@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-23-easy",
+  "title": "Easy · Tuesday 23 February 2027",
+  "date": "2027-02-23",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "BAAS#",
+    "ABLE#",
+    "NAIVE",
+    "#SKEW",
+    "#HERE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAAS",
+      "clue": "Sheep sounds",
+      "explanation": "A baa is the sound a sheep makes."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BAN",
+      "clue": "Forbid",
+      "explanation": "To ban is to officially forbid something."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ABASH",
+      "clue": "Embarrass",
+      "explanation": "To abash is to make someone feel embarrassed."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ALIKE",
+      "clue": "Similar",
+      "explanation": "Alike means much the same."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SEVER",
+      "clue": "Cut off",
+      "explanation": "To sever is to cut through."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ABLE",
+      "clue": "Capable",
+      "explanation": "Able means having the skill to do something."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "NAIVE",
+      "clue": "Innocent and trusting",
+      "explanation": "Naive means lacking experience of life."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "EWE",
+      "clue": "Female sheep",
+      "explanation": "A ewe is a female sheep."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SKEW",
+      "clue": "Distort",
+      "explanation": "To skew is to make uneven or misleading."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "HERE",
+      "clue": "In this place",
+      "explanation": "Here means at this spot."
+    }
+  ]
+}

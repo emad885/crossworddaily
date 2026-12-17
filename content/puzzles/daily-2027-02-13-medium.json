@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-13-medium",
+  "title": "Medium · Saturday 13 February 2027",
+  "date": "2027-02-13",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "DAY###AGO",
+    "ITEMS#LED",
+    "DESOLATED",
+    "###BYPASS",
+    "#EBB#IRE#",
+    "DELETE###",
+    "ERADICATE",
+    "AID#NEWER",
+    "LEE###EAR"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DAY",
+      "clue": "Twenty-four hours",
+      "explanation": "A day is 24 hours."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DID",
+      "clue": "Performed",
+      "explanation": "Did is the past tense of do."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"long ago\"."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ALTAR",
+      "clue": "Church table",
+      "explanation": "An altar is a table used in worship."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GEESE",
+      "clue": "Honking birds in a V",
+      "explanation": "Geese are large water birds that often fly in a V shape."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ODDS",
+      "clue": "Chances of winning",
+      "explanation": "Odds are the likelihood of something happening."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ITEMS",
+      "clue": "List entries",
+      "explanation": "Items are individual things in a list."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "MOBBED",
+      "clue": "Crowded around",
+      "explanation": "Mobbed means surrounded by a crowd."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "DESOLATED",
+      "clue": "Devastated",
+      "explanation": "Desolated means left empty or miserable."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "APIECE",
+      "clue": "Each",
+      "explanation": "Apiece means for each one."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "BYPASS",
+      "clue": "Road round a town",
+      "explanation": "A bypass is a road that avoids a town centre."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "EBB",
+      "clue": "Outgoing tide",
+      "explanation": "An ebb tide flows away from the shore."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "EERIE",
+      "clue": "Spooky",
+      "explanation": "Eerie means strange and frightening."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "BLADE",
+      "clue": "Knife's edge",
+      "explanation": "A blade is the cutting part of a knife."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "DELETE",
+      "clue": "Remove, as a file",
+      "explanation": "To delete is to remove."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "DEAL",
+      "clue": "Bargain",
+      "explanation": "A good deal is a bargain; to deal is also to hand out playing cards."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "TIN",
+      "clue": "Can",
+      "explanation": "Tin is a metal and a food container."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ERADICATE",
+      "clue": "Wipe out",
+      "explanation": "To eradicate is to destroy completely."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "AWE",
+      "clue": "Wonder mixed with respect",
+      "explanation": "Awe is a feeling of amazement."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "AID",
+      "clue": "Assistance",
+      "explanation": "Aid is help."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "NEWER",
+      "clue": "More recent",
+      "explanation": "Newer means more modern."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "EAR",
+      "clue": "Hearing organ",
+      "explanation": "You hear with your ears."
+    }
+  ]
+}

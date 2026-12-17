@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-20-easy",
+  "title": "Easy · Saturday 20 February 2027",
+  "date": "2027-02-20",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BED#",
+    "PLAIN",
+    "AORTA",
+    "NATTY",
+    "#THY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Place to sleep",
+      "explanation": "A bed is furniture for sleeping on."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BLOAT",
+      "clue": "Swell up",
+      "explanation": "To bloat is to swell with air or liquid."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EARTH",
+      "clue": "Third planet from the sun",
+      "explanation": "Earth is our planet."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DITTY",
+      "clue": "Short simple song",
+      "explanation": "A ditty is a short, light song."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PLAIN",
+      "clue": "Simple",
+      "explanation": "Plain means simple, with no decoration."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PAN",
+      "clue": "Frying ___",
+      "explanation": "A pan is a cooking vessel."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "NAY",
+      "clue": "No",
+      "explanation": "Nay is an old word for no."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "AORTA",
+      "clue": "Main artery from the heart",
+      "explanation": "The aorta is the body's largest artery, carrying blood from the heart."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "NATTY",
+      "clue": "Smartly dressed",
+      "explanation": "Natty means neat and stylish."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "THY",
+      "clue": "Your, old-style",
+      "explanation": "Thy is an old word for your."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-06-easy",
+  "title": "Easy · Thursday 6 May 2027",
+  "date": "2027-05-06",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "CAR##",
+    "LLAMA",
+    "ASPEN",
+    "POINT",
+    "##DUE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a motor vehicle for carrying people."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CLAP",
+      "clue": "Applaud",
+      "explanation": "To clap is to strike your hands together."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALSO",
+      "clue": "As well",
+      "explanation": "Also means too."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RAPID",
+      "clue": "Fast",
+      "explanation": "Rapid means very quick."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "LLAMA",
+      "clue": "Woolly South American animal",
+      "explanation": "A llama is a woolly animal from the Andes, related to the camel."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "MENU",
+      "clue": "List of dishes",
+      "explanation": "A menu lists the food available in a restaurant."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ANTE",
+      "clue": "Poker opening bet",
+      "explanation": "The ante is paid before cards are dealt."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ASPEN",
+      "clue": "Tree with trembling leaves",
+      "explanation": "The aspen is a tree whose leaves flutter in the wind."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "POINT",
+      "clue": "Tip",
+      "explanation": "A point is a sharp end, or a unit of score."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "DUE",
+      "clue": "Owed",
+      "explanation": "Due means owed or expected."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-03-easy",
+  "title": "Easy · Saturday 3 April 2027",
+  "date": "2027-04-03",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BID#",
+    "OASES",
+    "AISLE",
+    "FLUTE",
+    "#SEA#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BID",
+      "clue": "Offer at an auction",
+      "explanation": "A bid is an offer of a price."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BAILS",
+      "clue": "Cricket stump toppers",
+      "explanation": "Bails sit on top of the stumps in cricket."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ISSUE",
+      "clue": "Edition of a magazine",
+      "explanation": "An issue is one edition of a magazine; it also means a problem."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DELTA",
+      "clue": "River mouth",
+      "explanation": "A delta forms where a river spreads into the sea."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "OASES",
+      "clue": "Desert water spots",
+      "explanation": "Oases is the plural of oasis."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "OAF",
+      "clue": "Clumsy person",
+      "explanation": "An oaf is a clumsy, foolish person."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "AISLE",
+      "clue": "Gap between rows of seats",
+      "explanation": "An aisle is a passage between seats or shelves."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "FLUTE",
+      "clue": "Woodwind you blow across",
+      "explanation": "The flute is a woodwind instrument."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SEA",
+      "clue": "Salt water expanse",
+      "explanation": "The sea is a large body of salt water."
+    }
+  ]
+}

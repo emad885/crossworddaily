@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-12-easy",
+  "title": "Easy · Friday 12 February 2027",
+  "date": "2027-02-12",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ARE",
+    "BAGEL",
+    "AMASS",
+    "SMITE",
+    "SON##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AGAIN",
+      "clue": "One more time",
+      "explanation": "Again means once more."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "REST",
+      "clue": "Take a break",
+      "explanation": "To rest is to relax or stop working."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "BAGEL",
+      "clue": "Ring-shaped bread roll",
+      "explanation": "A bagel is a dense roll with a hole in the middle."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BASS",
+      "clue": "Lowest singing voice",
+      "explanation": "Bass is the lowest male voice; also a fish."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AMMO",
+      "clue": "Bullets, for short",
+      "explanation": "Ammo is short for ammunition."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "AMASS",
+      "clue": "Collect a lot of",
+      "explanation": "To amass is to gather a large amount."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SMITE",
+      "clue": "Strike hard",
+      "explanation": "To smite is to hit hard."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SON",
+      "clue": "Male child",
+      "explanation": "A son is someone's male child."
+    }
+  ]
+}

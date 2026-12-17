@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-11-easy",
+  "title": "Easy · Thursday 11 February 2027",
+  "date": "2027-02-11",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#HARD",
+    "#IDEA",
+    "STONY",
+    "ACRE#",
+    "CHEW#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HARD",
+      "clue": "Not soft",
+      "explanation": "Hard means firm, or difficult."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HITCH",
+      "clue": "Snag",
+      "explanation": "A hitch is a small problem; to hitch is to tie."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ADORE",
+      "clue": "Love deeply",
+      "explanation": "To adore is to love or admire greatly."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RENEW",
+      "clue": "Extend, as a library book",
+      "explanation": "To renew is to extend or make new again."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DAY",
+      "clue": "24 hours",
+      "explanation": "A day lasts 24 hours."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "IDEA",
+      "clue": "Thought or plan",
+      "explanation": "An idea is a thought or suggestion."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "STONY",
+      "clue": "Rocky",
+      "explanation": "Stony means full of stones, or cold and unfeeling."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SAC",
+      "clue": "Pouch in a plant or animal",
+      "explanation": "A sac is a small bag-like part of a living thing."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ACRE",
+      "clue": "Unit of farmland",
+      "explanation": "An acre is a unit of land, about 4,047 square metres."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "CHEW",
+      "clue": "Use your teeth on",
+      "explanation": "To chew is to grind food with your teeth."
+    }
+  ]
+}

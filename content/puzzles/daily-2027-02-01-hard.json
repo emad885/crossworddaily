@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-01-hard",
+  "title": "Hard · Monday 1 February 2027",
+  "date": "2027-02-01",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AIR##SWAY#DAM",
+    "ICE##TIRESOME",
+    "MEN#TINCTURES",
+    "#BODING##MYNA",
+    "MOVING#PRO###",
+    "EXAMS#BEE#ORE",
+    "NET#EWERS#VIA",
+    "USE#LOG#OPENS",
+    "###ASK#CLERGY",
+    "BURR##RIVALS#",
+    "ORIENTATE#OIL",
+    "NEGATIVE##ODE",
+    "GAS#HEED##KEG"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ICEBOXES",
+      "clue": "Old-fashioned fridges",
+      "explanation": "Iceboxes kept food cold with ice."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RENOVATE",
+      "clue": "Do up",
+      "explanation": "To renovate is to restore."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SWAY",
+      "clue": "Influence",
+      "explanation": "Sway is power; to sway is to swing."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "STING",
+      "clue": "Bee's weapon",
+      "explanation": "A sting is a sharp pain, or a con."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "WING",
+      "clue": "Hospital section",
+      "explanation": "A wing is a limb for flying, or part of a building."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ARC",
+      "clue": "Curved line",
+      "explanation": "An arc is part of the curve of a circle."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DAM",
+      "clue": "Beaver's barrier",
+      "explanation": "A dam holds back water."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "DORY",
+      "clue": "John ___ (fish)",
+      "explanation": "A dory is a fish; also a small boat."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "AMEN",
+      "clue": "Final word of a prayer",
+      "explanation": "Amen means \"so be it\"."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "MESA",
+      "clue": "Flat-topped hill",
+      "explanation": "A mesa is a hill with a flat top."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "TIRESOME",
+      "clue": "Wearisome",
+      "explanation": "Tiresome means annoying."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "SUMO",
+      "clue": "Japanese wrestling",
+      "explanation": "Sumo is a Japanese style of wrestling."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "TINCTURES",
+      "clue": "Herbal extracts",
+      "explanation": "Tinctures are medicines in alcohol."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "TINSELS",
+      "clue": "Decorates with glitter",
+      "explanation": "Tinsel is sparkly decoration."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "BODING",
+      "clue": "Foreboding",
+      "explanation": "Boding means warning of something."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "DIM",
+      "clue": "Not bright",
+      "explanation": "Dim means faintly lit; also slow-witted."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "MYNA",
+      "clue": "Talking bird",
+      "explanation": "A myna is a bird that mimics speech."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "MOVING",
+      "clue": "Touching",
+      "explanation": "Moving means emotional, or in motion."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "MENU",
+      "clue": "Restaurant list",
+      "explanation": "A menu lists the dishes available."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "RESOLVE",
+      "clue": "Determination",
+      "explanation": "Resolve is firm purpose."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "EXAMS",
+      "clue": "Finals, say",
+      "explanation": "Exams are tests."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "BEE",
+      "clue": "Spelling contest",
+      "explanation": "A spelling bee is a contest; a bee is also an insect."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "BEG",
+      "clue": "Plead, like a dog for treats",
+      "explanation": "To beg is to ask for something earnestly."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "OVERLOOK",
+      "clue": "Miss",
+      "explanation": "To overlook is to fail to notice."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "RINGSIDE",
+      "clue": "Front-row at a boxing match",
+      "explanation": "Ringside is next to the ring."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "EASY",
+      "clue": "Not difficult",
+      "explanation": "Easy means simple to do, like this puzzle!"
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "EWERS",
+      "clue": "Large jugs",
+      "explanation": "Ewers are wide-mouthed pitchers."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "WOK",
+      "clue": "Stir-fry pan",
+      "explanation": "A wok is a bowl-shaped Chinese pan."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "LOG",
+      "clue": "Captain's record",
+      "explanation": "A log is a record; also a piece of a tree."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "OPENS",
+      "clue": "Unlocks",
+      "explanation": "To open is to make something not closed."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "CLERGY",
+      "clue": "Ministers",
+      "explanation": "The clergy are religious leaders."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "CITED",
+      "clue": "Quoted",
+      "explanation": "Cited means referred to as evidence."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "BURR",
+      "clue": "Prickly seed case",
+      "explanation": "A burr sticks to clothing; also a rolled r sound."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "BONG",
+      "clue": "Big Ben's sound",
+      "explanation": "A bong is a deep ringing sound."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "UREA",
+      "clue": "Fertiliser compound",
+      "explanation": "Urea is a nitrogen compound used in fertilisers."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "RIGS",
+      "clue": "Oil platforms",
+      "explanation": "Rigs are platforms or equipment."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "RIVALS",
+      "clue": "Competitors",
+      "explanation": "Rivals compete."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "RAVE",
+      "clue": "Glowing review",
+      "explanation": "A rave is high praise, or a dance party."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "ORIENTATE",
+      "clue": "Get one's bearings",
+      "explanation": "To orientate is to find your position."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "NTH",
+      "clue": "Utmost degree",
+      "explanation": "To the nth means to the utmost."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "LEG",
+      "clue": "Limb for walking",
+      "explanation": "Your legs are the limbs you walk on."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "NEGATIVE",
+      "clue": "Pessimistic",
+      "explanation": "Negative means bad, or less than zero."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "HEED",
+      "clue": "Pay attention to",
+      "explanation": "To heed advice is to follow it."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "KEG",
+      "clue": "Beer barrel",
+      "explanation": "A keg is a small barrel."
+    }
+  ]
+}

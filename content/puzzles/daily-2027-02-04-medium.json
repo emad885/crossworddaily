@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-04-medium",
+  "title": "Medium · Thursday 4 February 2027",
+  "date": "2027-02-04",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ASK#SUB",
+    "AGREE#PRO",
+    "CAREENING",
+    "ERA#PER##",
+    "#BIT#TIN#",
+    "##GAP#TOW",
+    "LONGITUDE",
+    "EWE#PHASE",
+    "END#EEL##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARRAIGNED",
+      "clue": "Brought before a court",
+      "explanation": "To be arraigned is to be formally charged in court."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "KEEP",
+      "clue": "Castle tower",
+      "explanation": "A keep is a castle's stronghold; to keep is to retain."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SUB",
+      "clue": "Substitute",
+      "explanation": "A sub is a replacement player."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SPIRITUAL",
+      "clue": "Of the soul",
+      "explanation": "Spiritual means relating to the spirit."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "URN",
+      "clue": "Tea dispenser",
+      "explanation": "An urn is a large container for hot drinks or ashes."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "BOG",
+      "clue": "Marsh",
+      "explanation": "A bog is wet, spongy ground."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AGREE",
+      "clue": "Say yes to",
+      "explanation": "To agree is to share an opinion."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "GARB",
+      "clue": "Clothing",
+      "explanation": "Garb is distinctive clothing."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional; pro also means in favour of."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "CAREENING",
+      "clue": "Hurtling out of control",
+      "explanation": "Careening means rushing wildly along."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "BIT",
+      "clue": "Small piece",
+      "explanation": "A bit is a small amount; also part of a horse's bridle."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "TAG",
+      "clue": "Playground chasing game",
+      "explanation": "Tag is a game where one player chases the others; also a label."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "TIN",
+      "clue": "Can",
+      "explanation": "Tin is a metal and a food container."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "NODS",
+      "clue": "Signs of agreement",
+      "explanation": "A nod is a head movement meaning yes."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "PIPE",
+      "clue": "Tube",
+      "explanation": "A pipe carries liquid or gas."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "TOW",
+      "clue": "Pull, as a car",
+      "explanation": "To tow is to pull behind."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "WEE",
+      "clue": "Tiny, in Scotland",
+      "explanation": "Wee means small."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "LONGITUDE",
+      "clue": "Meridian measure",
+      "explanation": "Longitude measures east–west position."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "OWN",
+      "clue": "Possess",
+      "explanation": "To own is to have something as yours."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "EWE",
+      "clue": "Female sheep",
+      "explanation": "A ewe is a female sheep."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "PHASE",
+      "clue": "Stage",
+      "explanation": "A phase is a stage of development."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    }
+  ]
+}
