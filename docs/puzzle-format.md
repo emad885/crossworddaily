@@ -45,14 +45,27 @@ answer (nothing white above, something white below). For the example grid this g
 
 ## What the parser checks (structure)
 
-Rectangular grid of `A`–`Z`/`#`, valid date, exactly one clue for every slot and no clue
-without a slot, answers matching the grid, non-blank clue and explanation text.
+Rectangular grid of `A`–`Z`/`#`, valid date, at least one answer, every white square
+inside an answer, exactly one clue for every slot and no clue without a slot, answers
+matching the grid, non-blank clue and explanation text. A file that fails these can't be
+played, so the app refuses to load it.
 
-## What the validator will check (quality, Day 2)
+## What the validator checks (quality)
 
-Minimum answer length 3, rotational symmetry, all white squares connected, no repeated
-answers, every answer in the word list, no blocked words. These run in the generator
-before publishing and in the test suite for every bundled puzzle.
+`PuzzleValidator` decides whether a playable puzzle is good enough to publish. It reports
+every problem at once:
+
+| Rule | Meaning |
+|---|---|
+| `MIN_LENGTH` | Every answer has at least 3 letters. |
+| `UNCHECKED_SQUARE` | Every white square is in both an across and a down answer. |
+| `SYMMETRY` | Black squares mirror when the grid is turned 180°. |
+| `CONNECTIVITY` | All white squares form one connected region. |
+| `DUPLICATE_ANSWER` | No answer appears twice. |
+| `BLOCKED_WORD` | No answer is on the blocked-word list. |
+
+The generator (Day 3) runs it before publishing, adds a word-list check, and the test
+suite will run it on every bundled puzzle.
 
 ## Compatibility rules
 

@@ -2,6 +2,7 @@ package com.emd.crossworddaily.core.puzzle
 
 import com.google.common.truth.Truth.assertThat
 import java.time.LocalDate
+import kotlinx.serialization.json.Json
 import org.junit.Assert.assertThrows
 import org.junit.Test
 
@@ -103,6 +104,15 @@ class PuzzleParserTest {
     @Test
     fun `rejects an invalid date`() {
         assertRejected(sample.replace("2026-12-17", "2026-13-40"), "invalid date")
+    }
+
+    @Test
+    fun `rejects a white square that is not part of any answer`() {
+        // The A on the bottom row is surrounded by black squares and the grid edge.
+        assertRejected(
+            Json.encodeToString(TestPuzzles.fileFor("CAT", "###", "#A#")),
+            "row 2, column 1 is not part of any answer",
+        )
     }
 
     private fun assertRejected(json: String, expectedMessagePart: String) {

@@ -12,7 +12,13 @@ import java.time.LocalDate
 
 enum class Difficulty { EASY, MEDIUM, HARD }
 
-enum class Direction { ACROSS, DOWN }
+enum class Direction {
+    ACROSS,
+    DOWN,
+    ;
+
+    val other: Direction get() = if (this == ACROSS) DOWN else ACROSS
+}
 
 /** A cell coordinate. Row 0 is the top row, column 0 the leftmost column. */
 data class Position(val row: Int, val col: Int)
@@ -51,6 +57,9 @@ class Grid internal constructor(
     val positions: List<Position> by lazy {
         List(width * height) { Position(it / width, it % width) }
     }
+
+    /** Every square the player fills in, row by row. */
+    val letterPositions: List<Position> by lazy { positions.filter { get(it) is Cell.Letter } }
 }
 
 /**
@@ -86,4 +95,11 @@ data class Puzzle(
 ) {
     val acrossClues: List<Clue> get() = clues.filter { it.direction == Direction.ACROSS }
     val downClues: List<Clue> get() = clues.filter { it.direction == Direction.DOWN }
+
+    private val clueIndex: Map<Pair<Position, Direction>, Clue> by lazy {
+        clues.flatMap { clue -> clue.cells.map { (it to clue.direction) to clue } }.toMap()
+    }
+
+    /** The clue whose answer runs through [position] in [direction], or null if there is none. */
+    fun clueAt(position: Position, direction: Direction): Clue? = clueIndex[position to direction]
 }

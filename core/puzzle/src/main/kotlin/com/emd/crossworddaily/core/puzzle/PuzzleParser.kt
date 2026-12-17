@@ -9,7 +9,8 @@ class PuzzleFormatException(message: String, cause: Throwable? = null) : Excepti
 
 /**
  * Turns puzzle JSON into a [Puzzle], checking that the file is structurally sound:
- * a rectangular grid of valid characters, and exactly one matching clue per slot.
+ * a rectangular grid of valid characters, every white square inside an answer, and
+ * exactly one matching clue per answer.
  *
  * Puzzle *quality* rules (minimum word length, symmetry, connectivity, repeated
  * answers…) are a separate validator, so the app can still open a puzzle that is
@@ -58,6 +59,15 @@ object PuzzleParser {
         }
 
         val slots = findSlots(rows)
+        if (slots.isEmpty()) fail("$name has no answers")
+        val slotCells = slots.flatMap { it.cells }.toSet()
+        rows.forEachIndexed { r, row ->
+            row.forEachIndexed { c, ch ->
+                if (ch != BLOCK_CHAR && Position(r, c) !in slotCells) {
+                    fail("$name: the square at row $r, column $c is not part of any answer")
+                }
+            }
+        }
         val entries = file.clues.groupBy { it.number to it.direction }
         entries.forEach { (key, list) ->
             if (list.size > 1) fail("$name has ${list.size} clues for ${key.first} ${key.second}")
