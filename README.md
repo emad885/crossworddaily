@@ -19,10 +19,11 @@ Requires JDK 17+ and the Android SDK (Android Studio sets this up).
 |---|---|
 | `:app` | Android entry point: activity, theme, (later) navigation and DI wiring |
 | `:core:puzzle` | Pure Kotlin puzzle model, file format, parser, validator and play rules – no Android code |
+| `:core:data` | Room database (puzzles, progress), DataStore settings, bundled-puzzle import, repositories |
 | `:tools:generator` | Offline puzzle generator CLI – never shipped in the app ([docs/puzzle-pipeline.md](docs/puzzle-pipeline.md)) |
 
-Planned modules, added when the feature needs them: `:core:data` (Room, DataStore,
-puzzle downloads), `:core:billing`, `:core:ads` and `:feature:*` screens.
+Planned modules, added when the feature needs them: `:core:billing`, `:core:ads` and
+`:feature:*` screens.
 
 Puzzle content lives in `content/`: drafts, the clue bank, finished puzzles and review sheets.
 
@@ -34,3 +35,9 @@ All dependency versions live in `gradle/libs.versions.toml`.
 - **minSdk 26 (Android 8.0)**, targetSdk 37, compiled against API 37.2.
 - **Puzzle logic is pure Kotlin** so it is unit-tested on the JVM and reusable by the generator.
 - **Puzzle files are versioned JSON** – see [docs/puzzle-format.md](docs/puzzle-format.md).
+- **Hilt** wires dependencies; screens depend on repository *interfaces*, so tests use fakes.
+- **Bundled puzzles:** the build copies `content/puzzles/*.json` into the app with a
+  content-hash manifest; on launch they are imported into Room once per content version.
+  Progress lives in its own table and survives re-imports.
+- **Room schemas** are exported to `core/data/schemas/` and committed; any schema change
+  needs a version bump and a migration.

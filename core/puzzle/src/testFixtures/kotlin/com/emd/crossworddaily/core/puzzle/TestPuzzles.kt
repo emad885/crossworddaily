@@ -2,11 +2,16 @@ package com.emd.crossworddaily.core.puzzle
 
 import kotlinx.serialization.json.Json
 
-/** Shared puzzles for tests. */
+/** Shared puzzles for tests in every module (Gradle test fixtures of :core:puzzle). */
 object TestPuzzles {
+    /** The raw JSON of the sample mini. */
+    val sampleJson: String by lazy {
+        checkNotNull(TestPuzzles::class.java.getResource("/sample-mini.json")).readText()
+    }
+
     /** The 4×4 sample mini: TRY/HOOF/YOGI/MAX across, THY/ROOM/YOGA/FIX down. */
     val sample: Puzzle by lazy {
-        PuzzleParser.parse(checkNotNull(javaClass.getResource("/sample-mini.json")).readText())
+        PuzzleParser.parse(sampleJson)
     }
 
     /** Builds a puzzle from grid rows alone, with placeholder clue text. */

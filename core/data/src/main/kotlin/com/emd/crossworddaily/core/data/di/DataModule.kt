@@ -1,0 +1,76 @@
+package com.emd.crossworddaily.core.data.di
+
+import android.content.Context
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.PreferenceDataStoreFactory
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.preferencesDataStoreFile
+import androidx.room.Room
+import com.emd.crossworddaily.core.data.LocalProgressRepository
+import com.emd.crossworddaily.core.data.LocalPuzzleRepository
+import com.emd.crossworddaily.core.data.ProgressRepository
+import com.emd.crossworddaily.core.data.PuzzleRepository
+import com.emd.crossworddaily.core.data.content.AssetBundledPuzzleSource
+import com.emd.crossworddaily.core.data.content.BundledPuzzleSource
+import com.emd.crossworddaily.core.data.content.ContentVersionStore
+import com.emd.crossworddaily.core.data.db.CrosswordDatabase
+import com.emd.crossworddaily.core.data.db.ProgressDao
+import com.emd.crossworddaily.core.data.db.PuzzleDao
+import com.emd.crossworddaily.core.data.settings.DataStoreSettingsRepository
+import com.emd.crossworddaily.core.data.settings.SettingsRepository
+import dagger.Binds
+import dagger.Module
+import dagger.Provides
+import dagger.hilt.InstallIn
+import dagger.hilt.android.qualifiers.ApplicationContext
+import dagger.hilt.components.SingletonComponent
+import java.time.Clock
+import javax.inject.Singleton
+
+/**
+ * Tells Hilt how to build the data layer. Screens ask for an interface such as
+ * PuzzleRepository; Hilt supplies the real implementation here, and tests can supply fakes.
+ */
+@Module
+@InstallIn(SingletonComponent::class)
+object DataModule {
+    @Provides
+    @Singleton
+    fun database(@ApplicationContext context: Context): CrosswordDatabase =
+        Room.databaseBuilder(context, CrosswordDatabase::class.java, CrosswordDatabase.NAME).build()
+
+    @Provides
+    fun puzzleDao(db: CrosswordDatabase): PuzzleDao = db.puzzleDao()
+
+    @Provides
+    fun progressDao(db: CrosswordDatabase): ProgressDao = db.progressDao()
+
+    @Provides
+    @Singleton
+    fun preferences(@ApplicationContext context: Context): DataStore<Preferences> =
+        PreferenceDataStoreFactory.create { context.preferencesDataStoreFile("settings") }
+
+    @Provides
+    fun bundledPuzzleSource(@ApplicationContext context: Context): BundledPuzzleSource =
+        AssetBundledPuzzleSource(context.assets)
+
+    @Provides
+    fun clock(): Clock = Clock.systemDefaultZone()
+}
+
+@Module
+@InstallIn(SingletonComponent::class)
+abstract class DataBindings {
+    @Binds
+    abstract fun puzzleRepository(impl: LocalPuzzleRepository): PuzzleRepository
+
+    @Binds
+    abstract fun progressRepository(impl: LocalProgressRepository): ProgressRepository
+
+    // One DataStore-backed object serves both roles.
+    @Binds
+    abstract fun settingsRepository(impl: DataStoreSettingsRepository): SettingsRepository
+
+    @Binds
+    abstract fun contentVersionStore(impl: DataStoreSettingsRepository): ContentVersionStore
+}

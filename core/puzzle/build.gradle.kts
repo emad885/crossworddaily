@@ -5,6 +5,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 plugins {
     alias(libs.plugins.kotlin.jvm)
     alias(libs.plugins.kotlin.serialization)
+    `java-test-fixtures` // shares TestPuzzles and the sample puzzle with other modules' tests
 }
 
 java {
@@ -18,6 +19,8 @@ kotlin {
 
 dependencies {
     implementation(libs.kotlinx.serialization.json)
+
+    testFixturesImplementation(libs.kotlinx.serialization.json)
 
     testImplementation(libs.junit)
     testImplementation(libs.truth)

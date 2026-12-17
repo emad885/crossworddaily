@@ -9,7 +9,7 @@ import org.junit.Test
 class PuzzleParserTest {
 
     private val sample: String =
-        checkNotNull(javaClass.getResource("/sample-mini.json")).readText()
+        TestPuzzles.sampleJson
 
     @Test
     fun `parses the sample puzzle`() {

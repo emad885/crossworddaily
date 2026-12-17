@@ -4,48 +4,36 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
-import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
+import androidx.activity.viewModels
+import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.runtime.getValue
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.emd.crossworddaily.core.data.settings.ThemeMode
+import com.emd.crossworddaily.ui.placeholder.PuzzleListScreen
 import com.emd.crossworddaily.ui.theme.CrosswordDailyTheme
+import dagger.hilt.android.AndroidEntryPoint
 
 /**
  * The app's only Activity. Every screen is a Compose destination inside it
- * (navigation arrives on Day 8). For now it shows a placeholder.
+ * (navigation arrives on Day 8). For now it shows a temporary list of puzzles.
  */
+@AndroidEntryPoint
 class MainActivity : ComponentActivity() {
+    private val viewModel: MainViewModel by viewModels()
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            CrosswordDailyTheme {
-                PlaceholderScreen()
+            val settings by viewModel.settings.collectAsStateWithLifecycle()
+            val dark = when (settings.themeMode) {
+                ThemeMode.SYSTEM -> isSystemInDarkTheme()
+                ThemeMode.LIGHT -> false
+                ThemeMode.DARK -> true
+            }
+            CrosswordDailyTheme(darkTheme = dark) {
+                PuzzleListScreen()
             }
         }
     }
-}
-
-@Composable
-private fun PlaceholderScreen() {
-    Scaffold { innerPadding ->
-        Box(
-            modifier = Modifier.fillMaxSize().padding(innerPadding),
-            contentAlignment = Alignment.Center,
-        ) {
-            Text("Crossword Daily", style = MaterialTheme.typography.headlineMedium)
-        }
-    }
-}
-
-@Preview(showBackground = true)
-@Composable
-private fun PlaceholderScreenPreview() {
-    CrosswordDailyTheme { PlaceholderScreen() }
 }

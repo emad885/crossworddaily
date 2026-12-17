@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Auto Backup on Android 8–11: back up everything (database with progress and streaks,
+     settings). An empty element means "include all app data". -->
+<full-backup-content />

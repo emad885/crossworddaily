@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Android Auto Backup: lets streaks and progress survive a phone change.
-     Refined on Day 4 once the database exists. -->
+<!-- Auto Backup on Android 12+: back up all app data (progress, streaks, settings) to the
+     player's Google account and copy it during phone-to-phone transfer. -->
 <data-extraction-rules>
     <cloud-backup />
     <device-transfer />

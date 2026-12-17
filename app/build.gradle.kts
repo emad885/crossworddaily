@@ -1,8 +1,10 @@
-// Android app module. AGP 9 compiles Kotlin itself ("built-in Kotlin"),
-// so only the Compose compiler plugin is applied here.
+// Android app module. AGP 9 compiles Kotlin itself ("built-in Kotlin"), so there is no
+// kotlin-android plugin: just Compose, plus KSP and Hilt for dependency injection.
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.ksp)
+    alias(libs.plugins.hilt)
 }
 
 android {
@@ -43,10 +45,18 @@ android {
 
 dependencies {
     implementation(project(":core:puzzle"))
+    implementation(project(":core:data"))
+
+    implementation(libs.hilt.android)
+    ksp(libs.hilt.compiler)
+    ksp(libs.kotlin.metadata.jvm)
+    annotationProcessor(libs.kotlin.metadata.jvm) // used by Hilt's final aggregation step
+    implementation(libs.androidx.hilt.lifecycle.viewmodel.compose)
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.lifecycle.runtime.compose)
+    implementation(libs.androidx.lifecycle.viewmodel.compose)
 
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.compose.ui)
