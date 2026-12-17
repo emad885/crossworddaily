@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-31-easy",
+  "title": "Easy · Tuesday 31 August 2027",
+  "date": "2027-08-31",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "BAIT#",
+    "ELSE#",
+    "DOSES",
+    "#FUME",
+    "#TEST"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAIT",
+      "clue": "Worm on a hook",
+      "explanation": "Bait is food used to attract fish or animals."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BED",
+      "clue": "Place to sleep",
+      "explanation": "A bed is furniture for sleeping on."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALOFT",
+      "clue": "Up in the air",
+      "explanation": "Aloft means high up, especially in the air."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ISSUE",
+      "clue": "Edition of a magazine",
+      "explanation": "An issue is one edition of a magazine; it also means a problem."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TEEMS",
+      "clue": "Is crowded (with)",
+      "explanation": "To teem is to be full of moving things."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "DOSES",
+      "clue": "Measured amounts of medicine",
+      "explanation": "A dose is the amount of medicine taken at one time."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "FUME",
+      "clue": "Be very angry",
+      "explanation": "To fume is to be very angry; fumes are also smoky gases."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "TEST",
+      "clue": "Exam",
+      "explanation": "A test, like an exam, checks what you know."
+    }
+  ]
+}

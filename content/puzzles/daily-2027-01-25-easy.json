@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-25-easy",
+  "title": "Easy · Monday 25 January 2027",
+  "date": "2027-01-25",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ATE",
+    "MARIA",
+    "ACRES",
+    "SHORT",
+    "SEW##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had a meal",
+      "explanation": "Ate is the past tense of eat."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARROW",
+      "clue": "Archer's missile",
+      "explanation": "An arrow is shot from a bow."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TIER",
+      "clue": "Layer of a wedding cake",
+      "explanation": "A tier is one of several layers stacked on top of each other."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EAST",
+      "clue": "Where the sun rises",
+      "explanation": "The sun rises in the east."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "MARIA",
+      "clue": "\"West Side Story\" heroine",
+      "explanation": "Maria is the heroine of West Side Story."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MASS",
+      "clue": "Large amount",
+      "explanation": "A mass is a large quantity; it is also a church service."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ACHE",
+      "clue": "Dull, steady pain",
+      "explanation": "An ache is a continuous, dull pain, like a toothache."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ACRES",
+      "clue": "Units of land area",
+      "explanation": "An acre is a unit for measuring land, about 4,047 square metres."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SHORT",
+      "clue": "Not tall",
+      "explanation": "Short means small in height or length."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SEW",
+      "clue": "Stitch",
+      "explanation": "To sew is to join fabric with a needle and thread."
+    }
+  ]
+}

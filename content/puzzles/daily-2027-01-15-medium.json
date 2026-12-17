@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-15-medium",
+  "title": "Medium · Friday 15 January 2027",
+  "date": "2027-01-15",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "ATE##BED#",
+    "BAR##EXAM",
+    "LIAR#TORE",
+    "ELDER#NET",
+    "#PIVOTED#",
+    "SIC#WIRED",
+    "OPAL#EAVE",
+    "BETA##TIC",
+    "#SEW##ELK"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ABLE",
+      "clue": "Competent",
+      "explanation": "Able means having the skill or power to do something."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TAILPIPES",
+      "clue": "Exhaust outlets",
+      "explanation": "A tailpipe carries exhaust gases out of a car."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ERADICATE",
+      "clue": "Wipe out",
+      "explanation": "To eradicate is to destroy completely."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BET",
+      "clue": "Wager",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "EXONERATE",
+      "clue": "Clear of blame",
+      "explanation": "To exonerate is to declare someone innocent."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "DAREDEVIL",
+      "clue": "Reckless stunt performer",
+      "explanation": "A daredevil enjoys taking dangerous risks."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BAR",
+      "clue": "Chocolate unit",
+      "explanation": "A bar is a solid block, like chocolate; it is also a pub counter."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EXAM",
+      "clue": "Test",
+      "explanation": "An exam is a formal test of knowledge."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "MET",
+      "clue": "Came across",
+      "explanation": "Met is the past tense of meet."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "LIAR",
+      "clue": "Fibber",
+      "explanation": "A liar is someone who tells lies."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "REV",
+      "clue": "Rouse an engine",
+      "explanation": "To rev is to speed up an engine."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "TORE",
+      "clue": "Ripped",
+      "explanation": "Tore is the past of tear."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ELDER",
+      "clue": "Senior",
+      "explanation": "An elder is an older person; elder also means older."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "ROW",
+      "clue": "Line of seats, or a quarrel",
+      "explanation": "A row is a line; said differently, it's an argument."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "PIVOTED",
+      "clue": "Turned on a point",
+      "explanation": "Pivoted means turned around a central point."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw; also a neckwear item."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SIC",
+      "clue": "\"Thus\" in a quote",
+      "explanation": "Sic marks a mistake copied from the original text."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "SOB",
+      "clue": "Cry noisily",
+      "explanation": "To sob is to cry with gulps."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "WIRED",
+      "clue": "Connected, as a house",
+      "explanation": "Wired means fitted with wires; also very alert."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "DECK",
+      "clue": "Pack of cards",
+      "explanation": "A deck is a set of cards or a ship's floor."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "OPAL",
+      "clue": "Iridescent gem",
+      "explanation": "An opal is a gemstone with shifting colours."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "LAW",
+      "clue": "Rule of the land",
+      "explanation": "A law is a rule made by a government."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "EAVE",
+      "clue": "Overhanging roof edge",
+      "explanation": "An eave is the edge of a roof that sticks out."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "BETA",
+      "clue": "Second Greek letter",
+      "explanation": "Beta follows alpha; a beta version is a test release."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "TIC",
+      "clue": "Twitch",
+      "explanation": "A tic is an involuntary movement."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "SEW",
+      "clue": "Stitch",
+      "explanation": "To sew is to join fabric with a needle and thread."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ELK",
+      "clue": "Large deer",
+      "explanation": "The elk is a big deer."
+    }
+  ]
+}

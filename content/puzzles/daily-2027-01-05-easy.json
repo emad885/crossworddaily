@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-05-easy",
+  "title": "Easy · Tuesday 5 January 2027",
+  "date": "2027-01-05",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ERR#",
+    "PROOF",
+    "ARGUE",
+    "SOUND",
+    "#RED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ERROR",
+      "clue": "Mistake",
+      "explanation": "An error is something done wrongly."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROGUE",
+      "clue": "Lovable rascal",
+      "explanation": "A rogue is a mischievous or dishonest person."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ROUND",
+      "clue": "Circular",
+      "explanation": "Round means shaped like a circle or ball."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PROOF",
+      "clue": "Evidence",
+      "explanation": "Proof is evidence that shows something is true."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PAS",
+      "clue": "Ballet step",
+      "explanation": "A pas is a step in ballet, as in pas de deux."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "FED",
+      "clue": "Gave food to",
+      "explanation": "Fed is the past tense of feed."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ARGUE",
+      "clue": "Disagree loudly",
+      "explanation": "To argue is to exchange different views, often heatedly."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SOUND",
+      "clue": "Noise",
+      "explanation": "A sound is something you hear."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    }
+  ]
+}

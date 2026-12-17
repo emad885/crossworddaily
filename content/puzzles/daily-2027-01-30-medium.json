@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-30-medium",
+  "title": "Medium · Saturday 30 January 2027",
+  "date": "2027-01-30",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ARM##OAR",
+    "FREELANCE",
+    "REENACTED",
+    "OAF#SHOD#",
+    "###THE###",
+    "#KIWI#HUH",
+    "DISENGAGE",
+    "ILLEGALLY",
+    "DOE##BOY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARM",
+      "clue": "Limb with an elbow",
+      "explanation": "Your arm runs from shoulder to hand."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "REEF",
+      "clue": "Coral ridge",
+      "explanation": "A reef is a ridge of rock or coral near the surface of the sea."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "OAR",
+      "clue": "Rowing blade",
+      "explanation": "An oar propels a rowing boat."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ONTO",
+      "clue": "Up and on top of",
+      "explanation": "Onto means moving to a position on something."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ACED",
+      "clue": "Passed with flying colours",
+      "explanation": "To have aced a test is to have scored top marks."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "FREELANCE",
+      "clue": "Self-employed",
+      "explanation": "A freelance worker sells services to many clients."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "FRO",
+      "clue": "To and ___",
+      "explanation": "To and fro means backwards and forwards."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "LASHING",
+      "clue": "Heavy, as rain",
+      "explanation": "Lashing rain falls hard; lashing also means tying down."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ACHE",
+      "clue": "Dull, steady pain",
+      "explanation": "An ache is a continuous, dull pain, like a toothache."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "REENACTED",
+      "clue": "Acted out again",
+      "explanation": "Reenacted means performed a past event again."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "OAF",
+      "clue": "Clumsy lout",
+      "explanation": "An oaf is a clumsy, foolish person."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "SHOD",
+      "clue": "Wearing shoes",
+      "explanation": "Shod means wearing shoes; a horse is shod with horseshoes."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "TWEE",
+      "clue": "Overly cute",
+      "explanation": "Twee means sweet in an excessive way."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "KIWI",
+      "clue": "Fuzzy green fruit",
+      "explanation": "A kiwi is a fruit, and also a flightless New Zealand bird."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "KILO",
+      "clue": "1,000 grams",
+      "explanation": "A kilo (kilogram) is 1,000 grams."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "ISLE",
+      "clue": "Small island",
+      "explanation": "An isle is an island, usually a small one."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "HUH",
+      "clue": "\"Pardon?\"",
+      "explanation": "Huh expresses confusion or surprise."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "HALO",
+      "clue": "Angel's ring",
+      "explanation": "A halo is a circle of light over a head."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "UGLY",
+      "clue": "Unattractive",
+      "explanation": "Ugly means unpleasant to look at."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "HEY",
+      "clue": "\"Over here!\"",
+      "explanation": "Hey is used to get attention."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "DISENGAGE",
+      "clue": "Release, as a clutch",
+      "explanation": "To disengage is to separate or release."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "DID",
+      "clue": "Performed",
+      "explanation": "Did is the past tense of do."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "GAB",
+      "clue": "Chatter",
+      "explanation": "To gab is to talk a lot; the gift of the gab is a talent for talking."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ILLEGALLY",
+      "clue": "Against the law",
+      "explanation": "Illegally means in a way the law forbids."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "BOY",
+      "clue": "Young lad",
+      "explanation": "A boy is a male child."
+    }
+  ]
+}

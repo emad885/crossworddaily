@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-12-hard",
+  "title": "Hard · Tuesday 12 January 2027",
+  "date": "2027-01-12",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "EYE#GOT##FIFE",
+    "FEN#RAID#AREA",
+    "FAT#ORDERLIES",
+    "ERR#USELESSLY",
+    "CLAMP##VIE###",
+    "TINE##PENNED#",
+    "SECT#BED#EXES",
+    "#SEASON##SPAT",
+    "###BUD##ASIDE",
+    "BAROMETER#ALE",
+    "APOLOGIAS#TIP",
+    "DELI#ALSO#EEL",
+    "EXEC##TEN#DRY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "EFFECTS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "YEARLIES",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ENTRANCE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GOT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GROUP",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "OARS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TIDE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "FIFE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "FALSENESS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "IRIS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "FEEL",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "EASY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "FEN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "RAID",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "DELVED",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "FAT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ORDERLIES",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "REIN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "USELESSLY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "CLAMP",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "METABOLIC",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "VIE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "TINE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "PENNED",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "PEN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "EXPIATED",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "DEADLIER",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "SECT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "BODEGA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "EXES",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "STEEPLY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "SEASON",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "SUMO",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "SPAT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "BUD",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "ASIDE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ARSON",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "BAROMETER",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "BADE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "APEX",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ROLE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "TILT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "EASE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "ALE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "APOLOGIAS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "TIP",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "DELI",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ALSO",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "EEL",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "EXEC",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "TEN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "",
+      "explanation": ""
+    }
+  ]
+}

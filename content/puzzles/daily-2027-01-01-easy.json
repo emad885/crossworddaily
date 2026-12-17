@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-01-easy",
+  "title": "Easy · Friday 1 January 2027",
+  "date": "2027-01-01",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AREA",
+    "#PANT",
+    "SPITE",
+    "ELSE#",
+    "WEER#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "APPLE",
+      "clue": "Fruit that \"keeps the doctor away\"",
+      "explanation": "\"An apple a day keeps the doctor away\" is a famous saying."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RAISE",
+      "clue": "Lift up",
+      "explanation": "To raise is to lift something higher."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ENTER",
+      "clue": "Go in",
+      "explanation": "To enter is to come or go into a place."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had a meal",
+      "explanation": "Ate is the past tense of eat."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "PANT",
+      "clue": "Breathe hard",
+      "explanation": "To pant is to breathe quickly, like a dog on a hot day."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "SPITE",
+      "clue": "Wish to hurt",
+      "explanation": "Spite is the desire to hurt or annoy someone."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SEW",
+      "clue": "Stitch",
+      "explanation": "To sew is to join fabric with a needle and thread."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "WEER",
+      "clue": "Smaller, in Scotland",
+      "explanation": "Weer means smaller; wee is Scottish for small."
+    }
+  ]
+}

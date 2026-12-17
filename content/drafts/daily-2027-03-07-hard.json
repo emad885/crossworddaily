@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-07-hard",
+  "title": "Hard · Sunday 7 March 2027",
+  "date": "2027-03-07",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AFAR#OGRE#MAR",
+    "SLEEPWEAR#ACE",
+    "SERVIETTE#RHO",
+    "EXISTS###STIR",
+    "TEA###RAFTING",
+    "#SLY#SAILING#",
+    "###OVERDUE###",
+    "#SLUICES#SAW#",
+    "SPINETS###MIL",
+    "HANG###PAGODA",
+    "ARE#PEDIGREED",
+    "PEA#AGREEABLE",
+    "ERR#TOYS#DAYS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AFAR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ASSET",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "FLEXES",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "AERIAL",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "REVS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "OGRE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "OWES",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "GET",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "RAT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "MAR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "MARTIN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ACHING",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "REORG",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "SLEEPWEAR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "PIT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ACE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "SERVIETTE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "RHO",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "EXISTS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "STIR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "STIES",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "RAFTING",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "RARES",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "AIDS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "FLU",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "YOUNG",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "SAILING",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "SECT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "OVERDUE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "VIE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "SLUICES",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "SPARER",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "LINEAR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "SAW",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "AMOEBA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "WIDELY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "SPINETS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "SHAPE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "MIL",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "LADES",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "HANG",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "PAGODA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "PIES",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "GRAD",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "PEDIGREED",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "PAT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "EGO",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "PEA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "AGREEABLE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "TOYS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "DAYS",
+      "clue": "",
+      "explanation": ""
+    }
+  ]
+}

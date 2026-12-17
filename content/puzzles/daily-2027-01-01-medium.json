@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-01-medium",
+  "title": "Medium · Friday 1 January 2027",
+  "date": "2027-01-01",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "ART##OPT#",
+    "COW#ANEW#",
+    "TWITTERED",
+    "##DIE#SEA",
+    "BADE#BODY",
+    "ALL#BUN##",
+    "AGITATION",
+    "#ANON#FRO",
+    "#EGO##YET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROW",
+      "clue": "Line of seats, or a quarrel",
+      "explanation": "A row is a line; said differently, it's an argument."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TWIDDLING",
+      "clue": "Twirling idly, as thumbs",
+      "explanation": "Twiddling means turning idly, often when bored."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "OPT",
+      "clue": "Choose",
+      "explanation": "To opt is to make a choice."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "PERSONIFY",
+      "clue": "Embody",
+      "explanation": "To personify is to be a perfect example of something."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TWEED",
+      "clue": "Rough woollen cloth",
+      "explanation": "Tweed is a rough fabric, originally from Scotland."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "COW",
+      "clue": "Milk producer",
+      "explanation": "A cow is a female cattle animal."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ANEW",
+      "clue": "Once more, from the start",
+      "explanation": "Anew means afresh, in a new way."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "TWITTERED",
+      "clue": "Chirped",
+      "explanation": "Twittered means made bird-like chirping sounds."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw; also a neckwear item."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "DAY",
+      "clue": "Twenty-four hours",
+      "explanation": "A day is 24 hours."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "DIE",
+      "clue": "Cube with spots, used in games",
+      "explanation": "A die (plural dice) is rolled in board games."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "BADE",
+      "clue": "Commanded, old-style",
+      "explanation": "Bade is an old past tense of bid."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "BAA",
+      "clue": "Sheep's call",
+      "explanation": "Baa is the sound a sheep makes."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "ALGAE",
+      "clue": "Pond scum",
+      "explanation": "Algae are simple plants that grow in water, like seaweed and pond scum."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "BODY",
+      "clue": "Torso and limbs",
+      "explanation": "Your body is your whole physical form."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "BUT",
+      "clue": "However",
+      "explanation": "But introduces a contrast."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "BUN",
+      "clue": "Bread roll, or hair knot",
+      "explanation": "A bun is a small bread roll or a hairstyle."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "BAN",
+      "clue": "Forbid",
+      "explanation": "To ban is to officially prohibit."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "AGITATION",
+      "clue": "Nervous excitement",
+      "explanation": "Agitation is a state of anxiety or a stirring-up of feeling."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "NOT",
+      "clue": "Negative word",
+      "explanation": "Not makes a statement negative."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ANON",
+      "clue": "Soon, in old English",
+      "explanation": "Anon means soon; it's also short for anonymous."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "FRO",
+      "clue": "To and ___",
+      "explanation": "To and fro means backwards and forwards."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    }
+  ]
+}

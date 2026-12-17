@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-29-easy",
+  "title": "Easy · Monday 29 March 2027",
+  "date": "2027-03-29",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#DIE#",
+    "GIRLS",
+    "AVAIL",
+    "PETTY",
+    "#SEE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DIE",
+      "clue": "Cube with spots, used in games",
+      "explanation": "A die (plural dice) is rolled in board games."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DIVES",
+      "clue": "Plunges into a pool",
+      "explanation": "Dives are headfirst jumps into water."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IRATE",
+      "clue": "Very angry",
+      "explanation": "Irate means furious."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ELITE",
+      "clue": "The very best group",
+      "explanation": "The elite are the most skilled or powerful members of a group."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GIRLS",
+      "clue": "Young ladies",
+      "explanation": "Girls are female children."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning",
+      "explanation": "Sly means clever in a sneaky way, like a fox."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "AVAIL",
+      "clue": "To no ___ (without success)",
+      "explanation": "\"To no avail\" means without any useful result."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PETTY",
+      "clue": "Small-minded",
+      "explanation": "Petty means trivial or mean-spirited."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    }
+  ]
+}

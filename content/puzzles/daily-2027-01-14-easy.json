@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-14-easy",
+  "title": "Easy · Thursday 14 January 2027",
+  "date": "2027-01-14",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##FED",
+    "HARDY",
+    "IMAGE",
+    "DOMES",
+    "EKE##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FED",
+      "clue": "Gave food to",
+      "explanation": "Fed is the past tense of feed."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FRAME",
+      "clue": "Border for a picture",
+      "explanation": "A frame holds and surrounds a picture."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DYES",
+      "clue": "Colours fabric",
+      "explanation": "To dye is to change the colour of something by soaking it."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HARDY",
+      "clue": "Tough and strong",
+      "explanation": "Hardy means able to survive difficult conditions."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HIDE",
+      "clue": "Keep out of sight",
+      "explanation": "To hide is to put or keep something out of view."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AMOK",
+      "clue": "Run ___ (go wild)",
+      "explanation": "To run amok is to behave wildly and out of control."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "IMAGE",
+      "clue": "Picture",
+      "explanation": "An image is a picture or likeness."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DOMES",
+      "clue": "Rounded roofs",
+      "explanation": "A dome is a roof shaped like half a ball."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EKE",
+      "clue": "___ out (just manage)",
+      "explanation": "To eke out a living is to just manage to get by."
+    }
+  ]
+}

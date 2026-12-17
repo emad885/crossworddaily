@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-02-17-easy",
+  "title": "Easy · Wednesday 17 February 2027",
+  "date": "2027-02-17",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AGO#",
+    "ADORN",
+    "CONDO",
+    "TREED",
+    "#ERR#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"two days ago\"."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ADORE",
+      "clue": "Love deeply",
+      "explanation": "To adore is to love or admire greatly."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GONER",
+      "clue": "One who is doomed",
+      "explanation": "A goner is someone in a hopeless situation."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ORDER",
+      "clue": "Ask for a meal",
+      "explanation": "To order is to request food, or to give a command."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ADORN",
+      "clue": "Decorate",
+      "explanation": "To adorn is to make something prettier with decorations."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "NOD",
+      "clue": "Say yes without words",
+      "explanation": "To nod is to move your head up and down to agree."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "CONDO",
+      "clue": "Apartment, in the US",
+      "explanation": "A condo (condominium) is an apartment that the resident owns."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TREED",
+      "clue": "Chased up a tree",
+      "explanation": "A treed animal has been chased up a tree."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    }
+  ]
+}

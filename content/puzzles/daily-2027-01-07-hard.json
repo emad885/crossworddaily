@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-07-hard",
+  "title": "Hard · Thursday 7 January 2027",
+  "date": "2027-01-07",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ART#HUH#STAPH",
+    "CAROUSE#TEPEE",
+    "TWANGED#ENTRY",
+    "##SEE#GAP####",
+    "ASH###END#ALE",
+    "LAIN#ADVANCES",
+    "PLEATS#IDIOMS",
+    "HOSPITAL#PUMA",
+    "ANT#RID###SAY",
+    "####ARE#SET##",
+    "CODED#PETRIFY",
+    "ADAGE#TREACLE",
+    "DEMOS#SEW#SUN"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RAW",
+      "clue": "Uncooked",
+      "explanation": "Raw means not cooked."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TRASHIEST",
+      "clue": "Most tacky",
+      "explanation": "Trashiest means of the lowest quality."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HUH",
+      "clue": "\"Pardon?\"",
+      "explanation": "Huh expresses confusion or surprise."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HUGE",
+      "clue": "Enormous",
+      "explanation": "Huge means very large."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "HEDGED",
+      "clue": "Avoided committing",
+      "explanation": "Hedged means avoided a straight answer."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "STAPH",
+      "clue": "Bacteria, for short",
+      "explanation": "Staph is short for staphylococcus."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "STEPDAD",
+      "clue": "Mother's new husband",
+      "explanation": "A stepdad is a stepfather."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "HEY",
+      "clue": "\"Over here!\"",
+      "explanation": "Hey is used to get attention."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "CAROUSE",
+      "clue": "Party wildly",
+      "explanation": "To carouse is to drink and celebrate noisily."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TEPEE",
+      "clue": "Conical tent",
+      "explanation": "A tepee is a Native American tent."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "TWANGED",
+      "clue": "Plucked, as a string",
+      "explanation": "Twanged means made a twanging sound."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ENTRY",
+      "clue": "Way in",
+      "explanation": "An entry is a way in, or an item in a list or diary."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "ANVIL",
+      "clue": "Blacksmith's block",
+      "explanation": "An anvil is a heavy iron block for hammering metal."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "ALPHA",
+      "clue": "First Greek letter",
+      "explanation": "Alpha is the first letter of the Greek alphabet."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "SALON",
+      "clue": "Hairdresser's shop",
+      "explanation": "A salon is a place for hair or beauty treatments."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ACOUSTICS",
+      "clue": "Sound qualities of a hall",
+      "explanation": "Acoustics are how sound carries in a space."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "LEMMA",
+      "clue": "Stepping-stone theorem",
+      "explanation": "A lemma is a proven statement used to prove another."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ESSAY",
+      "clue": "Attempt, or composition",
+      "explanation": "An essay is a short piece of writing; to essay is to try."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "LAIN",
+      "clue": "Reclined",
+      "explanation": "Lain is the past participle of lie."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "NAP",
+      "clue": "Forty winks",
+      "explanation": "A nap is a short sleep."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ADVANCES",
+      "clue": "Moves forward",
+      "explanation": "Advances are progress, or upfront payments."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ASTIR",
+      "clue": "Up and about",
+      "explanation": "Astir means moving or awake."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "NIP",
+      "clue": "Pinch",
+      "explanation": "A nip is a small bite or a little sip."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "PLEATS",
+      "clue": "Skirt folds",
+      "explanation": "Pleats are folds pressed into fabric."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "TIRADES",
+      "clue": "Rants",
+      "explanation": "Tirades are angry speeches."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "IDIOMS",
+      "clue": "Expressions like \"raining cats and dogs\"",
+      "explanation": "Idioms are phrases with non-literal meanings."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "HOSPITAL",
+      "clue": "Ward location",
+      "explanation": "A hospital treats sick and injured people."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "ADEPTS",
+      "clue": "Experts",
+      "explanation": "Adepts are people highly skilled at something."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "PUMA",
+      "clue": "Mountain lion",
+      "explanation": "A puma is a big wild cat of the Americas."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ANT",
+      "clue": "Picnic pest",
+      "explanation": "Ants are small insects that often find picnics."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "RID",
+      "clue": "Free (of)",
+      "explanation": "To be rid of something is to be free of it."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "SAY",
+      "clue": "Speak",
+      "explanation": "To say is to utter words."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "STEW",
+      "clue": "Casserole",
+      "explanation": "A stew is slow-cooked meat and vegetables."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "CODED",
+      "clue": "Written in secret symbols",
+      "explanation": "Coded means put into code."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "CAD",
+      "clue": "Ungentlemanly man",
+      "explanation": "A cad is a man who behaves dishonourably."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "DAM",
+      "clue": "Beaver's barrier",
+      "explanation": "A dam holds back water."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "PETRIFY",
+      "clue": "Scare stiff",
+      "explanation": "To petrify is to terrify, or turn to stone."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "FLU",
+      "clue": "Winter illness",
+      "explanation": "Flu (influenza) is a viral infection."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "YEN",
+      "clue": "Japanese currency",
+      "explanation": "The yen is Japan's currency; a yen is also a longing."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ADAGE",
+      "clue": "Old saw",
+      "explanation": "An adage is a traditional saying, like \"more haste, less speed\"."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "TREACLE",
+      "clue": "Golden syrup's dark cousin",
+      "explanation": "Treacle is a thick syrup from sugar refining."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "DEMOS",
+      "clue": "Protest marches",
+      "explanation": "Demos are demonstrations; also sample recordings."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "SEW",
+      "clue": "Stitch",
+      "explanation": "To sew is to join fabric with a needle and thread."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "SUN",
+      "clue": "Star at the centre of our solar system",
+      "explanation": "The Sun is the star the Earth orbits."
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-03-medium",
+  "title": "Medium · Sunday 3 January 2027",
+  "date": "2027-01-03",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "ACT##CHEW",
+    "BOA#ALONE",
+    "LOT#TILDE",
+    "ESTATES##",
+    "##EVENT##",
+    "##RENTERS",
+    "THIRD#RAP",
+    "AUNTS#ERA",
+    "BEGS##DEN"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ABLE",
+      "clue": "Competent",
+      "explanation": "Able means having the skill or power to do something."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "COOS",
+      "clue": "Sounds like a dove",
+      "explanation": "To coo is to make a soft murmuring sound."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TATTERING",
+      "clue": "Tearing into rags",
+      "explanation": "Tattering means becoming ragged."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "CHEW",
+      "clue": "Use one's molars",
+      "explanation": "To chew is to grind food with your teeth."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "CLIENT",
+      "clue": "Customer of a lawyer",
+      "explanation": "A client is someone who pays for professional services."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HOLSTERED",
+      "clue": "Put away, as a pistol",
+      "explanation": "Holstered means placed in a holster."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "WEE",
+      "clue": "Tiny, in Scotland",
+      "explanation": "Wee means small."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "BOA",
+      "clue": "Feathery scarf, or a big snake",
+      "explanation": "A boa is a large constricting snake, or a fluffy scarf."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "ALONE",
+      "clue": "On your own",
+      "explanation": "Alone means without anyone else."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ATTENDS",
+      "clue": "Goes to, as school",
+      "explanation": "To attend is to be present at something."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "LOT",
+      "clue": "Auction item",
+      "explanation": "A lot is an item at auction; it also means a large amount."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "TILDE",
+      "clue": "Mark over an n in Spanish",
+      "explanation": "A tilde (~) changes the sound of the letter n in Spanish."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ESTATES",
+      "clue": "Large properties",
+      "explanation": "An estate is a large area of land with a big house."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "AVERTS",
+      "clue": "Turns away, as one's eyes",
+      "explanation": "To avert is to turn away or to prevent something happening."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "EVENT",
+      "clue": "Occasion",
+      "explanation": "An event is something that happens, especially something important."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "RENTERS",
+      "clue": "Tenants",
+      "explanation": "Renters pay to live in a property."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "RARE",
+      "clue": "Uncommon",
+      "explanation": "Rare means unusual; rare steak is lightly cooked."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "SPAN",
+      "clue": "Length from end to end",
+      "explanation": "A span is the full extent of something, like a bridge."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "THIRD",
+      "clue": "Bronze medal position",
+      "explanation": "Third place wins the bronze medal."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "TAB",
+      "clue": "Bill at a bar",
+      "explanation": "A tab is a bill; also a small flap or a browser page."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "HUE",
+      "clue": "Shade of colour",
+      "explanation": "A hue is a colour or tint."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "RAP",
+      "clue": "Rhythmic spoken music",
+      "explanation": "Rap is a style of music; a rap is also a sharp knock."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "AUNTS",
+      "clue": "Some relatives",
+      "explanation": "Aunts are the sisters of your parents."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "BEGS",
+      "clue": "Pleads",
+      "explanation": "To beg is to ask for something earnestly."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    }
+  ]
+}

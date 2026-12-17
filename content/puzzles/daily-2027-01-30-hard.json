@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-30-hard",
+  "title": "Hard · Saturday 30 January 2027",
+  "date": "2027-01-30",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ABLATIVE#AIR#",
+    "SLIGHTER#IDES",
+    "CANOEING#DELI",
+    "ODE#END###AIL",
+    "TENS#EELS#LET",
+    "##STURDINESS#",
+    "###ERA#GUY###",
+    "#APPENDAGES##",
+    "AGE#ATOM#DIPS",
+    "IRE###ZED#LEI",
+    "MEWS#PENITENT",
+    "SEEP#ENTRANCE",
+    "#SEA#ASSERTED"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ABLATIVE",
+      "clue": "Latin case for \"by, with or from\"",
+      "explanation": "The ablative case in Latin expresses means, manner or separation."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ASCOT",
+      "clue": "Wide neck scarf, or a famous racecourse",
+      "explanation": "An ascot is a broad tie or scarf, named after Ascot racecourse in England."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "BLADE",
+      "clue": "Grass shoot",
+      "explanation": "A blade is a cutting edge or a single leaf of grass."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LINENS",
+      "clue": "Sheets and tablecloths",
+      "explanation": "Linens are household textiles."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "THEE",
+      "clue": "\"You\", old-style",
+      "explanation": "Thee is an old form of \"you\"."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ITINERANT",
+      "clue": "Travelling from place to place",
+      "explanation": "Itinerant means wandering, like a travelling worker."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "VENDED",
+      "clue": "Sold",
+      "explanation": "Vended means sold."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "AID",
+      "clue": "Relief",
+      "explanation": "Aid is help, especially for people in need."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "IDEALS",
+      "clue": "Lofty principles",
+      "explanation": "Ideals are standards of perfection."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "RELIES",
+      "clue": "Depends",
+      "explanation": "To rely is to depend."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "SLIGHTER",
+      "clue": "Thinner",
+      "explanation": "Slighter means smaller or slimmer."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "IDES",
+      "clue": "March 15, in old Rome",
+      "explanation": "The Ides of March was the day Caesar was killed."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "SILT",
+      "clue": "River sediment",
+      "explanation": "Silt is fine sand deposited by water."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "CANOEING",
+      "clue": "Paddling a light boat",
+      "explanation": "Canoeing is travelling in a canoe."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "DELI",
+      "clue": "Sandwich shop",
+      "explanation": "A deli sells prepared foods."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "AIL",
+      "clue": "Trouble",
+      "explanation": "To ail is to cause pain or trouble."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "TENS",
+      "clue": "Some notes in a wallet",
+      "explanation": "Ten-pound notes and ten-dollar bills are both called tens."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "STEP",
+      "clue": "Stair",
+      "explanation": "A step is a single stair, or a pace."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "EELS",
+      "clue": "Snakelike swimmers",
+      "explanation": "Eels are long, slippery fish."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "LIGAMENTS",
+      "clue": "They connect bones",
+      "explanation": "Ligaments are tough tissue linking bones."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "SNUG",
+      "clue": "Cosy",
+      "explanation": "Snug means warm and comfortable."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "STURDINESS",
+      "clue": "Robustness",
+      "explanation": "Sturdiness is strength and solidity."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "UREA",
+      "clue": "Fertiliser compound",
+      "explanation": "Urea is a nitrogen compound used in fertilisers."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "EYED",
+      "clue": "Looked over",
+      "explanation": "Eyed means watched."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "GUY",
+      "clue": "Fellow",
+      "explanation": "A guy is a man; also a tent rope."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "APPENDAGES",
+      "clue": "Limbs or tails",
+      "explanation": "Appendages are parts attached to a body."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "AGREES",
+      "clue": "Sees eye to eye",
+      "explanation": "To agree is to have the same opinion."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "PEEWEE",
+      "clue": "Small fry",
+      "explanation": "A peewee is a small person or thing."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "DOZENS",
+      "clue": "Lots",
+      "explanation": "Dozens means many, literally twelves."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "SILENT",
+      "clue": "Like the k in knee",
+      "explanation": "Silent means making no sound."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "AIMS",
+      "clue": "Points, as a camera",
+      "explanation": "To aim is to direct at a target."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ATOM",
+      "clue": "Smallest unit of an element",
+      "explanation": "An atom is the smallest particle of an element."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "DIPS",
+      "clue": "Crisps' partners",
+      "explanation": "Dips are sauces for dunking snacks."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "PENCE",
+      "clue": "Pennies",
+      "explanation": "Pence is the plural of penny."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "SITED",
+      "clue": "Placed",
+      "explanation": "Sited means located."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "ZED",
+      "clue": "Last letter, in Britain",
+      "explanation": "Zed is the British name for Z."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "DIRE",
+      "clue": "Dreadful",
+      "explanation": "Dire means extremely serious."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "LEI",
+      "clue": "Hawaiian garland",
+      "explanation": "A lei is a flower necklace."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "MEWS",
+      "clue": "Converted stable street",
+      "explanation": "A mews is a row of old stables turned into homes."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "PENITENT",
+      "clue": "Remorseful",
+      "explanation": "Penitent means sorry for wrongdoing."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "TAR",
+      "clue": "Sticky black road material",
+      "explanation": "Tar is a thick, black, sticky substance used to surface roads."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "SEEP",
+      "clue": "Ooze",
+      "explanation": "To seep is to leak slowly."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ENTRANCE",
+      "clue": "Enchant",
+      "explanation": "To entrance is to fill with wonder; an entrance is a way in."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ASSERTED",
+      "clue": "Stated firmly",
+      "explanation": "Asserted means declared with confidence."
+    }
+  ]
+}

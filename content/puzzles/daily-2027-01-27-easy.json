@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-27-easy",
+  "title": "Easy · Wednesday 27 January 2027",
+  "date": "2027-01-27",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##AGE",
+    "THIRD",
+    "RADII",
+    "INEPT",
+    "ODD##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AIDED",
+      "clue": "Helped",
+      "explanation": "Aided means gave help to."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GRIP",
+      "clue": "Firm hold",
+      "explanation": "A grip is a firm hold on something."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EDIT",
+      "clue": "Revise a text",
+      "explanation": "To edit is to correct and improve writing."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "THIRD",
+      "clue": "Bronze medal position",
+      "explanation": "Third place wins the bronze medal."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TRIO",
+      "clue": "Group of three",
+      "explanation": "A trio is a group of three people or things."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HAND",
+      "clue": "Part of the arm with fingers",
+      "explanation": "Your hand is at the end of your arm."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "RADII",
+      "clue": "Lines from a circle's centre",
+      "explanation": "Radii is the plural of radius."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "INEPT",
+      "clue": "Clumsy and unskilled",
+      "explanation": "Inept means lacking skill or ability."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ODD",
+      "clue": "Strange",
+      "explanation": "Odd means strange; odd numbers can't be divided by two."
+    }
+  ]
+}

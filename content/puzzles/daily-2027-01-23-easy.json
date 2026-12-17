@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-23-easy",
+  "title": "Easy · Saturday 23 January 2027",
+  "date": "2027-01-23",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AREA",
+    "#LOLL",
+    "CIVIL",
+    "ABET#",
+    "RIDE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALIBI",
+      "clue": "Proof you were elsewhere",
+      "explanation": "An alibi shows you weren't at the scene of a crime."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROVED",
+      "clue": "Wandered",
+      "explanation": "Roved means wandered from place to place."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ELITE",
+      "clue": "The very best group",
+      "explanation": "The elite are the most skilled or powerful members of a group."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ALL",
+      "clue": "Everything",
+      "explanation": "All means the whole amount."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "LOLL",
+      "clue": "Lounge lazily",
+      "explanation": "To loll is to sit or lie in a relaxed, lazy way."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "CIVIL",
+      "clue": "Polite",
+      "explanation": "Civil means polite; it also means relating to citizens."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a motor vehicle for carrying people."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ABET",
+      "clue": "Help with a crime",
+      "explanation": "To abet is to help or encourage someone to do wrong."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RIDE",
+      "clue": "Trip on a bike",
+      "explanation": "A ride is a journey on a bike, horse or in a vehicle."
+    }
+  ]
+}

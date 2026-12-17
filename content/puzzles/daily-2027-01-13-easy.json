@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-13-easy",
+  "title": "Easy · Wednesday 13 January 2027",
+  "date": "2027-01-13",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BAD#",
+    "TIMES",
+    "ACUTE",
+    "RESET",
+    "#PER#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAD",
+      "clue": "Not good",
+      "explanation": "Bad is the opposite of good."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BICEP",
+      "clue": "Upper-arm muscle",
+      "explanation": "The bicep (biceps) is the muscle at the front of the upper arm."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AMUSE",
+      "clue": "Make laugh",
+      "explanation": "To amuse is to entertain."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DETER",
+      "clue": "Put off",
+      "explanation": "To deter is to discourage someone from doing something."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "TIMES",
+      "clue": "Multiplied by",
+      "explanation": "Times means multiplied by, as in two times three."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TAR",
+      "clue": "Black road material",
+      "explanation": "Tar is a thick black liquid used to make roads."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ACUTE",
+      "clue": "Sharp or severe",
+      "explanation": "Acute means sharp or intense; an acute angle is less than 90 degrees."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "RESET",
+      "clue": "Restart a device",
+      "explanation": "To reset is to set again, often to the starting state."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every."
+    }
+  ]
+}

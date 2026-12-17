@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-31-hard",
+  "title": "Hard · Sunday 31 January 2027",
+  "date": "2027-01-31",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#SEAL##DEBATE",
+    "GAMMA##ROARED",
+    "ALBINO#ENDING",
+    "GARDENIAS#SEE",
+    "SAY##ELM#BETS",
+    "#MODE#LEARNS#",
+    "###ARE#DYE###",
+    "#PURRED#EDIT#",
+    "DUPE#ROW##NIP",
+    "IRK#FINALISTS",
+    "SPECIE#YODELS",
+    "CLEANS##BERET",
+    "SEPTET##EATS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "SEAL",
+      "clue": "Stamp of approval",
+      "explanation": "A seal is an official mark; also a marine mammal."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "SALAAM",
+      "clue": "Low bow of greeting",
+      "explanation": "A salaam is a greeting with a low bow."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EMBRYO",
+      "clue": "Early stage of development",
+      "explanation": "An embryo is an organism in its earliest stage."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "AMID",
+      "clue": "Surrounded by",
+      "explanation": "Amid means in the middle of."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "LANE",
+      "clue": "Narrow road",
+      "explanation": "A lane is a narrow road or a section of a motorway."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "DEBATE",
+      "clue": "Argue formally",
+      "explanation": "A debate is a formal discussion of opposing views."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DREAMED",
+      "clue": "Fantasised",
+      "explanation": "Dreamed means imagined while asleep or awake."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EONS",
+      "clue": "Ages and ages",
+      "explanation": "An eon is an extremely long period of time."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "BAD",
+      "clue": "Like a rotten apple",
+      "explanation": "Bad means poor or spoiled."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ARISEN",
+      "clue": "Come up",
+      "explanation": "Arisen is the past participle of arise."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "TENETS",
+      "clue": "Doctrines",
+      "explanation": "Tenets are principles."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "EDGES",
+      "clue": "Borders",
+      "explanation": "Edges are outer limits."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "GAMMA",
+      "clue": "Kind of ray",
+      "explanation": "Gamma rays are high-energy radiation; also the third Greek letter."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "GAGS",
+      "clue": "Jokes",
+      "explanation": "Gags are jokes."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ROARED",
+      "clue": "Bellowed",
+      "explanation": "Roared means made a loud deep sound."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ALBINO",
+      "clue": "One lacking pigment",
+      "explanation": "An albino person or animal has no natural colouring in skin, hair or eyes."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ENDING",
+      "clue": "Finale",
+      "explanation": "The ending is the final part."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "GARDENIAS",
+      "clue": "Fragrant white flowers",
+      "explanation": "Gardenias are shrubs with scented white flowers."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SAY",
+      "clue": "Speak",
+      "explanation": "To say is to utter words."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ELM",
+      "clue": "Shade tree",
+      "explanation": "The elm is a tall tree with saw-edged leaves."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "BETS",
+      "clue": "Wagers",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "BRED",
+      "clue": "Raised, as livestock",
+      "explanation": "Bred is the past of breed."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "MODE",
+      "clue": "Fashion",
+      "explanation": "A mode is a way of doing something."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "DARE",
+      "clue": "Challenge",
+      "explanation": "A dare is a challenge to do something brave."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "LEARNS",
+      "clue": "Picks up",
+      "explanation": "To learn is to gain knowledge."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "AYE",
+      "clue": "Yes, in a vote",
+      "explanation": "Aye is an old word for yes, used in parliaments."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "EERIEST",
+      "clue": "Most spooky",
+      "explanation": "Eeriest means most strange and frightening."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "PURRED",
+      "clue": "Showed contentment, catwise",
+      "explanation": "Purred means made a cat's contented sound."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "PURPLE",
+      "clue": "Royal colour",
+      "explanation": "Purple is a mix of red and blue."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "UPKEEP",
+      "clue": "Maintenance",
+      "explanation": "Upkeep is the cost of keeping something in order."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "DON",
+      "clue": "Put on, as clothes",
+      "explanation": "To don is to put on."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "EDIT",
+      "clue": "Cut, perhaps",
+      "explanation": "To edit is to revise."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "INSERT",
+      "clue": "Put in",
+      "explanation": "To insert is to place inside."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "TITLES",
+      "clue": "Book names",
+      "explanation": "A title is the name of a book, film or song."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "DUPE",
+      "clue": "Hoodwink",
+      "explanation": "To dupe is to deceive."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "DISCS",
+      "clue": "Frisbees, for example",
+      "explanation": "Discs are flat round objects."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ROW",
+      "clue": "Line of seats, or a quarrel",
+      "explanation": "A row is a line; said differently, it's an argument."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "WAY",
+      "clue": "Route",
+      "explanation": "A way is a path or method."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "NIP",
+      "clue": "Pinch",
+      "explanation": "A nip is a small bite or a little sip."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "PSST",
+      "clue": "\"Over here, quietly!\"",
+      "explanation": "Psst is used to get attention discreetly."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "IRK",
+      "clue": "Annoy",
+      "explanation": "To irk is to irritate."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "FINALISTS",
+      "clue": "Last contenders",
+      "explanation": "Finalists compete in the final."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "FINE",
+      "clue": "Penalty payment",
+      "explanation": "A fine is a payment for breaking rules; fine also means good."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "LOBE",
+      "clue": "Earlobe, e.g.",
+      "explanation": "A lobe is a rounded part, like an earlobe."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "SPECIE",
+      "clue": "Coins",
+      "explanation": "Specie is money in coin."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "CAT",
+      "clue": "Purring pet",
+      "explanation": "A cat is a small furry pet."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "YODELS",
+      "clue": "Alpine songs",
+      "explanation": "Yodels alternate voices."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "CLEANS",
+      "clue": "Tidies",
+      "explanation": "To clean is to remove dirt."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "BERET",
+      "clue": "French cap",
+      "explanation": "A beret is a round, flat soft cap."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "SEPTET",
+      "clue": "Group of seven",
+      "explanation": "A septet is a group of seven musicians."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "EATS",
+      "clue": "Grub",
+      "explanation": "Eats is slang for food."
+    }
+  ]
+}

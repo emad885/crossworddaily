@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-28-medium",
+  "title": "Medium · Thursday 28 January 2027",
+  "date": "2027-01-28",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ADD##EGO",
+    "OBEY#CRUD",
+    "PLAN#OGRE",
+    "TENACIOUS",
+    "###MAN###",
+    "STAIRCASE",
+    "TALC#IRON",
+    "OILS#DEAD",
+    "PLY##EAR#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ABLE",
+      "clue": "Competent",
+      "explanation": "Able means having the skill or power to do something."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DEAN",
+      "clue": "University official",
+      "explanation": "A dean heads a college faculty."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DYNAMICS",
+      "clue": "Forces at work",
+      "explanation": "Dynamics are the forces that cause change."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ERGO",
+      "clue": "Therefore, in Latin",
+      "explanation": "Ergo means \"therefore\", as in \"I think, ergo I am\"."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GURU",
+      "clue": "Spiritual teacher",
+      "explanation": "A guru is a teacher or expert."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ODES",
+      "clue": "Lyric poems",
+      "explanation": "An ode is a poem praising something."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "OBEY",
+      "clue": "Follow orders",
+      "explanation": "To obey is to do as you are told."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "OPT",
+      "clue": "Choose",
+      "explanation": "To opt is to make a choice."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "CRUD",
+      "clue": "Gunk",
+      "explanation": "Crud is dirty, unpleasant stuff."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "COINCIDE",
+      "clue": "Happen at the same time",
+      "explanation": "To coincide is to happen together by chance."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "PLAN",
+      "clue": "Scheme",
+      "explanation": "A plan is a set of steps to achieve something."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "OGRE",
+      "clue": "Fairy-tale brute",
+      "explanation": "An ogre is a man-eating giant in stories."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "TENACIOUS",
+      "clue": "Persistent",
+      "explanation": "Tenacious means not giving up."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a road vehicle."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "MAN",
+      "clue": "Adult male",
+      "explanation": "A man is an adult male."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "STAIRCASE",
+      "clue": "Set of steps",
+      "explanation": "A staircase is a flight of stairs."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "STOP",
+      "clue": "Halt",
+      "explanation": "To stop is to come to an end."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "TAIL",
+      "clue": "Dog's wagger",
+      "explanation": "A tail is the part at the back of an animal."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "ALLY",
+      "clue": "Partner in a war",
+      "explanation": "An ally is a person or country that supports another."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "SOAR",
+      "clue": "Fly high",
+      "explanation": "To soar is to fly or rise high."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "TALC",
+      "clue": "Baby powder mineral",
+      "explanation": "Talc is a soft mineral used in talcum powder."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "IRON",
+      "clue": "Metal, or press clothes",
+      "explanation": "Iron is a metal; an iron smooths clothes."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "OILS",
+      "clue": "Painter's medium",
+      "explanation": "Oils are oil paints; also cooking oils."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "DEAD",
+      "clue": "No longer working, as a battery",
+      "explanation": "Dead means no longer alive or working."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "PLY",
+      "clue": "Layer of wood or tissue",
+      "explanation": "A ply is a layer, as in two-ply tissue."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "EAR",
+      "clue": "Hearing organ",
+      "explanation": "You hear with your ears."
+    }
+  ]
+}

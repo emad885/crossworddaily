@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-11-easy",
+  "title": "Easy · Saturday 11 December 2027",
+  "date": "2027-12-11",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#DOG#",
+    "TAROT",
+    "ARDOR",
+    "NEEDY",
+    "#DRY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DOG",
+      "clue": "Pet that barks",
+      "explanation": "A dog is a pet known for barking and loyalty."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DARED",
+      "clue": "Challenged",
+      "explanation": "Dared means challenged someone to do something brave."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ORDER",
+      "clue": "Ask for a meal",
+      "explanation": "To order is to request food, or to give a command."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "GOODY",
+      "clue": "Treat, informally",
+      "explanation": "A goody is something nice, like a sweet treat."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "TAROT",
+      "clue": "Fortune-telling cards",
+      "explanation": "Tarot cards are used for fortune telling."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TAN",
+      "clue": "Brown from the sun",
+      "explanation": "A tan is skin darkened by the sun."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To try is to attempt something."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ARDOR",
+      "clue": "Great enthusiasm or passion",
+      "explanation": "Ardor (ardour in British spelling) means strong feeling or eagerness."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "NEEDY",
+      "clue": "Poor",
+      "explanation": "Needy means lacking money or care."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-25-easy",
+  "title": "Easy · Wednesday 25 August 2027",
+  "date": "2027-08-25",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALSO#",
+    "COUP#",
+    "TONES",
+    "#PURE",
+    "#SPAT"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALSO",
+      "clue": "As well",
+      "explanation": "Also means too."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LOOPS",
+      "clue": "Circles in a rope",
+      "explanation": "A loop is a shape made by a curve that crosses itself."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "SUNUP",
+      "clue": "Dawn",
+      "explanation": "Sunup is sunrise."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "OPERA",
+      "clue": "Sung drama",
+      "explanation": "An opera tells a story through music."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "COUP",
+      "clue": "Sudden seizure of power",
+      "explanation": "A coup is a sudden, often violent, takeover of a government."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "TONES",
+      "clue": "Musical sounds",
+      "explanation": "A tone is a musical sound."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "PURE",
+      "clue": "Unmixed",
+      "explanation": "Pure means not mixed with anything else."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SPAT",
+      "clue": "Little quarrel",
+      "explanation": "A spat is a short, minor argument."
+    }
+  ]
+}

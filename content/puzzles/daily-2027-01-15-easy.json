@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-15-easy",
+  "title": "Easy · Friday 15 January 2027",
+  "date": "2027-01-15",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#GAS#",
+    "TIRES",
+    "WAIVE",
+    "ONSET",
+    "#TEN#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "GAS",
+      "clue": "Air is one",
+      "explanation": "Gas is a state of matter, like air or steam."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "GIANT",
+      "clue": "Huge person in fairy tales",
+      "explanation": "A giant is an enormous person, as in Jack and the Beanstalk."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ARISE",
+      "clue": "Get up; come about",
+      "explanation": "To arise is to stand up, or for something to happen."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "SEVEN",
+      "clue": "Days in a week",
+      "explanation": "There are seven days in a week."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "TIRES",
+      "clue": "Wheels' rubber rings, in the US",
+      "explanation": "Tires is the American spelling of tyres."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TWO",
+      "clue": "Number of a pair",
+      "explanation": "A pair has two items."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "WAIVE",
+      "clue": "Give up, as a right",
+      "explanation": "To waive is to choose not to use a right or claim."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ONSET",
+      "clue": "Beginning",
+      "explanation": "The onset is the start of something, often unwelcome."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TEN",
+      "clue": "Number of fingers",
+      "explanation": "Most people have ten fingers."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-03-easy",
+  "title": "Easy · Monday 3 May 2027",
+  "date": "2027-05-03",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BAN#",
+    "DETER",
+    "ABOVE",
+    "BONED",
+    "#PER#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAN",
+      "clue": "Forbid",
+      "explanation": "To ban is to officially forbid something."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BEBOP",
+      "clue": "Fast jazz style",
+      "explanation": "Bebop is a lively form of jazz from the 1940s."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ATONE",
+      "clue": "Make up for a wrong",
+      "explanation": "To atone is to make amends for something you did wrong."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NEVER",
+      "clue": "Not ever",
+      "explanation": "Never means at no time."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DETER",
+      "clue": "Put off",
+      "explanation": "To deter is to discourage someone from doing something."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DAB",
+      "clue": "Light touch with a cloth",
+      "explanation": "To dab is to touch lightly, as with a cloth or brush."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ABOVE",
+      "clue": "Overhead",
+      "explanation": "Above means higher than or over something."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BONED",
+      "clue": "Like fish fillets with no bones",
+      "explanation": "Boned fish has had its bones removed."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every."
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-22-hard",
+  "title": "Hard · Friday 22 January 2027",
+  "date": "2027-01-22",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "TAMALE##FLEAS",
+    "ORIGIN#TOILET",
+    "AGREES#ORNERY",
+    "DUE##USE#EGO#",
+    "YES##RED#MAST",
+    "####GET#TENOR",
+    "PERIOD#GENTLY",
+    "EVENT#SEA####",
+    "RIBS#WIN##ASH",
+    "#DIP#ICE##RHO",
+    "SERIES#RAISIN",
+    "ENTRAP#IGNORE",
+    "ETHER##CONNED"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "TAMALE",
+      "clue": "Corn-husk dish",
+      "explanation": "A tamale is a Mexican food."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "TOADY",
+      "clue": "Bootlicker",
+      "explanation": "A toady flatters to gain favour."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ARGUE",
+      "clue": "Disagree loudly",
+      "explanation": "To argue is to exchange different views, often heatedly."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MIRES",
+      "clue": "Bogs",
+      "explanation": "Mires are swamps; to be mired is to be stuck."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LIE",
+      "clue": "Porky",
+      "explanation": "A lie is an untruth."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ENSURED",
+      "clue": "Made certain",
+      "explanation": "Ensured means made sure."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "FLEAS",
+      "clue": "Itchy pests",
+      "explanation": "Fleas are tiny jumping insects."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "FOR",
+      "clue": "In favour of",
+      "explanation": "If you're for an idea, you support it."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "LINEMEN",
+      "clue": "Telephone pole workers",
+      "explanation": "Linemen repair power and phone lines."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ELEGANT",
+      "clue": "Graceful",
+      "explanation": "Elegant means stylish and graceful."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "AEROSOL",
+      "clue": "Spray can",
+      "explanation": "An aerosol sprays a fine mist from a pressurised can."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ORIGIN",
+      "clue": "Source",
+      "explanation": "The origin is where something began."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "TOILET",
+      "clue": "Loo",
+      "explanation": "A toilet is a lavatory."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "TOED",
+      "clue": "___ the line (conformed)",
+      "explanation": "To toe the line is to obey the rules."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "AGREES",
+      "clue": "Sees eye to eye",
+      "explanation": "To agree is to have the same opinion."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ORNERY",
+      "clue": "Cantankerous",
+      "explanation": "Ornery means bad-tempered."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "DUE",
+      "clue": "Owed",
+      "explanation": "Due means payable or expected."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "MAST",
+      "clue": "Ship's pole",
+      "explanation": "A mast holds a ship's sails."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "GET",
+      "clue": "Obtain",
+      "explanation": "To get is to receive or acquire."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "GOT",
+      "clue": "Received",
+      "explanation": "Got is the past tense of get."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "TENOR",
+      "clue": "High male voice",
+      "explanation": "A tenor is a high male singing voice."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "PERIOD",
+      "clue": "Era",
+      "explanation": "A period is a span of time."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "EVIDENT",
+      "clue": "Obvious",
+      "explanation": "Evident means clear to see."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "REBIRTH",
+      "clue": "Renaissance",
+      "explanation": "Rebirth is renewal or revival."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "INSPIRE",
+      "clue": "Motivate",
+      "explanation": "To inspire is to fill with the urge to do something."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "GENTLY",
+      "clue": "Softly",
+      "explanation": "Gently means in a mild manner."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "GENERIC",
+      "clue": "Unbranded",
+      "explanation": "Generic means not specific or not a brand name."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "EVENT",
+      "clue": "Occasion",
+      "explanation": "An event is something that happens, especially something important."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "SIC",
+      "clue": "Thus, in a quote",
+      "explanation": "Sic marks an error copied exactly."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "RIBS",
+      "clue": "Teases",
+      "explanation": "To rib is to tease; ribs are also chest bones."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "WIN",
+      "clue": "Come first",
+      "explanation": "To win is to be victorious."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "WISP",
+      "clue": "Strand",
+      "explanation": "A wisp is a thin strand of hair or smoke."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ARSON",
+      "clue": "Crime involving deliberate fire",
+      "explanation": "Arson is the crime of setting fire to property on purpose."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "SHIRE",
+      "clue": "County",
+      "explanation": "A shire is an English county; also a draught horse."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "HONED",
+      "clue": "Sharpened",
+      "explanation": "Honed means sharpened or perfected."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "DIP",
+      "clue": "Quick swim",
+      "explanation": "A dip is a quick swim, or a sauce."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "RHO",
+      "clue": "Greek letter after pi",
+      "explanation": "Rho is the 17th letter of the Greek alphabet."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "SERIES",
+      "clue": "Sequence",
+      "explanation": "A series is a set of things in order."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "EAR",
+      "clue": "Hearing organ",
+      "explanation": "You hear with your ears."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "RAISIN",
+      "clue": "Dried grape",
+      "explanation": "A raisin is a dried grape."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "INN",
+      "clue": "Country pub with rooms",
+      "explanation": "An inn offers food, drink and lodging."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ENTRAP",
+      "clue": "Ensnare",
+      "explanation": "To entrap is to catch."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "IGNORE",
+      "clue": "Turn a blind eye to",
+      "explanation": "To ignore is to disregard."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ETHER",
+      "clue": "Upper sky, poetically",
+      "explanation": "Ether is the clear sky; also an old anaesthetic."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "CONNED",
+      "clue": "Swindled",
+      "explanation": "Conned means tricked."
+    }
+  ]
+}

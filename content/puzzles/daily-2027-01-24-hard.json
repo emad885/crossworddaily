@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-24-hard",
+  "title": "Hard · Sunday 24 January 2027",
+  "date": "2027-01-24",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "NOR##ERGO#AND",
+    "APE#AVOID#TOO",
+    "TEA#LIBRETTOS",
+    "UNROLLED#EASE",
+    "REED####FACES",
+    "EDDY#REMARKS#",
+    "###SEAWARD###",
+    "#ASSAYED#RITE",
+    "SNEER####OMEN",
+    "EASY#STRAPPED",
+    "PLASTERED#ATE",
+    "TOM#AMEND#LEA",
+    "AGE#DIED##ERR"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "NATURE",
+      "clue": "Character",
+      "explanation": "Nature is the natural world, or someone's character."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "OPENED",
+      "clue": "Unlocked",
+      "explanation": "Opened means made open."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "REARED",
+      "clue": "Brought up",
+      "explanation": "Reared means raised children or animals."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ERGO",
+      "clue": "Therefore, in Latin",
+      "explanation": "Ergo means \"therefore\", as in \"I think, ergo I am\"."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "EVIL",
+      "clue": "Wickedness",
+      "explanation": "Evil is profound wrongness."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ROBE",
+      "clue": "Judge's garb",
+      "explanation": "A robe is a long loose garment."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "GIRD",
+      "clue": "Prepare, as one's loins",
+      "explanation": "To gird yourself is to prepare for action."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ATTACK",
+      "clue": "Go on the offensive",
+      "explanation": "An attack is an assault."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "NOOSES",
+      "clue": "Lasso loops",
+      "explanation": "Nooses are loops that tighten."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "DOSES",
+      "clue": "Measured amounts of medicine",
+      "explanation": "A dose is the amount of medicine taken at one time."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "AVOID",
+      "clue": "Steer clear of",
+      "explanation": "To avoid is to keep away from."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "LIBRETTOS",
+      "clue": "Opera texts",
+      "explanation": "A libretto is the text of an opera."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "TEARDROP",
+      "clue": "Shape of a sad drip",
+      "explanation": "A teardrop is a single tear."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "UNROLLED",
+      "clue": "Spread out",
+      "explanation": "Unrolled means opened out from a roll."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ODYSSEYS",
+      "clue": "Epic journeys",
+      "explanation": "An odyssey is a long adventurous trip."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "EASE",
+      "clue": "Comfort",
+      "explanation": "Ease is freedom from difficulty."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "REED",
+      "clue": "Clarinet part",
+      "explanation": "A reed vibrates to make sound in a woodwind instrument."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "FACES",
+      "clue": "Confronts",
+      "explanation": "To face is to deal with."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "FAR",
+      "clue": "Distant",
+      "explanation": "Far means a long way away."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "EDDY",
+      "clue": "Little whirlpool",
+      "explanation": "An eddy is a circular current of water."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "REMARKS",
+      "clue": "Comments",
+      "explanation": "Remarks are spoken comments."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "RAY",
+      "clue": "Beam of light",
+      "explanation": "A ray is a narrow line of light; it is also a flat fish."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "EWE",
+      "clue": "Female sheep",
+      "explanation": "A ewe is a female sheep."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "MAD",
+      "clue": "Angry, informally",
+      "explanation": "Mad means insane, or angry."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "SEAWARD",
+      "clue": "Towards the ocean",
+      "explanation": "Seaward means towards the sea."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "EAR",
+      "clue": "Hearing organ",
+      "explanation": "You hear with your ears."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ASSAYED",
+      "clue": "Tested for purity",
+      "explanation": "Assayed means analysed, especially metal."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ANALOG",
+      "clue": "Not digital, in the US",
+      "explanation": "Analog (analogue) uses continuous signals, like a dial watch."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "SESAME",
+      "clue": "\"Open ___!\"",
+      "explanation": "Sesame seeds; \"Open sesame\" is a magic password."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "RITE",
+      "clue": "Ceremony",
+      "explanation": "A rite is a religious or solemn ceremony."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "IMPALE",
+      "clue": "Skewer",
+      "explanation": "To impale is to pierce with a sharp object."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "TEETER",
+      "clue": "Wobble",
+      "explanation": "To teeter is to sway unsteadily."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ENDEAR",
+      "clue": "Win affection",
+      "explanation": "To endear is to make loved."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SNEER",
+      "clue": "Scornful smile",
+      "explanation": "A sneer is a mocking expression."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "SEPTA",
+      "clue": "Dividing walls in the body",
+      "explanation": "Septa is the plural of septum, like the nasal septum."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "OMEN",
+      "clue": "Sign of things to come",
+      "explanation": "An omen is a sign of good or bad luck to come."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "EASY",
+      "clue": "Not difficult",
+      "explanation": "Easy means simple to do, like this puzzle!"
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "STRAPPED",
+      "clue": "Short of cash",
+      "explanation": "Strapped means lacking money."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "SEMI",
+      "clue": "Kind of detached house",
+      "explanation": "A semi is a semi-detached house, or a semi-final."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "TREE",
+      "clue": "Family diagram",
+      "explanation": "A tree is a woody plant; also a family tree."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "REND",
+      "clue": "Tear apart",
+      "explanation": "To rend is to rip."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "PLASTERED",
+      "clue": "Covered thickly",
+      "explanation": "Plastered means coated with plaster, or smothered."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "TAD",
+      "clue": "Small amount",
+      "explanation": "A tad means a little bit."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "TOM",
+      "clue": "Male cat",
+      "explanation": "A tom is a male cat."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "AMEND",
+      "clue": "Correct or improve",
+      "explanation": "To amend is to make changes to improve something, like a law."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "LEA",
+      "clue": "Meadow, poetically",
+      "explanation": "A lea is open grassland."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "DIED",
+      "clue": "Passed away",
+      "explanation": "Died is the past of die."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    }
+  ]
+}

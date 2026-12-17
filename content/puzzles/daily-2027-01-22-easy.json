@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-22-easy",
+  "title": "Easy · Friday 22 January 2027",
+  "date": "2027-01-22",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BAN#",
+    "AIDED",
+    "DROVE",
+    "STREW",
+    "#HER#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAN",
+      "clue": "Forbid",
+      "explanation": "To ban is to officially forbid something."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BIRTH",
+      "clue": "Start of life",
+      "explanation": "Birth is the moment a baby is born."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ADORE",
+      "clue": "Love deeply",
+      "explanation": "To adore is to love or admire greatly."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NEVER",
+      "clue": "Not ever",
+      "explanation": "Never means at no time."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AIDED",
+      "clue": "Helped",
+      "explanation": "Aided means gave help to."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ADS",
+      "clue": "Commercials, for short",
+      "explanation": "Ads is short for advertisements."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DEW",
+      "clue": "Morning moisture on grass",
+      "explanation": "Dew is water droplets that form on cool surfaces overnight."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "DROVE",
+      "clue": "Was behind the wheel",
+      "explanation": "Drove is the past of drive."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "STREW",
+      "clue": "Scatter",
+      "explanation": "To strew is to scatter things untidily."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her refers to a woman or girl already mentioned."
+    }
+  ]
+}

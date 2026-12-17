@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-02-easy",
+  "title": "Easy · Thursday 2 September 2027",
+  "date": "2027-09-02",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BOY#",
+    "SALON",
+    "UNDUE",
+    "PAINT",
+    "#LEG#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BOY",
+      "clue": "Young lad",
+      "explanation": "A boy is a male child."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BANAL",
+      "clue": "Dull and unoriginal",
+      "explanation": "Banal means boring because it is too ordinary."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "OLDIE",
+      "clue": "Golden ___ (classic song)",
+      "explanation": "An oldie is an old song or film that is still popular."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YOUNG",
+      "clue": "Not old",
+      "explanation": "Young means at an early stage of life."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SALON",
+      "clue": "Hairdresser's shop",
+      "explanation": "A salon is a place for hair or beauty treatments."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SUP",
+      "clue": "Have supper",
+      "explanation": "To sup is to eat supper; it also means sip."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "NET",
+      "clue": "Goal's mesh",
+      "explanation": "A net is a mesh used in goals, fishing and tennis."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "UNDUE",
+      "clue": "Excessive",
+      "explanation": "Undue means more than is needed or right."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PAINT",
+      "clue": "Colour for walls",
+      "explanation": "Paint is a coloured liquid spread on surfaces."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "LEG",
+      "clue": "Limb for walking",
+      "explanation": "Your legs are the limbs you walk on."
+    }
+  ]
+}

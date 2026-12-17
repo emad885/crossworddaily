@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-10-easy",
+  "title": "Easy · Tuesday 10 August 2027",
+  "date": "2027-08-10",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AIR#",
+    "ERROR",
+    "GRAPE",
+    "GATED",
+    "#YES#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARRAY",
+      "clue": "Impressive range or display",
+      "explanation": "An array is an ordered arrangement or a wide selection."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IRATE",
+      "clue": "Very angry",
+      "explanation": "Irate means furious."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ROPES",
+      "clue": "Thick cords",
+      "explanation": "Ropes are strong cords."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ERROR",
+      "clue": "Mistake",
+      "explanation": "An error is something done wrongly."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "EGG",
+      "clue": "Hen's product",
+      "explanation": "Hens lay eggs."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "GRAPE",
+      "clue": "Wine fruit",
+      "explanation": "Grapes grow in bunches and make wine."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "GATED",
+      "clue": "Behind a locked entrance",
+      "explanation": "Gated means closed off by a gate."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    }
+  ]
+}

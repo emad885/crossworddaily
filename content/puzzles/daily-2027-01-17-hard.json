@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-17-hard",
+  "title": "Hard · Sunday 17 January 2027",
+  "date": "2027-01-17",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BAR#BOW#COT#",
+    "DATA#OVA#OBEY",
+    "ENTWINED#MORE",
+    "WEE#NINETEENS",
+    "##MATE#SOB###",
+    "LEPROSY#TAMER",
+    "ARTS#TEA#CURE",
+    "MASON#TICKLED",
+    "###NOR#LAST##",
+    "ATTITUDES#IMP",
+    "CAWS#LARKSPUR",
+    "EXIT#EMO#ALSO",
+    "#ITS#DEN#WET#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAR",
+      "clue": "Chocolate unit",
+      "explanation": "A bar is a solid block, like chocolate; it is also a pub counter."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BANE",
+      "clue": "Constant source of trouble",
+      "explanation": "The bane of your life is what constantly annoys you."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ATTEMPTS",
+      "clue": "Has a go at",
+      "explanation": "To attempt is to try."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RAW",
+      "clue": "Uncooked",
+      "explanation": "Raw means not cooked."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "BOW",
+      "clue": "Violinist's stick",
+      "explanation": "A bow is drawn across strings; to bow is to bend forward."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BONIEST",
+      "clue": "Most skeletal",
+      "explanation": "Boniest means thinnest, with bones showing."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "OVEN",
+      "clue": "Baker's appliance",
+      "explanation": "An oven cooks food with heat."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "WADES",
+      "clue": "Walks through water",
+      "explanation": "To wade is to walk through water."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "COT",
+      "clue": "Baby's bed, in Britain",
+      "explanation": "A cot is a baby's bed."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "COMEBACKS",
+      "clue": "Witty retorts",
+      "explanation": "A comeback is a quick reply, or a return to success."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "OBOE",
+      "clue": "Woodwind with a double reed",
+      "explanation": "The oboe is a woodwind instrument."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "TERN",
+      "clue": "Fork-tailed seabird",
+      "explanation": "A tern is a seabird like a gull."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "DATA",
+      "clue": "Figures to analyse",
+      "explanation": "Data are facts and statistics."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "DEW",
+      "clue": "Morning moisture",
+      "explanation": "Dew forms on grass overnight."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "OVA",
+      "clue": "Eggs, scientifically",
+      "explanation": "Ova is the plural of ovum, an egg cell."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "OBEY",
+      "clue": "Follow orders",
+      "explanation": "To obey is to do as you are told."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ENTWINED",
+      "clue": "Twisted together",
+      "explanation": "Entwined means wound around each other."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "MORE",
+      "clue": "Extra",
+      "explanation": "More means a greater amount."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "WEE",
+      "clue": "Tiny, in Scotland",
+      "explanation": "Wee means small."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "NINETEENS",
+      "clue": "Nineteen-year-olds' years, e.g.",
+      "explanation": "Nineteens is the plural of nineteen."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "TOT",
+      "clue": "Small child",
+      "explanation": "A tot is a toddler; also a small drink."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "MATE",
+      "clue": "Checkmate, briefly",
+      "explanation": "Mate ends a chess game; also a friend."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ARSONISTS",
+      "clue": "Firebugs",
+      "explanation": "Arsonists set fire to property on purpose."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "SOB",
+      "clue": "Cry noisily",
+      "explanation": "To sob is to cry with gulps."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "LEPROSY",
+      "clue": "Disease treated at old lazar houses",
+      "explanation": "Leprosy is a bacterial disease affecting the skin and nerves."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "LAM",
+      "clue": "On the ___ (fleeing)",
+      "explanation": "On the lam means escaping."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "TAMER",
+      "clue": "Lion handler",
+      "explanation": "A tamer trains wild animals."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "MULTIPLE",
+      "clue": "Numerous",
+      "explanation": "Multiple means many."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ARTS",
+      "clue": "Humanities",
+      "explanation": "The arts include painting, music and literature."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "AILERON",
+      "clue": "Wing flap",
+      "explanation": "An aileron is a hinged flap on an aircraft wing that controls roll."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "CURE",
+      "clue": "Remedy",
+      "explanation": "A cure ends an illness."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "MASON",
+      "clue": "Stoneworker",
+      "explanation": "A mason builds with stone."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "NOT",
+      "clue": "Negative word",
+      "explanation": "Not makes a statement negative."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "TICKLED",
+      "clue": "Delighted",
+      "explanation": "Tickled means amused or pleased."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "CASK",
+      "clue": "Barrel",
+      "explanation": "A cask is a barrel for liquids."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "RULED",
+      "clue": "Governed",
+      "explanation": "Ruled means controlled, or lined."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "LAST",
+      "clue": "Final",
+      "explanation": "Last means coming at the end."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "ATTITUDES",
+      "clue": "Outlooks",
+      "explanation": "Attitudes are ways of thinking or feeling."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "TAXI",
+      "clue": "Cab",
+      "explanation": "A taxi is a hired car."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "TWIT",
+      "clue": "Silly person",
+      "explanation": "A twit is a fool."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "DAME",
+      "clue": "Female knight's title",
+      "explanation": "Dame is the female equivalent of Sir."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "IMP",
+      "clue": "Little devil",
+      "explanation": "An imp is a mischievous sprite or child."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "MUST",
+      "clue": "Have to",
+      "explanation": "Must expresses necessity."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "CAWS",
+      "clue": "Crows' calls",
+      "explanation": "A caw is the harsh cry of a crow."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "LARKSPUR",
+      "clue": "Blue spiky flower",
+      "explanation": "Larkspur is a flowering plant related to delphinium."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "SAW",
+      "clue": "Carpenter's cutter",
+      "explanation": "A saw cuts wood; saw is also the past of see."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "EXIT",
+      "clue": "Way out",
+      "explanation": "An exit is a way out."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "ALSO",
+      "clue": "In addition",
+      "explanation": "Also means as well."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 56,
+      "direction": "ACROSS",
+      "answer": "WET",
+      "clue": "Damp",
+      "explanation": "Wet means covered in liquid."
+    }
+  ]
+}

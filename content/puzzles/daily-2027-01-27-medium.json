@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-27-medium",
+  "title": "Medium · Wednesday 27 January 2027",
+  "date": "2027-01-27",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AND#FAR#",
+    "THOU#AREA",
+    "HONESTEST",
+    "EYE#TASTE",
+    "###OIL###",
+    "OCCUR#SPA",
+    "FOOTSTOOL",
+    "FUME#EARL",
+    "#PER#APT#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AHOY",
+      "clue": "Sailor's greeting",
+      "explanation": "\"Ahoy!\" is a call used by sailors to hail a ship."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NONE",
+      "clue": "Not any",
+      "explanation": "None means not one."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DUE",
+      "clue": "Owed",
+      "explanation": "Due means owed or expected at a certain time."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "FAR",
+      "clue": "Distant",
+      "explanation": "Far means a long way away."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "FATAL",
+      "clue": "Deadly",
+      "explanation": "Fatal means causing death or disaster."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ARES",
+      "clue": "Greek god of war",
+      "explanation": "Ares was the Greek god of war (Roman Mars)."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "REST",
+      "clue": "Take a break",
+      "explanation": "To rest is to relax or stop working."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "THOU",
+      "clue": "\"You\", in old English",
+      "explanation": "Thou is an old word for you."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "HONESTEST",
+      "clue": "Most truthful",
+      "explanation": "Honestest means most honest."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "STIRS",
+      "clue": "Mixes with a spoon",
+      "explanation": "To stir is to mix by moving a spoon round."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "TASTE",
+      "clue": "Flavour",
+      "explanation": "Taste is the sense of flavour; also style."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "OUTER",
+      "clue": "External",
+      "explanation": "Outer means on the outside."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "OCCUR",
+      "clue": "Happen",
+      "explanation": "To occur is to happen."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "OFF",
+      "clue": "Not on",
+      "explanation": "Off means not switched on."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "COUP",
+      "clue": "Sudden seizure of power",
+      "explanation": "A coup is a sudden, often violent, takeover of a government."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "COME",
+      "clue": "Arrive",
+      "explanation": "To come is to move towards or arrive."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Health resort",
+      "explanation": "A spa offers treatments and relaxation."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "SOAP",
+      "clue": "Daytime TV drama",
+      "explanation": "A soap is a long-running TV drama; also used for washing."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "PORT",
+      "clue": "Harbour town",
+      "explanation": "A port is a harbour; port is also a sweet wine and a ship's left side."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "FOOTSTOOL",
+      "clue": "Low seat to rest one's feet",
+      "explanation": "A footstool is a small stool for resting your feet."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "FUME",
+      "clue": "Be very angry",
+      "explanation": "To fume is to be very angry; fumes are also smoky gases."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "EARL",
+      "clue": "British noble",
+      "explanation": "An earl is a British nobleman."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    }
+  ]
+}

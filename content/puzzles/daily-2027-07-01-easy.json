@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-01-easy",
+  "title": "Easy · Thursday 1 July 2027",
+  "date": "2027-07-01",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ARE#",
+    "GRAVY",
+    "EMCEE",
+    "LEERS",
+    "#DRY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARMED",
+      "clue": "Carrying weapons",
+      "explanation": "Armed means equipped with weapons."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RACER",
+      "clue": "Fast competitor",
+      "explanation": "A racer is someone or something that races."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EVERY",
+      "clue": "Each and all",
+      "explanation": "Every means each one without exception."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GRAVY",
+      "clue": "Sauce for a roast dinner",
+      "explanation": "Gravy is a sauce made from meat juices."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GEL",
+      "clue": "Hair-styling product",
+      "explanation": "Gel is a jelly-like product used to style hair."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "EMCEE",
+      "clue": "Host of a show",
+      "explanation": "An emcee (from MC, master of ceremonies) introduces acts."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "LEERS",
+      "clue": "Unpleasant looks",
+      "explanation": "Leers are sly or nasty looks."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    }
+  ]
+}

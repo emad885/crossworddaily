@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-30-easy",
+  "title": "Easy · Saturday 30 January 2027",
+  "date": "2027-01-30",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#DID#",
+    "OWNER",
+    "LANCE",
+    "DREAD",
+    "#FRY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DID",
+      "clue": "Carried out",
+      "explanation": "Did is the past of do."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DWARF",
+      "clue": "Snow White's companion",
+      "explanation": "Snow White lives with seven dwarfs."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INNER",
+      "clue": "On the inside",
+      "explanation": "Inner means inside or closer to the centre."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DECAY",
+      "clue": "Rot",
+      "explanation": "To decay is to rot or break down slowly."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "OWNER",
+      "clue": "Possessor",
+      "explanation": "An owner is the person something belongs to."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "LANCE",
+      "clue": "Knight's long spear",
+      "explanation": "A lance is a long spear used by knights on horseback."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DREAD",
+      "clue": "Great fear",
+      "explanation": "Dread is great fear about something that might happen."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "FRY",
+      "clue": "Cook in hot oil",
+      "explanation": "To fry is to cook food in hot fat or oil."
+    }
+  ]
+}

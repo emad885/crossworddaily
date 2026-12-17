@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-28-hard",
+  "title": "Hard · Thursday 28 January 2027",
+  "date": "2027-01-28",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ANORAK##ADO##",
+    "IODINE#CLAMPS",
+    "DREDGE#ATTIRE",
+    "###DEN#TEASED",
+    "#PEAL#PAR#SPA",
+    "LIMN#ILL#FIAT",
+    "EPIC#NAP#LORE",
+    "GENE#VIA#ONES",
+    "ALE#BAN#MASS#",
+    "TINTED#CAT###",
+    "ENTIRE#ANIMAL",
+    "SELLER#LINAGE",
+    "##YET##MAGNET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ANORAK",
+      "clue": "Hooded jacket, or a geeky fan",
+      "explanation": "An anorak is a waterproof jacket; in Britain, also an obsessive hobbyist."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AID",
+      "clue": "Relief",
+      "explanation": "Aid is help, especially for people in need."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "RIDDANCE",
+      "clue": "Good ___ to bad rubbish",
+      "explanation": "Riddance is freedom from something unwanted."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ANGEL",
+      "clue": "Heavenly messenger",
+      "explanation": "An angel is a spiritual being; also a very kind person."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "KEEN",
+      "clue": "Eager",
+      "explanation": "Keen means enthusiastic, or sharp."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ALTER",
+      "clue": "Take in, as a dress",
+      "explanation": "To alter is to change."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "DATA",
+      "clue": "Figures to analyse",
+      "explanation": "Data are facts and statistics."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "OMISSIONS",
+      "clue": "Things left out",
+      "explanation": "Omissions are things missed out."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "IODINE",
+      "clue": "Antiseptic element",
+      "explanation": "Iodine is an element used as an antiseptic."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "CLAMPS",
+      "clue": "Wheel locks for illegally parked cars",
+      "explanation": "Clamps immobilise cars."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "CATALPA",
+      "clue": "Tree with long bean-like pods",
+      "explanation": "The catalpa is a flowering tree with long seed pods."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "PREPARES",
+      "clue": "Gets ready",
+      "explanation": "To prepare is to make ready."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "SEDATES",
+      "clue": "Calms with drugs",
+      "explanation": "To sedate is to give a calming drug."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "DREDGE",
+      "clue": "Clear a river bed",
+      "explanation": "To dredge is to scoop mud and debris from the bottom of a waterway."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ATTIRE",
+      "clue": "Garb",
+      "explanation": "Attire means clothing."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "TEASED",
+      "clue": "Ribbed",
+      "explanation": "Teased means made fun of playfully."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "PEAL",
+      "clue": "Ring of bells",
+      "explanation": "A peal is a loud ringing."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "PIPELINE",
+      "clue": "Oil conduit",
+      "explanation": "A pipeline carries oil or gas long distances."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "EMINENTLY",
+      "clue": "Highly, as in \"___ sensible\"",
+      "explanation": "Eminently means to a notable degree."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "PAR",
+      "clue": "Golf standard",
+      "explanation": "Par is the expected number of strokes for a golf hole."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "PLAIN",
+      "clue": "Simple",
+      "explanation": "Plain means simple, with no decoration."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "LIMN",
+      "clue": "Depict",
+      "explanation": "To limn is to describe or draw."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "LEGATES",
+      "clue": "Papal envoys",
+      "explanation": "A legate is an ambassador of the Pope."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "INVADER",
+      "clue": "Space ___ (arcade foe)",
+      "explanation": "An invader enters by force; Space Invaders is an arcade game."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "FIAT",
+      "clue": "Decree",
+      "explanation": "A fiat is an official order; also an Italian car brand."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "FLOATING",
+      "clue": "Buoyant",
+      "explanation": "Floating means resting on water."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "EPIC",
+      "clue": "Heroic poem",
+      "explanation": "An epic is a long story of heroic deeds."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "NAP",
+      "clue": "Forty winks",
+      "explanation": "A nap is a short sleep."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "LORE",
+      "clue": "Traditional knowledge",
+      "explanation": "Lore is knowledge passed down."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "GENE",
+      "clue": "Unit of heredity",
+      "explanation": "Genes are passed from parents to children and shape traits."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ONES",
+      "clue": "Single notes",
+      "explanation": "Ones are single units."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "BAN",
+      "clue": "Forbid",
+      "explanation": "To ban is to officially prohibit."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "BERET",
+      "clue": "French cap",
+      "explanation": "A beret is a round, flat soft cap."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "MASS",
+      "clue": "Weight, in physics",
+      "explanation": "Mass is the amount of matter in an object."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "MANIA",
+      "clue": "Craze",
+      "explanation": "Mania is an obsession or wild enthusiasm."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "TINTED",
+      "clue": "Lightly coloured",
+      "explanation": "Tinted means given a slight colour."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "TILE",
+      "clue": "Roof slate",
+      "explanation": "A tile is a thin covering piece."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "CAT",
+      "clue": "Purring pet",
+      "explanation": "A cat is a small furry pet."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "CALM",
+      "clue": "Unruffled",
+      "explanation": "Calm means peaceful and not upset."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ENTIRE",
+      "clue": "Whole",
+      "explanation": "Entire means complete."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "ANIMAL",
+      "clue": "Beast",
+      "explanation": "An animal is a living creature that can move and eat."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "MAN",
+      "clue": "Crew",
+      "explanation": "To man is to staff."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "SELLER",
+      "clue": "Vendor",
+      "explanation": "A seller sells things."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "LINAGE",
+      "clue": "Line count, as for ads",
+      "explanation": "Linage is the number of lines of printed text."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "MAGNET",
+      "clue": "Fridge decoration",
+      "explanation": "A magnet attracts iron."
+    }
+  ]
+}

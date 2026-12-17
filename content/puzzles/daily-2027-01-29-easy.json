@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-29-easy",
+  "title": "Easy · Friday 29 January 2027",
+  "date": "2027-01-29",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BED#",
+    "MONEY",
+    "UNTIE",
+    "MEETS",
+    "#DRY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Place to sleep",
+      "explanation": "A bed is furniture for sleeping on."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BONED",
+      "clue": "Like fish fillets with no bones",
+      "explanation": "Boned fish has had its bones removed."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ENTER",
+      "clue": "Go in",
+      "explanation": "To enter is to come or go into a place."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DEITY",
+      "clue": "God or goddess",
+      "explanation": "A deity is a god or goddess."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "MONEY",
+      "clue": "Cash",
+      "explanation": "Money is what you use to buy things."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MUM",
+      "clue": "Mother, in Britain",
+      "explanation": "Mum is a British word for mother."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "UNTIE",
+      "clue": "Undo, as a knot",
+      "explanation": "To untie is to loosen a knot or bow."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "MEETS",
+      "clue": "Comes together with",
+      "explanation": "Meets means comes together with someone."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    }
+  ]
+}

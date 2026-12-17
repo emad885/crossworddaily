@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-06-easy",
+  "title": "Easy · Wednesday 6 January 2027",
+  "date": "2027-01-06",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#LEAF",
+    "#LAME",
+    "BASED",
+    "OMEN#",
+    "BALD#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "LEAF",
+      "clue": "Green part of a plant",
+      "explanation": "A leaf is a flat green part growing from a stem."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "LLAMA",
+      "clue": "Woolly South American animal",
+      "explanation": "A llama is a woolly animal from the Andes, related to the camel."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EASEL",
+      "clue": "Artist's stand",
+      "explanation": "An easel is a stand that holds a painting while the artist works."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "AMEND",
+      "clue": "Correct or improve",
+      "explanation": "To amend is to make changes to improve something, like a law."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "FED",
+      "clue": "Gave food to",
+      "explanation": "Fed is the past tense of feed."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "LAME",
+      "clue": "Feeble, as an excuse",
+      "explanation": "A lame excuse is weak and unconvincing."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "BASED",
+      "clue": "Founded (on)",
+      "explanation": "A film based on a book takes its story from it."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "BOB",
+      "clue": "Short haircut",
+      "explanation": "A bob is a short haircut, level with the chin."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "OMEN",
+      "clue": "Sign of things to come",
+      "explanation": "An omen is a sign of good or bad luck to come."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "BALD",
+      "clue": "Without hair",
+      "explanation": "Bald means having little or no hair on the head."
+    }
+  ]
+}

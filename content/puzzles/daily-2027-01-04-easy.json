@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-04-easy",
+  "title": "Easy · Monday 4 January 2027",
+  "date": "2027-01-04",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ACTS#",
+    "RAIL#",
+    "TRAIT",
+    "#ARCH",
+    "#TAKE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Painting or sculpture",
+      "explanation": "Art is creative work like painting, drawing or sculpture."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CARAT",
+      "clue": "Unit for weighing diamonds",
+      "explanation": "A carat is a unit of weight for gems, equal to 0.2 grams."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TIARA",
+      "clue": "Princess's crown",
+      "explanation": "A tiara is a jewelled band worn on the head."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SLICK",
+      "clue": "Smooth and slippery",
+      "explanation": "Slick means smooth, glossy or slippery."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "RAIL",
+      "clue": "Train track part",
+      "explanation": "A rail is a metal bar that trains run on."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "TRAIT",
+      "clue": "Characteristic",
+      "explanation": "A trait is a quality or feature, like kindness."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ARCH",
+      "clue": "Curved doorway shape",
+      "explanation": "An arch is a curved structure, often over a doorway."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "TAKE",
+      "clue": "Grab",
+      "explanation": "To take is to get hold of something."
+    }
+  ]
+}

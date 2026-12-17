@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-26-hard",
+  "title": "Hard · Tuesday 26 January 2027",
+  "date": "2027-01-26",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALL#MEN#SOFAS",
+    "ROE#AMUSEMENT",
+    "TAG#NOTORIETY",
+    "#NEST##BUT###",
+    "##NOR#HEM#PRO",
+    "RADIATOR#PROW",
+    "ORAL#ALE#REAL",
+    "AIRS#BEDROOMS",
+    "DAY#BUS#OUR##",
+    "###ILL##ODDS#",
+    "SEACOASTS#AHA",
+    "ARROWROOT#ION",
+    "WRENS#DOS#NOD"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LOAN",
+      "clue": "Advance",
+      "explanation": "A loan is money lent."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LEGENDARY",
+      "clue": "Fabled",
+      "explanation": "Legendary means famous or from legend."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MANTRA",
+      "clue": "Repeated slogan",
+      "explanation": "A mantra is a word or phrase repeated, often in meditation."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "NUT",
+      "clue": "Squirrel's snack",
+      "explanation": "A nut is a hard-shelled seed; also a bolt's partner."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SOFAS",
+      "clue": "Settees",
+      "explanation": "Sofas are long upholstered seats."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SERUM",
+      "clue": "Antitoxin",
+      "explanation": "A serum is a fluid used in medicine or skincare."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "OMIT",
+      "clue": "Leave out",
+      "explanation": "To omit is to exclude."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "FEE",
+      "clue": "Charge for a service",
+      "explanation": "A fee is a payment for work or entry."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ANT",
+      "clue": "Picnic pest",
+      "explanation": "Ants are small insects that often find picnics."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "AMUSEMENT",
+      "clue": "Entertainment",
+      "explanation": "Amusement is enjoyment, or the feeling that something is funny."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "SOBERED",
+      "clue": "Grew serious",
+      "explanation": "Sobered means made serious."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "TAG",
+      "clue": "Playground chasing game",
+      "explanation": "Tag is a game where one player chases the others; also a label."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "NOTORIETY",
+      "clue": "Ill fame",
+      "explanation": "Notoriety is being famous for something bad."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "NEST",
+      "clue": "Bird's home",
+      "explanation": "Birds build nests to lay eggs in."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "SOILS",
+      "clue": "Dirties",
+      "explanation": "To soil is to make dirty."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "BUT",
+      "clue": "However",
+      "explanation": "But introduces a contrast."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "HEM",
+      "clue": "Skirt's edge",
+      "explanation": "A hem is a folded and sewn edge."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "HOLES",
+      "clue": "Golf course has 18",
+      "explanation": "A golf course usually has 18 holes."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "PREORDAIN",
+      "clue": "Destine",
+      "explanation": "To preordain is to decide in advance."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ROAM",
+      "clue": "Range",
+      "explanation": "To roam is to wander."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "OWLS",
+      "clue": "Night hooters",
+      "explanation": "Owls are nocturnal birds of prey."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "RADIATOR",
+      "clue": "Heater under the window",
+      "explanation": "A radiator heats a room, or cools a car engine."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ROAD",
+      "clue": "Street",
+      "explanation": "A road is a route for vehicles."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "TABULAR",
+      "clue": "Arranged in a table",
+      "explanation": "Tabular means set out in rows and columns."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "PROW",
+      "clue": "Ship's front",
+      "explanation": "The prow is the front of a ship."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "PROUD",
+      "clue": "Pleased with oneself",
+      "explanation": "Proud means feeling pleasure in achievements."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ORAL",
+      "clue": "Spoken rather than written",
+      "explanation": "An oral exam is spoken, not written."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "REAL",
+      "clue": "Genuine",
+      "explanation": "Real means true."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "AIRS",
+      "clue": "Pretentious manners",
+      "explanation": "To put on airs is to act superior; airs are also tunes."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "BEDROOMS",
+      "clue": "Sleeping quarters",
+      "explanation": "Bedrooms are rooms for sleeping."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "ROOSTS",
+      "clue": "Perches",
+      "explanation": "Roosts are where birds rest."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "DAY",
+      "clue": "Twenty-four hours",
+      "explanation": "A day is 24 hours."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "BUS",
+      "clue": "Double-decker, for one",
+      "explanation": "A bus is a large road vehicle for passengers."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "BLOWS",
+      "clue": "Punches",
+      "explanation": "Blows are hard hits; the wind also blows."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "OUR",
+      "clue": "Belonging to us",
+      "explanation": "OUR means belonging to us."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ICON",
+      "clue": "Desktop symbol",
+      "explanation": "An icon is a small image, or a famous figure."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ODDS",
+      "clue": "Chances of winning",
+      "explanation": "Odds are the likelihood of something happening."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "SHOO",
+      "clue": "Go away!",
+      "explanation": "Shoo! drives off an animal."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "SEACOASTS",
+      "clue": "Shores",
+      "explanation": "Seacoasts are land along the sea."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "SAW",
+      "clue": "Carpenter's cutter",
+      "explanation": "A saw cuts wood; saw is also the past of see."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "SOD",
+      "clue": "Turf",
+      "explanation": "Sod is grass with soil attached."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ARROWROOT",
+      "clue": "Starchy thickener",
+      "explanation": "Arrowroot is a starch used to thicken sauces."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ION",
+      "clue": "Charged particle",
+      "explanation": "An ion is an atom with an electric charge."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "WRENS",
+      "clue": "Tiny songbirds",
+      "explanation": "Wrens are small brown birds."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "DOS",
+      "clue": "Parties",
+      "explanation": "Dos are parties or celebrations."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "NOD",
+      "clue": "Say yes without words",
+      "explanation": "To nod is to move your head up and down to agree."
+    }
+  ]
+}

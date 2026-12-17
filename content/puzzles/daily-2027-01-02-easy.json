@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-02-easy",
+  "title": "Easy · Saturday 2 January 2027",
+  "date": "2027-01-02",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#LET#",
+    "PIXIE",
+    "ULTRA",
+    "BARER",
+    "#CAD#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "LILAC",
+      "clue": "Pale purple",
+      "explanation": "Lilac is a pale purple colour, named after a flowering shrub."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EXTRA",
+      "clue": "Additional",
+      "explanation": "Extra means more than usual."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TIRED",
+      "clue": "Sleepy",
+      "explanation": "Tired means needing rest or sleep."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PIXIE",
+      "clue": "Small mischievous fairy",
+      "explanation": "A pixie is a small fairy in folk tales."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PUB",
+      "clue": "British bar",
+      "explanation": "A pub is a British place serving drinks and food."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "EAR",
+      "clue": "Organ of hearing",
+      "explanation": "You hear with your ears."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ULTRA",
+      "clue": "Extreme",
+      "explanation": "Ultra means extremely; an ultra is also an extreme supporter."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BARER",
+      "clue": "More empty, as a cupboard",
+      "explanation": "Barer means more bare or empty."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "CAD",
+      "clue": "Ungentlemanly man",
+      "explanation": "A cad is a man who behaves dishonourably."
+    }
+  ]
+}

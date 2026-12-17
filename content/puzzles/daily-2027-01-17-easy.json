@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-17-easy",
+  "title": "Easy · Sunday 17 January 2027",
+  "date": "2027-01-17",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "AREA#",
+    "ROAR#",
+    "EASED",
+    "#MENU",
+    "#SLAB"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROAMS",
+      "clue": "Wanders",
+      "explanation": "To roam is to travel around with no fixed plan."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EASEL",
+      "clue": "Artist's stand",
+      "explanation": "An easel is a stand that holds a painting while the artist works."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ARENA",
+      "clue": "Stadium for sports or concerts",
+      "explanation": "An arena is a large enclosed space for events."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ROAR",
+      "clue": "Lion's sound",
+      "explanation": "A roar is a loud, deep sound, like a lion's."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "EASED",
+      "clue": "Made less painful",
+      "explanation": "Eased means made easier or less severe."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DUB",
+      "clue": "Add new voices to a film",
+      "explanation": "To dub a film is to replace its dialogue, often in another language."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "MENU",
+      "clue": "List of dishes",
+      "explanation": "A menu lists the food available in a restaurant."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SLAB",
+      "clue": "Thick, flat piece",
+      "explanation": "A slab is a thick, flat piece of stone, cake or concrete."
+    }
+  ]
+}

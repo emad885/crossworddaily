@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-01-hard",
+  "title": "Hard · Friday 1 January 2027",
+  "date": "2027-01-01",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#OTHER#SCADS#",
+    "ARRIVE#WARREN",
+    "RAISES#ENCORE",
+    "ELM#NIPPY#WET",
+    "####EDITORS##",
+    "ISM#DUE#NAIVE",
+    "LEAP#ERA#WEIR",
+    "LAIRS#CRY#RAG",
+    "##NOWHERE####",
+    "GEM#EASEL#BOY",
+    "AVATAR#SLEEVE",
+    "BESETS#TORTES",
+    "#STASH#SWEAR#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "OTHER",
+      "clue": "Different",
+      "explanation": "Other means not this one."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ORAL",
+      "clue": "Spoken rather than written",
+      "explanation": "An oral exam is spoken, not written."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TRIM",
+      "clue": "Neat",
+      "explanation": "Trim means tidy; to trim is to cut a little."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His is a possessive."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "EVENED",
+      "clue": "Levelled (out)",
+      "explanation": "Evened means made level or equal."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RESIDUE",
+      "clue": "Leftover",
+      "explanation": "A residue is what remains."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "SCADS",
+      "clue": "Oodles",
+      "explanation": "Scads means large quantities."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SWEPT",
+      "clue": "Brushed",
+      "explanation": "Swept is the past of sweep."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "CANYON",
+      "clue": "Gorge",
+      "explanation": "A canyon is a deep valley with steep sides."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ARC",
+      "clue": "Curved line",
+      "explanation": "An arc is part of the curve of a circle."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "DROWSIER",
+      "clue": "More sleepy",
+      "explanation": "Drowsier means more tired."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SERE",
+      "clue": "Withered",
+      "explanation": "Sere means dry."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ARRIVE",
+      "clue": "Turn up",
+      "explanation": "To arrive is to reach a destination."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "WARREN",
+      "clue": "Rabbits' network",
+      "explanation": "A warren is a network of rabbit burrows."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "RAISES",
+      "clue": "Pay rises, in the US",
+      "explanation": "Raises are increases in pay; to raise is to lift."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ENCORE",
+      "clue": "\"More!\" at a concert",
+      "explanation": "An encore is an extra performance demanded by the audience."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ELM",
+      "clue": "Shade tree",
+      "explanation": "The elm is a tall tree with saw-edged leaves."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "NIPPY",
+      "clue": "Chilly",
+      "explanation": "Nippy means cold, or quick."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "PIERCES",
+      "clue": "Punctures",
+      "explanation": "To pierce is to make a hole through."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "WET",
+      "clue": "Damp",
+      "explanation": "Wet means covered in liquid."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "EDITORS",
+      "clue": "Journalists in charge",
+      "explanation": "Editors prepare text for publication."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "RAW",
+      "clue": "Uncooked",
+      "explanation": "Raw means not cooked."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ISM",
+      "clue": "Doctrine",
+      "explanation": "An ism is a belief system."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "MAINMAST",
+      "clue": "Tallest ship's spar",
+      "explanation": "The mainmast is a ship's principal mast."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "DUE",
+      "clue": "Owed",
+      "explanation": "Due means payable or expected."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "NAIVE",
+      "clue": "Innocent and trusting",
+      "explanation": "Naive means lacking experience."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "LEAP",
+      "clue": "Jump",
+      "explanation": "To leap is to jump high or far."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ARRESTS",
+      "clue": "Nabs",
+      "explanation": "Arrests means takes into custody, or stops."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "WEIR",
+      "clue": "River dam",
+      "explanation": "A weir is a low dam across a river."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "LAIRS",
+      "clue": "Hideouts",
+      "explanation": "Lairs are dens or hiding places."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "SWEATS",
+      "clue": "Perspires",
+      "explanation": "To sweat is to produce moisture through the skin."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "CRY",
+      "clue": "Shed tears",
+      "explanation": "To cry is to weep."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "YELLOW",
+      "clue": "Cowardly, colour-wise",
+      "explanation": "Yellow is a colour; also slang for cowardly."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "RAG",
+      "clue": "Old cloth",
+      "explanation": "A rag is a scrap of cloth."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "NOWHERE",
+      "clue": "Not anywhere",
+      "explanation": "Nowhere means in no place."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "HARSH",
+      "clue": "Severe",
+      "explanation": "Harsh means cruel or rough."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "GEM",
+      "clue": "Real treasure",
+      "explanation": "A gem is a jewel or something excellent."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "GAB",
+      "clue": "Chatter",
+      "explanation": "To gab is to talk a lot; the gift of the gab is a talent for talking."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "EVES",
+      "clue": "Nights before",
+      "explanation": "Eves are evenings before holidays."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "EASEL",
+      "clue": "Painter's stand",
+      "explanation": "An easel holds a canvas while an artist paints."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "BOY",
+      "clue": "Young lad",
+      "explanation": "A boy is a male child."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "BETA",
+      "clue": "Second Greek letter",
+      "explanation": "Beta follows alpha; a beta version is a test release."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "OVER",
+      "clue": "Finished",
+      "explanation": "Over means ended; in cricket, it's six balls."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "AVATAR",
+      "clue": "Online alter ego",
+      "explanation": "An avatar is a figure representing you in a game or online."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "SLEEVE",
+      "clue": "Record cover",
+      "explanation": "A sleeve covers an arm, or holds a record."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "BESETS",
+      "clue": "Plagues",
+      "explanation": "To beset is to trouble persistently."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "TORTES",
+      "clue": "Rich cakes",
+      "explanation": "Tortes are rich layered cakes."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "STASH",
+      "clue": "Hidden supply",
+      "explanation": "A stash is a secret store."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "SWEAR",
+      "clue": "Take an oath",
+      "explanation": "To swear is to promise solemnly."
+    }
+  ]
+}

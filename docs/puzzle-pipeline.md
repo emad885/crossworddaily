@@ -142,3 +142,25 @@ Three layers in `tools/generator/data/`, all applied to filling and to `validate
    plurals and spelling variants the whole-word lists miss.
 
 Even so, always read the review sheets before publishing.
+
+## Big batches (a year at a time)
+
+Grids are cheap; clues are the work. The 2027 dailies were made like this:
+
+1. Fill the whole year once, preferring words that already have a clue or appear in
+   another draft (`--clued-bonus 30`). Hard grids take 1–3 minutes each, so run several
+   date ranges in parallel:
+
+       generator fill --difficulty EASY --start 2027-01-01 --days 365 --clued-bonus 30
+
+2. Clue one month at a time, the month players need next. List what a month still needs
+   with `generator needed` (or count per month from the drafts).
+3. **Read every new word while drafting.** Unsuitable ones go in `blocked-extra.txt`;
+   then refill just the grids that used them with `fill --start <date> --days 1 --force`
+   (a refill brings a few new words of its own). A fill job that was already running
+   uses the old blocklist, so rescan its drafts afterwards.
+4. `assemble --allow-unreviewed`, `validate`, then commit drafts, bank and puzzles.
+
+Clue files for the batch are `content/clues/drafted/y2027-<month>-<difficulty>-N.txt`.
+Each month needs roughly 1,400 new clues at first (Hard is about 60% of them); the number
+falls as the bank grows because later grids reuse earlier words.

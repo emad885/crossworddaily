@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-11-easy",
+  "title": "Easy · Monday 11 January 2027",
+  "date": "2027-01-11",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#CAT#",
+    "COLOR",
+    "OUTDO",
+    "PLEAT",
+    "#DRY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CAT",
+      "clue": "Pet that purrs",
+      "explanation": "A cat is a small furry pet that purrs and meows."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "COULD",
+      "clue": "Was able to",
+      "explanation": "Could is the past of can."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALTER",
+      "clue": "Change",
+      "explanation": "To alter is to change something, like the fit of clothes."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TODAY",
+      "clue": "This day",
+      "explanation": "Today is the present day."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "COLOR",
+      "clue": "Red or blue, in the US",
+      "explanation": "Color is the American spelling of colour."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "COP",
+      "clue": "Police officer, informally",
+      "explanation": "Cop is a casual word for a police officer."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ROT",
+      "clue": "Go bad",
+      "explanation": "To rot is to decay."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "OUTDO",
+      "clue": "Do better than",
+      "explanation": "To outdo is to be better than someone else."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PLEAT",
+      "clue": "Fold in a skirt",
+      "explanation": "A pleat is a fold of fabric pressed into place."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    }
+  ]
+}

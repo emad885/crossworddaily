@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-09-easy",
+  "title": "Easy · Saturday 9 January 2027",
+  "date": "2027-01-09",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "IDEA#",
+    "CRAG#",
+    "EASED",
+    "#MENU",
+    "#ALTO"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "IDEA",
+      "clue": "Thought or plan",
+      "explanation": "An idea is a thought or suggestion."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water frozen solid."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DRAMA",
+      "clue": "Play for the stage",
+      "explanation": "Drama is a play, or exciting events."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EASEL",
+      "clue": "Artist's stand",
+      "explanation": "An easel is a stand that holds a painting while the artist works."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "AGENT",
+      "clue": "Spy, or someone who finds actors work",
+      "explanation": "An agent can be a secret spy or a person who represents an actor or writer."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "CRAG",
+      "clue": "Steep rocky cliff",
+      "explanation": "A crag is a steep, rough mass of rock."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "EASED",
+      "clue": "Made less painful",
+      "explanation": "Eased means made easier or less severe."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DUO",
+      "clue": "Pair of performers",
+      "explanation": "A duo is two people who perform together."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "MENU",
+      "clue": "List of dishes",
+      "explanation": "A menu lists the food available in a restaurant."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "ALTO",
+      "clue": "Low female singing voice",
+      "explanation": "An alto sings the lower part for women's voices."
+    }
+  ]
+}

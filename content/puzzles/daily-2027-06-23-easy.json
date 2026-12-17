@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-23-easy",
+  "title": "Easy · Wednesday 23 June 2027",
+  "date": "2027-06-23",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ACTS#",
+    "THEE#",
+    "EARLY",
+    "#ISLE",
+    "#REST"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had a meal",
+      "explanation": "Ate is the past tense of eat."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CHAIR",
+      "clue": "Seat with a back",
+      "explanation": "A chair is a seat for one person, usually with four legs and a back."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TERSE",
+      "clue": "Brief and curt",
+      "explanation": "Terse means short and to the point."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SELLS",
+      "clue": "Swaps for money",
+      "explanation": "To sell is to give something in exchange for money."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "THEE",
+      "clue": "\"You\", old-style",
+      "explanation": "Thee is an old form of \"you\"."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "EARLY",
+      "clue": "Before the expected time",
+      "explanation": "Early means ahead of time."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ISLE",
+      "clue": "Small island",
+      "explanation": "An isle is an island, usually a small one."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "REST",
+      "clue": "Take a break",
+      "explanation": "To rest is to relax or stop working."
+    }
+  ]
+}

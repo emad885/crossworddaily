@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-30-easy",
+  "title": "Easy · Friday 30 July 2027",
+  "date": "2027-07-30",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BED#",
+    "PIXIE",
+    "ENTRY",
+    "AGREE",
+    "#OAR#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Place to sleep",
+      "explanation": "A bed is furniture for sleeping on."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BINGO",
+      "clue": "Game with numbered cards",
+      "explanation": "In bingo, players mark off numbers as they are called."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EXTRA",
+      "clue": "Additional",
+      "explanation": "Extra means more than usual."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DIRER",
+      "clue": "More dreadful",
+      "explanation": "Direr means more dire, or more serious and urgent."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PIXIE",
+      "clue": "Small mischievous fairy",
+      "explanation": "A pixie is a small fairy in folk tales."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PEA",
+      "clue": "Green pod veg",
+      "explanation": "A pea is a small round green vegetable."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Window to the soul",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ENTRY",
+      "clue": "Way in",
+      "explanation": "An entry is a way in, or an item in a list or diary."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AGREE",
+      "clue": "Say yes to",
+      "explanation": "To agree is to share an opinion."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "OAR",
+      "clue": "Rowing blade",
+      "explanation": "An oar is a pole with a flat blade, used to row a boat."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-20-easy",
+  "title": "Easy · Wednesday 20 January 2027",
+  "date": "2027-01-20",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#DIE#",
+    "FIRED",
+    "IVORY",
+    "GENIE",
+    "#RYE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DIE",
+      "clue": "Cube with spots, used in games",
+      "explanation": "A die (plural dice) is rolled in board games."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DIVER",
+      "clue": "Swimmer with an oxygen tank",
+      "explanation": "A diver works or explores underwater."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IRONY",
+      "clue": "Opposite of what you'd expect",
+      "explanation": "Irony is when the outcome is the opposite of what was intended."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EERIE",
+      "clue": "Spooky",
+      "explanation": "Eerie means strange and frightening."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "FIRED",
+      "clue": "Dismissed from a job",
+      "explanation": "To be fired is to lose your job."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "FIG",
+      "clue": "Sweet fruit, often dried",
+      "explanation": "A fig is a soft, sweet fruit full of tiny seeds."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "IVORY",
+      "clue": "Creamy white colour",
+      "explanation": "Ivory is an off-white colour, named after elephant tusks."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "GENIE",
+      "clue": "Granter of three wishes",
+      "explanation": "A genie is a spirit, often from a lamp, who grants wishes."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    }
+  ]
+}

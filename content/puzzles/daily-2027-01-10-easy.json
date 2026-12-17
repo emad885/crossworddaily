@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-10-easy",
+  "title": "Easy · Sunday 10 January 2027",
+  "date": "2027-01-10",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#GUN#",
+    "BELOW",
+    "UNTIE",
+    "TERSE",
+    "#SAY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "GUN",
+      "clue": "Starter's pistol, for one",
+      "explanation": "A starting gun signals the beginning of a race."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "GENES",
+      "clue": "Units of heredity",
+      "explanation": "Genes are passed from parents to children and shape how we look."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ULTRA",
+      "clue": "Extreme",
+      "explanation": "Ultra means extremely; an ultra is also an extreme supporter."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NOISY",
+      "clue": "Loud",
+      "explanation": "Noisy means making a lot of noise."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "BELOW",
+      "clue": "Underneath",
+      "explanation": "Below means lower than or under."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BUT",
+      "clue": "However",
+      "explanation": "But joins two contrasting ideas."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "WEE",
+      "clue": "Tiny, in Scotland",
+      "explanation": "Wee means very small, especially in Scotland."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "UNTIE",
+      "clue": "Undo, as a knot",
+      "explanation": "To untie is to loosen a knot or bow."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TERSE",
+      "clue": "Brief and curt",
+      "explanation": "Terse means short and to the point."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SAY",
+      "clue": "Speak",
+      "explanation": "To say is to speak words."
+    }
+  ]
+}

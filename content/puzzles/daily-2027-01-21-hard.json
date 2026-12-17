@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-21-hard",
+  "title": "Hard · Thursday 21 January 2027",
+  "date": "2027-01-21",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#CHASSIS##SAP",
+    "SHORTISH##TIE",
+    "PARTICLE#CURD",
+    "UPS#EKE#RAPID",
+    "MEETS###ATOLL",
+    "ELSE#IRON#RYE",
+    "###ACCEPTS###",
+    "AID#LEFT#ALOE",
+    "SNAFU###OWING",
+    "THROB#MAT#MUG",
+    "RANG#TORTOISE",
+    "ALE##ORIENTED",
+    "LED##REDRESS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CHASSIS",
+      "clue": "Car's frame",
+      "explanation": "The chassis is the base frame of a vehicle."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CHAPEL",
+      "clue": "Small church",
+      "explanation": "A chapel is a small place of worship."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "HORSES",
+      "clue": "Ponies' big cousins",
+      "explanation": "Horses are large hoofed animals."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "STIES",
+      "clue": "Pigpens",
+      "explanation": "Sties are pig enclosures."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SICK",
+      "clue": "Ill",
+      "explanation": "Sick means unwell."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ISLE",
+      "clue": "Small island",
+      "explanation": "An isle is an island, usually a small one."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SAP",
+      "clue": "Tree's juice",
+      "explanation": "Sap is the fluid in plants."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "STUPOR",
+      "clue": "Daze",
+      "explanation": "A stupor is a state of near-unconsciousness."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "AIRILY",
+      "clue": "In a breezy, offhand way",
+      "explanation": "Airily means in a light, careless manner."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "PEDDLE",
+      "clue": "Hawk",
+      "explanation": "To peddle is to sell goods by going around."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "SHORTISH",
+      "clue": "Not very tall",
+      "explanation": "Shortish means fairly short."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "SPUME",
+      "clue": "Sea foam",
+      "explanation": "Spume is foam on waves."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "PARTICLE",
+      "clue": "Speck",
+      "explanation": "A particle is a tiny piece."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "CURD",
+      "clue": "Lemon spread, or cheese-making product",
+      "explanation": "Lemon curd is a sweet spread; curds are the solid part of soured milk."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "CAT",
+      "clue": "Purring pet",
+      "explanation": "A cat is a small furry pet."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "UPS",
+      "clue": "Highs",
+      "explanation": "Ups and downs are good times and bad times."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "EKE",
+      "clue": "Make (out) a living, barely",
+      "explanation": "To eke out a living is to just about get by."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "RAPID",
+      "clue": "Swift",
+      "explanation": "Rapid means fast."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "RANT",
+      "clue": "Tirade",
+      "explanation": "A rant is an angry speech."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "MEETS",
+      "clue": "Comes together with",
+      "explanation": "Meets means comes together with someone."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ATOLL",
+      "clue": "Ring-shaped coral island",
+      "explanation": "An atoll is a ring of coral around a lagoon."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "IRON",
+      "clue": "Metal, or press clothes",
+      "explanation": "Iron is a metal; an iron smooths clothes."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "REF",
+      "clue": "Match official, for short",
+      "explanation": "A ref is a referee."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "OPT",
+      "clue": "Choose",
+      "explanation": "To opt is to make a choice."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ACCEPTS",
+      "clue": "Says yes to",
+      "explanation": "To accept is to agree to receive or take on."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "CLUB",
+      "clue": "Golfer's stick",
+      "explanation": "A club is a golf stick, or a society."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "SAW",
+      "clue": "Carpenter's cutter",
+      "explanation": "A saw cuts wood; saw is also the past of see."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "AID",
+      "clue": "Relief",
+      "explanation": "Aid is help, especially for people in need."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "ASTRAL",
+      "clue": "Of the stars",
+      "explanation": "Astral means relating to the stars."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "INHALE",
+      "clue": "Breathe in",
+      "explanation": "To inhale is to draw air into the lungs."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "DARNED",
+      "clue": "Mended, as socks",
+      "explanation": "Darned means repaired with needle and thread."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "LEFT",
+      "clue": "Opposite of right",
+      "explanation": "Left is a direction; it also means departed."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ALOE",
+      "clue": "Soothing plant gel source",
+      "explanation": "Aloe vera gel is used to soothe sunburn and dry skin."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "LIMITS",
+      "clue": "Boundaries",
+      "explanation": "Limits are points that can't be passed."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ONUSES",
+      "clue": "Burdens",
+      "explanation": "Onuses are responsibilities."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "EGGED",
+      "clue": "___ on (urged)",
+      "explanation": "To egg someone on is to encourage them."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "SNAFU",
+      "clue": "Messy situation",
+      "explanation": "A snafu is a chaotic mix-up."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "FOG",
+      "clue": "Pea-souper",
+      "explanation": "Fog is thick mist."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "OWING",
+      "clue": "Still to be paid",
+      "explanation": "Money owing has not been paid yet."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "OTTER",
+      "clue": "Playful river swimmer",
+      "explanation": "Otters are playful mammals that live by rivers."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "THROB",
+      "clue": "Pulse or beat",
+      "explanation": "To throb is to beat strongly, like a headache."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "MAT",
+      "clue": "Doormat or yoga accessory",
+      "explanation": "A mat is a small rug or pad."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "MORE",
+      "clue": "Extra",
+      "explanation": "More means a greater amount."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ARID",
+      "clue": "Very dry",
+      "explanation": "Arid means having little or no rain."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "MUG",
+      "clue": "Hot drink holder",
+      "explanation": "A mug is a large cup with a handle."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "RANG",
+      "clue": "Phoned",
+      "explanation": "Rang means made a call, or sounded a bell."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "TORTOISE",
+      "clue": "Hare's rival in a fable",
+      "explanation": "In Aesop's fable, the tortoise beats the hare."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "TOR",
+      "clue": "Rocky hilltop",
+      "explanation": "A tor is a rocky peak, especially on Dartmoor."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ORIENTED",
+      "clue": "Aligned",
+      "explanation": "Oriented means positioned or directed."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "REDRESS",
+      "clue": "Compensation",
+      "explanation": "Redress is putting right a wrong."
+    }
+  ]
+}

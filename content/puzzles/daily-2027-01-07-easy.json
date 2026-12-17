@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-07-easy",
+  "title": "Easy · Thursday 7 January 2027",
+  "date": "2027-01-07",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#SEND",
+    "#AREA",
+    "CURRY",
+    "ACED#",
+    "WEDS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "SEND",
+      "clue": "Post, as a letter",
+      "explanation": "To send is to make something go somewhere."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "SAUCE",
+      "clue": "Ketchup, for one",
+      "explanation": "A sauce is a liquid served with food."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ERRED",
+      "clue": "Made a mistake",
+      "explanation": "Erred means made an error."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NERDS",
+      "clue": "Brainy types",
+      "explanation": "Nerds are people very interested in academic or technical things."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DAY",
+      "clue": "24 hours",
+      "explanation": "A day lasts 24 hours."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "CURRY",
+      "clue": "Spicy dish from India",
+      "explanation": "Curry is a dish of meat or vegetables in a spicy sauce."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "CAW",
+      "clue": "Crow's call",
+      "explanation": "A caw is the harsh cry of a crow."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ACED",
+      "clue": "Got full marks on",
+      "explanation": "If you aced a test, you did perfectly."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "WEDS",
+      "clue": "Marries",
+      "explanation": "To wed is to marry."
+    }
+  ]
+}

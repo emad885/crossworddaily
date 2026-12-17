@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-18-easy",
+  "title": "Easy · Monday 18 January 2027",
+  "date": "2027-01-18",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##AGE",
+    "MARIA",
+    "EVILS",
+    "MISTY",
+    "ODE##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARISE",
+      "clue": "Get up; come about",
+      "explanation": "To arise is to stand up, or for something to happen."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GILT",
+      "clue": "Covered in thin gold",
+      "explanation": "Gilt means covered with a thin layer of gold."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EASY",
+      "clue": "Not difficult",
+      "explanation": "Easy means simple to do, like this puzzle!"
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "MARIA",
+      "clue": "\"West Side Story\" heroine",
+      "explanation": "Maria is the heroine of West Side Story."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MEMO",
+      "clue": "Office note",
+      "explanation": "A memo is a short written message at work."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AVID",
+      "clue": "Keen",
+      "explanation": "Avid means very eager or enthusiastic, like an avid reader."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "EVILS",
+      "clue": "Wicked deeds",
+      "explanation": "Evils are very bad or harmful things."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "MISTY",
+      "clue": "Foggy",
+      "explanation": "Misty means filled with mist."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    }
+  ]
+}
