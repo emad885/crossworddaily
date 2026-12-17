@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-28-easy",
+  "title": "Easy · Monday 28 December 2026",
+  "date": "2026-12-28",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#RID#",
+    "TIMID",
+    "USAGE",
+    "BEGIN",
+    "#NET#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "RID",
+      "clue": "Get ___ of (throw away)",
+      "explanation": "To get rid of something is to remove it."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "RISEN",
+      "clue": "Got up, like the sun",
+      "explanation": "Risen is the past participle of rise."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IMAGE",
+      "clue": "Picture",
+      "explanation": "An image is a picture or likeness."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DIGIT",
+      "clue": "Any number from 0 to 9",
+      "explanation": "A digit is a single numeral; it can also mean a finger or toe."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "TIMID",
+      "clue": "Shy and nervous",
+      "explanation": "Timid means lacking courage."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TUB",
+      "clue": "Bath, or ice cream container",
+      "explanation": "A tub is an open container, such as a bathtub."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "USAGE",
+      "clue": "How something is used",
+      "explanation": "Usage is the way a word or thing is used."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BEGIN",
+      "clue": "Start",
+      "explanation": "To begin is to start something."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's mesh",
+      "explanation": "A net is a mesh used in goals, fishing and tennis."
+    }
+  ]
+}

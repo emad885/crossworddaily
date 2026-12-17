@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "sports-medium-1",
+  "title": "Sports · Medium 1",
+  "difficulty": "MEDIUM",
+  "category": "sports",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ROW#UGH",
+    "SWEAR#PEA",
+    "HEIRESSES",
+    "EAT#NET##",
+    "#KEN#TAG#",
+    "##ROE#ROB",
+    "BLATANTLY",
+    "OAT#SUEDE",
+    "APE#END##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ROW",
+      "clue": "Line of seats, or a quarrel",
+      "explanation": "A row is a line; said differently, it's an argument."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "REITERATE",
+      "clue": "Say again",
+      "explanation": "To reiterate is to repeat."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "OAR",
+      "clue": "Rowing blade",
+      "explanation": "An oar propels a rowing boat."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "WREN",
+      "clue": "Tiny brown songbird",
+      "explanation": "The wren is a very small bird."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "UGH",
+      "clue": "Expression of disgust",
+      "explanation": "Ugh! shows distaste."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "UPSTARTED",
+      "clue": "Sprang up suddenly",
+      "explanation": "Upstarted means rose up abruptly."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "HAS",
+      "clue": "Owns",
+      "explanation": "Has is a form of have."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SWEAR",
+      "clue": "Take an oath",
+      "explanation": "To swear is to promise solemnly."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "WEAK",
+      "clue": "Feeble",
+      "explanation": "Weak means lacking strength."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "HEIRESSES",
+      "clue": "Women set to inherit fortunes",
+      "explanation": "An heiress is a woman who will inherit wealth."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "KEN",
+      "clue": "Range of knowledge",
+      "explanation": "Beyond your ken means outside what you know."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "NOT",
+      "clue": "Negative word",
+      "explanation": "Not makes a statement negative."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "TAG",
+      "clue": "Playground chasing game",
+      "explanation": "Tag is a game where one player chases the others; also a label."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "GOLD",
+      "clue": "Olympic winner's medal",
+      "explanation": "Gold is a precious metal and the top medal."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "EASE",
+      "clue": "Comfort",
+      "explanation": "Ease is freedom from difficulty."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ROB",
+      "clue": "Steal from",
+      "explanation": "To rob is to take property unlawfully."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "BYE",
+      "clue": "Farewell",
+      "explanation": "Bye is short for goodbye."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "BLATANTLY",
+      "clue": "Shamelessly obviously",
+      "explanation": "Blatantly means openly and unashamedly."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "BOA",
+      "clue": "Feathery scarf, or a big snake",
+      "explanation": "A boa is a large constricting snake, or a fluffy scarf."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "LAP",
+      "clue": "Once around the track",
+      "explanation": "A lap is one circuit of a course."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "NUN",
+      "clue": "Convent resident",
+      "explanation": "A nun is a member of a religious order of women."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "OAT",
+      "clue": "Porridge grain",
+      "explanation": "Oats are used for porridge."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "SUEDE",
+      "clue": "Soft brushed leather",
+      "explanation": "Suede is leather with a napped finish."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    }
+  ]
+}

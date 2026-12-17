@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "geography-easy-1",
+  "title": "Geography · Easy 1",
+  "difficulty": "EASY",
+  "category": "geography",
+  "author": "Crossword Daily",
+  "grid": [
+    "SEA##",
+    "PALER",
+    "ASIDE",
+    "STAGS",
+    "##SET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "SEA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "SPAS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EAST",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ALIAS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PALER",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "EDGE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "REST",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ASIDE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "STAGS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "",
+      "explanation": ""
+    }
+  ]
+}

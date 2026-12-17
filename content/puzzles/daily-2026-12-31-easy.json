@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-31-easy",
+  "title": "Easy · Thursday 31 December 2026",
+  "date": "2026-12-31",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ARE#",
+    "PLANT",
+    "AORTA",
+    "SNEER",
+    "#ERR#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALONE",
+      "clue": "On your own",
+      "explanation": "Alone means without anyone else."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RARER",
+      "clue": "Less common",
+      "explanation": "Rarer means more unusual."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ENTER",
+      "clue": "Go in",
+      "explanation": "To enter is to come or go into a place."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PLANT",
+      "clue": "Put seeds in the ground",
+      "explanation": "To plant is to put something in soil to grow."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PAS",
+      "clue": "Ballet step",
+      "explanation": "A pas is a step in ballet, as in pas de deux."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TAR",
+      "clue": "Black road material",
+      "explanation": "Tar is a thick black liquid used to make roads."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "AORTA",
+      "clue": "Main artery from the heart",
+      "explanation": "The aorta is the body's largest artery, carrying blood from the heart."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SNEER",
+      "clue": "Scornful smile",
+      "explanation": "A sneer is a mocking expression."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    }
+  ]
+}

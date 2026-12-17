@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-17-easy",
+  "title": "Easy · Thursday 17 December 2026",
+  "date": "2026-12-17",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##TOP",
+    "PLANE",
+    "AORTA",
+    "SPOOK",
+    "SET##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "TOP",
+      "clue": "Highest point",
+      "explanation": "The top is the uppermost part."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "TAROT",
+      "clue": "Fortune-telling cards",
+      "explanation": "Tarot cards are used for fortune telling."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ONTO",
+      "clue": "Up and on top of",
+      "explanation": "Onto means moving to a position on something."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "PEAK",
+      "clue": "Mountain top",
+      "explanation": "A peak is the pointed top of a mountain."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PLANE",
+      "clue": "Jet, for example",
+      "explanation": "A plane is a flying vehicle with wings."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PASS",
+      "clue": "Succeed in an exam",
+      "explanation": "To pass a test is to succeed in it."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LOPE",
+      "clue": "Run with long, easy strides",
+      "explanation": "To lope is to run steadily with a relaxed stride."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "AORTA",
+      "clue": "Main artery from the heart",
+      "explanation": "The aorta is the body's largest artery, carrying blood from the heart."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SPOOK",
+      "clue": "Ghost",
+      "explanation": "A spook is a ghost; to spook is to frighten."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    }
+  ]
+}

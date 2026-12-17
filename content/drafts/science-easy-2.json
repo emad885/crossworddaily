@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "science-easy-2",
+  "title": "Science · Easy 2",
+  "difficulty": "EASY",
+  "category": "science",
+  "author": "Crossword Daily",
+  "grid": [
+    "SCAM#",
+    "URGE#",
+    "NORTH",
+    "#WERE",
+    "#NEON"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "SCAM",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "SUN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CROWN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "AGREE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "METRO",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "URGE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "NORTH",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "HEN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "WERE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "NEON",
+      "clue": "",
+      "explanation": ""
+    }
+  ]
+}

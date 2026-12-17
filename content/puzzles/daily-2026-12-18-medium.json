@@ -6,212 +6,226 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "FOR##HAW#",
-    "ERA#DACHA",
-    "DAD#ASCOT",
-    "#LIFETIME",
-    "##ARMED##",
-    "RATIONED#",
-    "ALIEN#NET",
-    "MOONS#TAR",
-    "#END##SLY"
+    "AGO##AWAY",
+    "TEN##SIRE",
+    "ENLIGHTEN",
+    "#TOME#HAS",
+    "##OPENS##",
+    "WOK#KITS#",
+    "OVERSTATE",
+    "VARY##NAY",
+    "ELSE##DYE"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "FOR",
-      "clue": "In favour of",
-      "explanation": "If you're for an idea, you support it."
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"long ago\"."
     },
     {
       "number": 1,
-      "direction": "DOWN",
-      "answer": "FED",
-      "clue": "Gave a meal to",
-      "explanation": "FED is the past tense of 'feed'."
-    },
-    {
-      "number": 2,
-      "direction": "DOWN",
-      "answer": "ORAL",
-      "clue": "Spoken rather than written",
-      "explanation": "An oral exam is spoken, not written."
-    },
-    {
-      "number": 3,
-      "direction": "DOWN",
-      "answer": "RADIATION",
-      "clue": "Energy given off by the sun",
-      "explanation": "The sun gives off heat and light as radiation."
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "HAW",
-      "clue": "Hem's partner in hesitation",
-      "explanation": "To 'hem and haw' is to hesitate before deciding."
-    },
-    {
-      "number": 4,
-      "direction": "DOWN",
-      "answer": "HASTEN",
-      "clue": "Speed up",
-      "explanation": "To hasten is to make something happen sooner or to hurry."
-    },
-    {
-      "number": 5,
-      "direction": "DOWN",
-      "answer": "ACCIDENTS",
-      "clue": "Spills and mishaps",
-      "explanation": "Accidents are unplanned events, like spills, that cause damage or injury."
-    },
-    {
-      "number": 6,
-      "direction": "DOWN",
-      "answer": "WHOM",
-      "clue": "\"For ___ the Bell Tolls\"",
-      "explanation": "For Whom the Bell Tolls is a novel by Ernest Hemingway."
-    },
-    {
-      "number": 7,
-      "direction": "ACROSS",
-      "answer": "ERA",
-      "clue": "Historical period",
-      "explanation": "An era is a long period of history, like the Victorian era."
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "DACHA",
-      "clue": "Russian country cottage",
-      "explanation": "A dacha is a holiday home in the Russian countryside."
-    },
-    {
-      "number": 8,
-      "direction": "DOWN",
-      "answer": "DAEMONS",
-      "clue": "Background processes, to a programmer",
-      "explanation": "In computing, a daemon is a program that runs quietly in the background."
-    },
-    {
-      "number": 9,
       "direction": "DOWN",
       "answer": "ATE",
       "clue": "Had dinner",
       "explanation": "ATE is the past tense of 'eat'."
     },
     {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GENT",
+      "clue": "Gentleman, informally",
+      "explanation": "Gent is short for gentleman."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ONLOOKERS",
+      "clue": "Spectators",
+      "explanation": "Onlookers watch without taking part."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AWAY",
+      "clue": "Not at home",
+      "explanation": "Away means absent, or at the opponent's ground."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "WITHSTAND",
+      "clue": "Resist",
+      "explanation": "To withstand is to endure without giving in."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "YENS",
+      "clue": "Yearnings",
+      "explanation": "Yens are longings."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SIRE",
+      "clue": "Father of a horse",
+      "explanation": "A sire is an animal's male parent; also \"Sire\" to a king."
+    },
+    {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "DAD",
-      "clue": "Father, informally",
-      "explanation": "DAD is an everyday word for father."
+      "answer": "ENLIGHTEN",
+      "clue": "Inform or educate",
+      "explanation": "To enlighten is to give someone understanding."
     },
     {
       "number": 11,
-      "direction": "ACROSS",
-      "answer": "ASCOT",
-      "clue": "Wide neck scarf, or a famous racecourse",
-      "explanation": "An ascot is a broad tie or scarf, named after Ascot racecourse in England."
+      "direction": "DOWN",
+      "answer": "IMP",
+      "clue": "Little devil",
+      "explanation": "An imp is a mischievous sprite or child."
     },
     {
       "number": 12,
-      "direction": "ACROSS",
-      "answer": "LIFETIME",
-      "clue": "Span from birth to death",
-      "explanation": "A lifetime is the whole length of someone's life."
+      "direction": "DOWN",
+      "answer": "GEEKS",
+      "clue": "Enthusiasts for tech",
+      "explanation": "Geeks are people keen on a specialist subject."
     },
     {
       "number": 13,
-      "direction": "DOWN",
-      "answer": "FRIEND",
-      "clue": "Pal",
-      "explanation": "A pal is a friend."
+      "direction": "ACROSS",
+      "answer": "TOME",
+      "clue": "Big book",
+      "explanation": "A tome is a large, heavy book."
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "ARMED",
-      "clue": "Carrying weapons",
-      "explanation": "To be armed is to be carrying a weapon."
+      "answer": "HAS",
+      "clue": "Owns",
+      "explanation": "Has is a form of have."
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "RATIONED",
-      "clue": "Shared out in limited amounts, as in wartime",
-      "explanation": "Food was rationed in wartime: each person got a fixed, small amount."
-    },
-    {
-      "number": 15,
-      "direction": "DOWN",
-      "answer": "RAM",
-      "clue": "Male sheep",
-      "explanation": "A ram is a male sheep; a female is a ewe."
+      "answer": "OPENS",
+      "clue": "Unlocks",
+      "explanation": "To open is to make something not closed."
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "ALOE",
-      "clue": "Soothing plant gel source",
-      "explanation": "Aloe vera gel is used to soothe sunburn and dry skin."
+      "answer": "NIT",
+      "clue": "Louse egg",
+      "explanation": "A nit is the egg of a louse."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "WOK",
+      "clue": "Stir-fry pan",
+      "explanation": "A wok is a bowl-shaped Chinese pan."
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "DEAL",
-      "clue": "Bargain",
-      "explanation": "A good deal is a bargain; to deal is also to hand out playing cards."
+      "answer": "WOVE",
+      "clue": "Made cloth on a loom",
+      "explanation": "Wove is the past tense of weave."
     },
     {
       "number": 18,
-      "direction": "ACROSS",
-      "answer": "ALIEN",
-      "clue": "Visitor from another planet",
-      "explanation": "In science fiction, an alien is a being from another world."
+      "direction": "DOWN",
+      "answer": "OVAL",
+      "clue": "Egg shape",
+      "explanation": "An oval is a rounded, elongated shape."
     },
     {
       "number": 19,
       "direction": "ACROSS",
-      "answer": "NET",
-      "clue": "Goal's back, or after-tax pay",
-      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+      "answer": "KITS",
+      "clue": "Sets of gear, or team strips",
+      "explanation": "A kit is a set of equipment or a sports uniform."
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "TRY",
-      "clue": "Have a go",
-      "explanation": "To have a go at something is to try it."
+      "answer": "STAY",
+      "clue": "Remain",
+      "explanation": "To stay is to not leave."
     },
     {
       "number": 21,
       "direction": "ACROSS",
-      "answer": "MOONS",
-      "clue": "Europa and Titan, for two",
-      "explanation": "Europa orbits Jupiter and Titan orbits Saturn: both are moons."
+      "answer": "OVERSTATE",
+      "clue": "Exaggerate",
+      "explanation": "To overstate is to say something is bigger than it is."
     },
     {
       "number": 22,
-      "direction": "ACROSS",
-      "answer": "TAR",
-      "clue": "Sticky black road material",
-      "explanation": "Tar is a thick, black, sticky substance used to surface roads."
+      "direction": "DOWN",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
     },
     {
       "number": 23,
-      "direction": "ACROSS",
-      "answer": "END",
-      "clue": "Finish",
-      "explanation": "The end of something is where it finishes."
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "SLY",
-      "clue": "Cunning, like a fox",
-      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+      "answer": "VARY",
+      "clue": "Change",
+      "explanation": "To vary is to differ."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "NAY",
+      "clue": "No, old-style",
+      "explanation": "Nay means no."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
     }
   ]
 }

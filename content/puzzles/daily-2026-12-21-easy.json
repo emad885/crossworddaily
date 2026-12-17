@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-21-easy",
+  "title": "Easy · Monday 21 December 2026",
+  "date": "2026-12-21",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##AGE",
+    "SOLED",
+    "OWING",
+    "LEVEE",
+    "ODE##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALIVE",
+      "clue": "Living, not dead",
+      "explanation": "Something alive is living."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GENE",
+      "clue": "Unit of heredity",
+      "explanation": "Genes are passed from parents to children and shape traits."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SOLED",
+      "clue": "Like resoled shoes",
+      "explanation": "Soled means fitted with soles."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SOLO",
+      "clue": "Done alone",
+      "explanation": "A solo is a performance by one person."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "OWED",
+      "clue": "Had a debt",
+      "explanation": "Owed means needed to pay back."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "OWING",
+      "clue": "Still to be paid",
+      "explanation": "Money owing has not been paid yet."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "LEVEE",
+      "clue": "Riverbank wall against floods",
+      "explanation": "A levee is an embankment that stops a river overflowing."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "sports-easy-2",
+  "title": "Sports · Easy 2",
+  "difficulty": "EASY",
+  "category": "sports",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BLAB",
+    "#YOGA",
+    "BLURT",
+    "EASE#",
+    "TWEE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BLAB",
+      "clue": "Spill a secret",
+      "explanation": "To blab is to talk carelessly."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BYLAW",
+      "clue": "Local rule",
+      "explanation": "A bylaw is a rule made by a local authority."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LOUSE",
+      "clue": "Tiny pest in hair",
+      "explanation": "A louse is a small insect that lives on animals."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "AGREE",
+      "clue": "Say yes to",
+      "explanation": "To agree is to share an opinion."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BAT",
+      "clue": "Cricket club",
+      "explanation": "A bat hits the ball; it's also a flying mammal."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "YOGA",
+      "clue": "Stretching practice",
+      "explanation": "Yoga is exercise with poses and breathing."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "BLURT",
+      "clue": "Say without thinking",
+      "explanation": "To blurt is to speak suddenly."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "BET",
+      "clue": "Wager",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "EASE",
+      "clue": "Comfort",
+      "explanation": "Ease is freedom from difficulty."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TWEE",
+      "clue": "Overly cute",
+      "explanation": "Twee means sweet in an excessive way."
+    }
+  ]
+}

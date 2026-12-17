@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-24-easy",
+  "title": "Easy · Thursday 24 December 2026",
+  "date": "2026-12-24",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##DIE",
+    "ARENA",
+    "CULTS",
+    "ENVOY",
+    "SEE##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DIE",
+      "clue": "Cube with spots, used in games",
+      "explanation": "A die (plural dice) is rolled in board games."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DELVE",
+      "clue": "Dig deeply into a subject",
+      "explanation": "To delve is to research or search thoroughly."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EASY",
+      "clue": "Not difficult",
+      "explanation": "Easy means simple to do, like this puzzle!"
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ARENA",
+      "clue": "Stadium for sports or concerts",
+      "explanation": "An arena is a large enclosed space for events."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ACES",
+      "clue": "Top cards in a deck",
+      "explanation": "Aces are the highest-ranking cards in many card games."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RUNE",
+      "clue": "Ancient letter, carved in stone",
+      "explanation": "Runes were letters used by early Germanic peoples like the Vikings."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "CULTS",
+      "clue": "Devoted followings, like those for certain films",
+      "explanation": "A cult can be a small religious group or a devoted fan following."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ENVOY",
+      "clue": "Diplomatic messenger",
+      "explanation": "An envoy is someone sent to represent a government."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "food-easy-2",
+  "title": "Food · Easy 2",
+  "difficulty": "EASY",
+  "category": "food",
+  "author": "Crossword Daily",
+  "grid": [
+    "#EGG#",
+    "ARRAY",
+    "IRATE",
+    "ROPES",
+    "#RED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "EGG",
+      "clue": "Hen's product",
+      "explanation": "Hens lay eggs."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ERROR",
+      "clue": "Mistake",
+      "explanation": "An error is something done wrongly."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GRAPE",
+      "clue": "Wine fruit",
+      "explanation": "Grapes grow in bunches and make wine."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "GATED",
+      "clue": "Behind a locked entrance",
+      "explanation": "Gated means closed off by a gate."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ARRAY",
+      "clue": "Impressive range or display",
+      "explanation": "An array is an ordered arrangement or a wide selection."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "IRATE",
+      "clue": "Very angry",
+      "explanation": "Irate means furious."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ROPES",
+      "clue": "Thick cords",
+      "explanation": "Ropes are strong cords."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    }
+  ]
+}

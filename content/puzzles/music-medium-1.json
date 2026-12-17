@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "music-medium-1",
+  "title": "Music · Medium 1",
+  "difficulty": "MEDIUM",
+  "category": "music",
+  "author": "Crossword Daily",
+  "grid": [
+    "#KEY#RAT#",
+    "DICE#AREA",
+    "UNHAPPIER",
+    "ODORS#ANT",
+    "###SAY###",
+    "BUS#LITHE",
+    "EPHEMERAL",
+    "DOOR#LINK",
+    "#NOR#DOG#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "KEY",
+      "clue": "Piano part, or lock opener",
+      "explanation": "A key opens locks; pianos have keys."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "KIND",
+      "clue": "Caring",
+      "explanation": "Kind means considerate."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ECHO",
+      "clue": "Repeated sound in a canyon",
+      "explanation": "An echo is a reflected sound."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YEARS",
+      "clue": "Birthdays count them",
+      "explanation": "Years are periods of 12 months."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "RAT",
+      "clue": "Rodent",
+      "explanation": "A rat is a large rodent."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "RAP",
+      "clue": "Rhythmic spoken music",
+      "explanation": "Rap is a style of music; a rap is also a sharp knock."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TEEN",
+      "clue": "Adolescent",
+      "explanation": "A teen is aged 13 to 19."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DICE",
+      "clue": "Chop finely, or game cubes",
+      "explanation": "To dice is to cut into cubes; dice are rolled in games."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DUO",
+      "clue": "Pair of performers",
+      "explanation": "A duo is two people together."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "UNHAPPIER",
+      "clue": "More miserable",
+      "explanation": "Unhappier means sadder."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "PSALM",
+      "clue": "Sacred song",
+      "explanation": "A psalm is a hymn from the Bible."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ODORS",
+      "clue": "Smells",
+      "explanation": "Odors (odours) are scents."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ANT",
+      "clue": "Picnic pest",
+      "explanation": "Ants are small insects that often find picnics."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "SAY",
+      "clue": "Speak",
+      "explanation": "To say is to utter words."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "YIELD",
+      "clue": "Give way",
+      "explanation": "To yield is to surrender, or the amount produced."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "BUS",
+      "clue": "Double-decker, for one",
+      "explanation": "A bus is a large road vehicle for passengers."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "UPON",
+      "clue": "On top of",
+      "explanation": "Upon means on."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "SHOO",
+      "clue": "Go away!",
+      "explanation": "Shoo! drives off an animal."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "LITHE",
+      "clue": "Supple",
+      "explanation": "Lithe means flexible and graceful."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TRIO",
+      "clue": "Three musicians",
+      "explanation": "A trio is a group of three."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "HANG",
+      "clue": "Suspend",
+      "explanation": "To hang is to attach from above."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ELK",
+      "clue": "Large deer",
+      "explanation": "The elk is a big deer."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "EPHEMERAL",
+      "clue": "Short-lived",
+      "explanation": "Ephemeral means lasting a very short time."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "DOOR",
+      "clue": "Entrance",
+      "explanation": "A door opens into a room."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "LINK",
+      "clue": "Chain part, or web connection",
+      "explanation": "A link joins things together."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "DOG",
+      "clue": "Man's best friend",
+      "explanation": "The dog is a loyal pet."
+    }
+  ]
+}

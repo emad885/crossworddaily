@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-29-easy",
+  "title": "Easy · Tuesday 29 December 2026",
+  "date": "2026-12-29",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#LEAF",
+    "#UNTO",
+    "ARDOR",
+    "DEEM#",
+    "ODDS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "LEAF",
+      "clue": "Green part of a plant",
+      "explanation": "A leaf is a flat green part growing from a stem."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "LURED",
+      "clue": "Tempted in",
+      "explanation": "Lured means attracted, often with bait."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ENDED",
+      "clue": "Finished",
+      "explanation": "Ended is the past tense of end."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ATOMS",
+      "clue": "Tiny building blocks of matter",
+      "explanation": "Atoms are the basic units that all matter is made from."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "FOR",
+      "clue": "In favour of",
+      "explanation": "For can mean supporting something, as in \"votes for\"."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "UNTO",
+      "clue": "\"Do ___ others...\"",
+      "explanation": "Unto is an old word for \"to\"."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ARDOR",
+      "clue": "Great enthusiasm or passion",
+      "explanation": "Ardor (ardour in British spelling) means strong feeling or eagerness."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DEEM",
+      "clue": "Consider or judge",
+      "explanation": "To deem is to regard something in a certain way."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ODDS",
+      "clue": "Chances of winning",
+      "explanation": "Odds are the likelihood of something happening."
+    }
+  ]
+}

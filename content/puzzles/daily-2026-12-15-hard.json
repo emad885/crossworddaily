@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-15-hard",
+  "title": "Hard · Tuesday 15 December 2026",
+  "date": "2026-12-15",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "DIE####TRIPS#",
+    "ONLY##DOUBLE#",
+    "OVOID#IMPEACH",
+    "DIPPING#EXTRA",
+    "ATE#SEIZE#EEL",
+    "DEDICATE#ONTO",
+    "###FOR#ROW###",
+    "SHES#BOOKLETS",
+    "TUX#HYPER#NAP",
+    "AMINO#EDAMAME",
+    "GELATIN#SUMAC",
+    "#REVELS##DELI",
+    "#IDYLL####LEE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DIE",
+      "clue": "One of a pair of dice",
+      "explanation": "DIE is the singular of 'dice'."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DOODAD",
+      "clue": "Thingummy",
+      "explanation": "A doodad is a gadget whose name escapes you."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INVITE",
+      "clue": "Ask over",
+      "explanation": "To invite is to request someone's presence."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ELOPED",
+      "clue": "Ran off to wed",
+      "explanation": "Eloped means left secretly to marry."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "TRIPS",
+      "clue": "Stumbles",
+      "explanation": "Trips are journeys, or falls."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TOM",
+      "clue": "Male cat",
+      "explanation": "A tom is a male cat."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RUPEE",
+      "clue": "Indian currency",
+      "explanation": "The rupee is India's currency."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "IBEX",
+      "clue": "Alpine goat",
+      "explanation": "An ibex is a wild mountain goat."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "PLATEN",
+      "clue": "Typewriter roller",
+      "explanation": "A platen holds paper."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SECRET",
+      "clue": "Hush-hush",
+      "explanation": "A secret is kept hidden."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "ONLY",
+      "clue": "Sole",
+      "explanation": "Only means alone."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "YIP",
+      "clue": "Small bark",
+      "explanation": "A yip is a high-pitched bark."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "DOUBLE",
+      "clue": "Lookalike",
+      "explanation": "A double is a person who looks just like another."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "DIGIT",
+      "clue": "Any number from 0 to 9",
+      "explanation": "A digit is a single numeral; it can also mean a finger or toe."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "OVOID",
+      "clue": "Egg-shaped",
+      "explanation": "Ovoid means oval."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "DISCO",
+      "clue": "Seventies dance floor",
+      "explanation": "Disco is dance music of the 1970s."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "IMPEACH",
+      "clue": "Charge an official",
+      "explanation": "To impeach is to accuse of misconduct."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "HALO",
+      "clue": "Angel's ring",
+      "explanation": "A halo is a circle of light over a head."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "DIPPING",
+      "clue": "Dunking",
+      "explanation": "Dipping means plunging briefly."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "NEARBY",
+      "clue": "Within reach",
+      "explanation": "Nearby means close."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "EXTRA",
+      "clue": "Film background player",
+      "explanation": "An extra has a non-speaking part."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "SEIZE",
+      "clue": "Grab",
+      "explanation": "To seize is to take hold."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ZEROED",
+      "clue": "Aimed (in)",
+      "explanation": "Zeroed in means focused."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "DEDICATE",
+      "clue": "Devote",
+      "explanation": "To dedicate is to commit fully."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "IFS",
+      "clue": "Conditions",
+      "explanation": "Ifs are uncertainties."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ONTO",
+      "clue": "Up and on top of",
+      "explanation": "Onto means moving to a position on something."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "OWL",
+      "clue": "Night hunter that hoots",
+      "explanation": "The owl is a nocturnal bird."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "FOR",
+      "clue": "In favour of",
+      "explanation": "If you're for an idea, you support it."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ROW",
+      "clue": "Line of seats, or a quarrel",
+      "explanation": "A row is a line; said differently, it's an argument."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "OKRAS",
+      "clue": "Gumbo pods",
+      "explanation": "Okra is a green pod vegetable."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "SHES",
+      "clue": "Female animals",
+      "explanation": "She is the female pronoun."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "STAG",
+      "clue": "Buck",
+      "explanation": "A stag is a male deer."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "HUMERI",
+      "clue": "Upper arm bones",
+      "explanation": "Humeri is the plural of humerus."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "EXILED",
+      "clue": "Banished",
+      "explanation": "Exiled means sent away from home."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "BOOKLETS",
+      "clue": "Pamphlets",
+      "explanation": "Booklets are small books."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "OPENS",
+      "clue": "Unlocks",
+      "explanation": "To open is to make something not closed."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "ENAMEL",
+      "clue": "Tooth coating",
+      "explanation": "Enamel is the hard surface of teeth."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "TAMALE",
+      "clue": "Corn-husk dish",
+      "explanation": "A tamale is a Mexican food."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "SPECIE",
+      "clue": "Coins",
+      "explanation": "Specie is money in coin."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "TUX",
+      "clue": "Black-tie wear",
+      "explanation": "A tux is a tuxedo."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "HYPER",
+      "clue": "Overexcited",
+      "explanation": "Hyper means highly energetic."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "HOTEL",
+      "clue": "Place to check in",
+      "explanation": "A hotel offers rooms."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "NAP",
+      "clue": "Forty winks",
+      "explanation": "A nap is a short sleep."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "AMINO",
+      "clue": "___ acid (protein building block)",
+      "explanation": "Amino acids combine to form proteins."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "NAVY",
+      "clue": "Fleet",
+      "explanation": "A navy is a sea force; navy is also a dark blue."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "EDAMAME",
+      "clue": "Steamed soybeans",
+      "explanation": "Edamame are young soybeans in the pod."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "MUD",
+      "clue": "Wet earth",
+      "explanation": "Mud is soft, wet soil."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "GELATIN",
+      "clue": "Jelly setter",
+      "explanation": "Gelatin is a setting agent."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "SUMAC",
+      "clue": "Tangy spice",
+      "explanation": "Sumac is a red spice."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "REVELS",
+      "clue": "Festivities",
+      "explanation": "Revels are celebrations."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "DELI",
+      "clue": "Sandwich shop",
+      "explanation": "A deli sells prepared foods."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "IDYLL",
+      "clue": "Blissful scene",
+      "explanation": "An idyll is a peaceful, happy time."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "animals-easy-2",
+  "title": "Animals · Easy 2",
+  "difficulty": "EASY",
+  "category": "animals",
+  "author": "Crossword Daily",
+  "grid": [
+    "#RAT#",
+    "PENAL",
+    "EAGLE",
+    "ALLOT",
+    "#MEN#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "RAT",
+      "clue": "Large rodent",
+      "explanation": "A rat is a long-tailed rodent."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "REALM",
+      "clue": "Kingdom",
+      "explanation": "A realm is a kingdom or field."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ANGLE",
+      "clue": "Corner measured in degrees",
+      "explanation": "An angle is the space between two meeting lines."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TALON",
+      "clue": "Bird's claw",
+      "explanation": "A talon is a claw of a bird of prey."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PENAL",
+      "clue": "Of punishment",
+      "explanation": "Penal relates to punishment, as in penal code."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PEA",
+      "clue": "Green pod veg",
+      "explanation": "A pea is a small round green vegetable."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "EAGLE",
+      "clue": "Bird of prey",
+      "explanation": "The eagle is a large hunting bird."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ALLOT",
+      "clue": "Share out",
+      "explanation": "To allot is to give out portions."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    }
+  ]
+}

@@ -8,24 +8,44 @@ with explanations, streaks and stats. Ad-supported, with a one-time purchase to 
 Requires JDK 17+ and the Android SDK (Android Studio sets this up).
 
 ```bash
-./gradlew :core:puzzle:test     # fast pure-Kotlin puzzle engine tests
+./gradlew test                  # all unit tests (JVM + Robolectric)
 ./gradlew :app:assembleDebug    # debug APK in app/build/outputs/apk/debug/
 ./gradlew :app:lintDebug        # Android lint
+./gradlew :app:bundleRelease    # signed release bundle (needs keystore.properties)
 ```
+
+## Configuration
+
+Set these in `~/.gradle/gradle.properties` (or the project's `gradle.properties`).
+Empty values fall back to safe defaults, so the app builds out of the box.
+
+| Property | Default when empty |
+|---|---|
+| `crossword.admob.appId` | Google's sample AdMob app ID |
+| `crossword.admob.banner` / `.interstitial` / `.rewarded` | Google test ad units |
+| `crossword.feedUrl` | Remote puzzle feed off; only bundled puzzles |
+| `crossword.privacyPolicyUrl` | "Privacy policy" link hidden in Settings |
+
+Release signing reads `keystore.properties` (copy `keystore.properties.example`; never commit it).
+See [docs/release/release-checklist.md](docs/release/release-checklist.md).
 
 ## Project layout
 
 | Module | What it is |
 |---|---|
-| `:app` | Android entry point: activity, theme, (later) navigation and DI wiring |
+| `:app` | Entry point: activity, navigation shell, DI wiring, splash, icon |
 | `:core:puzzle` | Pure Kotlin puzzle model, file format, parser, validator and play rules – no Android code |
-| `:core:data` | Room database (puzzles, progress), DataStore settings, bundled-puzzle import, repositories |
-| `:core:ui` | Shared theme (including grid colours) and icons |
-| `:feature:puzzle` | Puzzle screen: grid, clue bar, in-app keyboard, ViewModel, navigation route |
+| `:core:data` | Room, DataStore, repositories (puzzles, progress, settings, hints, premium), stats, remote feed sync |
+| `:core:ui` | Shared theme, icons and components (puzzle cards, formatting) |
+| `:core:sync` | WorkManager jobs: daily feed sync and evening reminder notification |
+| `:core:ads` | AdMob + UMP consent: banner, interstitial policy, rewarded hints |
+| `:core:billing` | Play Billing: the one-time "remove ads" purchase |
+| `:feature:puzzle` | Puzzle screen: grid, clues, keyboard, hints, explanations, solved screen |
+| `:feature:home` | Today screen and onboarding |
+| `:feature:archive` | Past dailies and themed packs |
+| `:feature:stats` | Streaks, totals, calendar |
+| `:feature:settings` | Preferences, Premium, privacy choices |
 | `:tools:generator` | Offline puzzle generator CLI – never shipped in the app ([docs/puzzle-pipeline.md](docs/puzzle-pipeline.md)) |
-
-Planned modules, added when the feature needs them: `:core:billing`, `:core:ads` and
-more `:feature:*` screens (home, archive, stats, settings).
 
 Puzzle content lives in `content/`: drafts, the clue bank, finished puzzles and review sheets.
 

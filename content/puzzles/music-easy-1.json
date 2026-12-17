@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "music-easy-1",
+  "title": "Music · Easy 1",
+  "difficulty": "EASY",
+  "category": "music",
+  "author": "Crossword Daily",
+  "grid": [
+    "##BOW",
+    "ALIBI",
+    "ROBOT",
+    "ISLES",
+    "ATE##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BOW",
+      "clue": "Violinist's stick",
+      "explanation": "A bow is drawn across strings; to bow is to bend forward."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BIBLE",
+      "clue": "Holy book",
+      "explanation": "The Bible is the Christian scripture; also an essential guide."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "OBOE",
+      "clue": "Woodwind with a double reed",
+      "explanation": "The oboe is a woodwind instrument."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "WITS",
+      "clue": "Mental sharpness",
+      "explanation": "Your wits are your intelligence."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ALIBI",
+      "clue": "Proof you were elsewhere",
+      "explanation": "An alibi shows you weren't at the scene of a crime."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ARIA",
+      "clue": "Opera solo",
+      "explanation": "An aria is a song for one voice in an opera."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LOST",
+      "clue": "Can't find the way",
+      "explanation": "Lost means unable to find your way."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ROBOT",
+      "clue": "Machine that does tasks",
+      "explanation": "A robot is an automatic machine."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ISLES",
+      "clue": "Small islands",
+      "explanation": "Isles are islands."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had a meal",
+      "explanation": "Ate is the past tense of eat."
+    }
+  ]
+}

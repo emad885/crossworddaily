@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-30-easy",
+  "title": "Easy · Wednesday 30 December 2026",
+  "date": "2026-12-30",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##FED",
+    "SERVE",
+    "PREEN",
+    "AGENT",
+    "NOD##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FED",
+      "clue": "Gave food to",
+      "explanation": "Fed is the past tense of feed."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FREED",
+      "clue": "Let go",
+      "explanation": "Freed means released or set free."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EVEN",
+      "clue": "Like 2, 4 or 6",
+      "explanation": "Even numbers can be divided exactly by two."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DENT",
+      "clue": "Small dip in a car door",
+      "explanation": "A dent is a hollow made by a knock."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SERVE",
+      "clue": "Start a tennis point",
+      "explanation": "In tennis, the serve begins each point."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SPAN",
+      "clue": "Length from end to end",
+      "explanation": "A span is the full extent of something, like a bridge."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ERGO",
+      "clue": "Therefore, in Latin",
+      "explanation": "Ergo means \"therefore\", as in \"I think, ergo I am\"."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "PREEN",
+      "clue": "Tidy feathers",
+      "explanation": "Birds preen to clean and arrange their feathers."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AGENT",
+      "clue": "Spy, or someone who finds actors work",
+      "explanation": "An agent can be a secret spy or a person who represents an actor or writer."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "NOD",
+      "clue": "Say yes without words",
+      "explanation": "To nod is to move your head up and down to agree."
+    }
+  ]
+}

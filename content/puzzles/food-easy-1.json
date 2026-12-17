@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "food-easy-1",
+  "title": "Food · Easy 1",
+  "difficulty": "EASY",
+  "category": "food",
+  "author": "Crossword Daily",
+  "grid": [
+    "#JAM#",
+    "BEBOP",
+    "OLIVE",
+    "OLDER",
+    "#YES#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "JAM",
+      "clue": "Fruit spread",
+      "explanation": "Jam is fruit boiled with sugar."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "JELLY",
+      "clue": "Wobbly dessert",
+      "explanation": "Jelly is a set, fruit-flavoured dessert."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ABIDE",
+      "clue": "Put up with",
+      "explanation": "To abide something is to tolerate it."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MOVES",
+      "clue": "Chess turns",
+      "explanation": "Moves are actions, such as in a game."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "BEBOP",
+      "clue": "Fast jazz style",
+      "explanation": "Bebop is a lively form of jazz from the 1940s."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BOO",
+      "clue": "Ghost's word",
+      "explanation": "Boo! is used to startle or to show disapproval."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "OLIVE",
+      "clue": "Small fruit for oil",
+      "explanation": "Olives are pressed to make olive oil."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "OLDER",
+      "clue": "More aged",
+      "explanation": "Older means having lived longer."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    }
+  ]
+}

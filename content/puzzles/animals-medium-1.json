@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "animals-medium-1",
+  "title": "Animals · Medium 1",
+  "difficulty": "MEDIUM",
+  "category": "animals",
+  "author": "Crossword Daily",
+  "grid": [
+    "CAT###RAG",
+    "OCEAN#OWL",
+    "WEAVE#BAA",
+    "###OTHERS",
+    "SARI#ODDS",
+    "TRADER###",
+    "REF#ASIDE",
+    "ANT#RELAY",
+    "WAS###LYE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CAT",
+      "clue": "Purring pet",
+      "explanation": "A cat is a small furry pet."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "COW",
+      "clue": "Milk producer",
+      "explanation": "A cow is a female cattle animal."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "RAG",
+      "clue": "Old cloth",
+      "explanation": "A rag is a scrap of cloth."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ROBED",
+      "clue": "Dressed in a gown",
+      "explanation": "Robed means wearing a robe."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AWARD",
+      "clue": "Prize",
+      "explanation": "An award is given for achievement."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "GLASS",
+      "clue": "Window material",
+      "explanation": "Glass is transparent and brittle."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "OCEAN",
+      "clue": "Atlantic or Pacific",
+      "explanation": "An ocean is a vast sea."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "AVOID",
+      "clue": "Steer clear of",
+      "explanation": "To avoid is to keep away from."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "OWL",
+      "clue": "Night hunter that hoots",
+      "explanation": "The owl is a nocturnal bird."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "WEAVE",
+      "clue": "Make cloth on a loom",
+      "explanation": "To weave is to interlace threads."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "BAA",
+      "clue": "Sheep's call",
+      "explanation": "Baa is the sound a sheep makes."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "OTHERS",
+      "clue": "The rest",
+      "explanation": "Others means the remaining ones."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "HORSE",
+      "clue": "Jockey's mount",
+      "explanation": "A horse is ridden in races."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "SARI",
+      "clue": "Indian wrap-around dress",
+      "explanation": "A sari is a long cloth draped as a dress, worn in South Asia."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "STRAW",
+      "clue": "Drinking tube",
+      "explanation": "A straw is a tube for sipping drinks."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "ARENA",
+      "clue": "Stadium for sports or concerts",
+      "explanation": "An arena is a large enclosed space for events."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "RAFTS",
+      "clue": "Flat floating craft",
+      "explanation": "Rafts are flat platforms that float."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ODDS",
+      "clue": "Chances of winning",
+      "explanation": "Odds are the likelihood of something happening."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "TRADER",
+      "clue": "Merchant",
+      "explanation": "A trader buys and sells goods."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "EAR",
+      "clue": "Hearing organ",
+      "explanation": "You hear with your ears."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "REF",
+      "clue": "Match official, for short",
+      "explanation": "A ref is a referee."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ASIDE",
+      "clue": "Remark to the audience",
+      "explanation": "An aside is a comment not meant for everyone."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "DAY",
+      "clue": "Twenty-four hours",
+      "explanation": "A day is 24 hours."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ANT",
+      "clue": "Picnic pest",
+      "explanation": "Ants are small insects that often find picnics."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "RELAY",
+      "clue": "Baton race",
+      "explanation": "In a relay, team members run in turn."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "WAS",
+      "clue": "Existed",
+      "explanation": "Was is a past form of be."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "LYE",
+      "clue": "Strong alkali for soap",
+      "explanation": "Lye is a caustic solution used in soap making."
+    }
+  ]
+}

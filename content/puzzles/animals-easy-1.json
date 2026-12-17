@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "animals-easy-1",
+  "title": "Animals · Easy 1",
+  "difficulty": "EASY",
+  "category": "animals",
+  "author": "Crossword Daily",
+  "grid": [
+    "#SCAR",
+    "#PUMA",
+    "DATUM",
+    "ARES#",
+    "MERE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "SCAR",
+      "clue": "Mark from a healed wound",
+      "explanation": "A scar remains after a cut heals."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "SPARE",
+      "clue": "Extra",
+      "explanation": "Spare means additional."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CUTER",
+      "clue": "More adorable",
+      "explanation": "Cuter means more charming."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "AMUSE",
+      "clue": "Make laugh",
+      "explanation": "To amuse is to entertain."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "RAM",
+      "clue": "Male sheep",
+      "explanation": "A ram is a male sheep."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "PUMA",
+      "clue": "Mountain lion",
+      "explanation": "A puma is a big wild cat of the Americas."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "DATUM",
+      "clue": "Single piece of data",
+      "explanation": "Datum is the singular of data."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "DAM",
+      "clue": "Beaver's barrier",
+      "explanation": "A dam holds back water."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ARES",
+      "clue": "Greek god of war",
+      "explanation": "Ares was the Greek god of war (Roman Mars)."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "MERE",
+      "clue": "Only",
+      "explanation": "Mere means nothing more than."
+    }
+  ]
+}

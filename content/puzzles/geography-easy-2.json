@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "geography-easy-2",
+  "title": "Geography · Easy 2",
+  "difficulty": "EASY",
+  "category": "geography",
+  "author": "Crossword Daily",
+  "grid": [
+    "MAP##",
+    "ALIBI",
+    "USERS",
+    "LOCAL",
+    "##EYE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "MAP",
+      "clue": "Atlas page",
+      "explanation": "A map shows the layout of an area."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "MAUL",
+      "clue": "Savage, as a bear might",
+      "explanation": "To maul is to attack and injure."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALSO",
+      "clue": "As well",
+      "explanation": "Also means too."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "PIECE",
+      "clue": "Slice or portion",
+      "explanation": "A piece is part of something."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ALIBI",
+      "clue": "Proof you were elsewhere",
+      "explanation": "An alibi shows you weren't at the scene of a crime."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "BRAY",
+      "clue": "Donkey's call",
+      "explanation": "A bray is the loud cry of a donkey."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ISLE",
+      "clue": "Small island",
+      "explanation": "An isle is an island, usually a small one."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "USERS",
+      "clue": "People using an app",
+      "explanation": "Users are people who use something."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "LOCAL",
+      "clue": "Nearby",
+      "explanation": "Local means from your area."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Window to the soul",
+      "explanation": "You see with your eyes."
+    }
+  ]
+}

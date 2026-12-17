@@ -6,210 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "FOR##HAW#",
-    "ERA#DACHA",
-    "DAD#ASCOT",
-    "#LIFETIME",
-    "##ARMED##",
-    "RATIONED#",
-    "ALIEN#NET",
-    "MOONS#TAR",
-    "#END##SLY"
+    "AGO##AWAY",
+    "TEN##SIRE",
+    "ENLIGHTEN",
+    "#TOME#HAS",
+    "##OPENS##",
+    "WOK#KITS#",
+    "OVERSTATE",
+    "VARY##NAY",
+    "ELSE##DYE"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "FOR",
+      "answer": "AGO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
-      "direction": "DOWN",
-      "answer": "FED",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 2,
-      "direction": "DOWN",
-      "answer": "ORAL",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 3,
-      "direction": "DOWN",
-      "answer": "RADIATION",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "HAW",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 4,
-      "direction": "DOWN",
-      "answer": "HASTEN",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 5,
-      "direction": "DOWN",
-      "answer": "ACCIDENTS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 6,
-      "direction": "DOWN",
-      "answer": "WHOM",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 7,
-      "direction": "ACROSS",
-      "answer": "ERA",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "DACHA",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 8,
-      "direction": "DOWN",
-      "answer": "DAEMONS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 9,
       "direction": "DOWN",
       "answer": "ATE",
       "clue": "",
       "explanation": ""
     },
     {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GENT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ONLOOKERS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AWAY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ASH",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "WITHSTAND",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "YENS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TEN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SIRE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "DAD",
+      "answer": "ENLIGHTEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "ACROSS",
-      "answer": "ASCOT",
+      "direction": "DOWN",
+      "answer": "IMP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
-      "direction": "ACROSS",
-      "answer": "LIFETIME",
+      "direction": "DOWN",
+      "answer": "GEEKS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
-      "direction": "DOWN",
-      "answer": "FRIEND",
+      "direction": "ACROSS",
+      "answer": "TOME",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "ARMED",
+      "answer": "HAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "RATIONED",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 15,
-      "direction": "DOWN",
-      "answer": "RAM",
+      "answer": "OPENS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "ALOE",
+      "answer": "NIT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "WOK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "DEAL",
+      "answer": "WOVE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
-      "direction": "ACROSS",
-      "answer": "ALIEN",
+      "direction": "DOWN",
+      "answer": "OVAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "ACROSS",
-      "answer": "NET",
+      "answer": "KITS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "TRY",
+      "answer": "STAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "ACROSS",
-      "answer": "MOONS",
+      "answer": "OVERSTATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
-      "direction": "ACROSS",
-      "answer": "TAR",
+      "direction": "DOWN",
+      "answer": "RYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
-      "direction": "ACROSS",
-      "answer": "END",
+      "direction": "DOWN",
+      "answer": "EYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "SLY",
+      "answer": "VARY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "NAY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ELSE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "DYE",
       "clue": "",
       "explanation": ""
     }

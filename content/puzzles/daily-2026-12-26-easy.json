@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-26-easy",
+  "title": "Easy · Saturday 26 December 2026",
+  "date": "2026-12-26",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##FIT",
+    "ATONE",
+    "MOLTS",
+    "PILOT",
+    "SLY##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FIT",
+      "clue": "In good shape",
+      "explanation": "Someone who is fit is healthy and in good physical condition."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FOLLY",
+      "clue": "Foolish act",
+      "explanation": "Folly means foolishness; it can also be a decorative garden building."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TEST",
+      "clue": "Exam",
+      "explanation": "A test, like an exam, checks what you know."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ATONE",
+      "clue": "Make up for a wrong",
+      "explanation": "To atone is to make amends for something you did wrong."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "AMPS",
+      "clue": "Guitar speakers, for short",
+      "explanation": "Amps is short for amplifiers, which make instruments louder."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TOIL",
+      "clue": "Hard work",
+      "explanation": "Toil is long, tiring work."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "MOLTS",
+      "clue": "Sheds feathers or skin",
+      "explanation": "An animal molts (moults) when it sheds its outer covering."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PILOT",
+      "clue": "Plane flyer",
+      "explanation": "A pilot flies an aircraft."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning",
+      "explanation": "Sly means clever in a sneaky way, like a fox."
+    }
+  ]
+}

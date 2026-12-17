@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-15-medium",
+  "title": "Medium · Tuesday 15 December 2026",
+  "date": "2026-12-15",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#TOP##BAA",
+    "FOREGOING",
+    "INANIMATE",
+    "GEL#RISE#",
+    "###VAT###",
+    "#DEAF#OHS",
+    "SEMIFINAL",
+    "EMINENTLY",
+    "TOT##NOT#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "TOP",
+      "clue": "Highest point",
+      "explanation": "The top is the uppermost part."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "TONE",
+      "clue": "Pitch or mood",
+      "explanation": "Tone is the quality of a sound or attitude."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ORAL",
+      "clue": "Spoken rather than written",
+      "explanation": "An oral exam is spoken, not written."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "PEN",
+      "clue": "Writing tool",
+      "explanation": "A pen writes in ink."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "BAA",
+      "clue": "Sheep's call",
+      "explanation": "Baa is the sound a sheep makes."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BIAS",
+      "clue": "Unfair leaning",
+      "explanation": "Bias is a tendency to favour one side."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ANTE",
+      "clue": "Poker stake",
+      "explanation": "An ante is the bet each player puts in before a hand is dealt."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "FOREGOING",
+      "clue": "Previously mentioned",
+      "explanation": "The foregoing is what has just been said."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "FIG",
+      "clue": "Sweet fruit, often dried",
+      "explanation": "A fig is a soft, sweet fruit full of tiny seeds."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "GIRAFFE",
+      "clue": "Tallest animal",
+      "explanation": "The giraffe is the tallest land animal."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "OMIT",
+      "clue": "Leave out",
+      "explanation": "To omit is to exclude."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "INANIMATE",
+      "clue": "Lifeless, like a rock",
+      "explanation": "Inanimate means not alive."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "GEL",
+      "clue": "Hair-styling product",
+      "explanation": "Gel is a jelly-like product used to style hair."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "RISE",
+      "clue": "Go up",
+      "explanation": "To rise is to move upward."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "VAT",
+      "clue": "Large tank",
+      "explanation": "A vat holds liquids, as in brewing."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "VAIN",
+      "clue": "Conceited",
+      "explanation": "Vain means too proud of your looks."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "DEAF",
+      "clue": "Unable to hear",
+      "explanation": "Deaf means without hearing."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "DEMO",
+      "clue": "Trial version of a song or game",
+      "explanation": "A demo is a demonstration recording or sample."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "EMIT",
+      "clue": "Give off",
+      "explanation": "To emit is to send out, like light or smoke."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "OHS",
+      "clue": "Sounds of surprise",
+      "explanation": "Ohs are exclamations."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "ONTO",
+      "clue": "Up and on top of",
+      "explanation": "Onto means moving to a position on something."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "HALT",
+      "clue": "Stop",
+      "explanation": "To halt is to come to a stop."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SEMIFINAL",
+      "clue": "Round before the final",
+      "explanation": "A semifinal decides who reaches the final."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "INN",
+      "clue": "Country pub with rooms",
+      "explanation": "An inn offers food, drink and lodging."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "EMINENTLY",
+      "clue": "Highly, as in \"___ sensible\"",
+      "explanation": "Eminently means to a notable degree."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "TOT",
+      "clue": "Small child",
+      "explanation": "A tot is a toddler; also a small drink."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "NOT",
+      "clue": "Negative word",
+      "explanation": "Not makes a statement negative."
+    }
+  ]
+}

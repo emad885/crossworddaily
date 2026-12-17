@@ -3,83 +3,87 @@
 `daily-2026-12-18-hard` · HARD · 13×13
 
 ```
-█ A G O █ █ █ C O D D L E
-G U R U █ █ F U T U R E S
-O D O R █ F A R T H E S T
-T I P █ S L I D E █ D I E
-T O E N A I L █ R I G O R
-A S S U R E █ █ █ T E N S
-█ █ █ R I D █ A R E █ █ █
-A M P S █ █ █ L E M M A S
-B A L E S █ F A L S E S T
-S P A █ E V E R Y █ E K E
-U P S T R E A M █ A K I N
-R E M O V E R █ █ G E N T
-D R A P E R █ █ █ E R G █
+S E C T █ C R Y █ A T E █
+O V E R S H O E █ M A Y O
+D E L I M I T S █ A X E D
+S N I P E █ █ █ A S I D E
+█ █ B O L S T E R S █ █ █
+M E A S L I E S T █ E N D
+O A T █ █ G A S █ █ D U O
+O R E █ T H R A S H I N G
+█ █ █ P U S S Y C A T █ █
+B L U R B █ █ █ A B A S H
+E A S E █ T E R R I B L E
+E V E S █ W R E S T L E R
+█ A D S █ O A F █ S E W S
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | AGO | Back in time | AGO means before now, as in 'two years ago'. |
-| 4 | CODDLE | Treat too softly | To coddle someone is to over-protect or pamper them. |
-| 10 | GURU | Wise teacher | A guru is a spiritual teacher, or any respected expert. |
-| 11 | FUTURES | Contracts traded on what's to come | Futures are financial contracts to buy or sell later at a price agreed now. |
-| 12 | ODOR | Scent, in American spelling | ODOR is the American spelling of 'odour'. |
-| 13 | FARTHEST | Most distant | FARTHEST means at the greatest distance. |
-| 14 | TIP | Waiter's reward | A tip is extra money given to say thanks for good service. |
-| 15 | SLIDE | Playground feature, or presentation page | A slide is in a playground, and is also one page of a presentation. |
-| 16 | DIE | One of a pair of dice | DIE is the singular of 'dice'. |
-| 17 | TOENAIL | Little piggy's cover? | The 'little piggies' in the nursery rhyme are toes, which have toenails. |
-| 19 | RIGOR | Strictness, in American spelling | RIGOR is the American spelling of 'rigour': thoroughness and strictness. |
-| 21 | ASSURE | Put one's mind at rest | To assure someone is to tell them confidently so they stop worrying. |
-| 22 | TENS | Some notes in a wallet | Ten-pound notes and ten-dollar bills are both called tens. |
-| 23 | RID | Free (of) | To be rid of something is to be free of it. |
-| 24 | ARE | Exist | 'We are' means 'we exist'; ARE is a form of 'to be'. |
-| 26 | AMPS | They make guitars louder | Amps (amplifiers) make the sound of electric guitars louder. |
-| 29 | LEMMAS | Stepping stones to theorems | In maths, a lemma is a small result proved on the way to a bigger theorem. |
-| 33 | BALES | Farmers' bundles | Hay and straw are bundled into bales. |
-| 35 | FALSEST | Least true | FALSEST is the superlative of 'false'. |
-| 36 | SPA | Place to unwind | A spa is a place for relaxing treatments like massages and saunas. |
-| 37 | EVERY | Each and all | EVERY means each one, without exception. |
-| 39 | EKE | Make (out) a living, barely | To eke out a living is to just about get by. |
-| 40 | UPSTREAM | Against the current | Swimming upstream means going against the flow of the river. |
-| 42 | AKIN | Related, in a way | Akin means similar to, or related to, something. |
-| 43 | REMOVER | Nail polish solvent | Nail polish remover takes off old nail varnish. |
-| 44 | GENT | Gentleman, informally | GENT is short for gentleman. |
-| 45 | DRAPER | Old-fashioned cloth seller | A draper is a shopkeeper who sells cloth and fabrics. |
-| 46 | ERG | Tiny unit of work | An erg is a very small unit of energy or work in physics. |
+| 1 | SECT | Splinter group | A sect is a religious subgroup. |
+| 5 | CRY | Shed tears | To cry is to weep. |
+| 8 | ATE | Had dinner | ATE is the past tense of 'eat'. |
+| 11 | OVERSHOE | Galosh | An overshoe protects a shoe. |
+| 13 | MAYO | Sandwich spread | Mayo is mayonnaise. |
+| 15 | DELIMITS | Marks the limits of | Delimits means fixes boundaries. |
+| 16 | AXED | Cancelled, as a show | Axed means cut or cancelled. |
+| 17 | SNIPE | Make sly attacks | To snipe is to criticise; a snipe is a bird. |
+| 18 | ASIDE | Remark to the audience | An aside is a comment not meant for everyone. |
+| 19 | BOLSTERS | Props up | To bolster is to support. |
+| 23 | MEASLIEST | Most paltry | Measliest means most meagre. |
+| 25 | END | Finish | The end of something is where it finishes. |
+| 28 | OAT | Porridge grain | Oats are used for porridge. |
+| 29 | GAS | Oxygen or helium | A gas is a substance that spreads to fill a space. |
+| 30 | DUO | Pair of performers | A duo is two people together. |
+| 31 | ORE | Rock containing metal | Ore is mined for the metal it contains. |
+| 32 | THRASHING | Hiding | A thrashing is a beating or heavy defeat. |
+| 35 | PUSSYCAT | Owl's companion in a poem | "The Owl and the Pussy-cat" is by Edward Lear. |
+| 36 | BLURB | Book jacket description | A blurb is the short promotional text on a book cover. |
+| 39 | ABASH | Make sheepish | To abash is to embarrass. |
+| 42 | EASE | Comfort | Ease is freedom from difficulty. |
+| 43 | TERRIBLE | Awful | Terrible means very bad. |
+| 46 | EVES | Nights before | Eves are evenings before holidays. |
+| 47 | WRESTLER | Grappler | A wrestler grapples. |
+| 48 | ADS | Commercials | Ads are advertisements. |
+| 49 | OAF | Clumsy lout | An oaf is a clumsy person. |
+| 50 | SEWS | Stitches | Sews means joins with thread. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | AUDIOS | Sound recordings | Audios are audio recordings, such as voice notes. |
-| 2 | GROPES | Fumbles in the dark | To grope is to feel about blindly with your hands. |
-| 3 | OUR | Belonging to us | OUR means belonging to us. |
-| 4 | CURD | Lemon spread, or cheese-making product | Lemon curd is a sweet spread; curds are the solid part of soured milk. |
-| 5 | OTTER | Playful river swimmer | Otters are playful mammals that live by rivers. |
-| 6 | DUH | "Obviously!" | DUH is said when something is completely obvious. |
-| 7 | DREDGE | Clear a river bed | To dredge is to scoop mud and debris from the bottom of a waterway. |
-| 8 | LESION | Wound or abnormal patch of tissue | A lesion is an area of damaged or abnormal tissue. |
-| 9 | ESTERS | Fruity-smelling compounds | Esters are chemical compounds that give many fruits their smell. |
-| 10 | GOTTA | Must, casually | GOTTA is an informal way of saying 'got to', as in 'I gotta go'. |
-| 11 | FAIL | Flunk | To flunk a test is to fail it. |
-| 13 | FLIED | Hit a high ball, in baseball | In baseball, a batter who hits a fly ball is said to have flied out. |
-| 15 | SARI | Draped Indian garment | A sari is a long piece of cloth worn draped around the body. |
-| 18 | NURSE | Sip slowly, as a drink | To nurse a drink is to make it last a long time. |
-| 20 | ITEMS | Things on a list | Each thing on a list is an item. |
-| 24 | ALARM | It might go off before you do in the morning | An alarm clock rings before you leave home. |
-| 25 | RELY | Count (on) | To rely on someone is to count on them. |
-| 26 | ABSURD | Like a fish riding a bicycle | Something absurd is ridiculous or makes no sense. |
-| 27 | MAPPER | Chart maker | A mapper makes maps. |
-| 28 | PLASMA | Blood's liquid part | Plasma is the pale liquid that carries blood cells around the body. |
-| 30 | MEEKER | Less assertive | MEEKER means more quiet and submissive. |
-| 31 | ASKING | Price before haggling? | The 'asking price' is what a seller requests before any bargaining. |
-| 32 | STENT | Tube that keeps an artery open | A stent is a small mesh tube placed in a blood vessel to keep it open. |
-| 34 | SERVE | Start a tennis point | Every point in tennis starts with a serve. |
-| 35 | FEAR | Phobia | A phobia is an extreme fear of something. |
-| 38 | VEER | Swerve | To veer is to change direction suddenly. |
-| 41 | TOP | Best | At the top means the best. |
-| 42 | AGE | Bronze or Iron, say | The Bronze Age and the Iron Age are periods of prehistory. |
+| 1 | SODS | Turfs | Sods are pieces of turf. |
+| 2 | EVEN | Like 2, 4 or 6 | Even numbers can be divided exactly by two. |
+| 3 | CELIBATE | Abstaining from marriage | Celibate means unmarried or abstinent, as some clergy are. |
+| 4 | TRIPOS | Cambridge honours exam | The Tripos is Cambridge's final exam. |
+| 5 | CHI | Greek letter that looks like X | Chi is the 22nd letter of the Greek alphabet. |
+| 6 | ROT | Decay | To rot is to decompose. |
+| 7 | YES | Opposite of no | Yes means agreement. |
+| 8 | AMASS | Pile up | To amass is to gather a large quantity. |
+| 9 | TAXI | Cab | A taxi is a hired car. |
+| 10 | EYED | Looked over | Eyed means watched. |
+| 12 | SMELL | Odour | Smell is a sense, or a scent. |
+| 14 | ODE | Poem of praise | An ode is a poem addressed to a person or thing. |
+| 18 | ART | Gallery display | Art is painting, sculpture and other creative work. |
+| 20 | SIGHS | Exhalations of relief | Sighs are long breaths. |
+| 21 | TEARS | Rips | Tears are drops from eyes, or rips. |
+| 22 | ESSAY | Attempt, or composition | An essay is a short piece of writing; to essay is to try. |
+| 23 | MOO | Low | A moo is a cow's sound. |
+| 24 | EAR | Hearing organ | You hear with your ears. |
+| 25 | EDITABLE | Open to change, as a document | Editable means able to be edited. |
+| 26 | NUN | Convent resident | A nun is a member of a religious order of women. |
+| 27 | DOG | Man's best friend | The dog is a loyal pet. |
+| 32 | TUB | Bath, or ice cream container | A tub is an open container, such as a bathtub. |
+| 33 | SCARS | Battle marks | Scars are healed wounds. |
+| 34 | HABITS | Nuns' garments | Habits are routines, or religious clothing. |
+| 35 | PRESS | Media | The press is journalism. |
+| 36 | BEE | Spelling contest | A spelling bee is a contest; a bee is also an insect. |
+| 37 | LAVA | Volcano's flow | Lava is molten rock. |
+| 38 | USED | Secondhand | Used means owned before. |
+| 40 | SLEW | Large number | A slew is a lot; slew is also the past of slay. |
+| 41 | HERS | Not his | Hers means belonging to her. |
+| 43 | TWO | Pair | Two is one plus one. |
+| 44 | ERA | Historical period | An era is a long period of history, like the Victorian era. |
+| 45 | REF | Match official, for short | A ref is a referee. |

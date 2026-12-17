@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-19-easy",
+  "title": "Easy · Saturday 19 December 2026",
+  "date": "2026-12-19",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ATE##",
+    "CHAIR",
+    "TERSE",
+    "SELLS",
+    "##YET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had a meal",
+      "explanation": "Ate is the past tense of eat."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "THEE",
+      "clue": "\"You\", old-style",
+      "explanation": "Thee is an old form of \"you\"."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EARLY",
+      "clue": "Before the expected time",
+      "explanation": "Early means ahead of time."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "CHAIR",
+      "clue": "Seat with a back",
+      "explanation": "A chair is a seat for one person, usually with four legs and a back."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ISLE",
+      "clue": "Small island",
+      "explanation": "An isle is an island, usually a small one."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "REST",
+      "clue": "Take a break",
+      "explanation": "To rest is to relax or stop working."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TERSE",
+      "clue": "Brief and curt",
+      "explanation": "Terse means short and to the point."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SELLS",
+      "clue": "Swaps for money",
+      "explanation": "To sell is to give something in exchange for money."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    }
+  ]
+}

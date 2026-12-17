@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-30-hard",
+  "title": "Hard · Wednesday 30 December 2026",
+  "date": "2026-12-30",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ART#SAY#HEAR#",
+    "LEISURE#OWNER",
+    "LAMENTS#BEIGE",
+    "#DEALS#NORMAL",
+    "###MAYBE#SALE",
+    "##ISM#OWE#TIN",
+    "CAT#PROSE#EAT",
+    "ODE#SET#RED##",
+    "PORE#ASTIR###",
+    "TRAVEL#INAPT#",
+    "ENTER#CAESURA",
+    "REORG#ARSENIC",
+    "#DRYS#WAS#TOE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "READ",
+      "clue": "Interpret",
+      "explanation": "To read is to look at text."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TIME",
+      "clue": "Clock reading",
+      "explanation": "Time is measured by clocks."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SAY",
+      "clue": "Speak",
+      "explanation": "To say is to utter words."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SUNLAMPS",
+      "clue": "Tanning devices",
+      "explanation": "Sunlamps emit UV light."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ARTSY",
+      "clue": "Pretentiously creative",
+      "explanation": "Artsy (or arty) describes something showily artistic."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "HEAR",
+      "clue": "Catch",
+      "explanation": "To hear is to perceive sound."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "HOBO",
+      "clue": "Wandering worker",
+      "explanation": "A hobo is a homeless traveller."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "EWERS",
+      "clue": "Large jugs",
+      "explanation": "Ewers are wide-mouthed pitchers."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ANIMATED",
+      "clue": "Lively, or like a cartoon",
+      "explanation": "Animated means full of life, or made with animation."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "REGALIA",
+      "clue": "Crown jewels, e.g.",
+      "explanation": "Regalia are royal emblems."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "LEISURE",
+      "clue": "Free time",
+      "explanation": "Leisure is time off."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "SEAMS",
+      "clue": "Coal layers",
+      "explanation": "Seams are joins in fabric, or strata."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "OWNER",
+      "clue": "Proprietor",
+      "explanation": "An owner possesses."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "RELENT",
+      "clue": "Give in",
+      "explanation": "To relent is to soften."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "LAMENTS",
+      "clue": "Mourns",
+      "explanation": "Laments means expresses grief."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "BEIGE",
+      "clue": "Very bland",
+      "explanation": "Beige is a pale sandy colour, or anything dull."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "DEALS",
+      "clue": "Hands out cards",
+      "explanation": "Deals are bargains, or distributes cards."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "NORMAL",
+      "clue": "Standard",
+      "explanation": "Normal means usual."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "NEWS",
+      "clue": "Headlines",
+      "explanation": "News is new information."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "MAYBE",
+      "clue": "Perhaps",
+      "explanation": "Maybe means possibly."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "BOOTS",
+      "clue": "Restarts a computer",
+      "explanation": "To boot is to start up; boots are footwear."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "SALE",
+      "clue": "Clearance event",
+      "explanation": "A sale offers goods cheaply."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ISM",
+      "clue": "Doctrine",
+      "explanation": "An ism is a belief system."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ITERATOR",
+      "clue": "Loop variable, in code",
+      "explanation": "An iterator steps through a collection."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "OWE",
+      "clue": "Be in debt",
+      "explanation": "To owe is to have to pay."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "EERINESS",
+      "clue": "Spookiness",
+      "explanation": "Eeriness is a strange, frightening quality."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "TIN",
+      "clue": "Can",
+      "explanation": "Tin is a metal and a food container."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "CAT",
+      "clue": "Purring pet",
+      "explanation": "A cat is a small furry pet."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "COPTER",
+      "clue": "Chopper",
+      "explanation": "Copter is short for helicopter."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "ADORNED",
+      "clue": "Decked out",
+      "explanation": "Adorned means decorated."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "PROSE",
+      "clue": "Non-verse writing",
+      "explanation": "Prose is ordinary writing."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "REAL",
+      "clue": "Genuine",
+      "explanation": "Real means true."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "ERASE",
+      "clue": "Rub out",
+      "explanation": "To erase is to remove."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "PORE",
+      "clue": "Study closely (over)",
+      "explanation": "To pore over is to read intently."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "EVERY",
+      "clue": "Each and all",
+      "explanation": "EVERY means each one, without exception."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ASTIR",
+      "clue": "Up and about",
+      "explanation": "Astir means moving or awake."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "TIARA",
+      "clue": "Jewelled headband",
+      "explanation": "A tiara is a small crown."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "TRAVEL",
+      "clue": "Journey",
+      "explanation": "To travel is to go places."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ERGS",
+      "clue": "Units of work",
+      "explanation": "An erg is a small unit of energy."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "INAPT",
+      "clue": "Unsuitable",
+      "explanation": "Inapt means not appropriate."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "PUNT",
+      "clue": "Flat-bottomed boat",
+      "explanation": "A punt is poled along a river."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "TRIO",
+      "clue": "Three musicians",
+      "explanation": "A trio is a group of three."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "ENTER",
+      "clue": "Go in",
+      "explanation": "To enter is to come or go into a place."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "CAESURA",
+      "clue": "Pause in a line of verse",
+      "explanation": "A caesura is a break in the middle of a line of poetry."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "CAW",
+      "clue": "Crow's call",
+      "explanation": "A caw is the harsh cry of a crow."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "REORG",
+      "clue": "Corporate shake-up, briefly",
+      "explanation": "A reorg is a reorganisation."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ARSENIC",
+      "clue": "Poison in many a whodunnit",
+      "explanation": "Arsenic is a toxic element popular in crime fiction."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "DRYS",
+      "clue": "Prohibitionists",
+      "explanation": "Drys favoured banning alcohol."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "WAS",
+      "clue": "Existed",
+      "explanation": "Was is a past form of be."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "TOE",
+      "clue": "Foot digit",
+      "explanation": "Your toes are at the end of your feet."
+    }
+  ]
+}

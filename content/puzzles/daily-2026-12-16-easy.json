@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-16-easy",
+  "title": "Easy · Wednesday 16 December 2026",
+  "date": "2026-12-16",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#USED",
+    "#SARI",
+    "CANOE",
+    "AGED#",
+    "WERE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "USED",
+      "clue": "Secondhand",
+      "explanation": "Used means owned before."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "USAGE",
+      "clue": "How something is used",
+      "explanation": "Usage is the way a word or thing is used."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "SANER",
+      "clue": "More sensible",
+      "explanation": "Saner means more reasonable."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ERODE",
+      "clue": "Wear away slowly, like a cliff",
+      "explanation": "To erode is to be gradually worn away by wind or water."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DIE",
+      "clue": "Cube with spots, used in games",
+      "explanation": "A die (plural dice) is rolled in board games."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "SARI",
+      "clue": "Indian wrap-around dress",
+      "explanation": "A sari is a long cloth draped as a dress, worn in South Asia."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "CANOE",
+      "clue": "Paddled boat",
+      "explanation": "A canoe is a light, narrow boat moved with paddles."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "CAW",
+      "clue": "Crow's call",
+      "explanation": "A caw is the harsh cry of a crow."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AGED",
+      "clue": "Grew older",
+      "explanation": "To have aged is to have become older."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "WERE",
+      "clue": "\"If I ___ you...\"",
+      "explanation": "Were is a past form of \"to be\"."
+    }
+  ]
+}

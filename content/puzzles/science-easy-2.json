@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "science-easy-2",
+  "title": "Science · Easy 2",
+  "difficulty": "EASY",
+  "category": "science",
+  "author": "Crossword Daily",
+  "grid": [
+    "SCAM#",
+    "URGE#",
+    "NORTH",
+    "#WERE",
+    "#NEON"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "SCAM",
+      "clue": "Con trick",
+      "explanation": "A scam is a dishonest scheme."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "SUN",
+      "clue": "Star at the centre of our solar system",
+      "explanation": "The Sun is the star the Earth orbits."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CROWN",
+      "clue": "King's headwear",
+      "explanation": "A crown is worn by a monarch."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "AGREE",
+      "clue": "Say yes to",
+      "explanation": "To agree is to share an opinion."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "METRO",
+      "clue": "Underground railway",
+      "explanation": "A metro is a city rail system."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "URGE",
+      "clue": "Strong desire",
+      "explanation": "An urge is a strong wish."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "NORTH",
+      "clue": "Compass point",
+      "explanation": "North is the direction of the North Pole."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "HEN",
+      "clue": "Female chicken",
+      "explanation": "A hen is a female bird, especially a chicken."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "WERE",
+      "clue": "\"If I ___ you...\"",
+      "explanation": "Were is a past form of \"to be\"."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "NEON",
+      "clue": "Glowing sign gas",
+      "explanation": "Neon gas glows red in signs."
+    }
+  ]
+}

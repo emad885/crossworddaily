@@ -3,51 +3,53 @@
 `daily-2026-12-18-medium` · MEDIUM · 9×9
 
 ```
-F O R █ █ H A W █
-E R A █ D A C H A
-D A D █ A S C O T
-█ L I F E T I M E
-█ █ A R M E D █ █
-R A T I O N E D █
-A L I E N █ N E T
-M O O N S █ T A R
-█ E N D █ █ S L Y
+A G O █ █ A W A Y
+T E N █ █ S I R E
+E N L I G H T E N
+█ T O M E █ H A S
+█ █ O P E N S █ █
+W O K █ K I T S █
+O V E R S T A T E
+V A R Y █ █ N A Y
+E L S E █ █ D Y E
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | FOR | In favour of | If you're for an idea, you support it. |
-| 4 | HAW | Hem's partner in hesitation | To 'hem and haw' is to hesitate before deciding. |
-| 7 | ERA | Historical period | An era is a long period of history, like the Victorian era. |
-| 8 | DACHA | Russian country cottage | A dacha is a holiday home in the Russian countryside. |
-| 10 | DAD | Father, informally | DAD is an everyday word for father. |
-| 11 | ASCOT | Wide neck scarf, or a famous racecourse | An ascot is a broad tie or scarf, named after Ascot racecourse in England. |
-| 12 | LIFETIME | Span from birth to death | A lifetime is the whole length of someone's life. |
-| 14 | ARMED | Carrying weapons | To be armed is to be carrying a weapon. |
-| 15 | RATIONED | Shared out in limited amounts, as in wartime | Food was rationed in wartime: each person got a fixed, small amount. |
-| 18 | ALIEN | Visitor from another planet | In science fiction, an alien is a being from another world. |
-| 19 | NET | Goal's back, or after-tax pay | A goal has a net behind it; net pay is what's left after deductions. |
-| 21 | MOONS | Europa and Titan, for two | Europa orbits Jupiter and Titan orbits Saturn: both are moons. |
-| 22 | TAR | Sticky black road material | Tar is a thick, black, sticky substance used to surface roads. |
-| 23 | END | Finish | The end of something is where it finishes. |
-| 24 | SLY | Cunning, like a fox | Foxes are traditionally described as sly, meaning cunning. |
+| 1 | AGO | In the past | Ago means before now, as in "long ago". |
+| 4 | AWAY | Not at home | Away means absent, or at the opponent's ground. |
+| 8 | TEN | Number of toes | Ten is one more than nine. |
+| 9 | SIRE | Father of a horse | A sire is an animal's male parent; also "Sire" to a king. |
+| 10 | ENLIGHTEN | Inform or educate | To enlighten is to give someone understanding. |
+| 13 | TOME | Big book | A tome is a large, heavy book. |
+| 14 | HAS | Owns | Has is a form of have. |
+| 15 | OPENS | Unlocks | To open is to make something not closed. |
+| 17 | WOK | Stir-fry pan | A wok is a bowl-shaped Chinese pan. |
+| 19 | KITS | Sets of gear, or team strips | A kit is a set of equipment or a sports uniform. |
+| 21 | OVERSTATE | Exaggerate | To overstate is to say something is bigger than it is. |
+| 24 | VARY | Change | To vary is to differ. |
+| 25 | NAY | No, old-style | Nay means no. |
+| 26 | ELSE | Otherwise | Else means in addition or instead. |
+| 27 | DYE | Colour for fabric or hair | Dye is a substance used to change the colour of something. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | FED | Gave a meal to | FED is the past tense of 'feed'. |
-| 2 | ORAL | Spoken rather than written | An oral exam is spoken, not written. |
-| 3 | RADIATION | Energy given off by the sun | The sun gives off heat and light as radiation. |
-| 4 | HASTEN | Speed up | To hasten is to make something happen sooner or to hurry. |
-| 5 | ACCIDENTS | Spills and mishaps | Accidents are unplanned events, like spills, that cause damage or injury. |
-| 6 | WHOM | "For ___ the Bell Tolls" | For Whom the Bell Tolls is a novel by Ernest Hemingway. |
-| 8 | DAEMONS | Background processes, to a programmer | In computing, a daemon is a program that runs quietly in the background. |
-| 9 | ATE | Had dinner | ATE is the past tense of 'eat'. |
-| 13 | FRIEND | Pal | A pal is a friend. |
-| 15 | RAM | Male sheep | A ram is a male sheep; a female is a ewe. |
-| 16 | ALOE | Soothing plant gel source | Aloe vera gel is used to soothe sunburn and dry skin. |
-| 17 | DEAL | Bargain | A good deal is a bargain; to deal is also to hand out playing cards. |
-| 20 | TRY | Have a go | To have a go at something is to try it. |
+| 1 | ATE | Had dinner | ATE is the past tense of 'eat'. |
+| 2 | GENT | Gentleman, informally | Gent is short for gentleman. |
+| 3 | ONLOOKERS | Spectators | Onlookers watch without taking part. |
+| 4 | ASH | Grey remains of a fire | Ash is the powder left after something burns. |
+| 5 | WITHSTAND | Resist | To withstand is to endure without giving in. |
+| 6 | AREA | Length times width | Area is the size of a surface, found by multiplying length by width. |
+| 7 | YENS | Yearnings | Yens are longings. |
+| 11 | IMP | Little devil | An imp is a mischievous sprite or child. |
+| 12 | GEEKS | Enthusiasts for tech | Geeks are people keen on a specialist subject. |
+| 16 | NIT | Louse egg | A nit is the egg of a louse. |
+| 17 | WOVE | Made cloth on a loom | Wove is the past tense of weave. |
+| 18 | OVAL | Egg shape | An oval is a rounded, elongated shape. |
+| 20 | STAY | Remain | To stay is to not leave. |
+| 22 | RYE | Grain for dark bread | Rye is a cereal grain used in bread and whisky. |
+| 23 | EYE | Organ of sight | You see with your eyes. |

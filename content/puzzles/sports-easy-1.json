@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "sports-easy-1",
+  "title": "Sports · Easy 1",
+  "difficulty": "EASY",
+  "category": "sports",
+  "author": "Crossword Daily",
+  "grid": [
+    "PADS#",
+    "AREA#",
+    "REMIT",
+    "#NONE",
+    "#ANTE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "PADS",
+      "clue": "Notebooks, or cushions",
+      "explanation": "Pads are paper blocks or soft cushions."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "PAR",
+      "clue": "Golf score target",
+      "explanation": "Par is the expected strokes for a hole."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ARENA",
+      "clue": "Stadium for sports or concerts",
+      "explanation": "An arena is a large enclosed space for events."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DEMON",
+      "clue": "Evil spirit",
+      "explanation": "A demon is a devil."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SAINT",
+      "clue": "Holy person",
+      "explanation": "A saint is a very good or holy person."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "REMIT",
+      "clue": "Area of responsibility",
+      "explanation": "A remit is the scope of a job."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "NONE",
+      "clue": "Not any",
+      "explanation": "None means not one."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "ANTE",
+      "clue": "Poker opening bet",
+      "explanation": "The ante is paid before cards are dealt."
+    }
+  ]
+}

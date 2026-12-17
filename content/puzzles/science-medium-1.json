@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "science-medium-1",
+  "title": "Science · Medium 1",
+  "difficulty": "MEDIUM",
+  "category": "science",
+  "author": "Crossword Daily",
+  "grid": [
+    "#GAS#AMP#",
+    "HACK#HALO",
+    "ALIENATED",
+    "MEDIA#HAD",
+    "###NIL###",
+    "AGO#VIRUS",
+    "PERSEVERE",
+    "TEAK#EDGE",
+    "#SLY#ROE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "GALE",
+      "clue": "Strong wind",
+      "explanation": "A gale is a very strong wind."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ACID",
+      "clue": "Lemon juice, chemically speaking",
+      "explanation": "Lemon juice contains citric acid, which gives it its sour taste."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "SKEIN",
+      "clue": "Coil of yarn",
+      "explanation": "A skein is a loosely coiled length of thread."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AMP",
+      "clue": "Electric current unit",
+      "explanation": "The amp (ampere) measures current."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "MATH",
+      "clue": "Numbers subject, in America",
+      "explanation": "Math is the US word for maths."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "HACK",
+      "clue": "Cut roughly, or break into a computer",
+      "explanation": "To hack is to chop or to access illegally."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "HAM",
+      "clue": "Cured pork",
+      "explanation": "Ham is meat from a pig's leg."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "HALO",
+      "clue": "Angel's ring",
+      "explanation": "A halo is a circle of light over a head."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "ALIENATED",
+      "clue": "Isolated or estranged",
+      "explanation": "Alienated means made to feel apart."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "NAIVE",
+      "clue": "Innocent and trusting",
+      "explanation": "Naive means lacking experience."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "MEDIA",
+      "clue": "Press and TV",
+      "explanation": "The media are news outlets."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "HAD",
+      "clue": "Owned",
+      "explanation": "Had is the past of have."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "NIL",
+      "clue": "Zero, in a football score",
+      "explanation": "Nil means nothing."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "LIVER",
+      "clue": "Organ that filters blood",
+      "explanation": "The liver cleans the blood."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"long ago\"."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "GEES",
+      "clue": "Exclamations of surprise",
+      "explanation": "Gees are mild exclamations."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ORAL",
+      "clue": "Spoken rather than written",
+      "explanation": "An oral exam is spoken, not written."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "VIRUS",
+      "clue": "Cause of a cold",
+      "explanation": "A virus is a tiny infectious agent."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "REDO",
+      "clue": "Do again",
+      "explanation": "To redo is to repeat."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "URGE",
+      "clue": "Impulse",
+      "explanation": "An urge is a strong desire."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "PERSEVERE",
+      "clue": "Keep going",
+      "explanation": "To persevere is to continue despite difficulty."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "SKY",
+      "clue": "Where clouds float",
+      "explanation": "The sky is the space above the Earth."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "TEAK",
+      "clue": "Hard wood",
+      "explanation": "Teak is a durable tropical wood."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    }
+  ]
+}

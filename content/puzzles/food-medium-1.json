@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "food-medium-1",
+  "title": "Food · Medium 1",
+  "difficulty": "MEDIUM",
+  "category": "food",
+  "author": "Crossword Daily",
+  "grid": [
+    "#TEA##RUN",
+    "BERRY#ERA",
+    "UNSEATING",
+    "NET#MET##",
+    "#TWO#NEW#",
+    "##HAM#RAW",
+    "WHITEWASH",
+    "OIL#NATTY",
+    "ODE##SEE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "TENET",
+      "clue": "Principle",
+      "explanation": "A tenet is a core belief."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ERSTWHILE",
+      "clue": "Former",
+      "explanation": "Erstwhile means previous."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "RUN",
+      "clue": "Jog",
+      "explanation": "To run is to move fast on foot."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "REITERATE",
+      "clue": "Say again",
+      "explanation": "To reiterate is to repeat."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "URN",
+      "clue": "Tea dispenser",
+      "explanation": "An urn is a large container for hot drinks or ashes."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "NAG",
+      "clue": "Keep on at someone",
+      "explanation": "To nag is to keep complaining; a nag is also an old horse."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BERRY",
+      "clue": "Strawberry or blackberry",
+      "explanation": "A berry is a small juicy fruit."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "BUN",
+      "clue": "Bread roll, or hair knot",
+      "explanation": "A bun is a small bread roll or a hairstyle."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "YAM",
+      "clue": "Sweet potato-like tuber",
+      "explanation": "A yam is a starchy root vegetable."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "UNSEATING",
+      "clue": "Removing from power",
+      "explanation": "Unseating means removing someone from a position."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "MET",
+      "clue": "Came across",
+      "explanation": "Met is the past tense of meet."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TWO",
+      "clue": "Pair",
+      "explanation": "Two is one plus one."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "OAT",
+      "clue": "Porridge grain",
+      "explanation": "Oats are used for porridge."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "WASTE",
+      "clue": "Rubbish",
+      "explanation": "Waste is unwanted material."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "HAM",
+      "clue": "Cured pork",
+      "explanation": "Ham is meat from a pig's leg."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "RAW",
+      "clue": "Uncooked",
+      "explanation": "Raw means not cooked."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "WHY",
+      "clue": "For what reason?",
+      "explanation": "Why asks for a reason."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "WHITEWASH",
+      "clue": "Cover up",
+      "explanation": "To whitewash is to hide faults; also a heavy defeat."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "WOO",
+      "clue": "Court",
+      "explanation": "To woo is to try to win someone's love."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "HID",
+      "clue": "Concealed",
+      "explanation": "Hid is the past of hide."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "WAS",
+      "clue": "Existed",
+      "explanation": "Was is a past form of be."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "NATTY",
+      "clue": "Smartly dressed",
+      "explanation": "Natty means neat and stylish."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    }
+  ]
+}

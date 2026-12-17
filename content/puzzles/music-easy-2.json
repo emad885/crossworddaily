@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "music-easy-2",
+  "title": "Music · Easy 2",
+  "difficulty": "EASY",
+  "category": "music",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALTO#",
+    "LOOP#",
+    "LATER",
+    "#DARE",
+    "#SLAP"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALTO",
+      "clue": "Low female singing voice",
+      "explanation": "An alto sings the lower part for women's voices."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALL",
+      "clue": "Everything",
+      "explanation": "All means the whole amount."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LOADS",
+      "clue": "Lots",
+      "explanation": "Loads means a large amount."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TOTAL",
+      "clue": "Sum",
+      "explanation": "A total is the whole amount."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "OPERA",
+      "clue": "Sung drama",
+      "explanation": "An opera tells a story through music."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "LOOP",
+      "clue": "Circle of rope",
+      "explanation": "A loop is a curved shape that crosses itself."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "LATER",
+      "clue": "Afterwards",
+      "explanation": "Later means at a future time."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "REP",
+      "clue": "Sales person, for short",
+      "explanation": "A rep is a representative."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DARE",
+      "clue": "Challenge",
+      "explanation": "A dare is a challenge to do something brave."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SLAP",
+      "clue": "Smack",
+      "explanation": "A slap is a hit with an open hand."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-23-easy",
+  "title": "Easy · Wednesday 23 December 2026",
+  "date": "2026-12-23",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#TRY#",
+    "SHOOS",
+    "ARGUE",
+    "COUNT",
+    "#BEG#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To try is to attempt something."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "THROB",
+      "clue": "Pulse or beat",
+      "explanation": "To throb is to beat strongly, like a headache."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROGUE",
+      "clue": "Lovable rascal",
+      "explanation": "A rogue is a mischievous or dishonest person."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YOUNG",
+      "clue": "Not old",
+      "explanation": "Young means at an early stage of life."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SHOOS",
+      "clue": "Waves away",
+      "explanation": "Shoos means drives away, like a cat from a table."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SAC",
+      "clue": "Pouch in a plant or animal",
+      "explanation": "A sac is a small bag-like part of a living thing."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ARGUE",
+      "clue": "Disagree loudly",
+      "explanation": "To argue is to exchange different views, often heatedly."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "COUNT",
+      "clue": "Add up one by one",
+      "explanation": "To count is to find the total by numbering things."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "BEG",
+      "clue": "Plead, like a dog for treats",
+      "explanation": "To beg is to ask for something earnestly."
+    }
+  ]
+}
