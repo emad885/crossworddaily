@@ -47,6 +47,8 @@ sealed interface PuzzleUiState {
         val showCompletion: Boolean = false,
         /** A one-off message to show (snackbar), cleared with onMessageShown(). */
         val message: PuzzleMessage? = null,
+        /** Solved during this visit (not a puzzle that was already solved when opened). */
+        val solvedThisSession: Boolean = false,
         /** After revealing a word: the clue whose explanation to show. */
         val explanation: Clue? = null,
     ) : PuzzleUiState
@@ -57,6 +59,7 @@ enum class PuzzleMessage(val text: String) {
     ALL_CORRECT_SO_FAR("Everything you've entered is correct so far."),
     ALREADY_CORRECT("That's already correct."),
     OUT_OF_HINTS("You're out of hints for today."),
+    HINTS_EARNED("Thanks for watching! +${HintRepository.REWARDED_AD_TOKENS} hints."),
 }
 
 /**
@@ -155,6 +158,14 @@ class PuzzleViewModel @Inject constructor(
     fun onLetter(letter: Char) = updateGame(edits = true) { it.type(letter, settings.value.skipFilledSquares) }
     fun onBackspace() = updateGame(edits = true) { it.backspace() }
 
+    /** The player watched a rewarded ad to the end. */
+    fun onRewardEarned() {
+        viewModelScope.launch {
+            hintRepository.grant(HintRepository.REWARDED_AD_TOKENS)
+            updatePlaying { it.copy(message = PuzzleMessage.HINTS_EARNED) }
+        }
+    }
+
     fun onMessageShown() = updatePlaying { it.copy(message = null) }
     fun onExplanationDismissed() = updatePlaying { it.copy(explanation = null) }
 
@@ -224,7 +235,7 @@ class PuzzleViewModel @Inject constructor(
         )
         if (!before.solved && game.isSolved) {
             stopTimer()
-            next = next.copy(solved = true, showCompletion = explanation == null)
+            next = next.copy(solved = true, solvedThisSession = true, showCompletion = explanation == null)
         } else if (game.isFilled && !game.isSolved && !before.game.isFilled) {
             next = next.copy(message = PuzzleMessage.NOT_QUITE)
         }

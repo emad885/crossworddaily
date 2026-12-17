@@ -1,6 +1,7 @@
 package com.emd.crossworddaily
 
 import android.Manifest
+import android.content.Context
 import android.content.pm.PackageManager
 import android.os.Build
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -11,15 +12,19 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.core.content.ContextCompat
 
 /**
- * Returns a function that asks for the notification permission (Android 13+), if it hasn't
- * been granted. Android itself stops showing the prompt after the player declines twice.
+ * Returns a function that asks for the notification permission (Android 13+) the first
+ * time it is called, if it isn't granted already. Later calls do nothing, so the player
+ * is asked at most once; they can still turn reminders on from Settings.
  */
 @Composable
-fun rememberNotificationPermissionRequest(): () -> Unit {
+fun rememberNotificationPermissionRequest(onlyOnce: Boolean = true): () -> Unit {
     val context = LocalContext.current
     val launcher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { }
     return remember(context, launcher) {
-        {
+        request@{
+            val prefs = context.getSharedPreferences("permissions", Context.MODE_PRIVATE)
+            if (onlyOnce && prefs.getBoolean("notifications_asked", false)) return@request
+            prefs.edit().putBoolean("notifications_asked", true).apply()
             if (Build.VERSION.SDK_INT >= 33 &&
                 ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
             ) {

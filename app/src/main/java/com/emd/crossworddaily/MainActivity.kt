@@ -1,30 +1,57 @@
 package com.emd.crossworddaily
 
+import android.content.Intent
 import android.os.Bundle
+import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.core.net.toUri
+import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.lifecycleScope
+import androidx.lifecycle.repeatOnLifecycle
+import com.emd.crossworddaily.core.ads.AdsManager
+import com.emd.crossworddaily.core.ads.BannerAd
+import com.emd.crossworddaily.core.ads.ConsentManager
+import com.emd.crossworddaily.core.billing.BillingManager
 import com.emd.crossworddaily.core.data.settings.ThemeMode
 import com.emd.crossworddaily.core.ui.theme.CrosswordDailyTheme
+import com.emd.crossworddaily.feature.puzzle.PuzzleHooks
 import com.emd.crossworddaily.feature.settings.SettingsExternalActions
 import dagger.hilt.android.AndroidEntryPoint
+import javax.inject.Inject
+import kotlinx.coroutines.launch
 
 /**
  * The app's only Activity. Every screen is a Compose destination inside it
- * (see CrosswordNavHost).
+ * (see CrosswordNavHost). It also connects the screens to things that need an Activity:
+ * the consent form, ads and the Play purchase flow.
  */
 @AndroidEntryPoint
 class MainActivity : ComponentActivity() {
     private val viewModel: MainViewModel by viewModels()
 
+    @Inject lateinit var ads: AdsManager
+    @Inject lateinit var consent: ConsentManager
+    @Inject lateinit var billing: BillingManager
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+
+        billing.refresh()
+        lifecycleScope.launch {
+            repeatOnLifecycle(Lifecycle.State.STARTED) {
+                billing.messages.collect { Toast.makeText(this@MainActivity, it, Toast.LENGTH_LONG).show() }
+            }
+        }
+
         setContent {
             val settings by viewModel.settings.collectAsStateWithLifecycle()
             val loaded = settings ?: return@setContent
@@ -35,10 +62,25 @@ class MainActivity : ComponentActivity() {
             }
             // Decided once per launch, so finishing onboarding doesn't rebuild the navigation.
             val showOnboarding = rememberSaveable { !loaded.onboardingComplete }
-            val requestNotifications = rememberNotificationPermissionRequest()
+            // First launch: onboarding, then the ad-consent form (where required). Returning
+            // players see the consent form (only if needed) straight away.
+            LaunchedEffect(Unit) { if (!showOnboarding) consent.gatherConsent(this@MainActivity) }
+            // Asked once, after the first solve; turning reminders on in Settings asks again.
+            val requestNotificationsOnce = rememberNotificationPermissionRequest(onlyOnce = true)
+            val requestNotifications = rememberNotificationPermissionRequest(onlyOnce = false)
+
             val services = AppServices(
+                bannerAd = { BannerAd(ads) },
                 settingsActions = {
+                    val price by billing.price.collectAsStateWithLifecycle()
+                    val privacyOptions by consent.privacyOptionsRequired.collectAsStateWithLifecycle()
                     SettingsExternalActions(
+                        premiumPrice = price,
+                        onBuyPremium = { billing.buy(this) },
+                        onRestorePurchases = { billing.restore() },
+                        privacyOptionsRequired = privacyOptions,
+                        onPrivacyOptions = { consent.showPrivacyOptions(this) },
+                        onPrivacyPolicy = ::openPrivacyPolicy.takeIf { BuildConfig.PRIVACY_POLICY_URL.isNotBlank() },
                         versionName = BuildConfig.VERSION_NAME,
                         onReminderChanged = { enabled ->
                             viewModel.onReminderChanged(enabled)
@@ -46,11 +88,24 @@ class MainActivity : ComponentActivity() {
                         },
                     )
                 },
-                onOnboardingFinished = { if (loaded.dailyReminder) requestNotifications() },
+                puzzleHooks = {
+                    val rewardedReady by ads.rewardedReady.collectAsStateWithLifecycle()
+                    PuzzleHooks(
+                        rewardedAdReady = rewardedReady,
+                        showRewardedAd = { onReward -> ads.showRewarded(this, onReward) },
+                        onLeftSolvedPuzzle = { ads.onLeftSolvedPuzzle(this) },
+                        onSolved = { if (loaded.dailyReminder) requestNotificationsOnce() },
+                    )
+                },
+                onOnboardingFinished = { consent.gatherConsent(this) },
             )
             CrosswordDailyTheme(darkTheme = dark) {
                 CrosswordNavHost(showOnboarding = showOnboarding, services = services)
             }
         }
+    }
+
+    private fun openPrivacyPolicy() {
+        startActivity(Intent(Intent.ACTION_VIEW, BuildConfig.PRIVACY_POLICY_URL.toUri()))
     }
 }

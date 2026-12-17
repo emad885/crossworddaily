@@ -18,6 +18,7 @@ import androidx.lifecycle.compose.LifecycleResumeEffect
 import com.emd.crossworddaily.core.data.HintBalance
 import com.emd.crossworddaily.core.data.HintRepository
 import com.emd.crossworddaily.core.puzzle.Clue
+import androidx.activity.compose.BackHandler
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.TextButton
 import androidx.compose.foundation.focusable
@@ -65,7 +66,11 @@ import com.emd.crossworddaily.core.ui.theme.CrosswordDailyTheme
 
 /** Connects the screen to its ViewModel. */
 @Composable
-internal fun PuzzleRoute(onBack: () -> Unit, viewModel: PuzzleViewModel = hiltViewModel()) {
+internal fun PuzzleRoute(
+    onBack: () -> Unit,
+    hooks: PuzzleHooks = PuzzleHooks(),
+    viewModel: PuzzleViewModel = hiltViewModel(),
+) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     val elapsed by viewModel.elapsedMillis.collectAsStateWithLifecycle()
     val settings by viewModel.settings.collectAsStateWithLifecycle()
@@ -77,13 +82,24 @@ internal fun PuzzleRoute(onBack: () -> Unit, viewModel: PuzzleViewModel = hiltVi
         onPauseOrDispose { viewModel.onScreenPaused() }
     }
 
+    // Leaving a puzzle solved in this visit is when an (occasional) interstitial may show.
+    val solvedNow = (state as? PuzzleUiState.Playing)?.solvedThisSession == true
+    val leave = {
+        if (solvedNow) hooks.onLeftSolvedPuzzle()
+        onBack()
+    }
+    BackHandler(enabled = solvedNow, onBack = leave)
+    LaunchedEffect(solvedNow) { if (solvedNow) hooks.onSolved() }
+
     PuzzleScreen(
         state = state,
         elapsedMillis = elapsed,
         showTimer = settings.showTimer,
         hintBalance = hintBalance,
+        canWatchAdForHints = hooks.rewardedAdReady,
         actions = PuzzleActions(
-            onBack = onBack,
+            onBack = leave,
+            onWatchAdForHints = { hooks.showRewardedAd(viewModel::onRewardEarned) },
             onCellTapped = viewModel::onCellTapped,
             onLetter = viewModel::onLetter,
             onBackspace = viewModel::onBackspace,

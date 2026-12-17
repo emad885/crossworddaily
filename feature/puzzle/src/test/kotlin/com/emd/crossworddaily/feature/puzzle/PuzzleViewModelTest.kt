@@ -206,6 +206,7 @@ class PuzzleViewModelTest {
 
         assertThat(vm.playing.solved).isTrue()
         assertThat(vm.playing.showCompletion).isTrue()
+        assertThat(vm.playing.solvedThisSession).isTrue()
         assertThat(vm.elapsedMillis.value).isEqualTo(42_000)
         assertThat(progress.saves.getValue(puzzle.id).completedAt).isNotNull()
         vm.onScreenPaused()
@@ -221,6 +222,7 @@ class PuzzleViewModelTest {
 
         assertThat(vm.playing.solved).isTrue()
         assertThat(vm.playing.showCompletion).isFalse() // results are one tap away, not forced
+        assertThat(vm.playing.solvedThisSession).isFalse() // so no interstitial on leaving
         assertThat(vm.game.entries).isEqualTo(solutions)
     }
 
@@ -304,5 +306,14 @@ class PuzzleViewModelTest {
 
         assertThat(progress.saves.getValue(puzzle.id).revealed).containsExactly(Position(0, 0))
         assertThat(progress.saves.getValue(puzzle.id).hintsUsed).isEqualTo(1)
+    }
+
+    @Test
+    fun `watching a rewarded ad adds hints`() = test {
+        val vm = viewModel()
+        vm.onRewardEarned()
+
+        assertThat(hints.state.value.tokens).isEqualTo(5)
+        assertThat(vm.playing.message).isEqualTo(PuzzleMessage.HINTS_EARNED)
     }
 }

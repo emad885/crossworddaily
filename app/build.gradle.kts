@@ -15,6 +15,13 @@ android {
         targetSdk = 37
         versionCode = 1
         versionName = "0.1.0"
+
+        // AdMob app ID (Google's public test ID unless crossword.admob.appId is set) and the
+        // privacy policy link shown in Settings. See docs/release-checklist.md.
+        manifestPlaceholders["admobAppId"] = providers.gradleProperty("crossword.admob.appId").getOrElse("")
+            .ifBlank { "ca-app-pub-3940256099942544~3347511713" }
+        val privacyUrl = providers.gradleProperty("crossword.privacyPolicyUrl").getOrElse("")
+        buildConfigField("String", "PRIVACY_POLICY_URL", "\"$privacyUrl\"")
     }
 
     buildTypes {
@@ -39,6 +46,8 @@ dependencies {
     implementation(project(":core:data"))
     implementation(project(":core:ui"))
     implementation(project(":core:sync"))
+    implementation(project(":core:ads"))
+    implementation(project(":core:billing"))
     implementation(project(":feature:puzzle"))
     implementation(project(":feature:home"))
     implementation(project(":feature:archive"))

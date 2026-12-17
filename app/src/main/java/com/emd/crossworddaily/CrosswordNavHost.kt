@@ -27,6 +27,7 @@ import com.emd.crossworddaily.feature.home.OnboardingRoute
 import com.emd.crossworddaily.feature.home.TodayRoute
 import com.emd.crossworddaily.feature.home.onboardingScreen
 import com.emd.crossworddaily.feature.home.todayScreen
+import com.emd.crossworddaily.feature.puzzle.PuzzleHooks
 import com.emd.crossworddaily.feature.puzzle.navigateToPuzzle
 import com.emd.crossworddaily.feature.puzzle.puzzleScreen
 import com.emd.crossworddaily.feature.settings.SettingsExternalActions
@@ -51,6 +52,7 @@ private enum class Tab(val route: Any, val routeClass: KClass<*>, val label: Str
 data class AppServices(
     val bannerAd: @Composable () -> Unit = {},
     val settingsActions: @Composable () -> SettingsExternalActions = { SettingsExternalActions() },
+    val puzzleHooks: @Composable () -> PuzzleHooks = { PuzzleHooks() },
     /** Called when the player finishes onboarding (e.g. to ask for notification permission). */
     val onOnboardingFinished: () -> Unit = {},
 )
@@ -118,7 +120,7 @@ fun CrosswordNavHost(
                     )
                 },
             )
-            puzzleScreen(onBack = navController::popBackStack)
+            puzzleScreen(onBack = navController::popBackStack, hooks = services.puzzleHooks)
         }
     }
 }

@@ -61,7 +61,8 @@ data class SettingsExternalActions(
     val onRestorePurchases: () -> Unit = {},
     val privacyOptionsRequired: Boolean = false,
     val onPrivacyOptions: () -> Unit = {},
-    val onPrivacyPolicy: () -> Unit = {},
+    /** Null hides the link (no policy URL configured). */
+    val onPrivacyPolicy: (() -> Unit)? = null,
     val onReminderChanged: (Boolean) -> Unit = {},
     val onReplayOnboarding: () -> Unit = {},
     val versionName: String = "",
@@ -158,7 +159,7 @@ fun SettingsScreen(
 
         item { Section("About") }
         item { LinkRow("How to play", onReplayOnboarding) }
-        item { LinkRow("Privacy policy", external.onPrivacyPolicy) }
+        external.onPrivacyPolicy?.let { open -> item { LinkRow("Privacy policy", open) } }
         if (external.privacyOptionsRequired) {
             item { LinkRow("Ad privacy choices", external.onPrivacyOptions) }
         }
