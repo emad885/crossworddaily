@@ -4,6 +4,8 @@ package com.emd.crossworddaily.core.data.testing
 
 import com.emd.crossworddaily.core.data.HintBalance
 import com.emd.crossworddaily.core.data.HintRepository
+import com.emd.crossworddaily.core.data.PracticeRepository
+import com.emd.crossworddaily.core.data.PracticeState
 import com.emd.crossworddaily.core.data.PremiumRepository
 import com.emd.crossworddaily.core.data.ProgressRepository
 import com.emd.crossworddaily.core.data.PuzzleRepository
@@ -53,6 +55,18 @@ class FakePuzzleRepository(private vararg val puzzles: Puzzle) : PuzzleRepositor
         summaries.map { list -> list.filter { it.category == categoryId } }
     override fun observeSolves(): Flow<List<Solve>> = solves
     override suspend fun getPuzzle(id: String): Puzzle? = puzzles.firstOrNull { it.id == id }
+}
+
+/** Practice with a scripted state; [newPuzzle] returns [nextId] and records the request. */
+class FakePracticeRepository(var nextId: String? = "practice-1") : PracticeRepository {
+    val state = MutableStateFlow(PracticeState())
+    val requested = mutableListOf<Difficulty>()
+    override fun observe(): Flow<PracticeState> = state
+    override suspend fun newPuzzle(difficulty: Difficulty): String? {
+        requested += difficulty
+        return nextId
+    }
+    override suspend fun warmUp() = Unit
 }
 
 class FakePremiumRepository(premium: Boolean = false) : PremiumRepository {

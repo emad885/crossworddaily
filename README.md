@@ -66,3 +66,9 @@ All dependency versions live in `gradle/libs.versions.toml`.
   Progress lives in its own table and survives re-imports.
 - **Room schemas** are exported to `core/data/schemas/` and committed; any schema change
   needs a version bump and a migration.
+- **Endless practice:** the grid engine (`core/puzzle/.../fill`) is shared by the generator
+  and the app. The build bundles the clue bank's general clues (`practice/clues.jsonl`, blocked
+  words removed), and the app builds new 5×5 puzzles on demand from words that already have a
+  clue (Medium uses Medium-level clues). Practice puzzles are stored with
+  `source = "practice"` and kept out of daily lists, streaks and stats; starting a new one
+  replaces an unfinished one. Bigger practice grids need more clued 6–9 letter words first.

@@ -1,4 +1,4 @@
-package com.emd.crossworddaily.generator
+package com.emd.crossworddaily.core.puzzle.fill
 
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test

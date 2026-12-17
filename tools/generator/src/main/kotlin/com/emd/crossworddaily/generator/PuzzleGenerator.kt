@@ -1,5 +1,8 @@
 package com.emd.crossworddaily.generator
 
+import com.emd.crossworddaily.core.puzzle.fill.WordList
+import com.emd.crossworddaily.core.puzzle.fill.GridFiller
+import com.emd.crossworddaily.core.puzzle.fill.TemplateGenerator
 import com.emd.crossworddaily.core.puzzle.ClueEntry
 import com.emd.crossworddaily.core.puzzle.Difficulty
 import com.emd.crossworddaily.core.puzzle.PuzzleFile

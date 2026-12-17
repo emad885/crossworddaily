@@ -25,7 +25,8 @@ android {
     buildFeatures {
         buildConfig = true
     }
-
+    // Lets Robolectric tests read the generated assets (practice clues).
+    testOptions.unitTests.isIncludeAndroidResources = true
 }
 
 room {
@@ -40,9 +41,22 @@ val bundlePuzzles = tasks.register<BundlePuzzlesTask>("bundlePuzzles") {
     puzzles.from(fileTree(rootProject.layout.projectDirectory.dir("content/puzzles")) { include("*.json") })
 }
 
+// The clue bank's general clues, for practice mode (puzzles built on the phone). Pack-only
+// clues and anything on the generator's blocklists are left out.
+val bundlePracticeClues = tasks.register<BundlePracticeCluesTask>("bundlePracticeClues") {
+    val content = rootProject.layout.projectDirectory
+    bank.set(content.file("content/clues/bank.jsonl"))
+    blocklists.from(
+        content.file("tools/generator/data/blocked.txt"),
+        content.file("tools/generator/data/blocked-extra.txt"),
+    )
+    blockedSubstrings.set(content.file("tools/generator/data/blocked-substrings.txt"))
+}
+
 extensions.configure<LibraryAndroidComponentsExtension> {
     onVariants { variant ->
         variant.sources.assets?.addGeneratedSourceDirectory(bundlePuzzles, BundlePuzzlesTask::outputDir)
+        variant.sources.assets?.addGeneratedSourceDirectory(bundlePracticeClues, BundlePracticeCluesTask::outputDir)
     }
 }
 
@@ -94,5 +108,39 @@ abstract class BundlePuzzlesTask : DefaultTask() {
         out.resolve("manifest.txt").writeText(
             (listOf(version) + files.map { it.name }).joinToString("\n", postfix = "\n"),
         )
+    }
+}
+
+/** Writes practice/clues.jsonl: the bank's general (non-pack) clues, minus blocked answers. */
+abstract class BundlePracticeCluesTask : DefaultTask() {
+    @get:InputFile
+    @get:PathSensitive(PathSensitivity.NAME_ONLY)
+    abstract val bank: RegularFileProperty
+
+    @get:InputFiles
+    @get:PathSensitive(PathSensitivity.NAME_ONLY)
+    abstract val blocklists: ConfigurableFileCollection
+
+    @get:InputFile
+    @get:PathSensitive(PathSensitivity.NAME_ONLY)
+    abstract val blockedSubstrings: RegularFileProperty
+
+    @get:OutputDirectory
+    abstract val outputDir: DirectoryProperty
+
+    @TaskAction
+    fun bundle() {
+        fun words(file: java.io.File) = file.readLines().map { it.trim().uppercase() }.filter { it.isNotEmpty() && !it.startsWith("#") }
+        val blocked = blocklists.files.flatMap(::words).toSet()
+        val substrings = words(blockedSubstrings.get().asFile)
+        val answer = Regex("\"answer\":\\s*\"([A-Z]+)\"")
+        val lines = bank.get().asFile.readLines().filter { line ->
+            val word = answer.find(line)?.groupValues?.get(1) ?: return@filter false
+            "\"category\"" !in line && word !in blocked && substrings.none { it in word }
+        }
+        val out = outputDir.get().asFile.resolve("practice")
+        out.deleteRecursively()
+        out.mkdirs()
+        out.resolve("clues.jsonl").writeText(lines.joinToString("\n", postfix = "\n"))
     }
 }

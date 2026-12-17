@@ -1,5 +1,6 @@
 package com.emd.crossworddaily.feature.puzzle
 
+import com.emd.crossworddaily.core.data.testing.FakePracticeRepository
 import com.emd.crossworddaily.core.data.testing.FakeHintRepository
 import com.emd.crossworddaily.core.data.testing.FakeProgressRepository
 import com.emd.crossworddaily.core.data.testing.FakePuzzleRepository
@@ -33,10 +34,13 @@ class PuzzleViewModelTest {
     private val hints = FakeHintRepository(tokens = 3)
     private val solutions = puzzle.grid.letterPositions.associateWith { (puzzle.grid[it] as Cell.Letter).solution }
 
+    private val practice = FakePracticeRepository(nextId = "practice-next")
+
     private fun TestScope.viewModel(id: String = puzzle.id) = PuzzleViewModel(
         SavedStateHandle(mapOf("puzzleId" to id)),
-        FakePuzzleRepository(puzzle),
+        FakePuzzleRepository(puzzle, puzzle.copy(id = "practice-1")),
         progress,
+        practice,
         settings,
         hints,
         testScheduler.timeSource, // virtual time: delays and the timer move together
@@ -315,5 +319,18 @@ class PuzzleViewModelTest {
 
         assertThat(hints.state.value.tokens).isEqualTo(5)
         assertThat(vm.playing.message).isEqualTo(PuzzleMessage.HINTS_EARNED)
+    }
+
+    @Test
+    fun `a practice puzzle offers the next one at the same difficulty`() = test {
+        assertThat(viewModel().playing.isPractice).isFalse()
+
+        val vm = viewModel("practice-1")
+        assertThat(vm.playing.isPractice).isTrue()
+        var opened: String? = null
+        vm.onNextPractice { opened = it }
+        assertThat(practice.requested).containsExactly(puzzle.difficulty)
+        assertThat(opened).isEqualTo("practice-next")
+        assertThat(vm.playing.buildingNext).isFalse()
     }
 }

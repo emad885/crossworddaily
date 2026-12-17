@@ -9,7 +9,9 @@ import androidx.room.Room
 import com.emd.crossworddaily.core.data.DataStoreHintRepository
 import com.emd.crossworddaily.core.data.DataStorePremiumRepository
 import com.emd.crossworddaily.core.data.HintRepository
+import com.emd.crossworddaily.core.data.LocalPracticeRepository
 import com.emd.crossworddaily.core.data.LocalProgressRepository
+import com.emd.crossworddaily.core.data.PracticeRepository
 import com.emd.crossworddaily.core.data.LocalPuzzleRepository
 import com.emd.crossworddaily.core.data.PremiumRepository
 import com.emd.crossworddaily.core.data.ProgressRepository
@@ -83,6 +85,9 @@ abstract class DataBindings {
 
     @Binds
     abstract fun puzzleRepository(impl: LocalPuzzleRepository): PuzzleRepository
+
+    @Binds
+    abstract fun practiceRepository(impl: LocalPracticeRepository): PracticeRepository
 
     @Binds
     abstract fun progressRepository(impl: LocalProgressRepository): ProgressRepository

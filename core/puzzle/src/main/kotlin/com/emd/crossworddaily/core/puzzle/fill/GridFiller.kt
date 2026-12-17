@@ -1,4 +1,4 @@
-package com.emd.crossworddaily.generator
+package com.emd.crossworddaily.core.puzzle.fill
 
 import com.emd.crossworddaily.core.puzzle.findSlots
 import java.util.BitSet

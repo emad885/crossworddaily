@@ -23,7 +23,10 @@ data class PuzzleEntity(
     val difficulty: String,
     val category: String?,
     val json: String,
-    /** Where it came from: "bundled" (shipped in the app) or, later, "remote". */
+    /**
+     * Where it came from: "bundled" (shipped in the app), "remote" (the feed) or "practice"
+     * (built on the phone; kept out of stats and lists).
+     */
     val source: String,
 )
 

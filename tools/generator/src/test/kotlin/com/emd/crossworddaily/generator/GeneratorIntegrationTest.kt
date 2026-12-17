@@ -1,5 +1,7 @@
 package com.emd.crossworddaily.generator
 
+import com.emd.crossworddaily.core.puzzle.fill.WordList
+import com.emd.crossworddaily.core.puzzle.fill.tooSimilar
 import com.emd.crossworddaily.core.puzzle.Difficulty
 import com.emd.crossworddaily.core.puzzle.PuzzleValidator
 import com.google.common.truth.Truth.assertThat

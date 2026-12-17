@@ -1,12 +1,14 @@
-package com.emd.crossworddaily.generator
+package com.emd.crossworddaily.core.puzzle.fill
 
-import java.io.File
 import java.util.BitSet
 
 /** The character for a square the filler hasn't decided yet. */
 const val EMPTY = '.'
 
 /**
+ * Shared by the offline generator and the app's practice mode (which builds grids on the
+ * phone from words that already have clues). Loading from files lives in the generator.
+ *
  * Every allowed answer word with its commonness score (25–100, higher = more common),
  * indexed so the filler can quickly ask "which words fit _ O _ S?".
  *
@@ -77,17 +79,5 @@ class WordList(entries: Map<String, Int>) {
                 }
             return WordList(entries)
         }
-
-        /** [extra] adds words (with scores) that aren't in the file, e.g. theme words. */
-        fun load(file: File, blocked: Set<String>, extra: Map<String, Int> = emptyMap()): WordList =
-            file.useLines { parse(it, blocked, extra) }
-
-        /** Reads one-word-per-line lists such as blocked.txt, uppercased. */
-        fun readWordSet(vararg files: File): Set<String> = files
-            .filter { it.exists() }
-            .flatMap { it.readLines() }
-            .map { it.trim().uppercase() }
-            .filter { it.isNotEmpty() && !it.startsWith("#") }
-            .toSet()
     }
 }

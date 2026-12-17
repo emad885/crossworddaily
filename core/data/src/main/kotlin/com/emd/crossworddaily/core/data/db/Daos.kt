@@ -2,6 +2,7 @@ package com.emd.crossworddaily.core.data.db
 
 import androidx.room.Dao
 import androidx.room.Query
+import androidx.room.Transaction
 import androidx.room.Upsert
 import kotlinx.coroutines.flow.Flow
 
@@ -20,7 +21,7 @@ interface PuzzleDao {
     @Query("SELECT * FROM puzzles WHERE id = :id")
     suspend fun get(id: String): PuzzleEntity?
 
-    @Query("$SUMMARY_SELECT ORDER BY p.date DESC, p.id")
+    @Query("$SUMMARY_SELECT WHERE p.source != 'practice' ORDER BY p.date DESC, p.id")
     fun observeSummaries(): Flow<List<PuzzleSummaryRow>>
 
     @Query("$SUMMARY_SELECT WHERE p.date = :date ORDER BY p.id")
@@ -45,15 +46,42 @@ interface PuzzleDao {
     )
     fun observeCategoryCounts(): Flow<List<CategoryCountRow>>
 
-    /** Every solved puzzle, for statistics. */
+    /** Every solved puzzle, for statistics. Practice puzzles don't count (see observePractice). */
     @Query(
         """
         SELECT p.id, p.date, p.difficulty, p.category, pr.completedAt, pr.elapsedMillis, pr.hintsUsed
         FROM progress pr JOIN puzzles p ON p.id = pr.puzzleId
-        WHERE pr.completedAt IS NOT NULL
+        WHERE pr.completedAt IS NOT NULL AND p.source != 'practice'
         """,
     )
     fun observeSolves(): Flow<List<SolveRow>>
+
+    /** Practice puzzles (built on the phone), newest first. */
+    @Query("$SUMMARY_SELECT WHERE p.source = 'practice' ORDER BY p.id DESC")
+    fun observePractice(): Flow<List<PuzzleSummaryRow>>
+
+    /** Removes unfinished practice puzzles of [difficulty] and their progress (solved ones are kept). */
+    @Transaction
+    suspend fun deleteUnfinishedPractice(difficulty: String) {
+        deleteUnfinishedPracticeProgress(difficulty)
+        deleteUnfinishedPracticePuzzles(difficulty)
+    }
+
+    @Query(
+        """
+        DELETE FROM progress WHERE completedAt IS NULL AND puzzleId IN
+            (SELECT id FROM puzzles WHERE source = 'practice' AND difficulty = :difficulty)
+        """,
+    )
+    suspend fun deleteUnfinishedPracticeProgress(difficulty: String)
+
+    @Query(
+        """
+        DELETE FROM puzzles WHERE source = 'practice' AND difficulty = :difficulty
+            AND id NOT IN (SELECT puzzleId FROM progress WHERE completedAt IS NOT NULL)
+        """,
+    )
+    suspend fun deleteUnfinishedPracticePuzzles(difficulty: String)
 
     /** The most recent date that has daily puzzles, on or before [date]. */
     @Query("SELECT MAX(date) FROM puzzles WHERE date IS NOT NULL AND date <= :date")

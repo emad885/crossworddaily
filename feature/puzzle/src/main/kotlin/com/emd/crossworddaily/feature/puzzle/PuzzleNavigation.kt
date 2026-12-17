@@ -12,6 +12,11 @@ data class PuzzleRoute(val puzzleId: String)
 
 fun NavController.navigateToPuzzle(puzzleId: String) = navigate(PuzzleRoute(puzzleId))
 
+/** Opens another puzzle in place of the current one, so Back still returns to where the player came from. */
+fun NavController.replacePuzzle(puzzleId: String) = navigate(PuzzleRoute(puzzleId)) {
+    popUpTo<PuzzleRoute> { inclusive = true }
+}
+
 /**
  * Hooks the app provides, so this module doesn't depend on the ads SDK or permissions.
  *
@@ -29,8 +34,12 @@ data class PuzzleHooks(
 )
 
 /** Adds the puzzle screen to the app's navigation graph. */
-fun NavGraphBuilder.puzzleScreen(onBack: () -> Unit, hooks: @Composable () -> PuzzleHooks = { PuzzleHooks() }) {
+fun NavGraphBuilder.puzzleScreen(
+    onBack: () -> Unit,
+    onOpenPuzzle: (String) -> Unit = {},
+    hooks: @Composable () -> PuzzleHooks = { PuzzleHooks() },
+) {
     composable<PuzzleRoute> {
-        PuzzleRoute(onBack = onBack, hooks = hooks())
+        PuzzleRoute(onBack = onBack, onOpenPuzzle = onOpenPuzzle, hooks = hooks())
     }
 }

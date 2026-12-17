@@ -1,5 +1,6 @@
 package com.emd.crossworddaily.generator
 
+import com.emd.crossworddaily.core.puzzle.fill.WordList
 import com.emd.crossworddaily.core.puzzle.Difficulty
 import com.emd.crossworddaily.core.puzzle.PuzzleFile
 import com.emd.crossworddaily.core.puzzle.PuzzleParser
@@ -17,8 +18,11 @@ Crossword Daily puzzle generator. Run from the repository root:
 
 Commands:
   fill      --difficulty EASY|MEDIUM|HARD --start YYYY-MM-DD [--days 1] [--seed N] [--force]
+            [--clued-bonus 12]
             Generate filled grids (answers only) into content/drafts/.
             The seed defaults to one derived from date + difficulty, so re-running is repeatable.
+            Words that already have a clue, or appear in another draft, get --clued-bonus extra
+            score: higher means more reuse and fewer new clues to write.
   category --name ID --difficulty EASY|MEDIUM|HARD [--count 3] [--min-theme N] [--force]
             Generate themed drafts from content/themes/ID.txt (one word per line): theme words
             are strongly preferred, and a grid needs at least --min-theme of them
@@ -79,7 +83,9 @@ private fun fill(options: Map<String, String>) {
 
     val words = WordList.load(File(DATA, "words.txt"), blockedWords)
     val generator = PuzzleGenerator(words)
-    val clued = ClueBank.load(BANK).answers
+    val cluedBonus = options["clued-bonus"]?.toInt() ?: CLUED_BONUS
+    // Words with a clue already, or in another draft (so they'll need a clue only once).
+    val known = (ClueBank.load(BANK).answers + drafts().flatMap { d -> d.clues.map { it.answer } }).toMutableSet()
     DRAFTS.mkdirs()
 
     for (day in 0 until days) {
@@ -92,11 +98,15 @@ private fun fill(options: Map<String, String>) {
         }
         val seed = options["seed"]?.toLong()?.plus(day) ?: (date.toEpochDay() * 3 + difficulty.ordinal)
         val started = System.currentTimeMillis()
-        // Words that already have clues get a small boost, so less new clue writing is needed.
-        val rows = generator.generateGrid(difficulty, seed, bonus = { if (it in clued) CLUED_BONUS else 0 })
-            ?: fail("Could not fill a $difficulty grid for $date (seed $seed)")
+        // Known words get a boost, so less new clue writing is needed.
+        val rows = generator.generateGrid(difficulty, seed, bonus = { if (it in known) cluedBonus else 0 })
+        if (rows == null) {
+            println("Could not fill a $difficulty grid for $date (seed $seed); skipped")
+            continue
+        }
         val title = "${difficulty.label()} · ${date.format(TITLE_DATE)}"
         out.writeText(Assembler.json.encodeToString(generator.draft(id, title, date.toString(), difficulty, rows)) + "\n")
+        known += findSlots(rows).map { slot -> slot.cells.joinToString("") { rows[it.row][it.col].toString() } }
         println("fill  $id in ${System.currentTimeMillis() - started} ms")
         rows.forEach { println("        $it") }
     }

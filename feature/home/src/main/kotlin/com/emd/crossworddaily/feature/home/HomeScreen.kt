@@ -63,7 +63,13 @@ internal fun TodayRoute(
     viewModel: HomeViewModel = hiltViewModel(),
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
-    TodayScreen(state, onPuzzleClick, onCategoryClick, bannerAd)
+    TodayScreen(
+        state,
+        onPuzzleClick,
+        onCategoryClick,
+        bannerAd,
+        onNewPractice = { difficulty -> viewModel.newPractice(difficulty, onPuzzleClick) },
+    )
 }
 
 private val DAY_FORMAT = DateTimeFormatter.ofPattern("EEEE d MMMM", Locale.getDefault())
@@ -78,7 +84,7 @@ private fun descriptionFor(difficulty: Difficulty) = when (difficulty) {
 }
 
 /**
- * Home: greeting, streak, today's three puzzles and the themed packs. Phones get one
+ * Home: greeting, streak, today's three puzzles, the themed packs and endless practice. Phones get one
  * column; tablets and wide windows get today's puzzles beside the packs.
  */
 @Composable
@@ -87,7 +93,18 @@ fun TodayScreen(
     onPuzzleClick: (String) -> Unit,
     onCategoryClick: (String) -> Unit,
     bannerAd: @Composable () -> Unit = {},
+    onNewPractice: (Difficulty) -> Unit = {},
 ) {
+    val practice = @Composable { modifier: Modifier ->
+        PracticeSection(
+            practice = state.practice,
+            building = state.buildingPractice,
+            failed = state.practiceFailed,
+            onNew = onNewPractice,
+            onResume = onPuzzleClick,
+            modifier = modifier,
+        )
+    }
     Column(Modifier.fillMaxSize()) {
         if (state.loading) {
             Box(Modifier.weight(1f).fillMaxWidth(), Alignment.Center) {
@@ -107,7 +124,10 @@ fun TodayScreen(
                         Column(
                             Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(vertical = 24.dp),
                             verticalArrangement = Arrangement.spacedBy(12.dp),
-                        ) { PackGrid(state.categories, onCategoryClick) }
+                        ) {
+                            PackGrid(state.categories, onCategoryClick)
+                            practice(Modifier.padding(top = 12.dp))
+                        }
                     }
                 } else {
                     CenteredContent {
@@ -123,6 +143,7 @@ fun TodayScreen(
                                 DailySection(state, onPuzzleClick)
                             }
                             PackCarousel(state.categories, onCategoryClick)
+                            practice(Modifier.padding(horizontal = ScreenPadding).entrance(8))
                         }
                     }
                 }

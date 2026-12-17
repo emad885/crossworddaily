@@ -1,4 +1,4 @@
-package com.emd.crossworddaily.generator
+package com.emd.crossworddaily.core.puzzle.fill
 
 /**
  * True when two answers are too alike to share a grid: they have the same [stemOf]

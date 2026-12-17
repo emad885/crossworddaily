@@ -5,6 +5,8 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.emd.crossworddaily.core.data.HintBalance
 import com.emd.crossworddaily.core.data.HintRepository
+import com.emd.crossworddaily.core.data.PRACTICE_ID_PREFIX
+import com.emd.crossworddaily.core.data.PracticeRepository
 import com.emd.crossworddaily.core.data.ProgressRepository
 import com.emd.crossworddaily.core.data.PuzzleRepository
 import com.emd.crossworddaily.core.data.settings.Settings
@@ -51,6 +53,10 @@ sealed interface PuzzleUiState {
         val solvedThisSession: Boolean = false,
         /** After revealing a word: the clue whose explanation to show. */
         val explanation: Clue? = null,
+        /** A practice puzzle (built on the phone): the solved screen offers another one. */
+        val isPractice: Boolean = false,
+        /** The next practice puzzle is being built. */
+        val buildingNext: Boolean = false,
     ) : PuzzleUiState
 }
 
@@ -74,6 +80,7 @@ class PuzzleViewModel @Inject constructor(
     savedStateHandle: SavedStateHandle,
     private val puzzleRepository: PuzzleRepository,
     private val progressRepository: ProgressRepository,
+    private val practiceRepository: PracticeRepository,
     settingsRepository: SettingsRepository,
     private val hintRepository: HintRepository,
     private val timeSource: TimeSource,
@@ -131,8 +138,21 @@ class PuzzleViewModel @Inject constructor(
             game = saved?.toPlayState(puzzle) ?: PlayState.start(puzzle),
             hintsUsed = saved?.hintsUsed ?: 0,
             solved = saved?.completedAt != null,
+            isPractice = puzzleId.startsWith(PRACTICE_ID_PREFIX),
         )
         if (screenResumed) startTimer()
+    }
+
+    /** Builds another practice puzzle at the same difficulty and hands its id to [open]. */
+    fun onNextPractice(open: (String) -> Unit) {
+        val playing = _uiState.value as? PuzzleUiState.Playing ?: return
+        if (!playing.isPractice || playing.buildingNext) return
+        _uiState.update { (it as? PuzzleUiState.Playing)?.copy(buildingNext = true) ?: it }
+        viewModelScope.launch {
+            val id = practiceRepository.newPuzzle(playing.difficulty)
+            _uiState.update { (it as? PuzzleUiState.Playing)?.copy(buildingNext = false) ?: it }
+            id?.let(open)
+        }
     }
 
     // --- Lifecycle (called by the screen) -----------------------------------------------

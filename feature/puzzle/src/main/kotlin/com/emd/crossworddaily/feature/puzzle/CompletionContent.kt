@@ -61,6 +61,9 @@ fun CompletionContent(
     onShare: () -> Unit,
     onViewGrid: () -> Unit,
     onDone: () -> Unit,
+    /** Practice puzzles only: build another one. It replaces Share as the main action. */
+    onNextPractice: (() -> Unit)? = null,
+    buildingNext: Boolean = false,
 ) {
     val colors = CrosswordTheme.colors
     Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background).testTag("completion")) {
@@ -85,7 +88,17 @@ fun CompletionContent(
                             StatTile(R.drawable.ic_lightbulb, hintsUsed.toString(), if (hintsUsed == 1) "Hint" else "Hints", Modifier.weight(1f))
                         }
                         Spacer(Modifier.height(20.dp))
-                        PrimaryButton("Share result", onClick = onShare, icon = R.drawable.ic_share, modifier = Modifier.fillMaxWidth().entrance(4))
+                        if (onNextPractice != null) {
+                            PrimaryButton(
+                                if (buildingNext) "Building…" else "Next practice puzzle",
+                                onClick = onNextPractice,
+                                enabled = !buildingNext,
+                                icon = R.drawable.ic_play,
+                                modifier = Modifier.fillMaxWidth().entrance(4),
+                            )
+                        } else {
+                            PrimaryButton("Share result", onClick = onShare, icon = R.drawable.ic_share, modifier = Modifier.fillMaxWidth().entrance(4))
+                        }
                         Spacer(Modifier.height(12.dp))
                         Row(Modifier.fillMaxWidth().entrance(5), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                             SecondaryButton("View grid", onClick = onViewGrid, modifier = Modifier.weight(1f))

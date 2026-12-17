@@ -83,6 +83,7 @@ import com.emd.crossworddaily.core.ui.theme.CrosswordDailyTheme
 @Composable
 internal fun PuzzleRoute(
     onBack: () -> Unit,
+    onOpenPuzzle: (String) -> Unit = {},
     hooks: PuzzleHooks = PuzzleHooks(),
     viewModel: PuzzleViewModel = hiltViewModel(),
 ) {
@@ -131,6 +132,12 @@ internal fun PuzzleRoute(
             onRevealWord = viewModel::onRevealWord,
             onShowCompletion = viewModel::onShowCompletion,
             onDismissCompletion = viewModel::onDismissCompletion,
+            onNextPractice = {
+                viewModel.onNextPractice { id ->
+                    if (solvedNow) hooks.onLeftSolvedPuzzle()
+                    onOpenPuzzle(id)
+                }
+            },
         ),
     )
 }
@@ -155,6 +162,7 @@ data class PuzzleActions(
     val onWatchAdForHints: () -> Unit = {},
     val onShowCompletion: () -> Unit = {},
     val onDismissCompletion: () -> Unit = {},
+    val onNextPractice: () -> Unit = {},
 )
 
 /**
@@ -182,6 +190,8 @@ fun PuzzleScreen(
             onShare = { context.shareText(shareText(playing.title, elapsedMillis, playing.hintsUsed)) },
             onViewGrid = actions.onDismissCompletion,
             onDone = actions.onBack,
+            onNextPractice = actions.onNextPractice.takeIf { playing.isPractice },
+            buildingNext = playing.buildingNext,
         )
         return
     }

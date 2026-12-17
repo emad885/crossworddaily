@@ -74,6 +74,7 @@ import com.emd.crossworddaily.feature.home.onboardingScreen
 import com.emd.crossworddaily.feature.home.todayScreen
 import com.emd.crossworddaily.feature.puzzle.PuzzleHooks
 import com.emd.crossworddaily.feature.puzzle.navigateToPuzzle
+import com.emd.crossworddaily.feature.puzzle.replacePuzzle
 import com.emd.crossworddaily.feature.puzzle.puzzleScreen
 import com.emd.crossworddaily.feature.settings.SettingsExternalActions
 import com.emd.crossworddaily.feature.settings.SettingsRoute
@@ -211,7 +212,11 @@ private fun AppNavHost(
                 )
             },
         )
-        puzzleScreen(onBack = navController::popBackStack, hooks = services.puzzleHooks)
+        puzzleScreen(
+            onBack = navController::popBackStack,
+            onOpenPuzzle = navController::replacePuzzle,
+            hooks = services.puzzleHooks,
+        )
     }
 }
 
