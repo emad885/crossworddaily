@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "sample-mini",
+  "title": "Sample Mini",
+  "date": "2026-12-17",
+  "difficulty": "EASY",
+  "category": null,
+  "author": "Crossword Daily",
+  "grid": [
+    "TRY#",
+    "HOOF",
+    "YOGI",
+    "#MAX"
+  ],
+  "clues": [
+    { "number": 1, "direction": "ACROSS", "answer": "TRY", "clue": "Make an attempt", "explanation": "To try something is to attempt it. It's also a score in rugby." },
+    { "number": 4, "direction": "ACROSS", "answer": "HOOF", "clue": "Horse's foot", "explanation": "The hard, protective covering on the foot of a horse, cow or deer." },
+    { "number": 6, "direction": "ACROSS", "answer": "YOGI", "clue": "Master of a meditative discipline", "explanation": "A yogi is a person who practises, and often teaches, yoga." },
+    { "number": 7, "direction": "ACROSS", "answer": "MAX", "clue": "Upper limit, informally", "explanation": "MAX is the everyday short form of 'maximum'." },
+    { "number": 1, "direction": "DOWN", "answer": "THY", "clue": "\"Your\", in old poetry", "explanation": "THY is the old-fashioned form of 'your', as in 'thy kingdom come'." },
+    { "number": 2, "direction": "DOWN", "answer": "ROOM", "clue": "Kitchen or bedroom, for example", "explanation": "Kitchens and bedrooms are both rooms in a home." },
+    { "number": 3, "direction": "DOWN", "answer": "YOGA", "clue": "Practice featuring the downward dog pose", "explanation": "Downward dog is one of the best-known yoga poses." },
+    { "number": 5, "direction": "DOWN", "answer": "FIX", "clue": "Repair", "explanation": "To fix something broken is to repair it." }
+  ]
+}

@@ -1,0 +1,4 @@
+<resources>
+    <!-- Window-level theme only; all real styling lives in the Compose theme. -->
+    <style name="Theme.CrosswordDaily" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

@@ -1,0 +1,21 @@
+# Gradle / build output
+.gradle/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Machine-specific
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+.DS_Store
+
+# Signing secrets – never commit
+*.jks
+*.keystore
+keystore.properties
+google-services.json
