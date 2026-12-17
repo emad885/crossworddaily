@@ -1,44 +1,96 @@
 package com.emd.crossworddaily.feature.puzzle
 
 import androidx.lifecycle.SavedStateHandle
+import com.emd.crossworddaily.core.data.model.SavedGame
 import com.emd.crossworddaily.core.data.settings.Settings
+import com.emd.crossworddaily.core.puzzle.Cell
 import com.emd.crossworddaily.core.puzzle.Direction
 import com.emd.crossworddaily.core.puzzle.Position
 import com.emd.crossworddaily.core.puzzle.TestPuzzles
 import com.google.common.truth.Truth.assertThat
+import java.time.Instant
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.test.TestScope
+import kotlinx.coroutines.test.advanceTimeBy
+import kotlinx.coroutines.test.runCurrent
+import kotlinx.coroutines.test.runTest
 import org.junit.Rule
 import org.junit.Test
 
+@OptIn(ExperimentalCoroutinesApi::class)
 class PuzzleViewModelTest {
     @get:Rule
     val mainDispatcher = MainDispatcherRule()
 
     private val puzzle = TestPuzzles.sample // TRY# / HOOF / YOGI / #MAX
     private val settings = FakeSettingsRepository()
+    private val progress = FakeProgressRepository()
+    private val solutions = puzzle.grid.letterPositions.associateWith { (puzzle.grid[it] as Cell.Letter).solution }
 
-    private fun viewModel(id: String = puzzle.id) = PuzzleViewModel(
+    private fun TestScope.viewModel(id: String = puzzle.id) = PuzzleViewModel(
         SavedStateHandle(mapOf("puzzleId" to id)),
         FakePuzzleRepository(puzzle),
+        progress,
         settings,
+        testScheduler.timeSource, // virtual time: delays and the timer move together
     )
 
-    private val PuzzleViewModel.game get() = (uiState.value as PuzzleUiState.Playing).game
+    private fun test(body: suspend TestScope.() -> Unit) = runTest(mainDispatcher.dispatcher) { body() }
+
+    private val PuzzleViewModel.playing get() = uiState.value as PuzzleUiState.Playing
+    private val PuzzleViewModel.game get() = playing.game
+
+    /** Type everything except the last square of 7 Across (MAX), leaving the cursor there. */
+    private fun PuzzleViewModel.fillAllButLast() {
+        solutions.filterKeys { it != Position(3, 3) }.forEach { (position, letter) ->
+            onCellTapped(position)
+            if (game.direction != Direction.ACROSS) onToggleDirection()
+            onLetter(letter)
+        }
+        onCellTapped(Position(3, 3))
+    }
+
+    // --- Loading ------------------------------------------------------------------------
 
     @Test
-    fun `loads the puzzle with the cursor on 1 Across`() {
-        val state = viewModel().uiState.value as PuzzleUiState.Playing
+    fun `loads a new puzzle with the cursor on 1 Across`() = test {
+        val state = viewModel().playing
 
         assertThat(state.title).isEqualTo("Sample Mini")
         assertThat(state.game.currentClue.label).isEqualTo("1 Across")
+        assertThat(state.solved).isFalse()
     }
 
     @Test
-    fun `an unknown puzzle shows not found`() {
+    fun `an unknown puzzle shows not found`() = test {
         assertThat(viewModel("nope").uiState.value).isEqualTo(PuzzleUiState.NotFound)
     }
 
     @Test
-    fun `typing fills squares and advances`() {
+    fun `restores a saved game, timer and all`() = test {
+        progress.saves[puzzle.id] = SavedGame(
+            puzzleId = puzzle.id,
+            entries = mapOf(Position(1, 0) to 'H'),
+            revealed = emptySet(),
+            cursor = Position(1, 1),
+            direction = Direction.ACROSS,
+            elapsedMillis = 65_000,
+            hintsUsed = 1,
+            completedAt = null,
+        )
+
+        val vm = viewModel()
+
+        assertThat(vm.game.entries).containsExactly(Position(1, 0), 'H')
+        assertThat(vm.game.cursor).isEqualTo(Position(1, 1))
+        assertThat(vm.playing.hintsUsed).isEqualTo(1)
+        assertThat(vm.elapsedMillis.value).isEqualTo(65_000)
+    }
+
+    // --- Playing ------------------------------------------------------------------------
+
+    @Test
+    fun `typing fills squares and advances, delete goes back`() = test {
         val vm = viewModel()
         vm.onLetter('t')
         vm.onLetter('r')
@@ -52,7 +104,7 @@ class PuzzleViewModelTest {
     }
 
     @Test
-    fun `the skip-filled-squares setting is applied`() {
+    fun `the skip-filled-squares setting is applied`() = test {
         settings.state.value = Settings(skipFilledSquares = true)
         val vm = viewModel()
         vm.onCellTapped(Position(0, 1))
@@ -65,18 +117,116 @@ class PuzzleViewModelTest {
     }
 
     @Test
-    fun `tapping and clue navigation move the selection`() {
+    fun `tapping and clue navigation move the selection`() = test {
         val vm = viewModel()
         vm.onCellTapped(Position(2, 2))
         assertThat(vm.game.currentClue.label).isEqualTo("6 Across")
 
         vm.onToggleDirection()
-        assertThat(vm.game.direction).isEqualTo(Direction.DOWN)
         assertThat(vm.game.currentClue.label).isEqualTo("3 Down")
 
         vm.onNextClue()
         assertThat(vm.game.currentClue.label).isEqualTo("5 Down")
-        vm.onPreviousClue()
-        assertThat(vm.game.currentClue.label).isEqualTo("3 Down")
+        vm.onClueSelected(puzzle.acrossClues.first())
+        assertThat(vm.game.currentClue.label).isEqualTo("1 Across")
+    }
+
+    // --- Saving -------------------------------------------------------------------------
+
+    @Test
+    fun `typing is saved shortly afterwards, in one write`() = test {
+        val vm = viewModel()
+        vm.onLetter('T')
+        vm.onLetter('R')
+        assertThat(progress.saveCount).isEqualTo(0)
+
+        advanceTimeBy(600)
+
+        assertThat(progress.saveCount).isEqualTo(1)
+        assertThat(progress.saves.getValue(puzzle.id).entries).hasSize(2)
+    }
+
+    @Test
+    fun `just opening a puzzle doesn't save it`() = test {
+        val vm = viewModel()
+        vm.onScreenResumed()
+        vm.onCellTapped(Position(2, 2))
+        vm.onScreenPaused()
+        runCurrent()
+
+        assertThat(progress.saves).isEmpty()
+    }
+
+    @Test
+    fun `leaving the screen saves immediately`() = test {
+        val vm = viewModel()
+        vm.onScreenResumed()
+        vm.onLetter('T')
+        vm.onScreenPaused()
+        runCurrent()
+
+        assertThat(progress.saves.getValue(puzzle.id).entries).containsExactly(Position(0, 0), 'T')
+    }
+
+    // --- Timer --------------------------------------------------------------------------
+
+    @Test
+    fun `the timer runs only while the screen is showing`() = test {
+        val vm = viewModel()
+        vm.onScreenResumed()
+        advanceTimeBy(5_000)
+        vm.onScreenPaused()
+        advanceTimeBy(60_000) // app in background
+        vm.onScreenResumed()
+        advanceTimeBy(3_000)
+        vm.onScreenPaused()
+
+        assertThat(vm.elapsedMillis.value).isEqualTo(8_000)
+    }
+
+    // --- Completion ---------------------------------------------------------------------
+
+    @Test
+    fun `solving stops the timer, shows completion and saves at once`() = test {
+        val vm = viewModel()
+        vm.onScreenResumed()
+        vm.fillAllButLast()
+        advanceTimeBy(42_000)
+
+        vm.onLetter('X')
+        runCurrent()
+        advanceTimeBy(10_000)
+
+        assertThat(vm.playing.solved).isTrue()
+        assertThat(vm.playing.showCompletion).isTrue()
+        assertThat(vm.elapsedMillis.value).isEqualTo(42_000)
+        assertThat(progress.saves.getValue(puzzle.id).completedAt).isNotNull()
+        vm.onScreenPaused()
+    }
+
+    @Test
+    fun `a solved puzzle can't be edited`() = test {
+        progress.saves[puzzle.id] = SavedGame(puzzle.id, solutions, emptySet(), Position(0, 0), Direction.ACROSS, 1_000, 0, Instant.EPOCH)
+        val vm = viewModel()
+
+        vm.onBackspace()
+        vm.onLetter('Q')
+
+        assertThat(vm.playing.solved).isTrue()
+        assertThat(vm.playing.showCompletion).isFalse() // results are one tap away, not forced
+        assertThat(vm.game.entries).isEqualTo(solutions)
+    }
+
+    @Test
+    fun `a full grid with mistakes shows the not-quite notice once`() = test {
+        val vm = viewModel()
+        vm.fillAllButLast()
+
+        vm.onLetter('Q') // wrong last letter
+        assertThat(vm.playing.showNotQuiteNotice).isTrue()
+        assertThat(vm.playing.solved).isFalse()
+
+        vm.onNoticeShown()
+        assertThat(vm.playing.showNotQuiteNotice).isFalse()
     }
 }

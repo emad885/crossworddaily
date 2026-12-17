@@ -8,8 +8,12 @@ import androidx.compose.ui.test.assertContentDescriptionContains
 import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.assertTextContains
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollToNode
 import com.emd.crossworddaily.core.puzzle.PlayState
 import com.emd.crossworddaily.core.puzzle.TestPuzzles
 import com.emd.crossworddaily.core.ui.theme.CrosswordDailyTheme
@@ -34,7 +38,7 @@ class PuzzleScreenTest {
             var game by remember { mutableStateOf(PlayState.start(TestPuzzles.sample)) }
             CrosswordDailyTheme {
                 PuzzleScreen(
-                    state = PuzzleUiState.Playing("Sample Mini", game),
+                    state = PuzzleUiState.Playing("Sample Mini", TestPuzzles.sample.difficulty, game),
                     actions = PuzzleActions(
                         onCellTapped = { game = game.select(it) },
                         onLetter = { game = game.type(it) },
@@ -42,6 +46,7 @@ class PuzzleScreenTest {
                         onToggleDirection = { game = game.toggleDirection() },
                         onNextClue = { game = game.nextClue() },
                         onPreviousClue = { game = game.previousClue() },
+                        onClueSelected = { game = game.selectClue(it) },
                     ),
                 )
             }
@@ -91,5 +96,15 @@ class PuzzleScreenTest {
         compose.onNodeWithTag("clue-bar").performClick()
 
         compose.onNodeWithTag("clue-bar").assertTextContains("\"Your\", in old poetry")
+    }
+
+    @Test
+    fun `the clue list jumps to a clue`() {
+        compose.onNodeWithContentDescription("All clues").performClick()
+        compose.onNodeWithTag("clue-list").performScrollToNode(hasText("Repair"))
+        compose.onNodeWithText("Repair").performClick()
+
+        compose.onNodeWithTag("clue-bar").assertTextContains("Repair")
+        cell(1, 3).assertIsSelected()
     }
 }

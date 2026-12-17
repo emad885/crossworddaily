@@ -26,6 +26,7 @@ import dagger.hilt.android.qualifiers.ApplicationContext
 import dagger.hilt.components.SingletonComponent
 import java.time.Clock
 import javax.inject.Singleton
+import kotlin.time.TimeSource
 
 /**
  * Tells Hilt how to build the data layer. Screens ask for an interface such as
@@ -56,6 +57,10 @@ object DataModule {
 
     @Provides
     fun clock(): Clock = Clock.systemDefaultZone()
+
+    /** Monotonic time for measuring durations (solve timer): unaffected by clock changes. */
+    @Provides
+    fun timeSource(): TimeSource = TimeSource.Monotonic
 }
 
 @Module

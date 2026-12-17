@@ -1,5 +1,21 @@
 package com.emd.crossworddaily.feature.puzzle
 
+import android.content.Context
+import android.content.Intent
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.Surface
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
+import androidx.lifecycle.compose.LifecycleResumeEffect
+import com.emd.crossworddaily.core.puzzle.Clue
 import androidx.compose.foundation.focusable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -45,8 +61,19 @@ import com.emd.crossworddaily.core.ui.theme.CrosswordDailyTheme
 @Composable
 internal fun PuzzleRoute(onBack: () -> Unit, viewModel: PuzzleViewModel = hiltViewModel()) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
+    val elapsed by viewModel.elapsedMillis.collectAsStateWithLifecycle()
+    val settings by viewModel.settings.collectAsStateWithLifecycle()
+
+    // The timer runs only while the screen is visible; leaving it also saves.
+    LifecycleResumeEffect(viewModel) {
+        viewModel.onScreenResumed()
+        onPauseOrDispose { viewModel.onScreenPaused() }
+    }
+
     PuzzleScreen(
         state = state,
+        elapsedMillis = elapsed,
+        showTimer = settings.showTimer,
         actions = PuzzleActions(
             onBack = onBack,
             onCellTapped = viewModel::onCellTapped,
@@ -55,6 +82,10 @@ internal fun PuzzleRoute(onBack: () -> Unit, viewModel: PuzzleViewModel = hiltVi
             onToggleDirection = viewModel::onToggleDirection,
             onNextClue = viewModel::onNextClue,
             onPreviousClue = viewModel::onPreviousClue,
+            onClueSelected = viewModel::onClueSelected,
+            onNoticeShown = viewModel::onNoticeShown,
+            onShowCompletion = viewModel::onShowCompletion,
+            onDismissCompletion = viewModel::onDismissCompletion,
         ),
     )
 }
@@ -68,6 +99,10 @@ data class PuzzleActions(
     val onToggleDirection: () -> Unit = {},
     val onNextClue: () -> Unit = {},
     val onPreviousClue: () -> Unit = {},
+    val onClueSelected: (Clue) -> Unit = {},
+    val onNoticeShown: () -> Unit = {},
+    val onShowCompletion: () -> Unit = {},
+    val onDismissCompletion: () -> Unit = {},
 )
 
 /**
@@ -76,20 +111,65 @@ data class PuzzleActions(
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun PuzzleScreen(state: PuzzleUiState, actions: PuzzleActions) {
+fun PuzzleScreen(
+    state: PuzzleUiState,
+    actions: PuzzleActions,
+    elapsedMillis: Long = 0,
+    showTimer: Boolean = true,
+) {
+    val playing = state as? PuzzleUiState.Playing
+    if (playing != null && playing.showCompletion) {
+        val context = LocalContext.current
+        CompletionContent(
+            title = playing.title,
+            elapsedMillis = elapsedMillis,
+            hintsUsed = playing.hintsUsed,
+            clues = playing.game.puzzle.clues,
+            onShare = { context.shareText(shareText(playing.title, elapsedMillis, playing.hintsUsed)) },
+            onViewGrid = actions.onDismissCompletion,
+            onDone = actions.onBack,
+        )
+        return
+    }
+
+    var showClueList by rememberSaveable { mutableStateOf(false) }
+    val snackbar = remember { SnackbarHostState() }
+    LaunchedEffect(playing?.showNotQuiteNotice) {
+        if (playing?.showNotQuiteNotice == true) {
+            actions.onNoticeShown()
+            snackbar.showSnackbar("Not quite – some squares are wrong.")
+        }
+    }
+
     Scaffold(
+        snackbarHost = { SnackbarHost(snackbar) },
         topBar = {
             TopAppBar(
                 title = {
                     Text(
-                        text = (state as? PuzzleUiState.Playing)?.title.orEmpty(),
+                        text = playing?.title.orEmpty(),
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
+                        style = MaterialTheme.typography.titleMedium,
                     )
                 },
                 navigationIcon = {
                     IconButton(onClick = actions.onBack) {
                         Icon(painterResource(R.drawable.ic_arrow_back), contentDescription = "Back")
+                    }
+                },
+                actions = {
+                    if (playing != null) {
+                        if (showTimer) {
+                            Text(
+                                formatElapsed(elapsedMillis),
+                                style = MaterialTheme.typography.titleMedium,
+                                modifier = Modifier.padding(horizontal = 8.dp).testTag("timer"),
+                            )
+                        }
+                        IconButton(onClick = { showClueList = true }) {
+                            Icon(painterResource(R.drawable.ic_list), contentDescription = "All clues")
+                        }
                     }
                 },
             )
@@ -99,14 +179,26 @@ fun PuzzleScreen(state: PuzzleUiState, actions: PuzzleActions) {
             when (state) {
                 PuzzleUiState.Loading -> CircularProgressIndicator(Modifier.align(Alignment.Center))
                 PuzzleUiState.NotFound -> Text("This puzzle isn't available.", Modifier.align(Alignment.Center))
-                is PuzzleUiState.Playing -> PlayingContent(state.game, actions)
+                is PuzzleUiState.Playing -> PlayingContent(state, elapsedMillis, actions)
             }
         }
+    }
+
+    if (playing != null && showClueList) {
+        ClueListSheet(
+            game = playing.game,
+            onClueSelected = {
+                actions.onClueSelected(it)
+                showClueList = false
+            },
+            onDismiss = { showClueList = false },
+        )
     }
 }
 
 @Composable
-private fun PlayingContent(game: PlayState, actions: PuzzleActions) {
+private fun PlayingContent(state: PuzzleUiState.Playing, elapsedMillis: Long, actions: PuzzleActions) {
+    val game = state.game
     val focus = remember { FocusRequester() }
     LaunchedEffect(Unit) { focus.requestFocus() }
 
@@ -115,7 +207,7 @@ private fun PlayingContent(game: PlayState, actions: PuzzleActions) {
             .fillMaxSize()
             .focusRequester(focus)
             .focusable()
-            .onPreviewKeyEvent { event -> handleHardwareKey(event, actions) },
+            .onPreviewKeyEvent { event -> !state.solved && handleHardwareKey(event, actions) },
     ) {
         CrosswordGrid(
             game = game,
@@ -128,8 +220,31 @@ private fun PlayingContent(game: PlayState, actions: PuzzleActions) {
             onNext = actions.onNextClue,
             onToggleDirection = actions.onToggleDirection,
         )
-        CrosswordKeyboard(onLetter = actions.onLetter, onBackspace = actions.onBackspace)
+        if (state.solved) {
+            SolvedBar(elapsedMillis = elapsedMillis, onShowResults = actions.onShowCompletion)
+        } else {
+            CrosswordKeyboard(onLetter = actions.onLetter, onBackspace = actions.onBackspace)
+        }
     }
+}
+
+/** Replaces the keyboard once the puzzle is solved. */
+@Composable
+private fun SolvedBar(elapsedMillis: Long, onShowResults: () -> Unit) {
+    Surface(color = MaterialTheme.colorScheme.surfaceContainerHigh) {
+        Row(
+            Modifier.fillMaxWidth().navigationBarsPadding().padding(16.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Text("Solved in ${formatElapsed(elapsedMillis)}", Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
+            Button(onClick = onShowResults) { Text("Results") }
+        }
+    }
+}
+
+private fun Context.shareText(text: String) {
+    val send = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text)
+    startActivity(Intent.createChooser(send, null))
 }
 
 /**
@@ -157,7 +272,7 @@ private fun PuzzleScreenPreview() {
     val puzzle = PuzzleParser.parse(PREVIEW_PUZZLE_JSON)
     CrosswordDailyTheme {
         PuzzleScreen(
-            state = PuzzleUiState.Playing(puzzle.title, PlayState.start(puzzle).type('T').type('R')),
+            state = PuzzleUiState.Playing(puzzle.title, puzzle.difficulty, PlayState.start(puzzle).type('T').type('R')),
             actions = PuzzleActions(),
         )
     }
