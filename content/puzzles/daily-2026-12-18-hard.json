@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-18-hard",
+  "title": "Hard · Friday 18 December 2026",
+  "date": "2026-12-18",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AGO###CODDLE",
+    "GURU##FUTURES",
+    "ODOR#FARTHEST",
+    "TIP#SLIDE#DIE",
+    "TOENAIL#RIGOR",
+    "ASSURE###TENS",
+    "###RID#ARE###",
+    "AMPS###LEMMAS",
+    "BALES#FALSEST",
+    "SPA#EVERY#EKE",
+    "UPSTREAM#AKIN",
+    "REMOVER##GENT",
+    "DRAPER###ERG#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AUDIOS",
+      "clue": "Sound recordings",
+      "explanation": "Audios are audio recordings, such as voice notes."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GROPES",
+      "clue": "Fumbles in the dark",
+      "explanation": "To grope is to feel about blindly with your hands."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "OUR",
+      "clue": "Belonging to us",
+      "explanation": "OUR means belonging to us."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "CODDLE",
+      "clue": "Treat too softly",
+      "explanation": "To coddle someone is to over-protect or pamper them."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "CURD",
+      "clue": "Lemon spread, or cheese-making product",
+      "explanation": "Lemon curd is a sweet spread; curds are the solid part of soured milk."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "OTTER",
+      "clue": "Playful river swimmer",
+      "explanation": "Otters are playful mammals that live by rivers."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "DUH",
+      "clue": "\"Obviously!\"",
+      "explanation": "DUH is said when something is completely obvious."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DREDGE",
+      "clue": "Clear a river bed",
+      "explanation": "To dredge is to scoop mud and debris from the bottom of a waterway."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "LESION",
+      "clue": "Wound or abnormal patch of tissue",
+      "explanation": "A lesion is an area of damaged or abnormal tissue."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ESTERS",
+      "clue": "Fruity-smelling compounds",
+      "explanation": "Esters are chemical compounds that give many fruits their smell."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "GURU",
+      "clue": "Wise teacher",
+      "explanation": "A guru is a spiritual teacher, or any respected expert."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "GOTTA",
+      "clue": "Must, casually",
+      "explanation": "GOTTA is an informal way of saying 'got to', as in 'I gotta go'."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "FUTURES",
+      "clue": "Contracts traded on what's to come",
+      "explanation": "Futures are financial contracts to buy or sell later at a price agreed now."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "FAIL",
+      "clue": "Flunk",
+      "explanation": "To flunk a test is to fail it."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ODOR",
+      "clue": "Scent, in American spelling",
+      "explanation": "ODOR is the American spelling of 'odour'."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "FARTHEST",
+      "clue": "Most distant",
+      "explanation": "FARTHEST means at the greatest distance."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "FLIED",
+      "clue": "Hit a high ball, in baseball",
+      "explanation": "In baseball, a batter who hits a fly ball is said to have flied out."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TIP",
+      "clue": "Waiter's reward",
+      "explanation": "A tip is extra money given to say thanks for good service."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "SLIDE",
+      "clue": "Playground feature, or presentation page",
+      "explanation": "A slide is in a playground, and is also one page of a presentation."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "SARI",
+      "clue": "Draped Indian garment",
+      "explanation": "A sari is a long piece of cloth worn draped around the body."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "DIE",
+      "clue": "One of a pair of dice",
+      "explanation": "DIE is the singular of 'dice'."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "TOENAIL",
+      "clue": "Little piggy's cover?",
+      "explanation": "The 'little piggies' in the nursery rhyme are toes, which have toenails."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "NURSE",
+      "clue": "Sip slowly, as a drink",
+      "explanation": "To nurse a drink is to make it last a long time."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "RIGOR",
+      "clue": "Strictness, in American spelling",
+      "explanation": "RIGOR is the American spelling of 'rigour': thoroughness and strictness."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "ITEMS",
+      "clue": "Things on a list",
+      "explanation": "Each thing on a list is an item."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ASSURE",
+      "clue": "Put one's mind at rest",
+      "explanation": "To assure someone is to tell them confidently so they stop worrying."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "TENS",
+      "clue": "Some notes in a wallet",
+      "explanation": "Ten-pound notes and ten-dollar bills are both called tens."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "RID",
+      "clue": "Free (of)",
+      "explanation": "To be rid of something is to be free of it."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ALARM",
+      "clue": "It might go off before you do in the morning",
+      "explanation": "An alarm clock rings before you leave home."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "RELY",
+      "clue": "Count (on)",
+      "explanation": "To rely on someone is to count on them."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "AMPS",
+      "clue": "They make guitars louder",
+      "explanation": "Amps (amplifiers) make the sound of electric guitars louder."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ABSURD",
+      "clue": "Like a fish riding a bicycle",
+      "explanation": "Something absurd is ridiculous or makes no sense."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "MAPPER",
+      "clue": "Chart maker",
+      "explanation": "A mapper makes maps."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "PLASMA",
+      "clue": "Blood's liquid part",
+      "explanation": "Plasma is the pale liquid that carries blood cells around the body."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "LEMMAS",
+      "clue": "Stepping stones to theorems",
+      "explanation": "In maths, a lemma is a small result proved on the way to a bigger theorem."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "MEEKER",
+      "clue": "Less assertive",
+      "explanation": "MEEKER means more quiet and submissive."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "ASKING",
+      "clue": "Price before haggling?",
+      "explanation": "The 'asking price' is what a seller requests before any bargaining."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "STENT",
+      "clue": "Tube that keeps an artery open",
+      "explanation": "A stent is a small mesh tube placed in a blood vessel to keep it open."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "BALES",
+      "clue": "Farmers' bundles",
+      "explanation": "Hay and straw are bundled into bales."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "SERVE",
+      "clue": "Start a tennis point",
+      "explanation": "Every point in tennis starts with a serve."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "FALSEST",
+      "clue": "Least true",
+      "explanation": "FALSEST is the superlative of 'false'."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "FEAR",
+      "clue": "Phobia",
+      "explanation": "A phobia is an extreme fear of something."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "EVERY",
+      "clue": "Each and all",
+      "explanation": "EVERY means each one, without exception."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "VEER",
+      "clue": "Swerve",
+      "explanation": "To veer is to change direction suddenly."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "EKE",
+      "clue": "Make (out) a living, barely",
+      "explanation": "To eke out a living is to just about get by."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "UPSTREAM",
+      "clue": "Against the current",
+      "explanation": "Swimming upstream means going against the flow of the river."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "TOP",
+      "clue": "Best",
+      "explanation": "At the top means the best."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "AKIN",
+      "clue": "Related, in a way",
+      "explanation": "Akin means similar to, or related to, something."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "REMOVER",
+      "clue": "Nail polish solvent",
+      "explanation": "Nail polish remover takes off old nail varnish."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "GENT",
+      "clue": "Gentleman, informally",
+      "explanation": "GENT is short for gentleman."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "DRAPER",
+      "clue": "Old-fashioned cloth seller",
+      "explanation": "A draper is a shopkeeper who sells cloth and fabrics."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    }
+  ]
+}

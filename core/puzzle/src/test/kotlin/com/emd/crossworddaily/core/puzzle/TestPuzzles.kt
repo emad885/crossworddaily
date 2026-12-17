@@ -13,7 +13,7 @@ object TestPuzzles {
     fun fromRows(vararg rows: String): Puzzle = PuzzleParser.parse(Json.encodeToString(fileFor(*rows)))
 
     /** The puzzle file [fromRows] would parse; useful for testing parser errors. */
-    internal fun fileFor(vararg rows: String) = PuzzleFile(
+    fun fileFor(vararg rows: String) = PuzzleFile(
             schemaVersion = 1,
             id = "test",
             title = "Test",

@@ -5,13 +5,13 @@ import kotlinx.serialization.Serializable
 /*
  * The puzzle JSON format, schema version 1. See docs/puzzle-format.md.
  *
- * These classes mirror the file exactly and are internal: the rest of the app only
- * sees the Puzzle model. Adding an optional field is backwards compatible (old apps
+ * These classes mirror the file exactly. The app only uses them through PuzzleParser and
+ * works with the Puzzle model; the puzzle generator uses them directly to write files. Adding an optional field is backwards compatible (old apps
  * ignore it). Any breaking change must increase schemaVersion.
  */
 
 @Serializable
-internal data class PuzzleFile(
+data class PuzzleFile(
     val schemaVersion: Int,
     val id: String,
     val title: String,
@@ -26,7 +26,7 @@ internal data class PuzzleFile(
 )
 
 @Serializable
-internal data class ClueEntry(
+data class ClueEntry(
     val number: Int,
     val direction: Direction,
     /** Must match the letters in the grid; stored too so reviewers can read clues alongside answers. */

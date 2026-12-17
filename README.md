@@ -18,11 +18,13 @@ Requires JDK 17+ and the Android SDK (Android Studio sets this up).
 | Module | What it is |
 |---|---|
 | `:app` | Android entry point: activity, theme, (later) navigation and DI wiring |
-| `:core:puzzle` | Pure Kotlin puzzle model, file format and parser – no Android code |
+| `:core:puzzle` | Pure Kotlin puzzle model, file format, parser, validator and play rules – no Android code |
+| `:tools:generator` | Offline puzzle generator CLI – never shipped in the app ([docs/puzzle-pipeline.md](docs/puzzle-pipeline.md)) |
 
 Planned modules, added when the feature needs them: `:core:data` (Room, DataStore,
-puzzle downloads), `:core:billing`, `:core:ads`, `:feature:*` screens, and
-`:tools:generator` (offline puzzle generator, never shipped in the app).
+puzzle downloads), `:core:billing`, `:core:ads` and `:feature:*` screens.
+
+Puzzle content lives in `content/`: drafts, the clue bank, finished puzzles and review sheets.
 
 All dependency versions live in `gradle/libs.versions.toml`.
 

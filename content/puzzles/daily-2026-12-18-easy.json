@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-18-easy",
+  "title": "Easy · Friday 18 December 2026",
+  "date": "2026-12-18",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "FISH#",
+    "INTO#",
+    "TEAMS",
+    "#PLEA",
+    "#TEST"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FISH",
+      "clue": "Salmon or trout",
+      "explanation": "Salmon and trout are both kinds of fish."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FIT",
+      "clue": "In good shape",
+      "explanation": "Someone who is fit is healthy and in good physical condition."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INEPT",
+      "clue": "Clumsy and unskilled",
+      "explanation": "Inept means lacking skill or ability."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "STALE",
+      "clue": "No longer fresh, like old bread",
+      "explanation": "Bread that is stale has gone dry and hard."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HOMES",
+      "clue": "Places where people live",
+      "explanation": "A home is the house or flat where someone lives."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "TEAMS",
+      "clue": "Sides in a football match",
+      "explanation": "Each side in a match is a team."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "TEST",
+      "clue": "Exam",
+      "explanation": "A test, like an exam, checks what you know."
+    }
+  ]
+}

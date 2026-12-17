@@ -19,3 +19,6 @@ local.properties
 *.keystore
 keystore.properties
 google-services.json
+
+# Generated working file (regenerate with the generator's "needed" command)
+content/clues/needed.txt

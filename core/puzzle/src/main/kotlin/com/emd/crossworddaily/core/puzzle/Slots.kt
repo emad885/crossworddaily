@@ -1,10 +1,10 @@
 package com.emd.crossworddaily.core.puzzle
 
 /** The character that marks a black square in the puzzle file's grid rows. */
-internal const val BLOCK_CHAR = '#'
+const val BLOCK_CHAR = '#'
 
 /** A run of two or more white squares in one direction: the place an answer goes. */
-internal data class Slot(val number: Int, val direction: Direction, val cells: List<Position>)
+data class Slot(val number: Int, val direction: Direction, val cells: List<Position>)
 
 /**
  * Finds every answer slot and numbers it the standard crossword way.
@@ -14,10 +14,11 @@ internal data class Slot(val number: Int, val direction: Direction, val cells: L
  * word (no white square above, one below). A square can start both, and then the
  * across and down clues share its number.
  *
+ * Public so the puzzle generator lays out grids exactly the way the app reads them.
  * [rows] must be non-empty and rectangular; the parser checks this first.
  * Results are ordered by number, with across before down for a shared number.
  */
-internal fun findSlots(rows: List<String>): List<Slot> {
+fun findSlots(rows: List<String>): List<Slot> {
     val height = rows.size
     val width = rows.first().length
 

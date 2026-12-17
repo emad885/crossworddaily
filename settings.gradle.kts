@@ -24,3 +24,4 @@ rootProject.name = "CrosswordDaily"
 
 include(":app")
 include(":core:puzzle")
+include(":tools:generator")

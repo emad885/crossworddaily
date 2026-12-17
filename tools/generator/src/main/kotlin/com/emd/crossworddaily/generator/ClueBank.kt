@@ -1,0 +1,59 @@
+package com.emd.crossworddaily.generator
+
+import com.emd.crossworddaily.core.puzzle.Difficulty
+import java.io.File
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
+
+/**
+ * One clue for one answer, written for one difficulty.
+ * [reviewed] is set to true by a person once they have checked the clue and explanation.
+ */
+@Serializable
+data class ClueBankEntry(
+    val answer: String,
+    val difficulty: Difficulty,
+    val clue: String,
+    val explanation: String,
+    val reviewed: Boolean = false,
+)
+
+/**
+ * All clues written so far, stored as JSON Lines (content/clues/bank.jsonl): one entry per
+ * line, so reviews and diffs are per clue. An answer can have several entries, e.g. an
+ * easy and a hard clue. Clues are reused across puzzles, so each word is written once.
+ */
+class ClueBank(entries: List<ClueBankEntry>) {
+    private val byAnswer = entries.groupBy { it.answer.uppercase() }
+
+    /**
+     * The clue to use for [answer] in a puzzle of [difficulty]: one written for that difficulty
+     * if there is one, otherwise one for the nearest easier difficulty. A clue for a harder
+     * difficulty is never used, since it would make an easy puzzle unfair.
+     * Unreviewed clues are only used when [allowUnreviewed] is true.
+     */
+    fun pick(answer: String, difficulty: Difficulty, allowUnreviewed: Boolean): ClueBankEntry? {
+        val usable = byAnswer[answer.uppercase()].orEmpty().filter { it.reviewed || allowUnreviewed }
+        return Difficulty.entries
+            .filter { it <= difficulty }
+            .sortedDescending()
+            .firstNotNullOfOrNull { level -> usable.firstOrNull { it.difficulty == level } }
+    }
+
+    companion object {
+        private val json = Json { ignoreUnknownKeys = true }
+
+        fun parse(lines: Sequence<String>): ClueBank = ClueBank(
+            lines.mapIndexedNotNull { index, line ->
+                if (line.isBlank() || line.trimStart().startsWith("#")) return@mapIndexedNotNull null
+                try {
+                    json.decodeFromString<ClueBankEntry>(line)
+                } catch (e: IllegalArgumentException) {
+                    throw IllegalArgumentException("Clue bank line ${index + 1} is not valid: ${e.message}", e)
+                }
+            }.toList(),
+        )
+
+        fun load(file: File): ClueBank = if (file.exists()) file.useLines { parse(it) } else ClueBank(emptyList())
+    }
+}

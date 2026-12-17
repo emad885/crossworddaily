@@ -1,0 +1,4 @@
+# Extra words to keep out of puzzles, one per line. Reasons include:
+#  - wrong tone for a relaxed daily game (violence, tragedy, slurs missing from blocked.txt)
+#  - not really a word, or too obscure, despite SCOWL's rating
+YEST
