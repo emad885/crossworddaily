@@ -25,6 +25,8 @@ data class Settings(
     val skipFilledSquares: Boolean = false,
     val showTimer: Boolean = true,
     val onboardingComplete: Boolean = false,
+    /** Evening notification if today's puzzle hasn't been played. */
+    val dailyReminder: Boolean = true,
 )
 
 interface SettingsRepository {
@@ -33,6 +35,7 @@ interface SettingsRepository {
     suspend fun setSkipFilledSquares(enabled: Boolean)
     suspend fun setShowTimer(enabled: Boolean)
     suspend fun setOnboardingComplete(complete: Boolean)
+    suspend fun setDailyReminder(enabled: Boolean)
 }
 
 /**
@@ -49,6 +52,7 @@ class DataStoreSettingsRepository @Inject constructor(
         val skipFilled = booleanPreferencesKey("skip_filled_squares")
         val showTimer = booleanPreferencesKey("show_timer")
         val onboardingComplete = booleanPreferencesKey("onboarding_complete")
+        val dailyReminder = booleanPreferencesKey("daily_reminder")
         val bundleVersion = stringPreferencesKey("imported_bundle_version")
     }
 
@@ -64,6 +68,7 @@ class DataStoreSettingsRepository @Inject constructor(
             skipFilledSquares = p[Keys.skipFilled] ?: defaults.skipFilledSquares,
             showTimer = p[Keys.showTimer] ?: defaults.showTimer,
             onboardingComplete = p[Keys.onboardingComplete] ?: defaults.onboardingComplete,
+            dailyReminder = p[Keys.dailyReminder] ?: defaults.dailyReminder,
         )
     }
 
@@ -71,6 +76,7 @@ class DataStoreSettingsRepository @Inject constructor(
     override suspend fun setSkipFilledSquares(enabled: Boolean) = set { it[Keys.skipFilled] = enabled }
     override suspend fun setShowTimer(enabled: Boolean) = set { it[Keys.showTimer] = enabled }
     override suspend fun setOnboardingComplete(complete: Boolean) = set { it[Keys.onboardingComplete] = complete }
+    override suspend fun setDailyReminder(enabled: Boolean) = set { it[Keys.dailyReminder] = enabled }
 
     override suspend fun importedBundleVersion(): String? = preferences.first()[Keys.bundleVersion]
     override suspend fun setImportedBundleVersion(version: String) = set { it[Keys.bundleVersion] = version }

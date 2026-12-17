@@ -7,6 +7,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.emd.crossworddaily.core.data.settings.ThemeMode
 import com.emd.crossworddaily.core.ui.theme.CrosswordDailyTheme
@@ -25,13 +26,16 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             val settings by viewModel.settings.collectAsStateWithLifecycle()
-            val dark = when (settings.themeMode) {
+            val loaded = settings ?: return@setContent
+            val dark = when (loaded.themeMode) {
                 ThemeMode.SYSTEM -> isSystemInDarkTheme()
                 ThemeMode.LIGHT -> false
                 ThemeMode.DARK -> true
             }
+            // Decided once per launch, so finishing onboarding doesn't rebuild the navigation.
+            val showOnboarding = rememberSaveable { !loaded.onboardingComplete }
             CrosswordDailyTheme(darkTheme = dark) {
-                CrosswordNavHost()
+                CrosswordNavHost(showOnboarding = showOnboarding)
             }
         }
     }

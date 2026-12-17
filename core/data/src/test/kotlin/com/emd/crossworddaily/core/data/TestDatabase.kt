@@ -19,11 +19,6 @@ fun inMemoryDatabase(): CrosswordDatabase =
         .build()
 
 /** A clock the test controls. */
-class TestClock(var now: Instant = Instant.parse("2026-12-18T09:00:00Z")) : Clock() {
-    override fun getZone(): ZoneId = ZoneOffset.UTC
-    override fun withZone(zone: ZoneId): Clock = this
-    override fun instant(): Instant = now
-}
 
 class FakeBundledPuzzleSource(
     var version: String = "v1",

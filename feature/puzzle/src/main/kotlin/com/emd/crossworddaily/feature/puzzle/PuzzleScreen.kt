@@ -59,6 +59,8 @@ import com.emd.crossworddaily.core.puzzle.PlayState
 import com.emd.crossworddaily.core.puzzle.Position
 import com.emd.crossworddaily.core.puzzle.PuzzleParser
 import com.emd.crossworddaily.core.ui.R
+import com.emd.crossworddaily.core.ui.component.formatElapsed
+import com.emd.crossworddaily.core.ui.component.shareText
 import com.emd.crossworddaily.core.ui.theme.CrosswordDailyTheme
 
 /** Connects the screen to its ViewModel. */

@@ -1,4 +1,4 @@
-package com.emd.crossworddaily.feature.puzzle
+package com.emd.crossworddaily.core.ui.component
 
 /** "0:07", "4:05", "1:02:03". */
 fun formatElapsed(millis: Long): String {

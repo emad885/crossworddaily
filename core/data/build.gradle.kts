@@ -12,23 +12,9 @@ plugins {
 
 android {
     namespace = "com.emd.crossworddaily.core.data"
-    compileSdk {
-        version = release(37) { minorApiLevel = 2 }
-    }
+    // Fakes in src/testFixtures, shared with the feature modules' tests.
+    testFixtures.enable = true
 
-    defaultConfig {
-        minSdk = 26
-    }
-
-    compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
-    }
-
-    testOptions {
-        // Robolectric runs Android code (Room, Context) in plain JVM tests.
-        unitTests.isIncludeAndroidResources = true
-    }
 }
 
 room {
@@ -50,6 +36,8 @@ extensions.configure<LibraryAndroidComponentsExtension> {
 }
 
 dependencies {
+    testFixturesImplementation(libs.kotlinx.coroutines.test)
+    testFixturesImplementation(libs.junit)
     api(project(":core:puzzle"))
 
     implementation(libs.room.runtime)

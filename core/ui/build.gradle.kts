@@ -6,22 +6,13 @@ plugins {
 
 android {
     namespace = "com.emd.crossworddaily.core.ui"
-    compileSdk {
-        version = release(37) { minorApiLevel = 2 }
-    }
-    defaultConfig {
-        minSdk = 26
-    }
-    compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
-    }
     buildFeatures {
         compose = true
     }
 }
 
 dependencies {
+    api(project(":core:data")) // UI components display data models such as PuzzleSummary
     api(platform(libs.androidx.compose.bom))
     api(libs.androidx.compose.ui)
     api(libs.androidx.compose.material3)

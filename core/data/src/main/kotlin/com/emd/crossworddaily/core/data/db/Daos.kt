@@ -26,6 +26,35 @@ interface PuzzleDao {
     @Query("$SUMMARY_SELECT WHERE p.date = :date ORDER BY p.id")
     fun observeSummariesForDate(date: String): Flow<List<PuzzleSummaryRow>>
 
+    /** Daily puzzles dated on or before [date] (never future ones), newest first. */
+    @Query("$SUMMARY_SELECT WHERE p.date IS NOT NULL AND p.date <= :date ORDER BY p.date DESC, p.id")
+    fun observeDailyUpTo(date: String): Flow<List<PuzzleSummaryRow>>
+
+    @Query("$SUMMARY_SELECT WHERE p.category = :category ORDER BY p.id")
+    fun observeCategory(category: String): Flow<List<PuzzleSummaryRow>>
+
+    /** Each category with how many puzzles it has and how many are solved. */
+    @Query(
+        """
+        SELECT p.category AS category, COUNT(*) AS total,
+               SUM(CASE WHEN pr.completedAt IS NOT NULL THEN 1 ELSE 0 END) AS solved
+        FROM puzzles p LEFT JOIN progress pr ON pr.puzzleId = p.id
+        WHERE p.category IS NOT NULL
+        GROUP BY p.category ORDER BY p.category
+        """,
+    )
+    fun observeCategoryCounts(): Flow<List<CategoryCountRow>>
+
+    /** Every solved puzzle, for statistics. */
+    @Query(
+        """
+        SELECT p.id, p.date, p.difficulty, p.category, pr.completedAt, pr.elapsedMillis, pr.hintsUsed
+        FROM progress pr JOIN puzzles p ON p.id = pr.puzzleId
+        WHERE pr.completedAt IS NOT NULL
+        """,
+    )
+    fun observeSolves(): Flow<List<SolveRow>>
+
     /** The most recent date that has daily puzzles, on or before [date]. */
     @Query("SELECT MAX(date) FROM puzzles WHERE date IS NOT NULL AND date <= :date")
     fun observeLatestDateOnOrBefore(date: String): Flow<String?>

@@ -9,21 +9,8 @@ plugins {
 
 android {
     namespace = "com.emd.crossworddaily.feature.puzzle"
-    compileSdk {
-        version = release(37) { minorApiLevel = 2 }
-    }
-    defaultConfig {
-        minSdk = 26
-    }
-    compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
-    }
     buildFeatures {
         compose = true
-    }
-    testOptions {
-        unitTests.isIncludeAndroidResources = true // Robolectric UI tests
     }
 }
 
@@ -41,6 +28,7 @@ dependencies {
     ksp(libs.kotlin.metadata.jvm)
 
     testImplementation(testFixtures(project(":core:puzzle")))
+    testImplementation(testFixtures(project(":core:data")))
     testImplementation(libs.junit)
     testImplementation(libs.truth)
     testImplementation(libs.kotlinx.coroutines.test)

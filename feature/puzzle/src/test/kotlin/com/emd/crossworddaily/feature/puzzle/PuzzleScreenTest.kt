@@ -1,5 +1,10 @@
 package com.emd.crossworddaily.feature.puzzle
 
+import com.emd.crossworddaily.core.data.testing.FakeHintRepository
+import com.emd.crossworddaily.core.data.testing.FakeProgressRepository
+import com.emd.crossworddaily.core.data.testing.FakePuzzleRepository
+import com.emd.crossworddaily.core.data.testing.FakeSettingsRepository
+import com.emd.crossworddaily.core.data.testing.MainDispatcherRule
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember

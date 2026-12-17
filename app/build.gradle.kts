@@ -10,14 +10,8 @@ plugins {
 
 android {
     namespace = "com.emd.crossworddaily"
-    // Compile against the newest SDK (37.2, needed by current Compose); runtime behaviour follows targetSdk.
-    compileSdk {
-        version = release(37) { minorApiLevel = 2 }
-    }
-
     defaultConfig {
         applicationId = "com.emd.crossworddaily"
-        minSdk = 26 // Android 8.0: covers almost all active devices and gives us java.time.
         targetSdk = 37
         versionCode = 1
         versionName = "0.1.0"
@@ -34,11 +28,6 @@ android {
         }
     }
 
-    compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
-    }
-
     buildFeatures {
         compose = true
     }
@@ -49,6 +38,10 @@ dependencies {
     implementation(project(":core:data"))
     implementation(project(":core:ui"))
     implementation(project(":feature:puzzle"))
+    implementation(project(":feature:home"))
+    implementation(project(":feature:archive"))
+    implementation(project(":feature:stats"))
+    implementation(project(":feature:settings"))
     implementation(libs.androidx.navigation.compose)
 
     implementation(libs.hilt.android)
@@ -70,4 +63,5 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.tooling)
 
     testImplementation(libs.junit)
+    testImplementation(libs.truth)
 }

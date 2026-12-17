@@ -65,3 +65,15 @@ data class PuzzleSummaryRow(
     val completedAt: Long?,
     val elapsedMillis: Long?,
 )
+
+data class CategoryCountRow(val category: String, val total: Int, val solved: Int)
+
+data class SolveRow(
+    val id: String,
+    val date: String?,
+    val difficulty: String,
+    val category: String?,
+    val completedAt: Long,
+    val elapsedMillis: Long,
+    val hintsUsed: Int,
+)

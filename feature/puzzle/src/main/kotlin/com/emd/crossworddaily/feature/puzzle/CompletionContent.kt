@@ -26,6 +26,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.emd.crossworddaily.core.puzzle.Clue
+import com.emd.crossworddaily.core.ui.component.formatElapsed
 
 /**
  * Shown when the puzzle is solved: time, hints, a share button, and every answer with its

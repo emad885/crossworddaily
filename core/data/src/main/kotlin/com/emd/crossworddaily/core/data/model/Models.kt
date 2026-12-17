@@ -30,3 +30,17 @@ data class SavedGame(
     val hintsUsed: Int,
     val completedAt: Instant?,
 )
+
+/** A themed puzzle pack, e.g. Science. */
+data class CategorySummary(val category: Category, val total: Int, val solved: Int)
+
+/** A solved puzzle, as statistics need it. */
+data class Solve(
+    val puzzleId: String,
+    /** The puzzle's daily date, or null for category puzzles. */
+    val date: LocalDate?,
+    val difficulty: Difficulty,
+    val completedAt: Instant,
+    val elapsedMillis: Long,
+    val hintsUsed: Int,
+)

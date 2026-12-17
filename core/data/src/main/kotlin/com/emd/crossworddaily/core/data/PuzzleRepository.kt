@@ -3,11 +3,15 @@ package com.emd.crossworddaily.core.data
 import com.emd.crossworddaily.core.data.content.BundledPuzzleImporter
 import com.emd.crossworddaily.core.data.db.PuzzleDao
 import com.emd.crossworddaily.core.data.db.PuzzleSummaryRow
+import com.emd.crossworddaily.core.data.model.Category
+import com.emd.crossworddaily.core.data.model.CategorySummary
 import com.emd.crossworddaily.core.data.model.PuzzleStatus
 import com.emd.crossworddaily.core.data.model.PuzzleSummary
+import com.emd.crossworddaily.core.data.model.Solve
 import com.emd.crossworddaily.core.puzzle.Difficulty
 import com.emd.crossworddaily.core.puzzle.Puzzle
 import com.emd.crossworddaily.core.puzzle.PuzzleParser
+import java.time.Instant
 import java.time.LocalDate
 import javax.inject.Inject
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -28,6 +32,17 @@ interface PuzzleRepository {
      * date that has some. Ordered easy, medium, hard.
      */
     fun observeLatestDaily(date: LocalDate): Flow<List<PuzzleSummary>>
+
+    /** Daily puzzles up to and including [today], newest first. Future puzzles stay hidden. */
+    fun observeDailyArchive(today: LocalDate): Flow<List<PuzzleSummary>>
+
+    /** Themed packs that have at least one puzzle. */
+    fun observeCategories(): Flow<List<CategorySummary>>
+
+    fun observeCategory(categoryId: String): Flow<List<PuzzleSummary>>
+
+    /** Every solved puzzle, for statistics and streaks. */
+    fun observeSolves(): Flow<List<Solve>>
 
     suspend fun getPuzzle(id: String): Puzzle?
 }
@@ -53,6 +68,39 @@ class LocalPuzzleRepository @Inject constructor(
                 dao.observeSummariesForDate(latest).map { rows ->
                     rows.map { it.toSummary() }.sortedBy { it.difficulty }
                 }
+            }
+        }
+    }
+
+    override fun observeDailyArchive(today: LocalDate): Flow<List<PuzzleSummary>> = afterImport {
+        dao.observeDailyUpTo(today.toString()).map { rows ->
+            rows.map { it.toSummary() }
+                .sortedWith(compareByDescending<PuzzleSummary> { it.date }.thenBy { it.difficulty })
+        }
+    }
+
+    override fun observeCategories(): Flow<List<CategorySummary>> = afterImport {
+        dao.observeCategoryCounts().map { rows ->
+            rows.map { CategorySummary(Category.forId(it.category), it.total, it.solved) }
+                .sortedBy { it.category.title }
+        }
+    }
+
+    override fun observeCategory(categoryId: String): Flow<List<PuzzleSummary>> = afterImport {
+        dao.observeCategory(categoryId).map { rows -> rows.map { it.toSummary() }.sortedBy { it.difficulty } }
+    }
+
+    override fun observeSolves(): Flow<List<Solve>> = afterImport {
+        dao.observeSolves().map { rows ->
+            rows.map {
+                Solve(
+                    puzzleId = it.id,
+                    date = it.date?.let(LocalDate::parse),
+                    difficulty = Difficulty.valueOf(it.difficulty),
+                    completedAt = Instant.ofEpochMilli(it.completedAt),
+                    elapsedMillis = it.elapsedMillis,
+                    hintsUsed = it.hintsUsed,
+                )
             }
         }
     }

@@ -1,5 +1,6 @@
 package com.emd.crossworddaily.core.data
 
+import com.emd.crossworddaily.core.data.testing.TestClock
 import com.emd.crossworddaily.core.data.content.BundledPuzzleImporter
 import com.emd.crossworddaily.core.data.model.PuzzleStatus
 import com.emd.crossworddaily.core.puzzle.Cell
@@ -110,6 +111,38 @@ class PuzzleRepositoryTest {
         val summary = repository.observeAll().first().single()
         assertThat(summary.status).isEqualTo(PuzzleStatus.SOLVED)
         assertThat(summary.elapsedMillis).isEqualTo(60_000)
+    }
+
+    @Test
+    fun `the archive never shows future puzzles`() = runTest {
+        bundle("past", "2026-12-16")
+        bundle("today", "2026-12-17")
+        bundle("future", "2026-12-18")
+        bundle("category-only", null)
+
+        val archive = repository.observeDailyArchive(LocalDate.of(2026, 12, 17)).first()
+
+        assertThat(archive.map { it.id }).containsExactly("today", "past").inOrder()
+    }
+
+    @Test
+    fun `categories are counted with solved totals`() = runTest {
+        source.files["s1.json"] = samplePuzzleJson("s1", null).replace("\"category\": null", "\"category\": \"science\"")
+        source.files["s2.json"] = samplePuzzleJson("s2", null).replace("\"category\": null", "\"category\": \"science\"")
+        val puzzle = repository.getPuzzle("s1")!!
+        progress.save(
+            PlayState.start(puzzle).copy(entries = puzzle.grid.letterPositions.associateWith { (puzzle.grid[it] as Cell.Letter).solution }),
+            elapsedMillis = 1,
+        )
+
+        val categories = repository.observeCategories().first()
+
+        assertThat(categories).hasSize(1)
+        assertThat(categories.single().category.title).isEqualTo("Science")
+        assertThat(categories.single().total).isEqualTo(2)
+        assertThat(categories.single().solved).isEqualTo(1)
+        assertThat(repository.observeCategory("science").first().map { it.id }).containsExactly("s1", "s2")
+        assertThat(repository.observeSolves().first().map { it.puzzleId }).containsExactly("s1")
     }
 
     @Test
