@@ -1,0 +1,95 @@
+package com.emd.crossworddaily.feature.puzzle
+
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.test.assertContentDescriptionContains
+import androidx.compose.ui.test.assertIsSelected
+import androidx.compose.ui.test.assertTextContains
+import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.performClick
+import com.emd.crossworddaily.core.puzzle.PlayState
+import com.emd.crossworddaily.core.puzzle.TestPuzzles
+import com.emd.crossworddaily.core.ui.theme.CrosswordDailyTheme
+import org.junit.Before
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+
+/**
+ * Drives the real screen composables, wired to a PlayState held in the test,
+ * so taps go through exactly the code a player's taps do.
+ */
+@RunWith(RobolectricTestRunner::class)
+class PuzzleScreenTest {
+    @get:Rule
+    val compose = createComposeRule()
+
+    @Before
+    fun showScreen() {
+        compose.setContent {
+            var game by remember { mutableStateOf(PlayState.start(TestPuzzles.sample)) }
+            CrosswordDailyTheme {
+                PuzzleScreen(
+                    state = PuzzleUiState.Playing("Sample Mini", game),
+                    actions = PuzzleActions(
+                        onCellTapped = { game = game.select(it) },
+                        onLetter = { game = game.type(it) },
+                        onBackspace = { game = game.backspace() },
+                        onToggleDirection = { game = game.toggleDirection() },
+                        onNextClue = { game = game.nextClue() },
+                        onPreviousClue = { game = game.previousClue() },
+                    ),
+                )
+            }
+        }
+    }
+
+    private fun cell(row: Int, col: Int) = compose.onNodeWithTag("cell-$row-$col")
+
+    @Test
+    fun `starts with the cursor on the first square and its clue shown`() {
+        cell(0, 0).assertIsSelected()
+        cell(0, 0).assertContentDescriptionContains("1 Across, 1 Down. Row 1, column 1. Empty")
+        compose.onNodeWithTag("clue-bar").assertTextContains("Make an attempt")
+    }
+
+    @Test
+    fun `typing on the keyboard fills squares in order`() {
+        compose.onNodeWithTag("key-T").performClick()
+        compose.onNodeWithTag("key-R").performClick()
+
+        cell(0, 0).assertContentDescriptionContains("T", substring = true)
+        cell(0, 1).assertContentDescriptionContains("R", substring = true)
+        cell(0, 2).assertIsSelected()
+    }
+
+    @Test
+    fun `delete key clears the previous square`() {
+        compose.onNodeWithTag("key-T").performClick()
+        compose.onNodeWithTag("key-backspace").performClick()
+
+        cell(0, 0).assertContentDescriptionContains("Empty", substring = true)
+        cell(0, 0).assertIsSelected()
+    }
+
+    @Test
+    fun `tapping a square selects it, tapping again switches direction`() {
+        cell(1, 3).performClick()
+        cell(1, 3).assertIsSelected()
+        compose.onNodeWithTag("clue-bar").assertTextContains("Horse's foot")
+
+        cell(1, 3).performClick()
+        compose.onNodeWithTag("clue-bar").assertTextContains("Repair")
+    }
+
+    @Test
+    fun `tapping the clue bar switches direction`() {
+        compose.onNodeWithTag("clue-bar").performClick()
+
+        compose.onNodeWithTag("clue-bar").assertTextContains("\"Your\", in old poetry")
+    }
+}

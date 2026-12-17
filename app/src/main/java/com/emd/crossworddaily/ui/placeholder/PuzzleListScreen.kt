@@ -47,7 +47,7 @@ class PuzzleListViewModel @Inject constructor(repository: PuzzleRepository) : Vi
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun PuzzleListScreen(viewModel: PuzzleListViewModel = hiltViewModel()) {
+fun PuzzleListScreen(onPuzzleClick: (String) -> Unit, viewModel: PuzzleListViewModel = hiltViewModel()) {
     val puzzles by viewModel.puzzles.collectAsStateWithLifecycle()
     Scaffold(topBar = { TopAppBar(title = { Text("Crossword Daily") }) }) { padding ->
         val list = puzzles
@@ -64,7 +64,7 @@ fun PuzzleListScreen(viewModel: PuzzleListViewModel = hiltViewModel()) {
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
                 items(list, key = { it.id }) { puzzle ->
-                    Card(Modifier.fillMaxWidth()) {
+                    Card(onClick = { onPuzzleClick(puzzle.id) }, modifier = Modifier.fillMaxWidth()) {
                         Column(Modifier.padding(16.dp)) {
                             Text(puzzle.title, style = MaterialTheme.typography.titleMedium)
                             Text(

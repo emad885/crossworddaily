@@ -3,6 +3,7 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.kotlin.serialization) // type-safe navigation routes
     alias(libs.plugins.ksp)
     alias(libs.plugins.hilt)
 }
@@ -46,6 +47,9 @@ android {
 dependencies {
     implementation(project(":core:puzzle"))
     implementation(project(":core:data"))
+    implementation(project(":core:ui"))
+    implementation(project(":feature:puzzle"))
+    implementation(libs.androidx.navigation.compose)
 
     implementation(libs.hilt.android)
     ksp(libs.hilt.compiler)
