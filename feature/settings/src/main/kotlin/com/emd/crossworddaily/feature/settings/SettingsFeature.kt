@@ -11,23 +11,45 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.selection.toggleable
-import androidx.compose.material3.Button
-import androidx.compose.material3.Card
-import androidx.compose.material3.HorizontalDivider
-import androidx.compose.material3.ListItem
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.animation.core.spring
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.SegmentedButton
-import androidx.compose.material3.SegmentedButtonDefaults
-import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Switch
+import androidx.compose.material3.SwitchDefaults
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.style.TextAlign
+import com.emd.crossworddaily.core.ui.R
+import com.emd.crossworddaily.core.ui.component.AppCard
+import com.emd.crossworddaily.core.ui.component.CenteredContent
+import com.emd.crossworddaily.core.ui.component.Eyebrow
+import com.emd.crossworddaily.core.ui.component.IconTile
+import com.emd.crossworddaily.core.ui.component.PrimaryButton
+import com.emd.crossworddaily.core.ui.component.ScreenHeader
+import com.emd.crossworddaily.core.ui.component.ScreenPadding
+import com.emd.crossworddaily.core.ui.component.entrance
+import com.emd.crossworddaily.core.ui.theme.CrosswordTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.ViewModel
@@ -117,76 +139,159 @@ fun SettingsScreen(
     onReplayOnboarding: () -> Unit,
 ) {
     val settings = state.settings
-    LazyColumn(Modifier.fillMaxSize().testTag("settings"), contentPadding = PaddingValues(vertical = 16.dp)) {
-        item {
+    CenteredContent {
+        LazyColumn(
+            Modifier.fillMaxSize().testTag("settings"),
+            contentPadding = PaddingValues(start = ScreenPadding, end = ScreenPadding, bottom = 24.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            item {
+                ScreenHeader("Settings", eyebrow = "Make it yours", modifier = Modifier.statusBarsPadding().padding(top = 20.dp).entrance(0))
+            }
+            item { PremiumCard(state.premium, external, Modifier.entrance(1)) }
+
+            item { GroupLabel("Appearance") }
+            item {
+                Group {
+                    ThemeSelector(settings.themeMode, onThemeMode, Modifier.padding(12.dp))
+                }
+            }
+
+            item { GroupLabel("Playing") }
+            item {
+                Group {
+                    SwitchRow("Skip filled squares", "When typing, jump over squares you've already filled", settings.skipFilledSquares, onSkipFilled)
+                    Divider()
+                    SwitchRow("Show timer", "Hide it if you prefer to solve without the clock", settings.showTimer, onShowTimer)
+                }
+            }
+
+            item { GroupLabel("Notifications") }
+            item {
+                Group {
+                    SwitchRow("Daily reminder", "A nudge in the evening if you haven't played today", settings.dailyReminder, onReminder)
+                }
+            }
+
+            item { GroupLabel("About") }
+            item {
+                Group {
+                    LinkRow("How to play", onReplayOnboarding)
+                    external.onPrivacyPolicy?.let { open ->
+                        Divider()
+                        LinkRow("Privacy policy", open)
+                    }
+                    if (external.privacyOptionsRequired) {
+                        Divider()
+                        LinkRow("Ad privacy choices", external.onPrivacyOptions)
+                    }
+                    Divider()
+                    Row(Modifier.fillMaxWidth().padding(horizontal = 18.dp, vertical = 16.dp)) {
+                        Text("Version", style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
+                        Text(external.versionName, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
+            }
+        }
+    }
+}
+
+/** The ink Premium card: what you get, and the purchase (or a thank-you once bought). */
+@Composable
+private fun PremiumCard(premium: Boolean, external: SettingsExternalActions, modifier: Modifier = Modifier) {
+    val colors = CrosswordTheme.colors
+    AppCard(modifier.fillMaxWidth().testTag("premium-card"), color = colors.hero, border = false, elevation = 16.dp, contentPadding = PaddingValues(22.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+            IconTile(color = colors.accent, size = 48.dp, shape = CircleShape) {
+                Icon(painterResource(R.drawable.ic_star), contentDescription = null, tint = colors.hero)
+            }
+            Column(Modifier.weight(1f)) {
+                Eyebrow(if (premium) "Thank you" else "One-time purchase", color = colors.accent)
+                Text(if (premium) "⭐ Premium" else "Go Premium", style = MaterialTheme.typography.headlineMedium, color = colors.onHero)
+            }
+        }
+        Spacer(Modifier.height(16.dp))
+        if (premium) {
+            Text("No ads and unlimited hints. Thank you for supporting Crossword Daily!", style = MaterialTheme.typography.bodyMedium, color = colors.onHeroMuted)
+        } else {
+            listOf("No ads, ever", "Unlimited hints", "Support new puzzles every day").forEach { perk ->
+                Row(Modifier.padding(vertical = 3.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Icon(painterResource(R.drawable.ic_check), contentDescription = null, tint = colors.accent, modifier = Modifier.size(18.dp))
+                    Text(perk, style = MaterialTheme.typography.bodyMedium, color = colors.onHero)
+                }
+            }
+            Spacer(Modifier.height(18.dp))
+            PrimaryButton(
+                text = external.premiumPrice?.let { "Remove ads · $it" } ?: "Remove ads",
+                onClick = external.onBuyPremium,
+                enabled = external.premiumPrice != null,
+                color = colors.accent,
+                contentColor = colors.hero,
+                modifier = Modifier.fillMaxWidth(),
+            )
             Text(
-                "Settings",
-                style = MaterialTheme.typography.headlineMedium,
-                fontWeight = FontWeight.Bold,
-                modifier = Modifier.padding(horizontal = 16.dp),
-            )
-        }
-        item { PremiumCard(state.premium, external) }
-
-        item { Section("Appearance") }
-        item {
-            SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth().padding(horizontal = 16.dp).selectableGroup()) {
-                val modes = ThemeMode.entries
-                modes.forEachIndexed { index, mode ->
-                    SegmentedButton(
-                        selected = settings.themeMode == mode,
-                        onClick = { onThemeMode(mode) },
-                        shape = SegmentedButtonDefaults.itemShape(index, modes.size),
-                    ) {
-                        Text(
-                            when (mode) {
-                                ThemeMode.SYSTEM -> "System"
-                                ThemeMode.LIGHT -> "Light"
-                                ThemeMode.DARK -> "Dark"
-                            },
-                        )
-                    }
-                }
-            }
-        }
-
-        item { Section("Playing") }
-        item { SwitchRow("Skip filled squares", "When typing, jump over squares you've already filled", settings.skipFilledSquares, onSkipFilled) }
-        item { SwitchRow("Show timer", "Hide it if you prefer to solve without the clock", settings.showTimer, onShowTimer) }
-
-        item { Section("Notifications") }
-        item { SwitchRow("Daily reminder", "A nudge in the evening if you haven't played today", settings.dailyReminder, onReminder) }
-
-        item { Section("About") }
-        item { LinkRow("How to play", onReplayOnboarding) }
-        external.onPrivacyPolicy?.let { open -> item { LinkRow("Privacy policy", open) } }
-        if (external.privacyOptionsRequired) {
-            item { LinkRow("Ad privacy choices", external.onPrivacyOptions) }
-        }
-        item {
-            ListItem(
-                headlineContent = { Text("Version") },
-                supportingContent = { Text(external.versionName) },
+                "Restore purchase",
+                style = MaterialTheme.typography.labelLarge,
+                color = colors.onHeroMuted,
+                textAlign = TextAlign.Center,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(top = 8.dp)
+                    .clip(CircleShape)
+                    .clickable(onClick = external.onRestorePurchases)
+                    .padding(vertical = 10.dp),
             )
         }
     }
 }
 
+/** Light / Dark / System as a pill selector; the ink highlight slides to the choice. */
 @Composable
-private fun PremiumCard(premium: Boolean, external: SettingsExternalActions) {
-    Card(Modifier.fillMaxWidth().padding(16.dp).testTag("premium-card")) {
-        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            if (premium) {
-                Text("⭐ Premium", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
-                Text("Thank you for your support! No ads and unlimited hints.")
-            } else {
-                Text("Go Premium", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
-                Text("Remove all ads and get unlimited hints with a one-time purchase.")
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Button(onClick = external.onBuyPremium, enabled = external.premiumPrice != null) {
-                        Text(external.premiumPrice?.let { "Remove ads · $it" } ?: "Remove ads")
-                    }
-                    OutlinedButton(onClick = external.onRestorePurchases) { Text("Restore") }
+private fun ThemeSelector(selected: ThemeMode, onSelect: (ThemeMode) -> Unit, modifier: Modifier = Modifier) {
+    val modes = ThemeMode.entries
+    BoxWithConstraints(
+        modifier
+            .fillMaxWidth()
+            .height(48.dp)
+            .clip(CircleShape)
+            .background(MaterialTheme.colorScheme.surfaceContainer)
+            .selectableGroup(),
+    ) {
+        val itemWidth = maxWidth / modes.size
+        val offset by animateDpAsState(itemWidth * modes.indexOf(selected), spring(dampingRatio = 0.8f, stiffness = 500f), label = "theme")
+        Box(
+            Modifier
+                .offset(x = offset)
+                .width(itemWidth)
+                .fillMaxHeight()
+                .padding(4.dp)
+                .clip(CircleShape)
+                .background(MaterialTheme.colorScheme.primary),
+        )
+        Row(Modifier.fillMaxSize()) {
+            modes.forEach { mode ->
+                val isSelected = mode == selected
+                val color by animateColorAsState(
+                    if (isSelected) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurfaceVariant,
+                    label = "themeText",
+                )
+                Box(
+                    Modifier
+                        .weight(1f)
+                        .fillMaxHeight()
+                        .clip(CircleShape)
+                        .selectable(selected = isSelected, role = Role.RadioButton, onClick = { onSelect(mode) }),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Text(
+                        when (mode) {
+                            ThemeMode.SYSTEM -> "System"
+                            ThemeMode.LIGHT -> "Light"
+                            ThemeMode.DARK -> "Dark"
+                        },
+                        style = MaterialTheme.typography.labelLarge,
+                        color = color,
+                    )
                 }
             }
         }
@@ -194,31 +299,58 @@ private fun PremiumCard(premium: Boolean, external: SettingsExternalActions) {
 }
 
 @Composable
-private fun Section(title: String) {
-    Column {
-        HorizontalDivider(Modifier.padding(top = 8.dp))
-        Text(
-            title,
-            style = MaterialTheme.typography.titleSmall,
-            color = MaterialTheme.colorScheme.primary,
-            modifier = Modifier.padding(start = 16.dp, top = 16.dp, bottom = 8.dp),
+private fun GroupLabel(title: String) {
+    Eyebrow(title, Modifier.padding(start = 6.dp, top = 10.dp))
+}
+
+/** A rounded card grouping related settings rows. */
+@Composable
+private fun Group(content: @Composable () -> Unit) {
+    AppCard(Modifier.fillMaxWidth(), shape = MaterialTheme.shapes.medium, elevation = 4.dp, contentPadding = PaddingValues(0.dp)) {
+        content()
+    }
+}
+
+@Composable
+private fun Divider() {
+    Box(Modifier.fillMaxWidth().padding(horizontal = 18.dp).height(1.dp).background(CrosswordTheme.colors.hairline))
+}
+
+@Composable
+private fun SwitchRow(title: String, description: String, checked: Boolean, onChange: (Boolean) -> Unit) {
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .toggleable(value = checked, role = Role.Switch, onValueChange = onChange)
+            .testTag("switch-$title")
+            .padding(horizontal = 18.dp, vertical = 14.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(Modifier.weight(1f).padding(end = 12.dp)) {
+            Text(title, style = MaterialTheme.typography.titleSmall)
+            Text(description, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+        Switch(
+            checked = checked,
+            onCheckedChange = null,
+            colors = SwitchDefaults.colors(
+                checkedTrackColor = MaterialTheme.colorScheme.primary,
+                checkedThumbColor = CrosswordTheme.colors.accent,
+                uncheckedTrackColor = MaterialTheme.colorScheme.surfaceContainer,
+                uncheckedBorderColor = MaterialTheme.colorScheme.outlineVariant,
+                uncheckedThumbColor = MaterialTheme.colorScheme.outline,
+            ),
         )
     }
 }
 
 @Composable
-private fun SwitchRow(title: String, description: String, checked: Boolean, onChange: (Boolean) -> Unit) {
-    ListItem(
-        headlineContent = { Text(title) },
-        supportingContent = { Text(description) },
-        trailingContent = { Switch(checked = checked, onCheckedChange = null) },
-        modifier = Modifier
-            .toggleable(value = checked, role = Role.Switch, onValueChange = onChange)
-            .testTag("switch-$title"),
-    )
-}
-
-@Composable
 private fun LinkRow(title: String, onClick: () -> Unit) {
-    ListItem(headlineContent = { Text(title) }, modifier = Modifier.clickable(onClick = onClick))
+    Row(
+        Modifier.fillMaxWidth().clickable(onClick = onClick).padding(horizontal = 18.dp, vertical = 16.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(title, style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
+        Icon(painterResource(R.drawable.ic_chevron_right), contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
+    }
 }

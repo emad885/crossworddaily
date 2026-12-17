@@ -1,6 +1,12 @@
 package com.emd.crossworddaily.feature.puzzle
 
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.draw.clip
+import com.emd.crossworddaily.core.ui.theme.CrosswordTheme
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -18,7 +24,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.emd.crossworddaily.core.puzzle.Clue
 import com.emd.crossworddaily.core.puzzle.PlayState
@@ -27,7 +32,7 @@ import com.emd.crossworddaily.core.puzzle.PlayState
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ClueListSheet(game: PlayState, onClueSelected: (Clue) -> Unit, onDismiss: () -> Unit) {
-    ModalBottomSheet(onDismissRequest = onDismiss) {
+    ModalBottomSheet(onDismissRequest = onDismiss, containerColor = MaterialTheme.colorScheme.background) {
         ClueList(game, onClueSelected, Modifier.testTag("clue-list"))
     }
 }
@@ -60,28 +65,39 @@ fun ClueList(game: PlayState, onClueSelected: (Clue) -> Unit, modifier: Modifier
             item(key = heading) {
                 Text(
                     heading,
-                    style = MaterialTheme.typography.titleMedium,
-                    modifier = Modifier.padding(start = 20.dp, top = 16.dp, bottom = 4.dp),
+                    style = MaterialTheme.typography.headlineSmall,
+                    modifier = Modifier.padding(start = 20.dp, top = 16.dp, bottom = 6.dp),
                 )
             }
             items(clues, key = { it.label }) { clue ->
                 val current = clue == game.currentClue
                 val answered = clue.cells.all { it in game.entries }
+                val background by animateColorAsState(
+                    if (current) CrosswordTheme.colors.accentSoft else Color.Transparent,
+                    tween(200),
+                    label = "clueRow",
+                )
                 Row(
                     Modifier
                         .fillMaxWidth()
-                        .background(if (current) MaterialTheme.colorScheme.primaryContainer else Color.Transparent)
+                        .padding(horizontal = 10.dp)
+                        .clip(RoundedCornerShape(14.dp))
+                        .background(background)
                         .clickable { onClueSelected(clue) }
-                        .padding(horizontal = 20.dp, vertical = 10.dp),
+                        .padding(horizontal = 12.dp, vertical = 11.dp),
                 ) {
-                    val alpha = if (answered && !current) 0.5f else 1f
+                    val alpha = if (answered && !current) 0.45f else 1f
                     Text(
                         clue.number.toString(),
-                        fontWeight = FontWeight.Bold,
-                        color = MaterialTheme.colorScheme.onSurface.copy(alpha = alpha),
-                        modifier = Modifier.width(36.dp),
+                        style = MaterialTheme.typography.titleSmall,
+                        color = (if (current) MaterialTheme.colorScheme.onSurface else CrosswordTheme.colors.accent).copy(alpha = alpha),
+                        modifier = Modifier.width(34.dp),
                     )
-                    Text(clue.text, color = MaterialTheme.colorScheme.onSurface.copy(alpha = alpha))
+                    Text(
+                        clue.text,
+                        style = MaterialTheme.typography.bodyLarge,
+                        color = MaterialTheme.colorScheme.onSurface.copy(alpha = alpha),
+                    )
                 }
             }
         }

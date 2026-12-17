@@ -5,6 +5,7 @@ import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import com.emd.crossworddaily.core.data.model.PuzzleStatus
 import com.emd.crossworddaily.core.data.model.Solve
 import com.emd.crossworddaily.core.data.testing.FakePuzzleRepository
@@ -50,9 +51,9 @@ class TodayTest {
 
         var opened: String? = null
         compose.setContent { TodayScreen(state, onPuzzleClick = { opened = it }, onCategoryClick = {}) }
-        compose.onNodeWithTag("streak").assertTextContains("2 day streak", substring = true)
+        compose.onNodeWithTag("streak").assertTextContains("2").assertTextContains("day streak", substring = true)
         compose.onNodeWithText("Solved in 1:05").assertExists()
-        compose.onNodeWithTag("puzzle-m").performClick()
+        compose.onNodeWithTag("puzzle-m").performScrollTo().performClick()
         assertThat(opened).isEqualTo("m")
     }
 

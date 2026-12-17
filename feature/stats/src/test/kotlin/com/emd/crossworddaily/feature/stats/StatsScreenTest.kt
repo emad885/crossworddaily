@@ -1,6 +1,7 @@
 package com.emd.crossworddaily.feature.stats
 
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.assertTextContains
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
@@ -35,8 +36,8 @@ class StatsScreenTest {
         val state = StatsViewModel(repository, TestClock()).uiState.filter { it.stats != null }.first()
 
         compose.setContent { StatsScreen(state) }
-        compose.onNodeWithText("🔥 2").assertExists()
-        for (text in listOf("Avg 1:30 · Best 1:30", "Avg 10:00 · Best 10:00", "Average hints per puzzle: 0.5")) {
+        compose.onNodeWithTag("current-streak").assertTextContains("2")
+        for (text in listOf("Avg 1:30 · Best 1:30", "Avg 10:00 · Best 10:00", "0.5")) {
             compose.onNodeWithTag("stats").performScrollToNode(hasText(text))
             compose.onNodeWithText(text).assertExists()
         }

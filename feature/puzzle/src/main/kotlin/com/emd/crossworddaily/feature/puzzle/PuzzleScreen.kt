@@ -3,12 +3,26 @@ package com.emd.crossworddaily.feature.puzzle
 import android.content.Context
 import android.content.Intent
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.size
+import androidx.compose.ui.draw.clip
+import androidx.compose.material3.Snackbar
+import androidx.compose.ui.unit.em
+import com.emd.crossworddaily.core.ui.component.CircleIconButton
+import com.emd.crossworddaily.core.ui.component.Eyebrow
+import com.emd.crossworddaily.core.ui.component.Pill
+import com.emd.crossworddaily.core.ui.component.PrimaryButton
+import com.emd.crossworddaily.core.ui.component.color
+import com.emd.crossworddaily.core.ui.component.label
+import com.emd.crossworddaily.core.ui.theme.CrosswordTheme
 import androidx.compose.foundation.layout.navigationBarsPadding
-import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
-import androidx.compose.material3.Surface
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -20,7 +34,6 @@ import com.emd.crossworddaily.core.data.HintRepository
 import com.emd.crossworddaily.core.puzzle.Clue
 import androidx.activity.compose.BackHandler
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.TextButton
 import androidx.compose.foundation.focusable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -34,10 +47,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
-import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -185,41 +196,26 @@ fun PuzzleScreen(
     }
 
     Scaffold(
-        snackbarHost = { SnackbarHost(snackbar) },
+        containerColor = MaterialTheme.colorScheme.background,
+        snackbarHost = {
+            SnackbarHost(snackbar) { data ->
+                Snackbar(
+                    data,
+                    shape = RoundedCornerShape(16.dp),
+                    containerColor = CrosswordTheme.colors.hero,
+                    contentColor = CrosswordTheme.colors.onHero,
+                )
+            }
+        },
         topBar = {
-            TopAppBar(
-                title = {
-                    Text(
-                        text = playing?.title.orEmpty(),
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
-                        style = MaterialTheme.typography.titleMedium,
-                    )
-                },
-                navigationIcon = {
-                    IconButton(onClick = actions.onBack) {
-                        Icon(painterResource(R.drawable.ic_arrow_back), contentDescription = "Back")
-                    }
-                },
-                actions = {
-                    if (playing != null) {
-                        if (showTimer) {
-                            Text(
-                                formatElapsed(elapsedMillis),
-                                style = MaterialTheme.typography.titleMedium,
-                                modifier = Modifier.padding(horizontal = 8.dp).testTag("timer"),
-                            )
-                        }
-                        if (!playing.solved) {
-                            IconButton(onClick = { showHints = true }) {
-                                Icon(painterResource(R.drawable.ic_lightbulb), contentDescription = "Hints")
-                            }
-                        }
-                        IconButton(onClick = { showClueList = true }) {
-                            Icon(painterResource(R.drawable.ic_list), contentDescription = "All clues")
-                        }
-                    }
-                },
+            PuzzleTopBar(
+                playing = playing,
+                elapsedMillis = elapsedMillis,
+                showTimer = showTimer,
+                hintBalance = hintBalance,
+                onBack = actions.onBack,
+                onHints = { showHints = true },
+                onClues = { showClueList = true },
             )
         },
     ) { padding ->
@@ -244,9 +240,17 @@ fun PuzzleScreen(
     playing?.explanation?.let { clue ->
         AlertDialog(
             onDismissRequest = actions.onExplanationDismissed,
-            confirmButton = { TextButton(onClick = actions.onExplanationDismissed) { Text("Got it") } },
-            title = { Text("${clue.label}: ${clue.answer}") },
-            text = { Text(clue.explanation) },
+            containerColor = CrosswordTheme.colors.card,
+            shape = MaterialTheme.shapes.large,
+            icon = { Icon(painterResource(R.drawable.ic_lightbulb), contentDescription = null, tint = CrosswordTheme.colors.accent) },
+            confirmButton = { PrimaryButton("Got it", onClick = actions.onExplanationDismissed) },
+            title = {
+                Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                    Eyebrow(clue.label)
+                    Text(clue.answer, style = MaterialTheme.typography.headlineMedium, letterSpacing = 0.12.em)
+                }
+            },
+            text = { Text(clue.explanation, style = MaterialTheme.typography.bodyLarge) },
         )
     }
 
@@ -299,7 +303,7 @@ private fun PlayingContent(state: PuzzleUiState.Playing, elapsedMillis: Long, ac
                 CrosswordGrid(
                     game = game,
                     onCellTapped = actions.onCellTapped,
-                    modifier = Modifier.weight(1f).fillMaxHeight().padding(12.dp),
+                    modifier = Modifier.weight(1f).fillMaxHeight().padding(16.dp),
                 )
                 Column(Modifier.width(panelWidth).fillMaxHeight()) {
                     clueBar()
@@ -316,7 +320,7 @@ private fun PlayingContent(state: PuzzleUiState.Playing, elapsedMillis: Long, ac
                 CrosswordGrid(
                     game = game,
                     onCellTapped = actions.onCellTapped,
-                    modifier = Modifier.weight(1f).fillMaxWidth().padding(12.dp),
+                    modifier = Modifier.weight(1f).fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp),
                 )
                 clueBar()
                 bottom()
@@ -328,13 +332,78 @@ private fun PlayingContent(state: PuzzleUiState.Playing, elapsedMillis: Long, ac
 /** Replaces the keyboard once the puzzle is solved. */
 @Composable
 private fun SolvedBar(elapsedMillis: Long, onShowResults: () -> Unit) {
-    Surface(color = MaterialTheme.colorScheme.surfaceContainerHigh) {
-        Row(
-            Modifier.fillMaxWidth().navigationBarsPadding().padding(16.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Text("Solved in ${formatElapsed(elapsedMillis)}", Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
-            Button(onClick = onShowResults) { Text("Results") }
+    Row(
+        Modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal = 16.dp, vertical = 12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Pill(
+            "Solved in ${formatElapsed(elapsedMillis)}",
+            icon = R.drawable.ic_check,
+            color = CrosswordTheme.colors.success.copy(alpha = 0.15f),
+            iconTint = CrosswordTheme.colors.success,
+            modifier = Modifier.weight(1f, fill = false),
+        )
+        Spacer(Modifier.weight(1f))
+        PrimaryButton("Results", onClick = onShowResults, icon = R.drawable.ic_trophy)
+    }
+}
+
+/**
+ * Back, the puzzle's difficulty and date, the timer, and the hint and clue-list buttons.
+ * The hint button shows how many reveal hints are left today.
+ */
+@Composable
+private fun PuzzleTopBar(
+    playing: PuzzleUiState.Playing?,
+    elapsedMillis: Long,
+    showTimer: Boolean,
+    hintBalance: HintBalance,
+    onBack: () -> Unit,
+    onHints: () -> Unit,
+    onClues: () -> Unit,
+) {
+    Row(
+        Modifier.fillMaxWidth().statusBarsPadding().padding(horizontal = 12.dp, vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(10.dp),
+    ) {
+        CircleIconButton(R.drawable.ic_arrow_back, contentDescription = "Back", onClick = onBack)
+        Column(Modifier.weight(1f)) {
+            if (playing != null) {
+                // Titles look like "Easy · Thursday 17 December 2026" or "Science 1".
+                val parts = playing.title.split(" · ", limit = 2)
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Box(Modifier.size(7.dp).clip(CircleShape).background(playing.difficulty.color()))
+                    Eyebrow(if (parts.size == 2) parts[0] else playing.difficulty.label())
+                }
+                Text(
+                    parts.last(),
+                    style = MaterialTheme.typography.titleMedium,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            }
+        }
+        if (playing != null) {
+            if (showTimer) {
+                Pill(
+                    formatElapsed(elapsedMillis),
+                    icon = R.drawable.ic_timer,
+                    color = CrosswordTheme.colors.card,
+                    modifier = Modifier.testTag("timer"),
+                )
+            }
+            if (!playing.solved) {
+                CircleIconButton(
+                    R.drawable.ic_lightbulb,
+                    contentDescription = "Hints",
+                    onClick = onHints,
+                    tint = CrosswordTheme.colors.accent,
+                    badge = if (hintBalance.unlimited) null else hintBalance.tokens.toString(),
+                )
+            }
+            CircleIconButton(R.drawable.ic_list, contentDescription = "All clues", onClick = onClues)
         }
     }
 }

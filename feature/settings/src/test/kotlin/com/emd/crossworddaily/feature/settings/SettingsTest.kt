@@ -1,6 +1,7 @@
 package com.emd.crossworddaily.feature.settings
 
 import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.onNodeWithTag
@@ -29,6 +30,7 @@ class SettingsTest {
         val vm = SettingsViewModel(settings, premium)
         compose.setContent { SettingsRoute(SettingsExternalActions(), vm) }
 
+        compose.onNodeWithTag("settings").performScrollToNode(hasText("Dark"))
         compose.onNodeWithText("Dark").performClick()
         for (tag in listOf("switch-Show timer", "switch-Skip filled squares")) {
             compose.onNodeWithTag("settings").performScrollToNode(hasTestTag(tag))

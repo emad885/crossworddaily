@@ -1,6 +1,20 @@
 package com.emd.crossworddaily.feature.puzzle
 
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.scaleOut
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.draw.clip
+import com.emd.crossworddaily.core.ui.component.softShadow
+import com.emd.crossworddaily.core.ui.theme.BodyFont
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
@@ -51,8 +65,17 @@ fun CrosswordGrid(
     val wordCells = game.currentClue.cells.toSet()
 
     BoxWithConstraints(modifier, contentAlignment = Alignment.Center) {
-        val cellSize = min(maxWidth / grid.width, maxHeight / grid.height)
-        Column(Modifier.border(1.5.dp, colors.gridLine)) {
+        val frame = 6.dp // ink frame around the grid
+        val cellSize = min((maxWidth - frame * 2) / grid.width, (maxHeight - frame * 2) / grid.height)
+        val shape = RoundedCornerShape(14.dp)
+        Column(
+            Modifier
+                .softShadow(shape, 16.dp)
+                .clip(shape)
+                .background(colors.block)
+                .padding(frame)
+                .clip(RoundedCornerShape(8.dp)),
+        ) {
             for (row in 0 until grid.height) {
                 Row {
                     for (col in 0 until grid.width) {
@@ -97,16 +120,20 @@ private fun GridSquare(
     val isRevealed = position in game.revealed
     val isWrong = position in game.markedWrong
     val density = LocalDensity.current
-    val background = when (highlight) {
-        Highlight.CURSOR -> colors.cursor
-        Highlight.WORD -> colors.wordHighlight
-        Highlight.NONE -> colors.cell
-    }
+    val background by animateColorAsState(
+        when (highlight) {
+            Highlight.CURSOR -> colors.cursor
+            Highlight.WORD -> colors.wordHighlight
+            Highlight.NONE -> colors.cell
+        },
+        tween(140),
+        label = "cell",
+    )
     Box(
         modifier = Modifier
             .size(size)
             .background(background)
-            .border(0.5.dp, colors.gridLine)
+            .border(0.5.dp, colors.gridLine.copy(alpha = 0.7f))
             .drawBehind {
                 if (isRevealed) { // small triangle in the top-right corner
                     val corner = this.size.width * 0.3f
@@ -137,20 +164,33 @@ private fun GridSquare(
             Text(
                 text = number.toString(),
                 color = colors.number,
+                fontFamily = BodyFont,
+                fontWeight = FontWeight.SemiBold,
                 fontSize = with(density) { (size * 0.28f).toSp() },
                 lineHeight = with(density) { (size * 0.28f).toSp() },
                 modifier = Modifier.align(Alignment.TopStart).padding(start = size * 0.06f, top = size * 0.02f),
             )
         }
-        if (entry != null) {
-            Text(
-                text = entry.toString(),
-                color = if (isWrong) colors.wrong else colors.letter,
-                fontWeight = FontWeight.Medium,
-                fontSize = with(density) { (size * 0.58f).toSp() },
-                lineHeight = with(density) { (size * 0.58f).toSp() },
-                modifier = Modifier.align(Alignment.Center).padding(top = size * 0.1f),
-            )
+        // New letters pop in with a small spring; deleted ones shrink away.
+        AnimatedContent(
+            targetState = entry,
+            transitionSpec = {
+                (scaleIn(spring(dampingRatio = 0.45f, stiffness = 900f), initialScale = 0.4f) + fadeIn(tween(90)))
+                    .togetherWith(scaleOut(tween(90), targetScale = 0.6f) + fadeOut(tween(90)))
+            },
+            modifier = Modifier.align(Alignment.Center).padding(top = size * 0.1f),
+            label = "letter",
+        ) { letter ->
+            if (letter != null) {
+                Text(
+                    text = letter.toString(),
+                    color = if (isWrong) colors.wrong else colors.letter,
+                    fontFamily = BodyFont,
+                    fontWeight = FontWeight.Bold,
+                    fontSize = with(density) { (size * 0.56f).toSp() },
+                    lineHeight = with(density) { (size * 0.56f).toSp() },
+                )
+            }
         }
     }
 }

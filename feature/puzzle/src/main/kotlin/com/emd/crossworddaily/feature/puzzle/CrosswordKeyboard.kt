@@ -14,7 +14,17 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Surface
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.material3.ripple
+import androidx.compose.runtime.remember
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.semantics.Role
+import com.emd.crossworddaily.core.ui.component.pressScale
+import com.emd.crossworddaily.core.ui.component.softShadow
+import com.emd.crossworddaily.core.ui.theme.CrosswordTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -28,7 +38,7 @@ import com.emd.crossworddaily.core.ui.R
 
 private val ROWS = listOf("QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM")
 private val KEY_GAP = 5.dp
-private val KEY_HEIGHT = 52.dp
+private val KEY_HEIGHT = 54.dp
 
 /**
  * An in-app A–Z keyboard. The system keyboard is a poor fit for crosswords: it covers
@@ -47,8 +57,8 @@ fun CrosswordKeyboard(
         action()
     }
 
-    Surface(color = MaterialTheme.colorScheme.surfaceContainerHigh, modifier = modifier.fillMaxWidth()) {
-        BoxWithConstraints(Modifier.navigationBarsPadding().padding(horizontal = 4.dp, vertical = 8.dp)) {
+    Box(modifier.fillMaxWidth()) {
+        BoxWithConstraints(Modifier.navigationBarsPadding().padding(start = 6.dp, end = 6.dp, top = 6.dp, bottom = 10.dp)) {
             val keyWidth = (maxWidth - KEY_GAP * 9) / 10
             Column(verticalArrangement = Arrangement.spacedBy(KEY_GAP)) {
                 ROWS.forEachIndexed { index, letters ->
@@ -57,13 +67,13 @@ fun CrosswordKeyboard(
                         horizontalArrangement = Arrangement.spacedBy(KEY_GAP, Alignment.CenterHorizontally),
                     ) {
                         letters.forEach { letter ->
-                            Key(width = keyWidth, testTag = "key-$letter", onClick = { tap { onLetter(letter) } }) {
-                                Text(letter.toString(), style = MaterialTheme.typography.titleMedium)
+                            Key(width = keyWidth, testTag = "key-$letter", onClick = { tap { onLetter(letter) } }) { color ->
+                                Text(letter.toString(), style = MaterialTheme.typography.titleLarge, color = color)
                             }
                         }
                         if (index == ROWS.lastIndex) {
-                            Key(width = keyWidth * 1.5f + KEY_GAP, testTag = "key-backspace", onClick = { tap(onBackspace) }) {
-                                Icon(painterResource(R.drawable.ic_backspace), contentDescription = "Delete")
+                            Key(width = keyWidth * 1.5f + KEY_GAP, testTag = "key-backspace", dark = true, onClick = { tap(onBackspace) }) { color ->
+                                Icon(painterResource(R.drawable.ic_backspace), contentDescription = "Delete", tint = color)
                             }
                         }
                     }
@@ -73,16 +83,29 @@ fun CrosswordKeyboard(
     }
 }
 
+/** One key: ivory (or ink for Delete), with a soft shadow; it springs down when pressed. */
 @Composable
-private fun Key(width: Dp, testTag: String, onClick: () -> Unit, content: @Composable () -> Unit) {
-    Surface(
-        onClick = onClick,
-        shape = RoundedCornerShape(6.dp),
-        color = MaterialTheme.colorScheme.surface,
-        tonalElevation = 1.dp,
-        shadowElevation = 1.dp,
-        modifier = Modifier.width(width).height(KEY_HEIGHT).testTag(testTag),
-    ) {
-        Box(contentAlignment = Alignment.Center) { content() }
-    }
+private fun Key(
+    width: Dp,
+    testTag: String,
+    onClick: () -> Unit,
+    dark: Boolean = false,
+    content: @Composable (Color) -> Unit,
+) {
+    val interaction = remember { MutableInteractionSource() }
+    val shape = RoundedCornerShape(10.dp)
+    val background = if (dark) MaterialTheme.colorScheme.primary else CrosswordTheme.colors.card
+    val contentColor = if (dark) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface
+    Box(
+        modifier = Modifier
+            .width(width)
+            .height(KEY_HEIGHT)
+            .pressScale(interaction, 0.88f)
+            .softShadow(shape, 3.dp)
+            .clip(shape)
+            .background(background)
+            .clickable(interaction, ripple(), role = Role.Button, onClick = onClick)
+            .testTag(testTag),
+        contentAlignment = Alignment.Center,
+    ) { content(contentColor) }
 }

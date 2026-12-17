@@ -12,22 +12,22 @@
         android:rotation="-8">
         <!-- paper -->
         <path
-            android:fillColor="#FFFBF9F4"
+            android:fillColor="#FFFFFDF8"
             android:pathData="M30,30h48v48h-48z" />
         <!-- highlighted across answer (top row) -->
         <path
-            android:fillColor="#FFFFD166"
+            android:fillColor="#FFE2A93B"
             android:pathData="M30,30h48v16h-48z" />
         <!-- black squares -->
         <path
-            android:fillColor="#FF1B1C1E"
+            android:fillColor="#FF1E1B16"
             android:pathData="M62,46h16v16h-16zM30,62h16v16h-16z" />
         <!-- grid lines -->
         <path
             android:fillColor="#00000000"
             android:pathData="M30,30h48v48h-48zM46,30v48M62,30v48M30,46h48M30,62h48"
             android:strokeWidth="2"
-            android:strokeColor="#FF1B1C1E" />
+            android:strokeColor="#FF1E1B16" />
         <!-- letter "C" in the first square -->
         <path
             android:fillColor="#00000000"

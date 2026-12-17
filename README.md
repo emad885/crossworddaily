@@ -47,6 +47,9 @@ See [docs/release/release-checklist.md](docs/release/release-checklist.md).
 | `:feature:settings` | Preferences, Premium, privacy choices |
 | `:tools:generator` | Offline puzzle generator CLI – never shipped in the app ([docs/puzzle-pipeline.md](docs/puzzle-pipeline.md)) |
 
+The look and feel (colours, fonts, components, motion) is described in
+[docs/design-system.md](docs/design-system.md).
+
 Puzzle content lives in `content/`: drafts, the clue bank, finished puzzles and review sheets.
 
 All dependency versions live in `gradle/libs.versions.toml`.

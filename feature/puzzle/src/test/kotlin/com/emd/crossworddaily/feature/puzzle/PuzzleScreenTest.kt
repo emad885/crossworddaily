@@ -18,6 +18,7 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
 import com.emd.crossworddaily.core.puzzle.PlayState
 import com.emd.crossworddaily.core.puzzle.TestPuzzles
@@ -121,11 +122,11 @@ class PuzzleScreenTest {
         cell(0, 0).performClick() // back to it
 
         compose.onNodeWithContentDescription("Hints").performClick()
-        compose.onNodeWithTag("hint-Check word").performClick()
+        compose.onNodeWithTag("hint-Check word").performScrollTo().performClick()
         cell(0, 0).assertContentDescriptionContains("Marked wrong", substring = true)
 
         compose.onNodeWithContentDescription("Hints").performClick()
-        compose.onNodeWithTag("hint-Reveal square").performClick()
+        compose.onNodeWithTag("hint-Reveal square").performScrollTo().performClick()
         cell(0, 0).assertContentDescriptionContains("T. Revealed", substring = true)
     }
 }
