@@ -12,6 +12,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.core.net.toUri
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
@@ -42,6 +43,9 @@ class MainActivity : ComponentActivity() {
     @Inject lateinit var billing: BillingManager
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        // Keep the splash screen up until settings have loaded (theme, onboarding state),
+        // so the first frame is already the right screen in the right colours.
+        installSplashScreen().setKeepOnScreenCondition { viewModel.settings.value == null }
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
 

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App icon foreground: a tilted 3x3 crossword grid with one highlighted answer.
+     108dp canvas; the important part stays inside the central 66dp "safe zone". -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-8">
+        <!-- paper -->
+        <path
+            android:fillColor="#FFFBF9F4"
+            android:pathData="M30,30h48v48h-48z" />
+        <!-- highlighted across answer (top row) -->
+        <path
+            android:fillColor="#FFFFD166"
+            android:pathData="M30,30h48v16h-48z" />
+        <!-- black squares -->
+        <path
+            android:fillColor="#FF1B1C1E"
+            android:pathData="M62,46h16v16h-16zM30,62h16v16h-16z" />
+        <!-- grid lines -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M30,30h48v48h-48zM46,30v48M62,30v48M30,46h48M30,62h48"
+            android:strokeWidth="2"
+            android:strokeColor="#FF1B1C1E" />
+        <!-- letter "C" in the first square -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M42,34.5a5.5,5.5 0,1 0,0 7"
+            android:strokeWidth="2.6"
+            android:strokeColor="#FF1F4E8C"
+            android:strokeLineCap="round" />
+        <!-- letter "D" in the second square -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M50.5,32.5v11h2.5a5.5,5.5 0,0 0,0 -11z"
+            android:strokeWidth="2.6"
+            android:strokeColor="#FF1F4E8C"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

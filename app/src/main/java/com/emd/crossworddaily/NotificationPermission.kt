@@ -10,6 +10,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.platform.LocalContext
 import androidx.core.content.ContextCompat
+import androidx.core.content.edit
 
 /**
  * Returns a function that asks for the notification permission (Android 13+) the first
@@ -24,7 +25,7 @@ fun rememberNotificationPermissionRequest(onlyOnce: Boolean = true): () -> Unit 
         request@{
             val prefs = context.getSharedPreferences("permissions", Context.MODE_PRIVATE)
             if (onlyOnce && prefs.getBoolean("notifications_asked", false)) return@request
-            prefs.edit().putBoolean("notifications_asked", true).apply()
+            prefs.edit { putBoolean("notifications_asked", true) }
             if (Build.VERSION.SDK_INT >= 33 &&
                 ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
             ) {

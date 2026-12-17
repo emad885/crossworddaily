@@ -26,6 +26,9 @@ data class ClueBankEntry(
 class ClueBank(entries: List<ClueBankEntry>) {
     private val byAnswer = entries.groupBy { it.answer.uppercase() }
 
+    /** Every answer that has at least one clue. */
+    val answers: Set<String> get() = byAnswer.keys
+
     /**
      * The clue to use for [answer] in a puzzle of [difficulty]: one written for that difficulty
      * if there is one, otherwise one for the nearest easier difficulty. A clue for a harder

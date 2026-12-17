@@ -63,8 +63,8 @@ class WordList(entries: Map<String, Int>) {
          * Reads `WORD;score` lines (blank lines and `#` comments skipped) and drops any word
          * in [blocked].
          */
-        fun parse(lines: Sequence<String>, blocked: Set<String> = emptySet()): WordList {
-            val entries = mutableMapOf<String, Int>()
+        fun parse(lines: Sequence<String>, blocked: Set<String> = emptySet(), extra: Map<String, Int> = emptyMap()): WordList {
+            val entries = extra.filterKeys { it !in blocked }.toMutableMap()
             lines.map { it.trim() }
                 .filter { it.isNotEmpty() && !it.startsWith("#") }
                 .forEach { line ->
@@ -78,7 +78,9 @@ class WordList(entries: Map<String, Int>) {
             return WordList(entries)
         }
 
-        fun load(file: File, blocked: Set<String>): WordList = file.useLines { parse(it, blocked) }
+        /** [extra] adds words (with scores) that aren't in the file, e.g. theme words. */
+        fun load(file: File, blocked: Set<String>, extra: Map<String, Int> = emptyMap()): WordList =
+            file.useLines { parse(it, blocked, extra) }
 
         /** Reads one-word-per-line lists such as blocked.txt, uppercased. */
         fun readWordSet(vararg files: File): Set<String> = files

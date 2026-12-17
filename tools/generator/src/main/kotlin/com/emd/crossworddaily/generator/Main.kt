@@ -4,6 +4,7 @@ import com.emd.crossworddaily.core.puzzle.Difficulty
 import com.emd.crossworddaily.core.puzzle.PuzzleFile
 import com.emd.crossworddaily.core.puzzle.PuzzleParser
 import com.emd.crossworddaily.core.puzzle.PuzzleValidator
+import com.emd.crossworddaily.core.puzzle.findSlots
 import java.io.File
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
@@ -18,6 +19,10 @@ Commands:
   fill      --difficulty EASY|MEDIUM|HARD --start YYYY-MM-DD [--days 1] [--seed N] [--force]
             Generate filled grids (answers only) into content/drafts/.
             The seed defaults to one derived from date + difficulty, so re-running is repeatable.
+  category --name ID --difficulty EASY|MEDIUM|HARD [--count 3] [--min-theme N] [--force]
+            Generate themed drafts from content/themes/ID.txt (one word per line): theme words
+            are strongly preferred, and a grid needs at least --min-theme of them
+            (default: 2 Easy, 4 Medium, 6 Hard). Ids are ID-difficulty-N.
   needed    List answers in the drafts that have no clue in the clue bank yet,
             and write them to content/clues/needed.txt.
   assemble  [--allow-unreviewed]
@@ -44,6 +49,7 @@ fun main(args: Array<String>) {
     val options = parseOptions(args.drop(1))
     when (command) {
         "fill" -> fill(options)
+        "category" -> category(options)
         "needed" -> needed()
         "assemble" -> assemble(allowUnreviewed = "allow-unreviewed" in options)
         "validate" -> validate()
@@ -60,6 +66,7 @@ private fun fill(options: Map<String, String>) {
 
     val words = WordList.load(File(DATA, "words.txt"), blockedWords)
     val generator = PuzzleGenerator(words)
+    val clued = ClueBank.load(BANK).answers
     DRAFTS.mkdirs()
 
     for (day in 0 until days) {
@@ -72,13 +79,77 @@ private fun fill(options: Map<String, String>) {
         }
         val seed = options["seed"]?.toLong()?.plus(day) ?: (date.toEpochDay() * 3 + difficulty.ordinal)
         val started = System.currentTimeMillis()
-        val rows = generator.generateGrid(difficulty, seed) ?: fail("Could not fill a $difficulty grid for $date (seed $seed)")
+        // Words that already have clues get a small boost, so less new clue writing is needed.
+        val rows = generator.generateGrid(difficulty, seed, bonus = { if (it in clued) CLUED_BONUS else 0 })
+            ?: fail("Could not fill a $difficulty grid for $date (seed $seed)")
         val title = "${difficulty.label()} · ${date.format(TITLE_DATE)}"
         out.writeText(Assembler.json.encodeToString(generator.draft(id, title, date.toString(), difficulty, rows)) + "\n")
         println("fill  $id in ${System.currentTimeMillis() - started} ms")
         rows.forEach { println("        $it") }
     }
 }
+
+private const val CLUED_BONUS = 12
+private const val THEME_BONUS = 60
+
+private fun category(options: Map<String, String>) {
+    val name = options["name"] ?: fail("--name is required")
+    val difficulty = Difficulty.valueOf(options["difficulty"]?.uppercase() ?: fail("--difficulty is required"))
+    val count = options["count"]?.toInt() ?: 3
+    val minTheme = options["min-theme"]?.toInt() ?: when (difficulty) {
+        Difficulty.EASY -> 2
+        Difficulty.MEDIUM -> 4
+        Difficulty.HARD -> 6
+    }
+    val themeFile = File("content/themes/$name.txt")
+    if (!themeFile.exists()) fail("No theme word list at $themeFile")
+    val theme = themeFile.readLines().map { it.trim().uppercase() }.filter { it.matches(Regex("[A-Z]{3,15}")) }.toSet()
+
+    val words = WordList.load(File(DATA, "words.txt"), blockedWords)
+    // Theme words missing from the main list are added with a middling score, so they can be used.
+    val missing = theme.filterNot { words.contains(it) || it in blockedWords }
+    val all = if (missing.isEmpty()) words else WordList.load(File(DATA, "words.txt"), blockedWords, extra = missing.associateWith { 50 })
+    val generator = PuzzleGenerator(all)
+    val clued = ClueBank.load(BANK).answers
+    DRAFTS.mkdirs()
+    // Theme words already used by this pack's other puzzles don't get the bonus or count
+    // towards --min-theme, so each puzzle in a pack brings new theme words.
+    val usedTheme = drafts().filter { it.category == name }
+        .flatMap { draft -> draft.clues.map { it.answer } }
+        .filter { it in theme }
+        .toMutableSet()
+
+    for (n in 1..count) {
+        val id = "$name-${difficulty.name.lowercase()}-$n"
+        val out = File(DRAFTS, "$id.json")
+        if (out.exists() && "force" !in options) {
+            println("skip  $id (draft exists; use --force to replace)")
+            continue
+        }
+        if (out.exists()) {
+            // Being replaced: its words are free for reuse.
+            Assembler.json.decodeFromString<PuzzleFile>(out.readText()).clues.forEach { usedTheme -= it.answer }
+        }
+        val seed = options["seed"]?.toLong()?.plus(n) ?: (name.hashCode().toLong() * 31 + difficulty.ordinal * 7 + n)
+        val started = System.currentTimeMillis()
+        val rows = generator.generateGrid(
+            difficulty,
+            seed,
+            maxAttempts = 2_000,
+            bonus = { if (it in theme && it !in usedTheme) THEME_BONUS else if (it in clued) CLUED_BONUS else 0 },
+            accept = { grid -> findSlots(grid).count { slot -> slot.answer(grid).let { it in theme && it !in usedTheme } } >= minTheme },
+        ) ?: fail("Could not fill a themed $difficulty grid for $name (seed $seed)")
+        val themeWords = findSlots(rows).map { it.answer(rows) }.filter { it in theme }
+        usedTheme += themeWords
+        val title = "${name.replaceFirstChar { it.uppercase() }} · ${difficulty.label()} $n"
+        out.writeText(Assembler.json.encodeToString(generator.draft(id, title, null, difficulty, rows, category = name)) + "\n")
+        println("fill  $id in ${System.currentTimeMillis() - started} ms, theme words: ${themeWords.joinToString()}")
+        rows.forEach { println("        $it") }
+    }
+}
+
+private fun com.emd.crossworddaily.core.puzzle.Slot.answer(rows: List<String>): String =
+    cells.joinToString("") { rows[it.row][it.col].toString() }
 
 private fun needed() {
     val bank = ClueBank.load(BANK)

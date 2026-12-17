@@ -70,7 +70,11 @@ fun CrosswordNavHost(
 ) {
     val backStack by navController.currentBackStackEntryAsState()
     val destination = backStack?.destination
-    val currentTab = Tab.entries.firstOrNull { tab -> destination?.hierarchy?.any { it.hasRoute(tab.routeClass) } == true }
+    val currentTab = if (destination == null) {
+        Tab.TODAY.takeUnless { showOnboarding } // first frame, before the NavHost has a destination
+    } else {
+        Tab.entries.firstOrNull { tab -> destination.hierarchy.any { it.hasRoute(tab.routeClass) } }
+    }
 
     Scaffold(
         bottomBar = {

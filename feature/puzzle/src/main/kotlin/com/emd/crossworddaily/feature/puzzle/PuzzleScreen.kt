@@ -23,7 +23,11 @@ import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.TextButton
 import androidx.compose.foundation.focusable
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -264,28 +268,59 @@ private fun PlayingContent(state: PuzzleUiState.Playing, elapsedMillis: Long, ac
     val focus = remember { FocusRequester() }
     LaunchedEffect(Unit) { focus.requestFocus() }
 
-    Column(
+    BoxWithConstraints(
         Modifier
             .fillMaxSize()
             .focusRequester(focus)
             .focusable()
             .onPreviewKeyEvent { event -> !state.solved && handleHardwareKey(event, actions) },
     ) {
-        CrosswordGrid(
-            game = game,
-            onCellTapped = actions.onCellTapped,
-            modifier = Modifier.weight(1f).fillMaxWidth().padding(12.dp),
-        )
-        ClueBar(
-            clue = game.currentClue,
-            onPrevious = actions.onPreviousClue,
-            onNext = actions.onNextClue,
-            onToggleDirection = actions.onToggleDirection,
-        )
-        if (state.solved) {
-            SolvedBar(elapsedMillis = elapsedMillis, onShowResults = actions.onShowCompletion)
+        // Tablets and landscape: grid on the left, clues and keyboard on the right.
+        val wide = maxWidth >= 600.dp && maxWidth > maxHeight
+        val panelWidth = minOf(440.dp, maxWidth * 0.45f)
+        val roomForClueList = maxHeight >= 480.dp // tablets; not phones in landscape
+        val bottom: @Composable () -> Unit = {
+            if (state.solved) {
+                SolvedBar(elapsedMillis = elapsedMillis, onShowResults = actions.onShowCompletion)
+            } else {
+                CrosswordKeyboard(onLetter = actions.onLetter, onBackspace = actions.onBackspace)
+            }
+        }
+        val clueBar: @Composable () -> Unit = {
+            ClueBar(
+                clue = game.currentClue,
+                onPrevious = actions.onPreviousClue,
+                onNext = actions.onNextClue,
+                onToggleDirection = actions.onToggleDirection,
+            )
+        }
+        if (wide) {
+            Row(Modifier.fillMaxSize()) {
+                CrosswordGrid(
+                    game = game,
+                    onCellTapped = actions.onCellTapped,
+                    modifier = Modifier.weight(1f).fillMaxHeight().padding(12.dp),
+                )
+                Column(Modifier.width(panelWidth).fillMaxHeight()) {
+                    clueBar()
+                    if (roomForClueList) {
+                        ClueList(game, actions.onClueSelected, Modifier.weight(1f).testTag("clue-panel"))
+                    } else {
+                        Spacer(Modifier.weight(1f))
+                    }
+                    bottom()
+                }
+            }
         } else {
-            CrosswordKeyboard(onLetter = actions.onLetter, onBackspace = actions.onBackspace)
+            Column(Modifier.fillMaxSize()) {
+                CrosswordGrid(
+                    game = game,
+                    onCellTapped = actions.onCellTapped,
+                    modifier = Modifier.weight(1f).fillMaxWidth().padding(12.dp),
+                )
+                clueBar()
+                bottom()
+            }
         }
     }
 }

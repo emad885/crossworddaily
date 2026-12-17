@@ -1,3 +1,5 @@
+import java.util.Properties
+
 // Android app module. AGP 9 compiles Kotlin itself ("built-in Kotlin"), so there is no
 // kotlin-android plugin: just Compose, plus KSP and Hilt for dependency injection.
 plugins {
@@ -24,8 +26,25 @@ android {
         buildConfigField("String", "PRIVACY_POLICY_URL", "\"$privacyUrl\"")
     }
 
+    // Release signing: reads keystore.properties (never committed) if it exists. Without it,
+    // release builds are unsigned (fine for CI checks; Play needs a signed bundle).
+    // See docs/release-checklist.md for creating the upload key.
+    val keystoreFile = rootProject.file("keystore.properties")
+    val releaseSigning = if (keystoreFile.exists()) {
+        val props = Properties().apply { keystoreFile.inputStream().use { load(it) } }
+        signingConfigs.create("release") {
+            storeFile = rootProject.file(props.getProperty("storeFile"))
+            storePassword = props.getProperty("storePassword")
+            keyAlias = props.getProperty("keyAlias")
+            keyPassword = props.getProperty("keyPassword")
+        }
+    } else {
+        null
+    }
+
     buildTypes {
         release {
+            signingConfig = releaseSigning
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(
@@ -63,6 +82,7 @@ dependencies {
     ksp(libs.androidx.hilt.compiler) // @HiltWorker
 
     implementation(libs.androidx.core.ktx)
+    implementation(libs.androidx.core.splashscreen)
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.lifecycle.runtime.compose)
     implementation(libs.androidx.lifecycle.viewmodel.compose)

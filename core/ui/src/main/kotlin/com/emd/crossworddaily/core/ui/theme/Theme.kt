@@ -15,15 +15,62 @@ import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 
-// Placeholder brand colours: an ink-blue primary with a warm accent. Final palette on Day 13.
+// Brand palette: "newspaper ink" blue with a warm pencil-yellow accent, on paper-white.
+// Tones follow Material 3's tonal-palette roles so contrast meets accessibility guidelines.
 private val LightColors = lightColorScheme(
     primary = Color(0xFF1F4E8C),
-    secondary = Color(0xFFC8781E),
+    onPrimary = Color(0xFFFFFFFF),
+    primaryContainer = Color(0xFFD5E3FF),
+    onPrimaryContainer = Color(0xFF001B3C),
+    secondary = Color(0xFF7A5900),
+    onSecondary = Color(0xFFFFFFFF),
+    secondaryContainer = Color(0xFFFFDF9E),
+    onSecondaryContainer = Color(0xFF261A00),
+    tertiary = Color(0xFF2E6B3A),
+    onTertiary = Color(0xFFFFFFFF),
+    tertiaryContainer = Color(0xFFB1F1B6),
+    onTertiaryContainer = Color(0xFF002109),
+    background = Color(0xFFFBF9F4),
+    onBackground = Color(0xFF1B1C1E),
+    surface = Color(0xFFFBF9F4),
+    onSurface = Color(0xFF1B1C1E),
+    surfaceVariant = Color(0xFFE0E2EC),
+    onSurfaceVariant = Color(0xFF44474E),
+    surfaceContainerLowest = Color(0xFFFFFFFF),
+    surfaceContainerLow = Color(0xFFF6F3EE),
+    surfaceContainer = Color(0xFFF0EEE8),
+    surfaceContainerHigh = Color(0xFFEAE8E3),
+    surfaceContainerHighest = Color(0xFFE4E2DD),
+    outline = Color(0xFF74777F),
+    outlineVariant = Color(0xFFC4C6CF),
 )
 
 private val DarkColors = darkColorScheme(
-    primary = Color(0xFFA8C7FA),
-    secondary = Color(0xFFF2B872),
+    primary = Color(0xFFA8C8FF),
+    onPrimary = Color(0xFF00305F),
+    primaryContainer = Color(0xFF00468A),
+    onPrimaryContainer = Color(0xFFD5E3FF),
+    secondary = Color(0xFFF3BF48),
+    onSecondary = Color(0xFF402D00),
+    secondaryContainer = Color(0xFF5C4200),
+    onSecondaryContainer = Color(0xFFFFDF9E),
+    tertiary = Color(0xFF96D59C),
+    onTertiary = Color(0xFF003914),
+    tertiaryContainer = Color(0xFF145224),
+    onTertiaryContainer = Color(0xFFB1F1B6),
+    background = Color(0xFF121316),
+    onBackground = Color(0xFFE3E2E6),
+    surface = Color(0xFF121316),
+    onSurface = Color(0xFFE3E2E6),
+    surfaceVariant = Color(0xFF44474E),
+    onSurfaceVariant = Color(0xFFC4C6CF),
+    surfaceContainerLowest = Color(0xFF0D0E11),
+    surfaceContainerLow = Color(0xFF1B1C1F),
+    surfaceContainer = Color(0xFF1F2023),
+    surfaceContainerHigh = Color(0xFF292A2D),
+    surfaceContainerHighest = Color(0xFF343538),
+    outline = Color(0xFF8E9099),
+    outlineVariant = Color(0xFF44474E),
 )
 
 /**
@@ -51,7 +98,7 @@ private val LightGridColors = GridColors(
     block = Color(0xFF1B1B1F),
     cell = Color(0xFFFFFFFF),
     wordHighlight = Color(0xFFCFE2FF),
-    cursor = Color(0xFFFFD54F),
+    cursor = Color(0xFFFFD166),
     letter = Color(0xFF1B1B1F),
     number = Color(0xFF44474F),
     gridLine = Color(0xFF74777F),

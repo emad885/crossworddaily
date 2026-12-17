@@ -11,8 +11,9 @@ import kotlin.random.Random
  *  - **Most constrained slot first.** At each step, fill the answer slot with the fewest
  *    fitting words. Dead ends show up immediately (a slot with zero options) instead of
  *    many steps later.
- *  - **Best words first.** Try words in order of commonness score, with a little random
- *    noise so every run gives a different puzzle, and try at most [branchLimit] per slot.
+ *  - **Best words first.** Try words in order of commonness score (plus any [bonus]), with
+ *    a little random noise so every run gives a different puzzle, and try at most
+ *    [branchLimit] per slot.
  *
  * No word is used twice, nor two forms of one word (see [tooSimilar]). If the search takes
  * more than [maxSteps] steps it gives up and returns null; the caller then tries a new
@@ -25,6 +26,8 @@ class GridFiller(
     private val maxSteps: Int = 50_000,
     private val branchLimit: Int = 30,
     private val scoreNoise: Int = 20,
+    /** Extra score for particular words, e.g. a theme's words or words that already have clues. */
+    private val bonus: (String) -> Int = { 0 },
 ) {
     private class OutOfSteps : RuntimeException(null, null, false, false)
 
@@ -67,7 +70,7 @@ class GridFiller(
             val cells = slots[best].cells
             // Draw each word's random noise once, before sorting, so the order is consistent.
             val ordered = bestOptions.stream().toArray()
-                .map { it to bucket.scores[it] + random.nextInt(scoreNoise + 1) }
+                .map { it to bucket.scores[it] + bonus(bucket.words[it]) + random.nextInt(scoreNoise + 1) }
                 .sortedByDescending { it.second }
                 .take(branchLimit)
                 .map { it.first }
