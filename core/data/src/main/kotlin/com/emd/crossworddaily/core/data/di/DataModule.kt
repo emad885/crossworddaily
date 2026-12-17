@@ -16,7 +16,11 @@ import com.emd.crossworddaily.core.data.ProgressRepository
 import com.emd.crossworddaily.core.data.PuzzleRepository
 import com.emd.crossworddaily.core.data.content.AssetBundledPuzzleSource
 import com.emd.crossworddaily.core.data.content.BundledPuzzleSource
+import com.emd.crossworddaily.core.data.BuildConfig
 import com.emd.crossworddaily.core.data.content.ContentVersionStore
+import com.emd.crossworddaily.core.data.content.FeedClient
+import com.emd.crossworddaily.core.data.content.FeedUrl
+import com.emd.crossworddaily.core.data.content.UrlConnectionFeedClient
 import com.emd.crossworddaily.core.data.db.CrosswordDatabase
 import com.emd.crossworddaily.core.data.db.ProgressDao
 import com.emd.crossworddaily.core.data.db.PuzzleDao
@@ -60,6 +64,10 @@ object DataModule {
         AssetBundledPuzzleSource(context.assets)
 
     @Provides
+    @FeedUrl
+    fun feedUrl(): String = BuildConfig.PUZZLE_FEED_URL
+
+    @Provides
     fun clock(): Clock = Clock.systemDefaultZone()
 
     /** Monotonic time for measuring durations (solve timer): unaffected by clock changes. */
@@ -70,6 +78,9 @@ object DataModule {
 @Module
 @InstallIn(SingletonComponent::class)
 abstract class DataBindings {
+    @Binds
+    abstract fun feedClient(impl: UrlConnectionFeedClient): FeedClient
+
     @Binds
     abstract fun puzzleRepository(impl: LocalPuzzleRepository): PuzzleRepository
 

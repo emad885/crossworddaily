@@ -1,8 +1,38 @@
 package com.emd.crossworddaily
 
 import android.app.Application
+import androidx.hilt.work.HiltWorkerFactory
+import androidx.work.Configuration
+import com.emd.crossworddaily.core.data.settings.SettingsRepository
+import com.emd.crossworddaily.core.sync.WorkScheduler
 import dagger.hilt.android.HiltAndroidApp
+import javax.inject.Inject
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
 
-/** Application entry point. @HiltAndroidApp sets up dependency injection for the whole app. */
+/**
+ * Application entry point. @HiltAndroidApp sets up dependency injection for the whole app.
+ * It also gives WorkManager a Hilt-aware factory, so background workers get their
+ * dependencies injected, and schedules the background jobs.
+ */
 @HiltAndroidApp
-class CrosswordDailyApp : Application()
+class CrosswordDailyApp : Application(), Configuration.Provider {
+    @Inject lateinit var workerFactory: HiltWorkerFactory
+    @Inject lateinit var workScheduler: WorkScheduler
+    @Inject lateinit var settings: SettingsRepository
+
+    private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
+
+    override val workManagerConfiguration: Configuration
+        get() = Configuration.Builder().setWorkerFactory(workerFactory).build()
+
+    override fun onCreate() {
+        super.onCreate()
+        appScope.launch {
+            workScheduler.scheduleAll(remindersEnabled = settings.settings.first().dailyReminder)
+        }
+    }
+}

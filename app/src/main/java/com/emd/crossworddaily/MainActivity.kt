@@ -11,6 +11,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.emd.crossworddaily.core.data.settings.ThemeMode
 import com.emd.crossworddaily.core.ui.theme.CrosswordDailyTheme
+import com.emd.crossworddaily.feature.settings.SettingsExternalActions
 import dagger.hilt.android.AndroidEntryPoint
 
 /**
@@ -34,8 +35,21 @@ class MainActivity : ComponentActivity() {
             }
             // Decided once per launch, so finishing onboarding doesn't rebuild the navigation.
             val showOnboarding = rememberSaveable { !loaded.onboardingComplete }
+            val requestNotifications = rememberNotificationPermissionRequest()
+            val services = AppServices(
+                settingsActions = {
+                    SettingsExternalActions(
+                        versionName = BuildConfig.VERSION_NAME,
+                        onReminderChanged = { enabled ->
+                            viewModel.onReminderChanged(enabled)
+                            if (enabled) requestNotifications()
+                        },
+                    )
+                },
+                onOnboardingFinished = { if (loaded.dailyReminder) requestNotifications() },
+            )
             CrosswordDailyTheme(darkTheme = dark) {
-                CrosswordNavHost(showOnboarding = showOnboarding)
+                CrosswordNavHost(showOnboarding = showOnboarding, services = services)
             }
         }
     }

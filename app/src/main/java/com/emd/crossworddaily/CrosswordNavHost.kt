@@ -51,6 +51,8 @@ private enum class Tab(val route: Any, val routeClass: KClass<*>, val label: Str
 data class AppServices(
     val bannerAd: @Composable () -> Unit = {},
     val settingsActions: @Composable () -> SettingsExternalActions = { SettingsExternalActions() },
+    /** Called when the player finishes onboarding (e.g. to ask for notification permission). */
+    val onOnboardingFinished: () -> Unit = {},
 )
 
 /**
@@ -92,6 +94,7 @@ fun CrosswordNavHost(
         ) {
             onboardingScreen(
                 onFinished = {
+                    services.onOnboardingFinished()
                     navController.navigate(TodayRoute) { popUpTo<OnboardingRoute> { inclusive = true } }
                 },
             )

@@ -8,12 +8,23 @@ plugins {
     alias(libs.plugins.ksp)
     alias(libs.plugins.hilt)
     alias(libs.plugins.room)
+    alias(libs.plugins.kotlin.serialization) // remote feed manifest
 }
 
 android {
     namespace = "com.emd.crossworddaily.core.data"
     // Fakes in src/testFixtures, shared with the feature modules' tests.
     testFixtures.enable = true
+
+    defaultConfig {
+        // Where to download new puzzles from. Empty = bundled puzzles only.
+        // Set crossword.feedUrl in gradle.properties (or ~/.gradle/gradle.properties).
+        val feedUrl = providers.gradleProperty("crossword.feedUrl").getOrElse("")
+        buildConfigField("String", "PUZZLE_FEED_URL", "\"$feedUrl\"")
+    }
+    buildFeatures {
+        buildConfig = true
+    }
 
 }
 
@@ -48,6 +59,7 @@ dependencies {
     ksp(libs.kotlin.metadata.jvm)
     annotationProcessor(libs.kotlin.metadata.jvm) // used by Hilt's final aggregation step
     implementation(libs.kotlinx.coroutines.core)
+    implementation(libs.kotlinx.serialization.json)
 
     testImplementation(testFixtures(project(":core:puzzle")))
     testImplementation(libs.junit)

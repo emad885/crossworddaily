@@ -30,6 +30,7 @@ android {
 
     buildFeatures {
         compose = true
+        buildConfig = true
     }
 }
 
@@ -37,6 +38,7 @@ dependencies {
     implementation(project(":core:puzzle"))
     implementation(project(":core:data"))
     implementation(project(":core:ui"))
+    implementation(project(":core:sync"))
     implementation(project(":feature:puzzle"))
     implementation(project(":feature:home"))
     implementation(project(":feature:archive"))
@@ -49,6 +51,7 @@ dependencies {
     ksp(libs.kotlin.metadata.jvm)
     annotationProcessor(libs.kotlin.metadata.jvm) // used by Hilt's final aggregation step
     implementation(libs.androidx.hilt.lifecycle.viewmodel.compose)
+    ksp(libs.androidx.hilt.compiler) // @HiltWorker
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.activity.compose)

@@ -24,6 +24,9 @@ Commands:
             Add clues from content/clues/bank.jsonl to each draft. Complete, valid puzzles go
             to content/puzzles/, with a Markdown review sheet in content/review/.
   validate  Check every puzzle in content/puzzles/ against the parser and quality rules.
+  publish   [--out build/feed]
+            Write the remote feed: manifest.json plus puzzles/<id>.json, ready to upload to
+            the static host set as crossword.feedUrl. Only valid puzzles are published.
 """
 
 private val DRAFTS = File("content/drafts")
@@ -44,6 +47,7 @@ fun main(args: Array<String>) {
         "needed" -> needed()
         "assemble" -> assemble(allowUnreviewed = "allow-unreviewed" in options)
         "validate" -> validate()
+        "publish" -> publish(File(options["out"] ?: "build/feed"))
         else -> fail("Unknown command '$command'.\n$USAGE")
     }
 }
@@ -133,6 +137,37 @@ private fun validate() {
     println("${files.size - failures}/${files.size} puzzles valid")
     if (failures > 0) exitProcess(1)
 }
+
+private fun publish(out: File) {
+    val files = PUZZLES.listFiles { f -> f.extension == "json" }.orEmpty().sortedBy { it.name }
+    val puzzleDir = File(out, "puzzles").apply { deleteRecursively(); mkdirs() }
+    val entries = files.mapNotNull { file ->
+        val text = file.readText()
+        val puzzle = try {
+            PuzzleParser.parse(text).takeIf { validator.validate(it).isEmpty() && "${it.id}.json" == file.name }
+        } catch (e: Exception) {
+            null
+        }
+        if (puzzle == null) {
+            println("skipped  ${file.name} (run validate for details)")
+            return@mapNotNull null
+        }
+        File(puzzleDir, file.name).writeText(text)
+        FeedEntryOut(puzzle.id, "puzzles/${file.name}", sha256(text))
+    }
+    File(out, "manifest.json").writeText(Assembler.json.encodeToString(FeedManifestOut(version = 1, puzzles = entries)) + "\n")
+    println("${entries.size} puzzle(s) published to $out")
+}
+
+/** Same shape as FeedManifest in core:data (the app's side of the format). */
+@kotlinx.serialization.Serializable
+private data class FeedManifestOut(val version: Int, val puzzles: List<FeedEntryOut>)
+
+@kotlinx.serialization.Serializable
+private data class FeedEntryOut(val id: String, val path: String, val sha256: String)
+
+private fun sha256(text: String): String =
+    java.security.MessageDigest.getInstance("SHA-256").digest(text.toByteArray()).joinToString("") { "%02x".format(it) }
 
 private fun drafts(): List<PuzzleFile> = DRAFTS.listFiles { f -> f.extension == "json" }.orEmpty()
     .sortedBy { it.name }

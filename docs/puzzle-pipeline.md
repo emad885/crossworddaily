@@ -69,3 +69,30 @@ Markdown review sheet in `content/review/` showing the grid and every clue.
 `tools/generator/data/words.txt` is built from SCOWL by `scripts/build_wordlist.py`; each
 word's score reflects how common it is. Words to exclude go in `blocked-extra.txt`
 (offensive, off-tone, or not really words). Sources and licences: `data/LICENSES.md`.
+
+## Publishing new puzzles without an app update
+
+The app ships with the puzzles in `content/puzzles/` (bundled at build time). It can also
+download new ones from a **remote feed**: a plain folder of static files on any web host
+(GitHub Pages, Firebase Hosting, Cloudflare R2, an S3 bucket...). No server code is needed.
+
+1. Generate, clue and assemble puzzles as above, then check them:
+   `./gradlew :tools:generator:run --args="validate"`
+2. Build the feed:
+   `./gradlew :tools:generator:run --args="publish --out build/feed"`
+   This writes `build/feed/manifest.json` and `build/feed/puzzles/<id>.json`.
+   Only valid puzzles are included.
+3. Upload the **contents** of `build/feed/` to your host, e.g. so that
+   `https://example.com/crossword-feed/manifest.json` is reachable.
+4. Set the base URL before building the release:
+   `crossword.feedUrl=https://example.com/crossword-feed` in `gradle.properties`
+   (or in `~/.gradle/gradle.properties` to keep it out of git).
+
+How the app uses it (`core/data/.../content/RemoteFeed.kt`, `core/sync`):
+
+- At launch (when online), and about every 12 hours, `FeedSyncWorker` reads the manifest.
+- Puzzles it doesn't have, or whose SHA-256 has changed, are downloaded, checked
+  (checksum, parser, id) and saved. Bad files are skipped; saved progress is never touched.
+- Future-dated puzzles are stored but stay hidden until their day, so it is fine to
+  publish a week or more ahead.
+- With `crossword.feedUrl` empty, the app simply uses its bundled puzzles.
