@@ -31,7 +31,7 @@
       "number": 2,
       "direction": "DOWN",
       "answer": "ABIDE",
-      "clue": "Put up with",
+      "clue": "Put up with, as a fussy eater does sprouts",
       "explanation": "To abide something is to tolerate it."
     },
     {
@@ -59,8 +59,8 @@
       "number": 5,
       "direction": "DOWN",
       "answer": "PER",
-      "clue": "For each",
-      "explanation": "Per means for every."
+      "clue": "Price ___ kilo, at the market",
+      "explanation": "Per means for each."
     },
     {
       "number": 6,
@@ -73,15 +73,15 @@
       "number": 7,
       "direction": "ACROSS",
       "answer": "OLDER",
-      "clue": "More aged",
-      "explanation": "Older means having lived longer."
+      "clue": "Like aged cheese, compared with fresh",
+      "explanation": "Older means more aged; many cheeses are aged for flavour."
     },
     {
       "number": 8,
       "direction": "ACROSS",
       "answer": "YES",
-      "clue": "Opposite of no",
-      "explanation": "Yes means agreement."
+      "clue": "Answer to \"More cake?\"",
+      "explanation": "Yes is the opposite of no."
     }
   ]
 }

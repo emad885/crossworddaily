@@ -167,7 +167,7 @@ private fun com.emd.crossworddaily.core.puzzle.Slot.answer(rows: List<String>): 
 private fun needed() {
     val bank = ClueBank.load(BANK)
     val missing = drafts().flatMap { draft ->
-        draft.clues.filter { bank.pick(it.answer, draft.difficulty, allowUnreviewed = true) == null }
+        draft.clues.filter { bank.pick(it.answer, draft.difficulty, allowUnreviewed = true, category = draft.category) == null }
             .map { draft.difficulty to it.answer }
     }.distinct().sortedWith(compareBy({ it.first }, { it.second }))
 

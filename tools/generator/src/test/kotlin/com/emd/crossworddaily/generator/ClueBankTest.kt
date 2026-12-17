@@ -14,6 +14,8 @@ class ClueBankTest {
             """{"answer":"HOOF","difficulty":"EASY","clue":"Horse's foot","explanation":"e","reviewed":true}""",
             """{"answer":"HOOF","difficulty":"HARD","clue":"Walk, informally","explanation":"e","reviewed":true}""",
             """{"answer":"YOGI","difficulty":"MEDIUM","clue":"Meditation master","explanation":"e","reviewed":false}""",
+            """{"answer":"SCAR","difficulty":"EASY","clue":"Mark from a healed wound","explanation":"e","reviewed":true}""",
+            """{"answer":"SCAR","difficulty":"EASY","clue":"Lion King villain","explanation":"e","reviewed":true,"category":"animals"}""",
             "",
             "# comment lines are allowed",
         ),
@@ -29,6 +31,15 @@ class ClueBankTest {
     fun `falls back to an easier clue but never a harder one`() {
         assertThat(bank.pick("HOOF", MEDIUM, allowUnreviewed = false)!!.clue).isEqualTo("Horse's foot")
         assertThat(bank.pick("YOGI", EASY, allowUnreviewed = true)).isNull()
+    }
+
+    @Test
+    fun `themed clues are used in their own pack only`() {
+        assertThat(bank.pick("SCAR", EASY, allowUnreviewed = false, category = "animals")!!.clue).isEqualTo("Lion King villain")
+        assertThat(bank.pick("SCAR", EASY, allowUnreviewed = false)!!.clue).isEqualTo("Mark from a healed wound")
+        assertThat(bank.pick("SCAR", EASY, allowUnreviewed = false, category = "food")!!.clue).isEqualTo("Mark from a healed wound")
+        // A pack without a themed clue for a word falls back to the general one.
+        assertThat(bank.pick("HOOF", EASY, allowUnreviewed = false, category = "animals")!!.clue).isEqualTo("Horse's foot")
     }
 
     @Test

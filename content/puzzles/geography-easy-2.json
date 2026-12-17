@@ -38,8 +38,8 @@
       "number": 3,
       "direction": "DOWN",
       "answer": "PIECE",
-      "clue": "Slice or portion",
-      "explanation": "A piece is part of something."
+      "clue": "Part of a jigsaw of the world",
+      "explanation": "A piece is a part of something."
     },
     {
       "number": 4,
@@ -66,22 +66,22 @@
       "number": 7,
       "direction": "ACROSS",
       "answer": "USERS",
-      "clue": "People using an app",
+      "clue": "People following a sat nav app",
       "explanation": "Users are people who use something."
     },
     {
       "number": 8,
       "direction": "ACROSS",
       "answer": "LOCAL",
-      "clue": "Nearby",
-      "explanation": "Local means from your area."
+      "clue": "Nearby, on the map",
+      "explanation": "Local means of the nearby area."
     },
     {
       "number": 9,
       "direction": "ACROSS",
       "answer": "EYE",
-      "clue": "Window to the soul",
-      "explanation": "You see with your eyes."
+      "clue": "Calm centre of a hurricane",
+      "explanation": "The eye is the calm centre of a hurricane or storm."
     }
   ]
 }

@@ -117,6 +117,17 @@ Write lines `DIFFICULTY|ANSWER|Clue|Explanation` (for example in
     python3 tools/generator/scripts/import_clues.py content/clues/drafted/my-batch.txt
 
 The script checks each line and appends it to the bank as `"reviewed": false`.
+
+### Themed clues for packs
+
+A pack puzzle is only partly made of theme words; the rest is ordinary fill. To keep the
+whole puzzle on theme, give fill words a themed clue with a fifth field, the pack id:
+
+    EASY|SCAR|Lion King villain|Scar is Simba's uncle in The Lion King...|animals
+
+`assemble` prefers a themed clue in that pack's puzzles and falls back to the general clue
+otherwise; daily puzzles never use themed clues. Keep the theme natural: a plain clue is
+better than a forced one. Existing themed clues: `content/clues/drafted/themed-1.txt`.
 `fill` and `category` give a small bonus to words that already have clues, so the bank
 grows more slowly over time.
 

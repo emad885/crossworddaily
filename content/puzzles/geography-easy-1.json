@@ -24,8 +24,8 @@
       "number": 1,
       "direction": "DOWN",
       "answer": "SPAS",
-      "clue": "Health resorts",
-      "explanation": "Spas offer relaxing treatments."
+      "clue": "Resorts built around hot springs",
+      "explanation": "Spas are resorts, often built where mineral springs rise."
     },
     {
       "number": 2,
@@ -52,8 +52,8 @@
       "number": 5,
       "direction": "DOWN",
       "answer": "EDGE",
-      "clue": "Rim or border",
-      "explanation": "An edge is the outside limit of something."
+      "clue": "Rim of a cliff",
+      "explanation": "An edge is a rim or border."
     },
     {
       "number": 6,
@@ -73,15 +73,15 @@
       "number": 8,
       "direction": "ACROSS",
       "answer": "STAGS",
-      "clue": "Male deer",
-      "explanation": "Stags are adult male deer."
+      "clue": "Deer of the Scottish Highlands",
+      "explanation": "Stags are male deer, common in the Highlands of Scotland."
     },
     {
       "number": 9,
       "direction": "ACROSS",
       "answer": "SET",
-      "clue": "Put down",
-      "explanation": "To set is to place something somewhere."
+      "clue": "What the sun does in the west",
+      "explanation": "The sun sets in the west and rises in the east."
     }
   ]
 }

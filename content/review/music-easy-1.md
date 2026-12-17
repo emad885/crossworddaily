@@ -16,7 +16,7 @@ A T E █ █
 |---|---|---|---|
 | 1 | BOW | Violinist's stick | A bow is drawn across strings; to bow is to bend forward. |
 | 4 | ALIBI | Proof you were elsewhere | An alibi shows you weren't at the scene of a crime. |
-| 6 | ROBOT | Machine that does tasks | A robot is an automatic machine. |
+| 6 | ROBOT | Stiff-armed dance move | The robot is a dance imitating a machine's jerky movements. |
 | 7 | ISLES | Small islands | Isles are islands. |
 | 8 | ATE | Had a meal | Ate is the past tense of eat. |
 

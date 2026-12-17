@@ -28,8 +28,8 @@
       "number": 1,
       "direction": "DOWN",
       "answer": "GALE",
-      "clue": "Strong wind",
-      "explanation": "A gale is a very strong wind."
+      "clue": "Force 8 on the Beaufort scale",
+      "explanation": "The Beaufort scale measures wind strength; force 8 is a gale."
     },
     {
       "number": 2,
@@ -84,15 +84,15 @@
       "number": 7,
       "direction": "DOWN",
       "answer": "HAM",
-      "clue": "Cured pork",
-      "explanation": "Ham is meat from a pig's leg."
+      "clue": "___ radio (amateur broadcasting)",
+      "explanation": "Ham radio is amateur radio, a hobby that uses radio science."
     },
     {
       "number": 8,
       "direction": "ACROSS",
       "answer": "HALO",
-      "clue": "Angel's ring",
-      "explanation": "A halo is a circle of light over a head."
+      "clue": "Ring of light around the Moon",
+      "explanation": "A halo forms when moonlight or sunlight bends through ice crystals."
     },
     {
       "number": 9,
@@ -119,8 +119,8 @@
       "number": 12,
       "direction": "ACROSS",
       "answer": "MEDIA",
-      "clue": "Press and TV",
-      "explanation": "The media are news outlets."
+      "clue": "Growth ___ (lab gels for bacteria)",
+      "explanation": "Growth media, or culture media, feed bacteria grown in a lab."
     },
     {
       "number": 13,
@@ -147,8 +147,8 @@
       "number": 16,
       "direction": "ACROSS",
       "answer": "AGO",
-      "clue": "In the past",
-      "explanation": "Ago means before now, as in \"long ago\"."
+      "clue": "Millions of years ___, when dinosaurs lived",
+      "explanation": "Ago means in the past."
     },
     {
       "number": 16,
@@ -168,8 +168,8 @@
       "number": 18,
       "direction": "DOWN",
       "answer": "ORAL",
-      "clue": "Spoken rather than written",
-      "explanation": "An oral exam is spoken, not written."
+      "clue": "Like a medicine taken by mouth",
+      "explanation": "Oral means by mouth."
     },
     {
       "number": 19,
@@ -182,8 +182,8 @@
       "number": 20,
       "direction": "DOWN",
       "answer": "REDO",
-      "clue": "Do again",
-      "explanation": "To redo is to repeat."
+      "clue": "Repeat, as a failed experiment",
+      "explanation": "To redo is to do again."
     },
     {
       "number": 21,
@@ -196,22 +196,22 @@
       "number": 22,
       "direction": "DOWN",
       "answer": "SEE",
-      "clue": "Look at",
-      "explanation": "To see is to notice with your eyes."
+      "clue": "Look through a microscope",
+      "explanation": "To see is to look at or notice."
     },
     {
       "number": 23,
       "direction": "ACROSS",
       "answer": "PERSEVERE",
-      "clue": "Keep going",
-      "explanation": "To persevere is to continue despite difficulty."
+      "clue": "Keep going (and a Mars rover's name is based on it)",
+      "explanation": "To persevere is to keep trying; NASA's rover is called Perseverance."
     },
     {
       "number": 24,
       "direction": "DOWN",
       "answer": "SKY",
-      "clue": "Where clouds float",
-      "explanation": "The sky is the space above the Earth."
+      "clue": "It's blue because sunlight scatters",
+      "explanation": "Air scatters blue light more than red, so the sky looks blue."
     },
     {
       "number": 25,

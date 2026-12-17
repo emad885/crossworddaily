@@ -49,8 +49,8 @@
       "number": 4,
       "direction": "ACROSS",
       "answer": "UGH",
-      "clue": "Expression of disgust",
-      "explanation": "Ugh! shows distaste."
+      "clue": "Reaction to an own goal",
+      "explanation": "Ugh expresses disgust or frustration."
     },
     {
       "number": 4,
@@ -77,8 +77,8 @@
       "number": 7,
       "direction": "ACROSS",
       "answer": "SWEAR",
-      "clue": "Take an oath",
-      "explanation": "To swear is to promise solemnly."
+      "clue": "Take an oath, as Olympic athletes do",
+      "explanation": "To swear is to make a solemn promise."
     },
     {
       "number": 7,
@@ -91,7 +91,7 @@
       "number": 8,
       "direction": "DOWN",
       "answer": "WEAK",
-      "clue": "Feeble",
+      "clue": "Like a feeble serve",
       "explanation": "Weak means lacking strength."
     },
     {
@@ -112,8 +112,8 @@
       "number": 11,
       "direction": "DOWN",
       "answer": "SET",
-      "clue": "Put down",
-      "explanation": "To set is to place something somewhere."
+      "clue": "Unit of a tennis match",
+      "explanation": "A tennis match is made of sets, and each set is made of games."
     },
     {
       "number": 12,
@@ -126,8 +126,8 @@
       "number": 13,
       "direction": "ACROSS",
       "answer": "NET",
-      "clue": "Goal's back, or after-tax pay",
-      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+      "clue": "What a basketball hoop holds",
+      "explanation": "A net hangs from a basketball hoop; tennis and volleyball use one too."
     },
     {
       "number": 14,
@@ -168,22 +168,22 @@
       "number": 19,
       "direction": "DOWN",
       "answer": "EASE",
-      "clue": "Comfort",
-      "explanation": "Ease is freedom from difficulty."
+      "clue": "Win with ___ (comfortably)",
+      "explanation": "To win with ease is to win without difficulty."
     },
     {
       "number": 20,
       "direction": "ACROSS",
       "answer": "ROB",
-      "clue": "Steal from",
-      "explanation": "To rob is to take property unlawfully."
+      "clue": "Deny a sure goal, in commentary",
+      "explanation": "Commentators say a keeper \"robbed\" a striker with a great save."
     },
     {
       "number": 21,
       "direction": "DOWN",
       "answer": "BYE",
-      "clue": "Farewell",
-      "explanation": "Bye is short for goodbye."
+      "clue": "Free pass to the next round",
+      "explanation": "A bye lets a player or team advance without playing."
     },
     {
       "number": 22,
@@ -224,8 +224,8 @@
       "number": 26,
       "direction": "ACROSS",
       "answer": "SUEDE",
-      "clue": "Soft brushed leather",
-      "explanation": "Suede is leather with a napped finish."
+      "clue": "Classic trainer material",
+      "explanation": "Suede is soft brushed leather, popular for trainers."
     },
     {
       "number": 27,
@@ -238,8 +238,8 @@
       "number": 28,
       "direction": "ACROSS",
       "answer": "END",
-      "clue": "Finish",
-      "explanation": "The end of something is where it finishes."
+      "clue": "Teams change these at half-time",
+      "explanation": "Teams swap ends at half-time in many sports."
     }
   ]
 }

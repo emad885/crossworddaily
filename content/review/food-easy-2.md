@@ -15,17 +15,17 @@ R O P E S
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
 | 1 | EGG | Hen's product | Hens lay eggs. |
-| 4 | ARRAY | Impressive range or display | An array is an ordered arrangement or a wide selection. |
-| 6 | IRATE | Very angry | Irate means furious. |
-| 7 | ROPES | Thick cords | Ropes are strong cords. |
+| 4 | ARRAY | Impressive spread at a buffet | An array is an impressive display or range. |
+| 6 | IRATE | Like a chef whose soufflé collapsed | Irate means very angry. |
+| 7 | ROPES | Strings of onions at a market | Onions and garlic are often sold plaited into ropes. |
 | 8 | RED | Colour of a strawberry | Red is the colour of ripe strawberries. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | ERROR | Mistake | An error is something done wrongly. |
+| 1 | ERROR | Salt instead of sugar in a cake, say | An error is a mistake. |
 | 2 | GRAPE | Wine fruit | Grapes grow in bunches and make wine. |
 | 3 | GATED | Behind a locked entrance | Gated means closed off by a gate. |
-| 4 | AIR | What we breathe | Air is the mixture of gases around the Earth. |
-| 5 | YES | Opposite of no | Yes means agreement. |
+| 4 | AIR | What whisking adds to egg whites | Whisking traps air in egg whites, which makes meringues and soufflés rise. |
+| 5 | YES | Answer to "More cake?" | Yes is the opposite of no. |

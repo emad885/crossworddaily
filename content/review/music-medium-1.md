@@ -26,8 +26,8 @@ D O O R █ L I N K
 | 12 | ODORS | Smells | Odors (odours) are scents. |
 | 13 | ANT | Picnic pest | Ants are small insects that often find picnics. |
 | 14 | SAY | Speak | To say is to utter words. |
-| 16 | BUS | Double-decker, for one | A bus is a large road vehicle for passengers. |
-| 19 | LITHE | Supple | Lithe means flexible and graceful. |
+| 16 | BUS | Band's ride on tour | Bands often travel between gigs on a tour bus. |
+| 19 | LITHE | Supple, like a ballet dancer | Lithe means flexible and graceful. |
 | 23 | EPHEMERAL | Short-lived | Ephemeral means lasting a very short time. |
 | 25 | DOOR | Entrance | A door opens into a room. |
 | 26 | LINK | Chain part, or web connection | A link joins things together. |
@@ -39,11 +39,11 @@ D O O R █ L I N K
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
 | 1 | KIND | Caring | Kind means considerate. |
-| 2 | ECHO | Repeated sound in a canyon | An echo is a reflected sound. |
+| 2 | ECHO | Sound bouncing round a concert hall | An echo is a sound reflected back to the listener. |
 | 3 | YEARS | Birthdays count them | Years are periods of 12 months. |
 | 4 | RAP | Rhythmic spoken music | Rap is a style of music; a rap is also a sharp knock. |
 | 5 | ARIA | Operatic showpiece | An aria is a solo song in an opera. |
-| 6 | TEEN | Adolescent | A teen is aged 13 to 19. |
+| 6 | TEEN | ___ idol (young pop star) | A teen idol is a pop star adored by teenagers. |
 | 7 | DUO | Pair of performers | A duo is two people together. |
 | 9 | ART | Gallery display | Art is painting, sculpture and other creative work. |
 | 11 | PSALM | Sacred song | A psalm is a hymn from the Bible. |
@@ -52,6 +52,6 @@ D O O R █ L I N K
 | 17 | UPON | On top of | Upon means on. |
 | 18 | SHOO | Go away! | Shoo! drives off an animal. |
 | 20 | TRIO | Three musicians | A trio is a group of three. |
-| 21 | HANG | Suspend | To hang is to attach from above. |
+| 21 | HANG | Put up in a gallery | To hang a painting is to put it on a wall. |
 | 22 | ELK | Large deer | The elk is a big deer. |
 | 24 | ERR | Make a mistake | "To err is human": to err means to be wrong. |

@@ -17,7 +17,7 @@ T W E E █
 | 1 | BLAB | Spill a secret | To blab is to talk carelessly. |
 | 5 | YOGA | Stretching practice | Yoga is exercise with poses and breathing. |
 | 6 | BLURT | Say without thinking | To blurt is to speak suddenly. |
-| 7 | EASE | Comfort | Ease is freedom from difficulty. |
+| 7 | EASE | Win with ___ (easily) | To win with ease is to win comfortably. |
 | 8 | TWEE | Overly cute | Twee means sweet in an excessive way. |
 
 ## Down

@@ -22,7 +22,7 @@ class Assembler(private val bank: ClueBank, private val validator: PuzzleValidat
     }
 
     fun assemble(draft: PuzzleFile, allowUnreviewed: Boolean = false): Result {
-        val picks = draft.clues.associateWith { bank.pick(it.answer, draft.difficulty, allowUnreviewed) }
+        val picks = draft.clues.associateWith { bank.pick(it.answer, draft.difficulty, allowUnreviewed, draft.category) }
         val missing = picks.filterValues { it == null }.keys.map { it.answer }
         if (missing.isNotEmpty()) return Result.MissingClues(missing.distinct())
 

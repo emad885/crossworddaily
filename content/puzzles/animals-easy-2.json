@@ -24,15 +24,15 @@
       "number": 1,
       "direction": "DOWN",
       "answer": "REALM",
-      "clue": "Kingdom",
-      "explanation": "A realm is a kingdom or field."
+      "clue": "The animal kingdom, for one",
+      "explanation": "A realm is a kingdom or domain, like the animal kingdom."
     },
     {
       "number": 2,
       "direction": "DOWN",
       "answer": "ANGLE",
-      "clue": "Corner measured in degrees",
-      "explanation": "An angle is the space between two meeting lines."
+      "clue": "Fish with a rod",
+      "explanation": "To angle is to fish with a rod and line."
     },
     {
       "number": 3,
@@ -45,22 +45,22 @@
       "number": 4,
       "direction": "ACROSS",
       "answer": "PENAL",
-      "clue": "Of punishment",
-      "explanation": "Penal relates to punishment, as in penal code."
+      "clue": "___ colony (not an ant colony!)",
+      "explanation": "A penal colony was a settlement for prisoners far from home."
     },
     {
       "number": 4,
       "direction": "DOWN",
       "answer": "PEA",
-      "clue": "Green pod veg",
-      "explanation": "A pea is a small round green vegetable."
+      "clue": "___fowl (birds whose males are peacocks)",
+      "explanation": "Peafowl are the birds; males are peacocks and females are peahens."
     },
     {
       "number": 5,
       "direction": "DOWN",
       "answer": "LET",
-      "clue": "Allow",
-      "explanation": "To let is to permit."
+      "clue": "\"___ sleeping dogs lie\"",
+      "explanation": "The proverb means leave a problem alone rather than stir it up."
     },
     {
       "number": 6,
@@ -73,15 +73,15 @@
       "number": 7,
       "direction": "ACROSS",
       "answer": "ALLOT",
-      "clue": "Share out",
-      "explanation": "To allot is to give out portions."
+      "clue": "Share out, like fish at feeding time",
+      "explanation": "To allot is to give out shares."
     },
     {
       "number": 8,
       "direction": "ACROSS",
       "answer": "MEN",
-      "clue": "Gentlemen",
-      "explanation": "Men is the plural of man."
+      "clue": "Frog___ (divers in flippers)",
+      "explanation": "Frogmen are divers, named for their flippers and swimming style."
     }
   ]
 }

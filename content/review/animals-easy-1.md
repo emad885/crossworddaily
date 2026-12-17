@@ -14,18 +14,18 @@ M E R E █
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | SCAR | Mark from a healed wound | A scar remains after a cut heals. |
+| 1 | SCAR | Lion King villain | Scar is Simba's wicked uncle in The Lion King. A scar is also the mark a healed wound leaves. |
 | 5 | PUMA | Mountain lion | A puma is a big wild cat of the Americas. |
-| 6 | DATUM | Single piece of data | Datum is the singular of data. |
-| 7 | ARES | Greek god of war | Ares was the Greek god of war (Roman Mars). |
-| 8 | MERE | Only | Mere means nothing more than. |
+| 6 | DATUM | One bird count, to a scientist | A datum is a single piece of information, like one record in a wildlife survey. |
+| 7 | ARES | Greek war god whose sacred bird was the vulture | Ares was the Greek god of war; vultures and dogs were linked with him. |
+| 8 | MERE | A ___ mouse, next to an elephant | Mere means only or just: a mere mouse is just a small one. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | SPARE | Extra | Spare means additional. |
-| 2 | CUTER | More adorable | Cuter means more charming. |
-| 3 | AMUSE | Make laugh | To amuse is to entertain. |
+| 1 | SPARE | ___ ribs (barbecue cut) | Spare ribs are a cut of pork from the pig's ribs. Spare also means extra. |
+| 2 | CUTER | Like a puppy, compared with an old dog? | Cuter means more adorable. |
+| 3 | AMUSE | Entertain, as a playful otter might | To amuse is to make someone laugh or smile. |
 | 4 | RAM | Male sheep | A ram is a male sheep. |
 | 6 | DAM | Beaver's barrier | A dam holds back water. |

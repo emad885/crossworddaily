@@ -24,8 +24,8 @@
       "number": 1,
       "direction": "DOWN",
       "answer": "TIN",
-      "clue": "Metal can",
-      "explanation": "Tin is a metal used in cans."
+      "clue": "Metal element with the symbol Sn",
+      "explanation": "Tin is a metal; its symbol Sn comes from its Latin name, stannum."
     },
     {
       "number": 2,
@@ -38,8 +38,8 @@
       "number": 3,
       "direction": "DOWN",
       "answer": "CODED",
-      "clue": "Written in secret symbols",
-      "explanation": "Coded means put into code."
+      "clue": "Written as a computer program",
+      "explanation": "Coded means written in code."
     },
     {
       "number": 4,
@@ -52,22 +52,22 @@
       "number": 5,
       "direction": "ACROSS",
       "answer": "IRON",
-      "clue": "Metal, or press clothes",
-      "explanation": "Iron is a metal; an iron smooths clothes."
+      "clue": "Metal element with the symbol Fe",
+      "explanation": "Iron's symbol Fe comes from its Latin name, ferrum."
     },
     {
       "number": 6,
       "direction": "ACROSS",
       "answer": "NODES",
-      "clue": "Connection points",
-      "explanation": "Nodes are points where lines meet."
+      "clue": "Points on a circuit diagram",
+      "explanation": "Nodes are points where parts of a circuit or network connect."
     },
     {
       "number": 7,
       "direction": "DOWN",
       "answer": "SKY",
-      "clue": "Blue overhead",
-      "explanation": "The sky is above us."
+      "clue": "It's blue because sunlight scatters",
+      "explanation": "Air scatters blue light more than red, so the sky looks blue."
     },
     {
       "number": 8,

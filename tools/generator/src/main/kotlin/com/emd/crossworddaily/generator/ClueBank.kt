@@ -8,6 +8,8 @@ import kotlinx.serialization.json.Json
 /**
  * One clue for one answer, written for one difficulty.
  * [reviewed] is set to true by a person once they have checked the clue and explanation.
+ * [category] marks a themed clue (e.g. "animals"): it is used only in that pack's puzzles,
+ * so "Lion King villain" for SCAR never turns up in a daily puzzle.
  */
 @Serializable
 data class ClueBankEntry(
@@ -16,6 +18,7 @@ data class ClueBankEntry(
     val clue: String,
     val explanation: String,
     val reviewed: Boolean = false,
+    val category: String? = null,
 )
 
 /**
@@ -33,15 +36,22 @@ class ClueBank(entries: List<ClueBankEntry>) {
      * The clue to use for [answer] in a puzzle of [difficulty]: one written for that difficulty
      * if there is one, otherwise one for the nearest easier difficulty. A clue for a harder
      * difficulty is never used, since it would make an easy puzzle unfair.
+     * In a themed pack ([category]), a clue written for that theme wins over a general one;
+     * themed clues are never used outside their pack.
      * Unreviewed clues are only used when [allowUnreviewed] is true.
      */
-    fun pick(answer: String, difficulty: Difficulty, allowUnreviewed: Boolean): ClueBankEntry? {
+    fun pick(answer: String, difficulty: Difficulty, allowUnreviewed: Boolean, category: String? = null): ClueBankEntry? {
         val usable = byAnswer[answer.uppercase()].orEmpty().filter { it.reviewed || allowUnreviewed }
-        return Difficulty.entries
+        val themed = if (category == null) emptyList() else usable.filter { it.category == category }
+        val general = usable.filter { it.category == null }
+        return bestFor(themed, difficulty) ?: bestFor(general, difficulty)
+    }
+
+    private fun bestFor(entries: List<ClueBankEntry>, difficulty: Difficulty): ClueBankEntry? =
+        Difficulty.entries
             .filter { it <= difficulty }
             .sortedDescending()
-            .firstNotNullOfOrNull { level -> usable.firstOrNull { it.difficulty == level } }
-    }
+            .firstNotNullOfOrNull { level -> entries.firstOrNull { it.difficulty == level } }
 
     companion object {
         private val json = Json { ignoreUnknownKeys = true }
