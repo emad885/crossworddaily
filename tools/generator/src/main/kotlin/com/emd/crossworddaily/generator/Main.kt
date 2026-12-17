@@ -41,7 +41,20 @@ private val BANK = File("content/clues/bank.jsonl")
 private val NEEDED = File("content/clues/needed.txt")
 private val DATA = File("tools/generator/data")
 
-private val blockedWords by lazy { WordList.readWordSet(File(DATA, "blocked.txt"), File(DATA, "blocked-extra.txt")) }
+/**
+ * Words never used: the public list, our own additions, and every word in the word list
+ * that contains one of the roots in blocked-substrings.txt (catches variant spellings).
+ */
+private val blockedWords by lazy {
+    val exact = WordList.readWordSet(File(DATA, "blocked.txt"), File(DATA, "blocked-extra.txt"))
+    val roots = WordList.readWordSet(File(DATA, "blocked-substrings.txt"))
+    val containing = File(DATA, "words.txt").useLines { lines ->
+        lines.map { it.substringBefore(';').trim().uppercase() }
+            .filter { word -> roots.any { it in word } }
+            .toSet()
+    }
+    exact + containing
+}
 private val validator by lazy { PuzzleValidator(blockedWords = blockedWords) }
 
 fun main(args: Array<String>) {

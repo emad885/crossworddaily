@@ -96,3 +96,38 @@ How the app uses it (`core/data/.../content/RemoteFeed.kt`, `core/sync`):
 - Future-dated puzzles are stored but stay hidden until their day, so it is fine to
   publish a week or more ahead.
 - With `crossword.feedUrl` empty, the app simply uses its bundled puzzles.
+
+## Themed packs
+
+Theme word lists live in `content/themes/<id>.txt` (one word per line). Generate a pack:
+
+    ./gradlew :tools:generator:run --args="category --name science --difficulty EASY --count 2"
+    ./gradlew :tools:generator:run --args="category --name science --difficulty MEDIUM --count 1 --min-theme 4"
+
+Theme words get a large score bonus; each new puzzle in a pack prefers theme words the pack
+hasn't used yet. Ids are `<id>-<difficulty>-<n>` with `"category": "<id>"`, which the app
+uses for the Archive's packs (titles and emoji are in `core/data/.../model/Category.kt`).
+Higher `--min-theme` values give more themed grids but can take much longer to fill.
+
+## Drafting clues quickly
+
+Write lines `DIFFICULTY|ANSWER|Clue|Explanation` (for example in
+`content/clues/drafted/*.txt`), then:
+
+    python3 tools/generator/scripts/import_clues.py content/clues/drafted/my-batch.txt
+
+The script checks each line and appends it to the bank as `"reviewed": false`.
+`fill` and `category` give a small bonus to words that already have clues, so the bank
+grows more slowly over time.
+
+## Keeping words family-friendly
+
+Three layers in `tools/generator/data/`, all applied to filling and to `validate`:
+
+1. `blocked.txt`: a public profanity list (whole words).
+2. `blocked-extra.txt`: our additions: offensive, unpleasant or medical words, and
+   obscure forms that make bad clues. **Add to this whenever a review finds a bad word.**
+3. `blocked-substrings.txt`: roots; any word *containing* one is dropped, which catches
+   plurals and spelling variants the whole-word lists miss.
+
+Even so, always read the review sheets before publishing.

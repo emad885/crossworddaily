@@ -1,0 +1,25 @@
+# Any word CONTAINING one of these is dropped from the word list (catches spelling variants
+# the whole-word lists miss). Roots are chosen to rarely occur inside innocent words; a few
+# innocent words are lost (e.g. NIGGLE), which is an acceptable price.
+NIGG
+FAGG
+WANK
+SHIT
+FUCK
+CUNT
+DILDO
+PORN
+SLUT
+WHORE
+BITCH
+BOLLOCK
+ASSHOLE
+RETARD
+SPAZ
+TRANNY
+DYKE
+KIKE
+JIZZ
+BONER
+PENIS
+VAGINA
