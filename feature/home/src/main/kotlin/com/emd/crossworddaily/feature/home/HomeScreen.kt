@@ -51,6 +51,7 @@ import com.emd.crossworddaily.core.ui.component.ScreenPadding
 import com.emd.crossworddaily.core.ui.component.SectionHeader
 import com.emd.crossworddaily.core.ui.component.entrance
 import com.emd.crossworddaily.core.ui.theme.CrosswordTheme
+import java.time.Duration
 import java.time.LocalTime
 import java.time.format.DateTimeFormatter
 import java.util.Locale
@@ -182,6 +183,32 @@ private fun ColumnScope.DailySection(state: HomeUiState, onPuzzleClick: (String)
             onClick = { onPuzzleClick(puzzle.id) },
             modifier = Modifier.entrance(3 + index),
         )
+    }
+    if (state.olderDate == null && state.puzzles.size > 1 && state.puzzles.all { it.status == PuzzleStatus.SOLVED }) {
+        AllDoneCard(Modifier.entrance(6))
+    }
+}
+
+/** Shown once every one of today's puzzles is solved: well done, and when the next ones arrive. */
+@Composable
+private fun AllDoneCard(modifier: Modifier = Modifier) {
+    val colors = CrosswordTheme.colors
+    val untilMidnight = remember { Duration.between(LocalTime.now(), LocalTime.MAX).toMinutes() + 1 }
+    val wait = if (untilMidnight >= 60) "${untilMidnight / 60}h ${untilMidnight % 60}m" else "${untilMidnight}m"
+    AppCard(modifier.fillMaxWidth().testTag("all-done"), color = colors.accentSoft, border = false, elevation = 0.dp) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+            IconTile(color = colors.accent, size = 44.dp, shape = CircleShape) {
+                Icon(painterResource(R.drawable.ic_trophy), contentDescription = null, tint = colors.hero, modifier = Modifier.size(24.dp))
+            }
+            Column(Modifier.weight(1f)) {
+                Text("All done for today!", style = MaterialTheme.typography.titleMedium)
+                Text(
+                    "New puzzles in $wait. Fancy more? Try a themed pack or endless practice below.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
     }
 }
 

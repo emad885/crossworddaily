@@ -106,4 +106,15 @@ class TodayTest {
         compose.onNodeWithText("Get started").performClick()
         assertThat(finished).isTrue()
     }
+
+    @Test
+    fun `celebrates when all of today's puzzles are solved`() = runTest {
+        repository.summaries.value = listOf(
+            summary("e", "2026-12-18", Difficulty.EASY, status = PuzzleStatus.SOLVED),
+            summary("m", "2026-12-18", Difficulty.MEDIUM, status = PuzzleStatus.SOLVED),
+        )
+        val state = HomeViewModel(repository, practice, clock).uiState.filter { !it.loading }.first()
+        compose.setContent { TodayScreen(state, onPuzzleClick = {}, onCategoryClick = {}) }
+        compose.onNodeWithTag("all-done").assertExists()
+    }
 }
