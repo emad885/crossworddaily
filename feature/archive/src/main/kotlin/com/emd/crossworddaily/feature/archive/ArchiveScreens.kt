@@ -222,7 +222,8 @@ fun CategoryScreen(state: CategoryUiState, onPuzzleClick: (String) -> Unit, onBa
         }
         itemsIndexed(state.puzzles, key = { _, it -> it.id }) { index, puzzle ->
             Box(Modifier.padding(horizontal = ScreenPadding).entrance(index)) {
-                PuzzleCard(puzzle, onClick = { onPuzzleClick(puzzle.id) }, title = puzzle.title, subtitle = puzzle.difficulty.label())
+                // The pack's name is already in the header, so "Animals · Easy 1" becomes "Easy 1".
+                PuzzleCard(puzzle, onClick = { onPuzzleClick(puzzle.id) }, title = puzzle.title.substringAfter(" · "))
             }
         }
     }
