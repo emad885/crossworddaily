@@ -84,6 +84,7 @@ fun ClueBar(
             Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                     Eyebrow(shown.label, color = colors.accent)
+                    Eyebrow("· ${shown.length} letters", color = colors.onHeroMuted)
                     Icon(
                         painterResource(R.drawable.ic_swap),
                         contentDescription = null,

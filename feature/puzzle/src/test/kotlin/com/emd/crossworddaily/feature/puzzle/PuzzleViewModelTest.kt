@@ -1,5 +1,9 @@
 package com.emd.crossworddaily.feature.puzzle
 
+import com.emd.crossworddaily.core.puzzle.Difficulty
+import com.emd.crossworddaily.core.data.model.PuzzleSummary
+import com.emd.crossworddaily.core.data.model.PuzzleStatus
+import java.time.LocalDate
 import com.emd.crossworddaily.core.data.testing.FakePracticeRepository
 import com.emd.crossworddaily.core.data.testing.FakeHintRepository
 import com.emd.crossworddaily.core.data.testing.FakeProgressRepository
@@ -36,9 +40,12 @@ class PuzzleViewModelTest {
 
     private val practice = FakePracticeRepository(nextId = "practice-next")
 
-    private fun TestScope.viewModel(id: String = puzzle.id) = PuzzleViewModel(
+    private fun TestScope.viewModel(
+        id: String = puzzle.id,
+        repository: FakePuzzleRepository = FakePuzzleRepository(puzzle, puzzle.copy(id = "practice-1")),
+    ) = PuzzleViewModel(
         SavedStateHandle(mapOf("puzzleId" to id)),
-        FakePuzzleRepository(puzzle, puzzle.copy(id = "practice-1")),
+        repository,
         progress,
         practice,
         settings,
@@ -332,5 +339,24 @@ class PuzzleViewModelTest {
         assertThat(practice.requested).containsExactly(puzzle.difficulty)
         assertThat(opened).isEqualTo("practice-next")
         assertThat(vm.playing.buildingNext).isFalse()
+    }
+
+    @Test
+    fun `a daily offers the easiest unsolved puzzle from the same day`() = test {
+        val day = LocalDate.of(2026, 12, 18)
+        val daily = puzzle.copy(id = "d-easy", date = day, difficulty = Difficulty.EASY)
+        val repository = FakePuzzleRepository(daily)
+        fun summary(id: String, difficulty: Difficulty, status: PuzzleStatus, date: LocalDate = day) =
+            PuzzleSummary(id, "title", date, difficulty, null, status, 0)
+        repository.summaries.value = listOf(
+            summary("d-easy", Difficulty.EASY, PuzzleStatus.IN_PROGRESS),
+            summary("d-hard", Difficulty.HARD, PuzzleStatus.NOT_STARTED),
+            summary("d-medium", Difficulty.MEDIUM, PuzzleStatus.SOLVED),
+        )
+
+        assertThat(viewModel("d-easy", repository).playing.next).isEqualTo(NextPuzzle("d-hard", "Hard"))
+
+        repository.summaries.value = listOf(summary("d-easy", Difficulty.EASY, PuzzleStatus.IN_PROGRESS))
+        assertThat(viewModel("d-easy", repository).playing.next).isNull()
     }
 }

@@ -116,7 +116,7 @@ fun StatsScreen(state: StatsUiState, bannerAd: @Composable () -> Unit = {}) {
                                 AnimatedNumber(stats.totalSolved, style = MaterialTheme.typography.headlineLarge)
                             }
                             StatTile(Modifier.weight(1f), "Hints per puzzle") {
-                                Text("%.1f".format(stats.averageHints), style = MaterialTheme.typography.headlineLarge)
+                                Text(if (stats.totalSolved == 0) "–" else "%.1f".format(stats.averageHints), style = MaterialTheme.typography.headlineLarge)
                             }
                         }
                     }

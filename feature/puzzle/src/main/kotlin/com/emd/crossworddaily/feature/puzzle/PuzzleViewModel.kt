@@ -1,5 +1,10 @@
 package com.emd.crossworddaily.feature.puzzle
 
+import com.emd.crossworddaily.core.ui.component.label
+import com.emd.crossworddaily.core.puzzle.Puzzle
+import com.emd.crossworddaily.core.data.model.PuzzleSummary
+import com.emd.crossworddaily.core.data.model.PuzzleStatus
+import kotlinx.coroutines.flow.first
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -57,8 +62,13 @@ sealed interface PuzzleUiState {
         val isPractice: Boolean = false,
         /** The next practice puzzle is being built. */
         val buildingNext: Boolean = false,
+        /** The next unsolved puzzle from the same day or pack, offered on the solved screen. */
+        val next: NextPuzzle? = null,
     ) : PuzzleUiState
 }
+
+/** A puzzle to offer after this one: its id and a short name such as "Medium" or "Hard 1". */
+data class NextPuzzle(val id: String, val label: String)
 
 enum class PuzzleMessage(val text: String) {
     NOT_QUITE("Not quite – some squares are wrong."),
@@ -139,8 +149,25 @@ class PuzzleViewModel @Inject constructor(
             hintsUsed = saved?.hintsUsed ?: 0,
             solved = saved?.completedAt != null,
             isPractice = puzzleId.startsWith(PRACTICE_ID_PREFIX),
+            next = if (puzzleId.startsWith(PRACTICE_ID_PREFIX)) null else findNext(puzzle),
         )
         if (screenResumed) startTimer()
+    }
+
+    /** The easiest unsolved puzzle from the same pack, or from the same day for a daily. */
+    private suspend fun findNext(puzzle: Puzzle): NextPuzzle? {
+        val siblings = when {
+            puzzle.category != null -> puzzleRepository.observeCategory(puzzle.category!!).first()
+            puzzle.date != null -> puzzleRepository.observeLatestDaily(puzzle.date!!).first().filter { it.date == puzzle.date }
+            else -> return null
+        }
+        val next = siblings
+            .filter { it.id != puzzle.id && it.status != PuzzleStatus.SOLVED }
+            .minWithOrNull(compareBy<PuzzleSummary> { it.difficulty }.thenBy { it.title })
+            ?: return null
+        // Pack titles look like "Science · Medium 1"; daily ones are named by difficulty.
+        val label = if (puzzle.category != null) next.title.substringAfter(" · ") else next.difficulty.label()
+        return NextPuzzle(next.id, label)
     }
 
     /** Builds another practice puzzle at the same difficulty and hands its id to [open]. */

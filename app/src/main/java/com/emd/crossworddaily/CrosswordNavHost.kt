@@ -1,5 +1,6 @@
 package com.emd.crossworddaily
 
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.animateContentSize
@@ -160,12 +161,22 @@ fun CrosswordNavHost(
         // On the tab screens, content scrolls under a cream strip behind the status bar,
         // so it never collides with the clock. (Puzzle and pack screens draw their own.)
         if (currentTab != null) {
-            Box(
-                Modifier
-                    .fillMaxWidth()
-                    .windowInsetsTopHeight(WindowInsets.statusBars)
-                    .background(MaterialTheme.colorScheme.background.copy(alpha = 0.96f)),
-            )
+            val background = MaterialTheme.colorScheme.background
+            Column(Modifier.fillMaxWidth()) {
+                Box(
+                    Modifier
+                        .fillMaxWidth()
+                        .windowInsetsTopHeight(WindowInsets.statusBars)
+                        .background(background.copy(alpha = 0.97f)),
+                )
+                // A short fade below the strip, so content dissolves rather than being cut off.
+                Box(
+                    Modifier
+                        .fillMaxWidth()
+                        .height(14.dp)
+                        .background(Brush.verticalGradient(listOf(background.copy(alpha = 0.97f), background.copy(alpha = 0f)))),
+                )
+            }
         }
     }
 }

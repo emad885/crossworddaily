@@ -78,6 +78,10 @@ data class Clue(
     /** A human-readable label such as "1 Across". */
     val label: String
         get() = "$number ${direction.name.lowercase().replaceFirstChar { it.uppercase() }}"
+
+    /** Number of letters in the answer, shown with the clue the way printed crosswords do. */
+    val length: Int
+        get() = cells.size
 }
 
 data class Puzzle(

@@ -229,6 +229,15 @@ private fun PremiumCard(premium: Boolean, external: SettingsExternalActions, mod
                 contentColor = colors.hero,
                 modifier = Modifier.fillMaxWidth(),
             )
+            if (external.premiumPrice == null) {
+                Text(
+                    "The Play Store isn't reachable right now. Check your connection and try again later.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = colors.onHeroMuted,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.fillMaxWidth().padding(top = 10.dp),
+                )
+            }
             Text(
                 "Restore purchase",
                 style = MaterialTheme.typography.labelLarge,

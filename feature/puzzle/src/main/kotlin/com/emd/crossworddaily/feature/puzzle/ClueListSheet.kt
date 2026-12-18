@@ -97,6 +97,13 @@ fun ClueList(game: PlayState, onClueSelected: (Clue) -> Unit, modifier: Modifier
                         clue.text,
                         style = MaterialTheme.typography.bodyLarge,
                         color = MaterialTheme.colorScheme.onSurface.copy(alpha = alpha),
+                        modifier = Modifier.weight(1f),
+                    )
+                    Text(
+                        "(${clue.length})",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = alpha),
+                        modifier = Modifier.padding(start = 8.dp),
                     )
                 }
             }

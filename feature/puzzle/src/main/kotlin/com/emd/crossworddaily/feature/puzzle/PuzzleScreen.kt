@@ -1,5 +1,8 @@
 package com.emd.crossworddaily.feature.puzzle
 
+import java.util.Locale
+import java.time.format.DateTimeFormatter
+import java.time.LocalDate
 import android.content.Context
 import android.content.Intent
 import androidx.compose.foundation.layout.Row
@@ -138,6 +141,10 @@ internal fun PuzzleRoute(
                     onOpenPuzzle(id)
                 }
             },
+            onOpenNext = { id ->
+                if (solvedNow) hooks.onLeftSolvedPuzzle()
+                onOpenPuzzle(id)
+            },
         ),
     )
 }
@@ -163,6 +170,8 @@ data class PuzzleActions(
     val onShowCompletion: () -> Unit = {},
     val onDismissCompletion: () -> Unit = {},
     val onNextPractice: () -> Unit = {},
+    /** Opens the given puzzle in place of this one (the "Next" button on the solved screen). */
+    val onOpenNext: (String) -> Unit = {},
 )
 
 /**
@@ -192,6 +201,8 @@ fun PuzzleScreen(
             onDone = actions.onBack,
             onNextPractice = actions.onNextPractice.takeIf { playing.isPractice },
             buildingNext = playing.buildingNext,
+            nextLabel = playing.next?.label,
+            onNext = playing.next?.let { next -> { actions.onOpenNext(next.id) } },
         )
         return
     }
@@ -388,7 +399,7 @@ private fun PuzzleTopBar(
                     Eyebrow(if (parts.size == 2) parts[0] else playing.difficulty.label())
                 }
                 Text(
-                    parts.last(),
+                    shortTitle(parts.last()),
                     style = MaterialTheme.typography.titleMedium,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
@@ -417,6 +428,13 @@ private fun PuzzleTopBar(
         }
     }
 }
+
+private val LONG_DATE = DateTimeFormatter.ofPattern("EEEE d MMMM yyyy", Locale.UK)
+private val SHORT_DATE = DateTimeFormatter.ofPattern("EEE d MMM yyyy", Locale.getDefault())
+
+/** "Friday 18 December 2026" becomes "Fri 18 Dec 2026" so it fits beside the timer; other titles are kept. */
+internal fun shortTitle(title: String): String =
+    runCatching { LocalDate.parse(title, LONG_DATE).format(SHORT_DATE) }.getOrDefault(title)
 
 private fun Context.shareText(text: String) {
     val send = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text)
