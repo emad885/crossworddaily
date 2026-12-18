@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-23-medium",
+  "title": "Medium · Tuesday 23 March 2027",
+  "date": "2027-03-23",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BAN#FOOD",
+    "#AGO#AURA",
+    "STIR#ITEM",
+    "ACT#ITS##",
+    "THATCHING",
+    "##TIE#DIE",
+    "CHIC#BENT",
+    "ROOK#ART#",
+    "YENS#ASH#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAN",
+      "clue": "Forbid",
+      "explanation": "To ban is to officially prohibit."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BATCH",
+      "clue": "Set of biscuits",
+      "explanation": "A batch is a quantity made at once."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AGITATION",
+      "clue": "Nervous excitement",
+      "explanation": "Agitation is a state of anxiety or a stirring-up of feeling."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "FOOD",
+      "clue": "Fare",
+      "explanation": "Food is what we eat."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "FAITH",
+      "clue": "Trust",
+      "explanation": "Faith is belief."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "OUTSIDERS",
+      "clue": "Long shots",
+      "explanation": "Outsiders are unlikely winners."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DAM",
+      "clue": "Beaver's barrier",
+      "explanation": "A dam holds back water."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"long ago\"."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "AURA",
+      "clue": "Air about someone",
+      "explanation": "An aura is a distinctive atmosphere."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "STIR",
+      "clue": "Mix",
+      "explanation": "To stir is to mix with a spoon."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ITEM",
+      "clue": "Article",
+      "explanation": "An item is a single thing."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "THATCHING",
+      "clue": "Straw roofing",
+      "explanation": "Thatching is roofing with straw."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "TICKS",
+      "clue": "Clock sounds",
+      "explanation": "Ticks are clock sounds; also check marks."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "NINTH",
+      "clue": "After eighth",
+      "explanation": "Ninth comes after eighth."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "GET",
+      "clue": "Obtain",
+      "explanation": "To get is to receive or acquire."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw; also a neckwear item."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "DIE",
+      "clue": "Cube with spots, used in games",
+      "explanation": "A die (plural dice) is rolled in board games."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "CHIC",
+      "clue": "Stylish",
+      "explanation": "Chic means elegant."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "CRY",
+      "clue": "Shed tears",
+      "explanation": "To cry is to weep."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "HOE",
+      "clue": "Garden tool",
+      "explanation": "A hoe is used for weeding."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "BENT",
+      "clue": "Crooked",
+      "explanation": "Bent means not straight."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "BAA",
+      "clue": "Sheep's call",
+      "explanation": "Baa is the sound a sheep makes."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ROOK",
+      "clue": "Chess castle",
+      "explanation": "A rook is a chess piece; also a crow."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "YENS",
+      "clue": "Yearnings",
+      "explanation": "Yens are longings."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    }
+  ]
+}

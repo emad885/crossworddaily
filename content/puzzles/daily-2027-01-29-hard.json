@@ -6,454 +6,412 @@
   "difficulty": "HARD",
   "author": "Crossword Daily",
   "grid": [
-    "BAD##TAGS#WEB",
-    "AGE#NARRATIVE",
-    "NOR#OPTIMIZED",
-    "##AND##DEN###",
-    "CANOE#HIS#SPA",
-    "REGISTER#SHAD",
-    "IRIS#ADO#ARIA",
-    "SINE#IGNORING",
-    "PEG#ALE#RINSE",
-    "###LIP##ASK##",
-    "BLOODIEST#AHA",
-    "RIDGEPOLE#GAP",
-    "RED#DENY##EYE"
+    "#SPATES#ASH##",
+    "STUDENT#REAMS",
+    "MANDATE#MANIA",
+    "ILK##ERGO#KEN",
+    "LEE##REORGING",
+    "ERRS##ONENESS",
+    "###THO#ERA###",
+    "ACTIONS##TALK",
+    "SRIRACHA##POI",
+    "TON#REAL##OWN",
+    "ENDED#RENEGED",
+    "REEVE#PROWESS",
+    "##RED#STREET#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "BAD",
-      "clue": "Like a rotten apple",
-      "explanation": "Bad means poor or spoiled."
+      "answer": "SPATES",
+      "clue": "Floods",
+      "explanation": "Spates are rushes."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "BAN",
-      "clue": "Forbid",
-      "explanation": "To ban is to officially prohibit."
+      "answer": "STALER",
+      "clue": "Less fresh",
+      "explanation": "Staler means more stale."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "AGO",
-      "clue": "Back in time",
-      "explanation": "AGO means before now, as in 'two years ago'."
+      "answer": "PUNKER",
+      "clue": "Mohican-wearing musician",
+      "explanation": "A punker plays punk."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DERANGING",
-      "clue": "Driving mad",
-      "explanation": "Deranging means making insane or throwing into disorder."
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "TAGS",
-      "clue": "Labels",
-      "explanation": "Tags are labels; also a game of chase."
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "TAP",
-      "clue": "Faucet",
-      "explanation": "A tap controls water flow; to tap is to knock lightly."
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ART",
-      "clue": "Gallery display",
-      "explanation": "Art is painting, sculpture and other creative work."
+      "answer": "ENTER",
+      "clue": "Go in",
+      "explanation": "To enter is to come or go into a place."
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "GRIDIRON",
-      "clue": "American football field",
-      "explanation": "A gridiron is the field in American football."
+      "answer": "STEREO",
+      "clue": "Hi-fi",
+      "explanation": "A stereo plays music."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "SAMES",
-      "clue": "Matching ones, informally",
-      "explanation": "Sames is an informal plural of same."
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "WEB",
-      "clue": "Spider's trap",
-      "explanation": "A web is spun by a spider; the web is also the internet."
+      "answer": "ARMORER",
+      "clue": "Weapons maker",
+      "explanation": "An armorer makes arms."
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "WIZ",
-      "clue": "Expert, informally",
-      "explanation": "A wiz is a whizz, someone very skilled."
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
     },
     {
       "number": 9,
+      "direction": "DOWN",
+      "answer": "HANKIE",
+      "clue": "Nose wiper",
+      "explanation": "A hankie is a handkerchief."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "STUDENT",
+      "clue": "Pupil",
+      "explanation": "A student studies."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SMILE",
+      "clue": "Beam",
+      "explanation": "A smile shows happiness."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "REAMS",
+      "clue": "Lots of paper",
+      "explanation": "A ream is 500 sheets."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "MIENS",
+      "clue": "Bearings",
+      "explanation": "Miens are expressions or manners."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "SANGS",
+      "clue": "Songs, to Burns",
+      "explanation": "Sangs is Scots for songs."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "MANDATE",
+      "clue": "Authority",
+      "explanation": "A mandate is a commission."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "MANIA",
+      "clue": "Craze",
+      "explanation": "Mania is an obsession or wild enthusiasm."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ILK",
+      "clue": "Kind or type",
+      "explanation": "Ilk means sort, as in \"people of that ilk\"."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ERGO",
+      "clue": "Therefore, in Latin",
+      "explanation": "Ergo means \"therefore\", as in \"I think, ergo I am\"."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "GONE",
+      "clue": "Departed",
+      "explanation": "Gone means left."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "KEN",
+      "clue": "Range of knowledge",
+      "explanation": "Beyond your ken means outside what you know."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "REORGING",
+      "clue": "Restructuring",
+      "explanation": "Reorging means reorganising."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "GNAT",
+      "clue": "Small biting fly",
+      "explanation": "A gnat is a tiny fly."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ERRS",
+      "clue": "Slips up",
+      "explanation": "To err is to make a mistake."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "STIR",
+      "clue": "Mix",
+      "explanation": "To stir is to mix with a spoon."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ONENESS",
+      "clue": "Unity",
+      "explanation": "Oneness is wholeness."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "THO",
+      "clue": "Although, casually",
+      "explanation": "Tho is short for though."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "HOARDED",
+      "clue": "Stockpiled",
+      "explanation": "Hoarded means stored up."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ONCE",
+      "clue": "Formerly",
+      "explanation": "Once means at one time."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ACTIONS",
+      "clue": "Deeds",
+      "explanation": "Actions are acts."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ASTER",
+      "clue": "Daisy-like flower",
+      "explanation": "An aster blooms in autumn."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "CRONE",
+      "clue": "Old witch",
+      "explanation": "A crone is an old woman in tales."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "TINDER",
+      "clue": "Kindling",
+      "explanation": "Tinder catches fire."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "SHARPS",
+      "clue": "Raised notes",
+      "explanation": "Sharps raise pitch."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "TALK",
+      "clue": "Lecture",
+      "explanation": "A talk is a speech."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "APOGEE",
+      "clue": "High point",
+      "explanation": "The apogee is the farthest point of an orbit."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "LOWEST",
+      "clue": "Bottommost",
+      "explanation": "Lowest means least high."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "KINDS",
+      "clue": "Sorts",
+      "explanation": "Kinds are types or categories."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "SRIRACHA",
+      "clue": "Hot chilli sauce",
+      "explanation": "Sriracha is Thai hot sauce."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ALERT",
+      "clue": "Wide awake",
+      "explanation": "Alert means watchful; an alert is also a warning."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "POI",
+      "clue": "Hawaiian taro paste",
+      "explanation": "Poi is a Hawaiian food made from taro root."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "TON",
+      "clue": "Heavy weight",
+      "explanation": "A ton is a large unit of weight."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "REAL",
+      "clue": "Genuine",
+      "explanation": "Real means true."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "OWN",
+      "clue": "Possess",
+      "explanation": "To own is to have something as yours."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "ENDED",
+      "clue": "Finished",
+      "explanation": "Ended is the past tense of end."
+    },
+    {
+      "number": 45,
       "direction": "DOWN",
       "answer": "EVE",
       "clue": "Night before a holiday",
       "explanation": "An eve is the evening or day before an event, like Christmas Eve."
     },
     {
-      "number": 10,
-      "direction": "DOWN",
-      "answer": "BED",
-      "clue": "Garden plot for flowers",
-      "explanation": "A bed can be for sleeping or for planting flowers."
-    },
-    {
-      "number": 11,
+      "number": 46,
       "direction": "ACROSS",
-      "answer": "AGE",
-      "clue": "Bronze or Iron, say",
-      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+      "answer": "RENEGED",
+      "clue": "Went back on a promise",
+      "explanation": "Reneged means failed to keep."
     },
     {
-      "number": 12,
-      "direction": "ACROSS",
-      "answer": "NARRATIVE",
-      "clue": "Story",
-      "explanation": "A narrative is an account of events."
-    },
-    {
-      "number": 12,
+      "number": 47,
       "direction": "DOWN",
-      "answer": "NODES",
-      "clue": "Connection points",
-      "explanation": "Nodes are points where lines meet."
-    },
-    {
-      "number": 13,
-      "direction": "DOWN",
-      "answer": "TIN",
-      "clue": "Can",
-      "explanation": "Tin is a metal and a food container."
-    },
-    {
-      "number": 14,
-      "direction": "ACROSS",
       "answer": "NOR",
       "clue": "Neither's partner",
       "explanation": "\"Neither ... nor\" joins two negatives."
     },
     {
-      "number": 15,
-      "direction": "ACROSS",
-      "answer": "OPTIMIZED",
-      "clue": "Made as efficient as possible",
-      "explanation": "Optimized means made to work best."
-    },
-    {
-      "number": 16,
-      "direction": "ACROSS",
-      "answer": "AND",
-      "clue": "Plus",
-      "explanation": "And joins words or ideas together."
-    },
-    {
-      "number": 17,
-      "direction": "DOWN",
-      "answer": "NOISE",
-      "clue": "Loud sound",
-      "explanation": "Noise is sound, especially an unpleasant one."
-    },
-    {
-      "number": 18,
-      "direction": "ACROSS",
-      "answer": "DEN",
-      "clue": "Lion's home",
-      "explanation": "A den is a wild animal's lair, or a cosy room."
-    },
-    {
-      "number": 19,
-      "direction": "ACROSS",
-      "answer": "CANOE",
-      "clue": "Paddled boat",
-      "explanation": "A canoe is a light, narrow boat moved with paddles."
-    },
-    {
-      "number": 19,
-      "direction": "DOWN",
-      "answer": "CRISP",
-      "clue": "Packet snack, or brisk",
-      "explanation": "A crisp is a potato snack; crisp also means fresh and cold."
-    },
-    {
-      "number": 20,
-      "direction": "DOWN",
-      "answer": "AERIE",
-      "clue": "Eyrie, in the US",
-      "explanation": "An aerie is an eagle's nest high up."
-    },
-    {
-      "number": 21,
-      "direction": "ACROSS",
-      "answer": "HIS",
-      "clue": "Belonging to him",
-      "explanation": "His is a possessive."
-    },
-    {
-      "number": 21,
-      "direction": "DOWN",
-      "answer": "HEDGE",
-      "clue": "Equivocate",
-      "explanation": "To hedge is to avoid giving a clear answer; also a row of bushes."
-    },
-    {
-      "number": 22,
-      "direction": "ACROSS",
-      "answer": "SPA",
-      "clue": "Place to unwind",
-      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
-    },
-    {
-      "number": 22,
-      "direction": "DOWN",
-      "answer": "SHRINKAGE",
-      "clue": "Loss in the wash",
-      "explanation": "Shrinkage is a reduction in size."
-    },
-    {
-      "number": 23,
-      "direction": "DOWN",
-      "answer": "PAINS",
-      "clue": "Efforts",
-      "explanation": "To take pains is to try hard."
-    },
-    {
-      "number": 24,
-      "direction": "DOWN",
-      "answer": "ADAGE",
-      "clue": "Old saw",
-      "explanation": "An adage is a traditional saying, like \"more haste, less speed\"."
-    },
-    {
-      "number": 25,
-      "direction": "ACROSS",
-      "answer": "REGISTER",
-      "clue": "Sign in",
-      "explanation": "To register is to enrol; a register is a list."
-    },
-    {
-      "number": 26,
-      "direction": "DOWN",
-      "answer": "TAILPIPE",
-      "clue": "Car exhaust",
-      "explanation": "A tailpipe releases exhaust gases."
-    },
-    {
-      "number": 27,
-      "direction": "ACROSS",
-      "answer": "SHAD",
-      "clue": "Herring relative",
-      "explanation": "A shad is a fish of the herring family."
-    },
-    {
-      "number": 27,
-      "direction": "DOWN",
-      "answer": "SARIS",
-      "clue": "Indian wraps",
-      "explanation": "Saris are long cloth garments worn in South Asia."
-    },
-    {
-      "number": 28,
-      "direction": "ACROSS",
-      "answer": "IRIS",
-      "clue": "Coloured part of the eye",
-      "explanation": "The iris controls the size of the pupil; also a flower."
-    },
-    {
-      "number": 29,
-      "direction": "ACROSS",
-      "answer": "ADO",
-      "clue": "Fuss, as in \"Much ___ About Nothing\"",
-      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
-    },
-    {
-      "number": 30,
-      "direction": "ACROSS",
-      "answer": "ARIA",
-      "clue": "Operatic showpiece",
-      "explanation": "An aria is a solo song in an opera."
-    },
-    {
-      "number": 31,
-      "direction": "ACROSS",
-      "answer": "SINE",
-      "clue": "Trig function",
-      "explanation": "Sine is a trigonometric ratio."
-    },
-    {
-      "number": 32,
-      "direction": "ACROSS",
-      "answer": "IGNORING",
-      "clue": "Snubbing",
-      "explanation": "Ignoring means paying no attention to."
-    },
-    {
-      "number": 33,
-      "direction": "DOWN",
-      "answer": "ORATE",
-      "clue": "Speechify",
-      "explanation": "To orate is to give a formal speech."
-    },
-    {
-      "number": 34,
-      "direction": "ACROSS",
-      "answer": "PEG",
-      "clue": "Clothes-line clip",
-      "explanation": "A peg holds washing on a line."
-    },
-    {
-      "number": 35,
-      "direction": "ACROSS",
-      "answer": "ALE",
-      "clue": "Pub pint",
-      "explanation": "Ale is a type of beer."
-    },
-    {
-      "number": 35,
-      "direction": "DOWN",
-      "answer": "AIDED",
-      "clue": "Helped",
-      "explanation": "Aided means gave help to."
-    },
-    {
-      "number": 36,
-      "direction": "ACROSS",
-      "answer": "RINSE",
-      "clue": "Wash lightly",
-      "explanation": "To rinse is to wash with clean water."
-    },
-    {
-      "number": 37,
-      "direction": "ACROSS",
-      "answer": "LIP",
-      "clue": "Cheek",
-      "explanation": "Lip means insolence; also part of the mouth."
-    },
-    {
-      "number": 37,
-      "direction": "DOWN",
-      "answer": "LOG",
-      "clue": "Captain's record",
-      "explanation": "A log is a record; also a piece of a tree."
-    },
-    {
-      "number": 38,
-      "direction": "ACROSS",
-      "answer": "ASK",
-      "clue": "Pose a question",
-      "explanation": "To ask is to request information."
-    },
-    {
-      "number": 39,
-      "direction": "ACROSS",
-      "answer": "BLOODIEST",
-      "clue": "Most brutal, as a battle",
-      "explanation": "Bloodiest means involving the most bloodshed."
-    },
-    {
-      "number": 39,
-      "direction": "DOWN",
-      "answer": "BRR",
-      "clue": "\"It's freezing!\"",
-      "explanation": "Brr expresses feeling cold."
-    },
-    {
-      "number": 40,
-      "direction": "DOWN",
-      "answer": "LIE",
-      "clue": "Porky",
-      "explanation": "A lie is an untruth."
-    },
-    {
-      "number": 41,
-      "direction": "DOWN",
-      "answer": "ODD",
-      "clue": "Strange, or like 3 or 5",
-      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
-    },
-    {
-      "number": 42,
-      "direction": "DOWN",
-      "answer": "EON",
-      "clue": "Very long time",
-      "explanation": "An eon (or aeon) is an immensely long period."
-    },
-    {
-      "number": 43,
-      "direction": "DOWN",
-      "answer": "SLY",
-      "clue": "Cunning, like a fox",
-      "explanation": "Foxes are traditionally described as sly, meaning cunning."
-    },
-    {
-      "number": 44,
-      "direction": "ACROSS",
-      "answer": "AHA",
-      "clue": "\"Eureka!\"",
-      "explanation": "Aha! is what you say when you suddenly understand something."
-    },
-    {
-      "number": 45,
-      "direction": "DOWN",
-      "answer": "HAY",
-      "clue": "Dried grass for horses",
-      "explanation": "Hay is cut and dried grass used as animal feed."
-    },
-    {
-      "number": 46,
-      "direction": "DOWN",
-      "answer": "APE",
-      "clue": "Copy, or a gorilla",
-      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
-    },
-    {
-      "number": 47,
-      "direction": "ACROSS",
-      "answer": "RIDGEPOLE",
-      "clue": "Tent's top bar",
-      "explanation": "A ridgepole runs along the top of a tent or roof."
-    },
-    {
       "number": 48,
-      "direction": "ACROSS",
-      "answer": "GAP",
-      "clue": "Space between two things",
-      "explanation": "A gap is an opening or break."
+      "direction": "DOWN",
+      "answer": "EWE",
+      "clue": "Female sheep",
+      "explanation": "A ewe is a female sheep."
     },
     {
       "number": 49,
+      "direction": "ACROSS",
+      "answer": "REEVE",
+      "clue": "Old local official",
+      "explanation": "A reeve was a medieval official."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "PROWESS",
+      "clue": "Skill",
+      "explanation": "Prowess is expertise."
+    },
+    {
+      "number": 51,
       "direction": "ACROSS",
       "answer": "RED",
       "clue": "Colour of a strawberry",
       "explanation": "Red is the colour of ripe strawberries."
     },
     {
-      "number": 50,
+      "number": 52,
       "direction": "ACROSS",
-      "answer": "DENY",
-      "clue": "Refuse to admit",
-      "explanation": "To deny is to declare untrue."
-    },
-    {
-      "number": 51,
-      "direction": "ACROSS",
-      "answer": "EYE",
-      "clue": "Organ of sight",
-      "explanation": "You see with your eyes."
+      "answer": "STREET",
+      "clue": "Road",
+      "explanation": "A street is a road in a town."
     }
   ]
 }

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-19-easy",
+  "title": "Easy · Sunday 19 September 2027",
+  "date": "2027-09-19",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##HIS",
+    "WHINE",
+    "HENCE",
+    "OATHS",
+    "ADS##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His means of him."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HINTS",
+      "clue": "Clues",
+      "explanation": "Hints are helpful tips."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INCH",
+      "clue": "Small length",
+      "explanation": "An inch is 2.54 cm."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "SEES",
+      "clue": "Spots",
+      "explanation": "To see is to notice."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "WHINE",
+      "clue": "Moan",
+      "explanation": "To whine is to complain."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "WHOA",
+      "clue": "\"Stop!\"",
+      "explanation": "Whoa halts a horse."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HEAD",
+      "clue": "Boss",
+      "explanation": "The head is the top, or the leader."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "HENCE",
+      "clue": "So",
+      "explanation": "Hence means therefore."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "OATHS",
+      "clue": "Vows",
+      "explanation": "Oaths are promises."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials, for short",
+      "explanation": "Ads is short for advertisements."
+    }
+  ]
+}

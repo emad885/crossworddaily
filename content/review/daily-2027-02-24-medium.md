@@ -3,55 +3,53 @@
 `daily-2027-02-24-medium` · MEDIUM · 9×9
 
 ```
-█ █ B A R █ B O Y
-M A R I A █ A W E
-O V E R R I D E S
-M O W █ E L M █ █
-█ W E T █ L I T █
-█ █ R I D █ N E W
-E P I C E N T E R
-G E E █ L O O N Y
-G A S █ I N N █ █
+A C T S █ A P T █
+G A I T █ M O W █
+O N C E █ P L E A
+█ █ █ R O L L E D
+S A T I R I S T S
+A M U L E T █ █ █
+Y E T I █ U N I T
+█ N O T █ D I N E
+█ D R Y █ E L S E
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | BAR | Chocolate unit | A bar is a solid block, like chocolate; it is also a pub counter. |
-| 4 | BOY | Young lad | A boy is a male child. |
-| 7 | MARIA | "West Side Story" heroine | Maria is the heroine of West Side Story. |
-| 9 | AWE | Wonder mixed with respect | Awe is a feeling of amazement. |
-| 10 | OVERRIDES | Cancels | To override is to overrule. |
-| 12 | MOW | Cut, as grass | To mow is to cut grass. |
-| 13 | ELM | Shade tree | The elm is a tall tree with saw-edged leaves. |
-| 14 | WET | Soaked | Wet means covered in water. |
-| 16 | LIT | Set alight | Lit is the past tense of light. |
-| 18 | RID | Get ___ of (throw away) | To get rid of something is to remove it. |
-| 20 | NEW | Fresh | New means recently made. |
-| 22 | EPICENTER | Quake's focus, in the US | The epicenter (epicentre) is the point above an earthquake. |
-| 25 | GEE | Exclamation of surprise | Gee! expresses mild surprise. |
-| 26 | LOONY | Crazy, informally | Loony means crazy or silly. |
-| 27 | GAS | Oxygen or helium | A gas is a substance that spreads to fill a space. |
-| 28 | INN | Country pub with rooms | An inn offers food, drink and lodging. |
+| 1 | ACTS | Parts of a play | Plays are divided into acts, which are split into scenes. |
+| 5 | APT | Fitting | Apt means suitable. |
+| 8 | GAIT | Way of walking | Your gait is the way you walk. |
+| 9 | MOW | Cut, as grass | To mow is to cut grass. |
+| 10 | ONCE | One time | Once means a single time, or formerly. |
+| 11 | PLEA | Desperate request | A plea is an urgent, emotional appeal for something. |
+| 13 | ROLLED | Rotated | Rolled means turned over. |
+| 15 | SATIRISTS | Lampooners | Satirists mock folly. |
+| 18 | AMULET | Charm | An amulet wards off harm. |
+| 19 | YETI | Abominable Snowman | The yeti is a legendary creature of the Himalayas. |
+| 20 | UNIT | Single item | A unit is one thing. |
+| 24 | NOT | Negative word | Not makes a statement negative. |
+| 25 | DINE | Have dinner | To dine is to eat a meal, especially dinner. |
+| 26 | DRY | Not wet | Dry means free from moisture. |
+| 27 | ELSE | Otherwise | Else means in addition or instead. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | BREWERIES | Beer makers | Breweries make beer. |
-| 2 | AIR | What we breathe | Air is the mixture of gases around the Earth. |
-| 3 | RARE | Uncommon | Rare means unusual; rare steak is lightly cooked. |
-| 4 | BADMINTON | Shuttlecock sport | Badminton is played with rackets and a shuttlecock. |
-| 5 | OWE | Be in debt | To owe is to have to pay. |
-| 6 | YES | Opposite of no | Yes means agreement. |
-| 7 | MOM | Mum, in America | Mom is the American word for mum. |
-| 8 | AVOW | Declare openly | To avow is to state openly. |
-| 11 | ILL | Unwell | Ill means sick. |
-| 15 | TIC | Twitch | A tic is an involuntary movement. |
-| 17 | TEEN | Adolescent | A teen is aged 13 to 19. |
-| 19 | DELI | Sandwich shop | A deli sells cold meats and cheeses. |
-| 21 | WRY | Dryly amused | Wry means mocking in a dry way. |
-| 22 | EGG | Omelette ingredient | Eggs are beaten to make an omelette. |
-| 23 | PEA | Pod resident | Peas grow in pods. |
-| 24 | NON | Not, as a prefix | Non- means not, as in nonsense. |
+| 1 | AGO | In the past | Ago means before now, as in "long ago". |
+| 2 | CAN | Tin for soup | A can is a sealed metal container. |
+| 3 | TIC | Twitch | A tic is an involuntary movement. |
+| 4 | STERILITY | Germ-free state | Sterility is cleanliness. |
+| 5 | AMPLITUDE | Wave height | Amplitude is magnitude. |
+| 6 | POLLS | Elections | Polls are votes or surveys. |
+| 7 | TWEET | Bird call | A tweet is a chirp. |
+| 12 | ADS | Commercials | Ads are advertisements. |
+| 14 | ORE | Rock containing metal | Ore is mined for the metal it contains. |
+| 15 | SAY | Speak | To say is to utter words. |
+| 16 | AMEND | Correct or improve | To amend is to make changes to improve something, like a law. |
+| 17 | TUTOR | Teacher | A tutor teaches. |
+| 21 | NIL | Zero, in a football score | Nil means nothing. |
+| 22 | INS | Ways ___ (entrances) | Ins are ways in; the ins and outs are the details. |
+| 23 | TEE | Golf ball holder | A tee holds a golf ball for the first shot. |

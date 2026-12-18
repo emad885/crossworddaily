@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-07-hard",
+  "title": "Hard · Friday 7 May 2027",
+  "date": "2027-05-07",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "GRAY##LAY#AHA",
+    "AEGIS#ELECTOR",
+    "STREP#DIALECT",
+    "#RELY##ARE###",
+    "TIED#OHS#APES",
+    "HEM#ANY#PRINT",
+    "EVE#GEESE#CRY",
+    "TANGO#NUN#NIL",
+    "ALTO#BAN#NICE",
+    "###OUR##EACH#",
+    "TUNDRAS#WIKIS",
+    "EROSIVE#EVENT",
+    "AND#COT##EDGY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "GRAY",
+      "clue": "Ashen, in the US",
+      "explanation": "Gray (grey) is between black and white."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RETRIEVAL",
+      "clue": "Recovery",
+      "explanation": "Retrieval is getting back."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "AGREEMENT",
+      "clue": "Deal",
+      "explanation": "An agreement is a pact."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "YIELD",
+      "clue": "Give way",
+      "explanation": "To yield is to surrender, or the amount produced."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "LAY",
+      "clue": "Put down",
+      "explanation": "To lay is to place."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ALIAS",
+      "clue": "False name",
+      "explanation": "An alias is a name someone uses instead of their own."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "YEAR",
+      "clue": "365 days",
+      "explanation": "A year has 365 days (366 in a leap year)."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "HOC",
+      "clue": "Ad ___",
+      "explanation": "Ad hoc means for this purpose."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "AEGIS",
+      "clue": "Protection",
+      "explanation": "Under the aegis of means with the backing of."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secret information."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ELECTOR",
+      "clue": "Voter",
+      "explanation": "An elector votes."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "CLEAR",
+      "clue": "Transparent",
+      "explanation": "Clear means see-through."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "STREP",
+      "clue": "Throat infection",
+      "explanation": "Strep is a bacterial infection."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "DIALECT",
+      "clue": "Regional speech",
+      "explanation": "A dialect is a local language form."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "RELY",
+      "clue": "Count (on)",
+      "explanation": "To rely on someone is to count on them."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "TIED",
+      "clue": "Drew",
+      "explanation": "Tied means level, or knotted."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "THETA",
+      "clue": "Greek letter",
+      "explanation": "Theta is the Greek th."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "OHS",
+      "clue": "Sounds of surprise",
+      "explanation": "Ohs are exclamations."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "HYENA",
+      "clue": "Laughing scavenger",
+      "explanation": "A hyena is an African carnivore."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "APES",
+      "clue": "Copycats",
+      "explanation": "To ape is to imitate; apes are primates."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "PICNICKED",
+      "clue": "Ate outdoors",
+      "explanation": "Picnicked means had a picnic."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ENRICHING",
+      "clue": "Improving",
+      "explanation": "Enriching means enhancing."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "STYLE",
+      "clue": "Flair",
+      "explanation": "Style is elegance."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "HEM",
+      "clue": "Skirt's edge",
+      "explanation": "A hem is a folded and sewn edge."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "PRINT",
+      "clue": "Publish",
+      "explanation": "To print is to produce text."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "PEN",
+      "clue": "Writing tool",
+      "explanation": "A pen writes in ink."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "EVE",
+      "clue": "Night before a holiday",
+      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "GEESE",
+      "clue": "Honking birds in a V",
+      "explanation": "Geese are large water birds that often fly in a V shape."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "SUN",
+      "clue": "Star at the centre of our solar system",
+      "explanation": "The Sun is the star the Earth orbits."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "CRY",
+      "clue": "Shed tears",
+      "explanation": "To cry is to weep."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "TANGO",
+      "clue": "Argentine dance",
+      "explanation": "The tango is a dance."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "GOODS",
+      "clue": "Merchandise",
+      "explanation": "Goods are items for sale."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "NUN",
+      "clue": "Convent resident",
+      "explanation": "A nun is a member of a religious order of women."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "NIL",
+      "clue": "Zero, in a football score",
+      "explanation": "Nil means nothing."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ALTO",
+      "clue": "Low female singing voice",
+      "explanation": "An alto sings the lower part for women's voices."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "BAN",
+      "clue": "Forbid",
+      "explanation": "To ban is to officially prohibit."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "BRAVO",
+      "clue": "\"Well done!\"",
+      "explanation": "Bravo is a cry of approval."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "NICE",
+      "clue": "Pleasant",
+      "explanation": "Nice means pleasant or kind."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "NAIVE",
+      "clue": "Innocent and trusting",
+      "explanation": "Naive means lacking experience."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "OUR",
+      "clue": "Belonging to us",
+      "explanation": "OUR means belonging to us."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "URIC",
+      "clue": "___ acid",
+      "explanation": "Uric acid is found in the body."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "EACH",
+      "clue": "Every",
+      "explanation": "Each means every one."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "EWE",
+      "clue": "Female sheep",
+      "explanation": "A ewe is a female sheep."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "TUNDRAS",
+      "clue": "Frozen plains",
+      "explanation": "Tundras are treeless Arctic regions."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "URN",
+      "clue": "Tea dispenser",
+      "explanation": "An urn is a large container for hot drinks or ashes."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "NOD",
+      "clue": "Say yes without words",
+      "explanation": "To nod is to move your head up and down to agree."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "WIKIS",
+      "clue": "Collaborative websites",
+      "explanation": "Wikis are user-edited sites."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "EROSIVE",
+      "clue": "Wearing away",
+      "explanation": "Erosive means causing erosion."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "EVENT",
+      "clue": "Occasion",
+      "explanation": "An event is something that happens, especially something important."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "COT",
+      "clue": "Baby's bed, in Britain",
+      "explanation": "A cot is a baby's bed."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "EDGY",
+      "clue": "Nervous",
+      "explanation": "Edgy means tense, or daring."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-27-easy",
+  "title": "Easy · Friday 27 August 2027",
+  "date": "2027-08-27",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "OUT##",
+    "PRIMP",
+    "AGREE",
+    "LEERS",
+    "##SET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "OUT",
+      "clue": "Not in",
+      "explanation": "Out means outside."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "OPAL",
+      "clue": "Shimmering gem",
+      "explanation": "An opal is iridescent."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "URGE",
+      "clue": "Strong desire",
+      "explanation": "An urge is a strong wish."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TIRES",
+      "clue": "Wheels' rubber rings, in the US",
+      "explanation": "Tires is the American spelling of tyres."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PRIMP",
+      "clue": "Preen",
+      "explanation": "To primp is to groom."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "MERE",
+      "clue": "Only",
+      "explanation": "Mere means nothing more than."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "PEST",
+      "clue": "Nuisance",
+      "explanation": "A pest is annoying."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AGREE",
+      "clue": "Say yes to",
+      "explanation": "To agree is to share an opinion."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "LEERS",
+      "clue": "Unpleasant looks",
+      "explanation": "Leers are sly or nasty looks."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    }
+  ]
+}

@@ -6,238 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#ADD##ICE",
-    "SPARE#NAG",
-    "EASYGOING",
-    "ART#OUT##",
-    "#TAB#RIP#",
-    "##RUN#AHA",
-    "BADMINTON",
-    "OIL#LOONY",
-    "PRY##TRY#"
+    "BUY###HIS",
+    "OPERA#ICE",
+    "ASSET#SIN",
+    "##TREATED",
+    "#SEA#NOR#",
+    "WARNING##",
+    "AND#MURAL",
+    "TEA#PLACE",
+    "TRY###MEG"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ADD",
+      "answer": "BUY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "APART",
+      "answer": "BOA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "DASTARDLY",
+      "answer": "UPS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DRY",
+      "answer": "YESTERDAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "ICE",
+      "answer": "HIS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "INITIATOR",
+      "answer": "HISTOGRAM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "CAN",
+      "answer": "ICIER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "EGG",
+      "answer": "SEND",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "SPARE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 7,
-      "direction": "DOWN",
-      "answer": "SEA",
+      "answer": "OPERA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "EGO",
+      "answer": "RERAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "ACROSS",
-      "answer": "NAG",
+      "direction": "DOWN",
+      "answer": "ATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "EASYGOING",
+      "answer": "ICE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "DOWN",
-      "answer": "OUR",
+      "direction": "ACROSS",
+      "answer": "ASSET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "ART",
+      "answer": "SIN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "OUT",
+      "answer": "TREATED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
+      "direction": "DOWN",
+      "answer": "ANNUL",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 15,
       "direction": "ACROSS",
-      "answer": "TAB",
+      "answer": "SEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "BUM",
+      "answer": "SANER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "RIP",
+      "answer": "NOR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "WARNING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "PHONY",
+      "answer": "WATT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
-      "direction": "ACROSS",
-      "answer": "RUN",
+      "direction": "DOWN",
+      "answer": "IMP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
-      "direction": "DOWN",
-      "answer": "NIL",
+      "direction": "ACROSS",
+      "answer": "AND",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "AHA",
+      "answer": "MURAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "ANY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 22,
-      "direction": "ACROSS",
-      "answer": "BADMINTON",
+      "answer": "ACE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "BOP",
+      "answer": "LEG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
-      "direction": "DOWN",
-      "answer": "AIR",
+      "direction": "ACROSS",
+      "answer": "TEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
-      "direction": "DOWN",
-      "answer": "NOT",
+      "direction": "ACROSS",
+      "answer": "PLACE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "OIL",
+      "answer": "TRY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "LOONY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 27,
-      "direction": "ACROSS",
-      "answer": "PRY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 28,
-      "direction": "ACROSS",
-      "answer": "TRY",
+      "answer": "MEG",
       "clue": "",
       "explanation": ""
     }

@@ -6,212 +6,240 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#LAW#LED#",
-    "DATA#EYE#",
-    "RUTS#GEL#",
-    "ORE#BABES",
-    "VENTILATE",
-    "EATEN#LIE",
-    "#TIN#SLOP",
-    "#EVE#PENS",
-    "#SET#ADS#"
+    "AGO##ARM#",
+    "GEM#STEEL",
+    "ETIQUETTE",
+    "##NUN#RED",
+    "#BOA#FED#",
+    "YOU#BAA##",
+    "UNSOUNDER",
+    "MELDS#ERA",
+    "#DYE##DRY"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "LAW",
-      "clue": "Rule of the land",
-      "explanation": "A law is a rule made by a government."
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"long ago\"."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "LAUREATES",
-      "clue": "Nobel Prize winners",
-      "explanation": "A laureate is someone honoured with an award."
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ATTENTIVE",
-      "clue": "Paying close heed",
-      "explanation": "Attentive means watching or listening carefully."
+      "answer": "GET",
+      "clue": "Obtain",
+      "explanation": "To get is to receive or acquire."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "WAS",
-      "clue": "Existed",
-      "explanation": "Was is a past form of be."
+      "answer": "OMINOUSLY",
+      "clue": "Threateningly",
+      "explanation": "Ominously means menacingly."
     },
     {
       "number": 4,
       "direction": "ACROSS",
+      "answer": "ARM",
+      "clue": "Limb with an elbow",
+      "explanation": "Your arm runs from shoulder to hand."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RETREADED",
+      "clue": "Given new tread",
+      "explanation": "Retreaded means re-treaded."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "METED",
+      "clue": "Dealt (out)",
+      "explanation": "Meted out means handed out."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "GEM",
+      "clue": "Jewel",
+      "explanation": "A gem is a precious stone."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "STEEL",
+      "clue": "Strong metal",
+      "explanation": "Steel is iron alloy."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SUN",
+      "clue": "Star at the centre of our solar system",
+      "explanation": "The Sun is the star the Earth orbits."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
       "answer": "LED",
       "clue": "Was in front",
       "explanation": "Led is the past tense of lead."
     },
     {
-      "number": 4,
-      "direction": "DOWN",
-      "answer": "LEGAL",
-      "clue": "Lawful",
-      "explanation": "Legal means allowed by law."
-    },
-    {
-      "number": 5,
-      "direction": "DOWN",
-      "answer": "EYEBALLED",
-      "clue": "Looked hard at",
-      "explanation": "Eyeballed means stared at, or estimated by eye."
-    },
-    {
-      "number": 6,
-      "direction": "DOWN",
-      "answer": "DELETIONS",
-      "clue": "Things erased",
-      "explanation": "Deletions are items removed or crossed out."
-    },
-    {
-      "number": 7,
-      "direction": "ACROSS",
-      "answer": "DATA",
-      "clue": "Facts and figures",
-      "explanation": "Data is information, especially numbers."
-    },
-    {
-      "number": 7,
-      "direction": "DOWN",
-      "answer": "DROVE",
-      "clue": "Was behind the wheel",
-      "explanation": "Drove is the past of drive."
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "EYE",
-      "clue": "Organ of sight",
-      "explanation": "You see with your eyes."
-    },
-    {
-      "number": 9,
-      "direction": "ACROSS",
-      "answer": "RUTS",
-      "clue": "Grooves",
-      "explanation": "Ruts are deep tracks; being in a rut means stuck in a routine."
-    },
-    {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "GEL",
-      "clue": "Hair-styling product",
-      "explanation": "Gel is a jelly-like product used to style hair."
+      "answer": "ETIQUETTE",
+      "clue": "Manners",
+      "explanation": "Etiquette is polite behaviour."
     },
     {
       "number": 11,
-      "direction": "ACROSS",
-      "answer": "ORE",
-      "clue": "Rock containing metal",
-      "explanation": "Ore is mined for the metal it contains."
-    },
-    {
-      "number": 12,
-      "direction": "ACROSS",
-      "answer": "BABES",
-      "clue": "Infants",
-      "explanation": "Babes are babies; \"babes in the wood\" are innocents."
-    },
-    {
-      "number": 12,
       "direction": "DOWN",
-      "answer": "BIN",
-      "clue": "Rubbish container",
-      "explanation": "A bin is a container for waste."
+      "answer": "QUA",
+      "clue": "In the capacity of",
+      "explanation": "Qua means as."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "NUN",
+      "clue": "Convent resident",
+      "explanation": "A nun is a member of a religious order of women."
     },
     {
       "number": 13,
-      "direction": "DOWN",
-      "answer": "SEEPS",
-      "clue": "Oozes",
-      "explanation": "To seep is to flow slowly through small gaps."
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "VENTILATE",
-      "clue": "Let air into",
-      "explanation": "To ventilate is to let fresh air circulate."
+      "answer": "BOA",
+      "clue": "Feathery scarf, or a big snake",
+      "explanation": "A boa is a large constricting snake, or a fluffy scarf."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "BONED",
+      "clue": "Like fillets ready to cook",
+      "explanation": "Boned fish has had its bones removed."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "FED",
+      "clue": "Gave a meal to",
+      "explanation": "FED is the past tense of 'feed'."
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "TENET",
-      "clue": "Principle",
-      "explanation": "A tenet is a core belief."
+      "answer": "FAN",
+      "clue": "Supporter",
+      "explanation": "A fan is an enthusiastic supporter; also a cooling device."
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "EATEN",
-      "clue": "Consumed",
-      "explanation": "Eaten is the past participle of eat."
+      "answer": "YOU",
+      "clue": "The reader",
+      "explanation": "You refers to the person being addressed."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "YUM",
+      "clue": "\"Delicious!\"",
+      "explanation": "Yum expresses delight in food."
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "LIE",
-      "clue": "Fib",
-      "explanation": "A lie is something said that isn't true; to lie is also to recline."
+      "answer": "BAA",
+      "clue": "Sheep's call",
+      "explanation": "Baa is the sound a sheep makes."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "BUS",
+      "clue": "Double-decker, for one",
+      "explanation": "A bus is a large road vehicle for passengers."
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "TIN",
-      "clue": "Can",
-      "explanation": "Tin is a metal and a food container."
-    },
-    {
-      "number": 19,
-      "direction": "ACROSS",
-      "answer": "SLOP",
-      "clue": "Pig food",
-      "explanation": "Slop is liquid waste fed to pigs."
+      "answer": "UNSOUNDER",
+      "clue": "Shakier",
+      "explanation": "Unsounder means less sound."
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "SPA",
-      "clue": "Health resort",
-      "explanation": "A spa offers treatments and relaxation."
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
     },
     {
       "number": 20,
-      "direction": "ACROSS",
-      "answer": "EVE",
-      "clue": "Night before a holiday",
-      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
     },
     {
       "number": 21,
-      "direction": "ACROSS",
-      "answer": "PENS",
-      "clue": "Writing tools",
-      "explanation": "A pen writes with ink; pens are also animal enclosures."
+      "direction": "DOWN",
+      "answer": "RAY",
+      "clue": "Beam of light",
+      "explanation": "A ray is a narrow line of light; it is also a flat fish."
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "SET",
-      "clue": "Put down",
-      "explanation": "To set is to place something somewhere."
+      "answer": "MELDS",
+      "clue": "Blends",
+      "explanation": "To meld is to merge."
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "ADS",
-      "clue": "Commercials",
-      "explanation": "Ads are advertisements."
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
     }
   ]
 }

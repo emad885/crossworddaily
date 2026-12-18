@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-11-hard",
+  "title": "Hard · Thursday 11 March 2027",
+  "date": "2027-03-11",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ART#WREAK#ADS",
+    "NEW#HORSE#SOP",
+    "AGO#EIGHT#HUE",
+    "LIFERS##CLOSE",
+    "OMELET#SHARED",
+    "GERM#EYE#WEDS",
+    "#####RED#####",
+    "NUTS#ETA#EACH",
+    "UPROAR#TUMBLE",
+    "CHILI##ISOBAR",
+    "LEA#LEAVE#ERE",
+    "ELL#EATER#YES",
+    "IDS#DRESS#STY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ANALOG",
+      "clue": "Not digital, in the US",
+      "explanation": "Analog (analogue) uses continuous signals, like a dial watch."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "REGIME",
+      "clue": "Government",
+      "explanation": "A regime is a system of rule."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TWOFER",
+      "clue": "Two-for-one deal",
+      "explanation": "A twofer is two for the price of one."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "WREAK",
+      "clue": "Inflict, as havoc",
+      "explanation": "To wreak is to cause."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "WHERE",
+      "clue": "At what place?",
+      "explanation": "Where asks about place."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ROISTERER",
+      "clue": "Rowdy reveller",
+      "explanation": "A roisterer is a merrymaker."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "KETCH",
+      "clue": "Two-masted boat",
+      "explanation": "A ketch is a sailing vessel."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ASHORE",
+      "clue": "On land",
+      "explanation": "Ashore means to or on the shore."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "DOUSED",
+      "clue": "Drenched",
+      "explanation": "Doused means soaked, or put out."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "SPEEDS",
+      "clue": "Races",
+      "explanation": "To speed is to go fast."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "HORSE",
+      "clue": "Jockey's mount",
+      "explanation": "A horse is ridden in races."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "SOP",
+      "clue": "Bribe to keep someone happy",
+      "explanation": "A sop is a small concession to pacify someone."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "EIGHT",
+      "clue": "Octet number",
+      "explanation": "Eight follows seven."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "HUE",
+      "clue": "Shade of colour",
+      "explanation": "A hue is a colour or tint."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "LIFERS",
+      "clue": "Career soldiers",
+      "explanation": "Lifers stay for life."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "ELM",
+      "clue": "Shade tree",
+      "explanation": "The elm is a tall tree with saw-edged leaves."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "CLOSE",
+      "clue": "Near",
+      "explanation": "Close means nearby; to close is to shut."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "LAW",
+      "clue": "Rule of the land",
+      "explanation": "A law is a rule made by a government."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "OMELET",
+      "clue": "Eggy dish, in the US",
+      "explanation": "An omelet (omelette) is beaten eggs cooked in a pan."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "SHARED",
+      "clue": "Split",
+      "explanation": "Shared means divided between."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "SEDATIVES",
+      "clue": "Calming drugs",
+      "explanation": "Sedatives induce calm."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "GERM",
+      "clue": "Microbe",
+      "explanation": "A germ causes disease; also the start of an idea."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "WEDS",
+      "clue": "Marries",
+      "explanation": "To wed is to marry."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "NUTS",
+      "clue": "Crazy",
+      "explanation": "Nuts are seeds; nuts means mad."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "NUCLEI",
+      "clue": "Atomic cores",
+      "explanation": "Nuclei are central parts."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "UPHELD",
+      "clue": "Supported",
+      "explanation": "Upheld means maintained."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "TRIALS",
+      "clue": "Tests",
+      "explanation": "Trials are tryouts, or court cases."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "SOL",
+      "clue": "Do-re-mi note",
+      "explanation": "Sol is the fifth note of the scale."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "EACH",
+      "clue": "Every",
+      "explanation": "Each means every one."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ABBEYS",
+      "clue": "Westminster and others",
+      "explanation": "Abbeys are monasteries or great churches."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "CLARET",
+      "clue": "Bordeaux red",
+      "explanation": "Claret is red wine from Bordeaux."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "HERESY",
+      "clue": "Unorthodox belief",
+      "explanation": "Heresy goes against doctrine."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "UPROAR",
+      "clue": "Commotion",
+      "explanation": "An uproar is a loud protest."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "AILED",
+      "clue": "Was poorly",
+      "explanation": "Ailed means was ill."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "TUMBLE",
+      "clue": "Fall",
+      "explanation": "A tumble is a fall."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "USERS",
+      "clue": "People using an app",
+      "explanation": "Users are people who use something."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "CHILI",
+      "clue": "Hot pepper",
+      "explanation": "A chili is a spicy pepper."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ISOBAR",
+      "clue": "Weather map line",
+      "explanation": "An isobar joins points of equal pressure."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "LEA",
+      "clue": "Meadow, poetically",
+      "explanation": "A lea is open grassland."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "LEAVE",
+      "clue": "Depart",
+      "explanation": "To leave is to go away; leave is also time off work."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "EAR",
+      "clue": "Hearing organ",
+      "explanation": "You hear with your ears."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ELL",
+      "clue": "Building wing at a right angle",
+      "explanation": "An ell is an extension at right angles; also an old length."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "EATER",
+      "clue": "Diner",
+      "explanation": "An eater consumes food."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "IDS",
+      "clue": "Passports, e.g.",
+      "explanation": "IDs are identity documents."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "DRESS",
+      "clue": "Frock",
+      "explanation": "A dress is a one-piece garment."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    }
+  ]
+}

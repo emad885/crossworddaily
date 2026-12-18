@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-30-easy",
+  "title": "Easy · Monday 30 August 2027",
+  "date": "2027-08-30",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALSO#",
+    "LOOP#",
+    "LONER",
+    "#MIRE",
+    "#SCAD"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALSO",
+      "clue": "As well",
+      "explanation": "Also means too."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALL",
+      "clue": "Everything",
+      "explanation": "All means the whole amount."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LOOMS",
+      "clue": "Weaving frames",
+      "explanation": "Looms weave cloth."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "SONIC",
+      "clue": "Of sound",
+      "explanation": "Sonic relates to sound."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "OPERA",
+      "clue": "Sung drama",
+      "explanation": "An opera tells a story through music."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "LOOP",
+      "clue": "Circle of rope",
+      "explanation": "A loop is a curved shape that crosses itself."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "LONER",
+      "clue": "Solitary sort",
+      "explanation": "A loner prefers to be alone."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "MIRE",
+      "clue": "Bog",
+      "explanation": "Mire is mud."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SCAD",
+      "clue": "Large amount",
+      "explanation": "A scad is a lot (usually scads)."
+    }
+  ]
+}

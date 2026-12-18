@@ -6,240 +6,240 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#WAS##COW",
-    "FINAL#HUE",
-    "ERADICATE",
-    "EEL#ERR##",
-    "#DYE#YAM#",
-    "##ZAP#COO",
-    "INITIATOR",
-    "CAN#THESE",
-    "EGG##ARE#"
+    "#AGO#WIN#",
+    "ORAL#ARIA",
+    "RENDERING",
+    "EAGER#SEE",
+    "###RUN###",
+    "AIR#PASTA",
+    "PRACTICED",
+    "TOGA#VANS",
+    "#NET#END#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "WAS",
-      "clue": "Existed",
-      "explanation": "Was is a past form of be."
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"long ago\"."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "WIRED",
-      "clue": "Connected, as a house",
-      "explanation": "Wired means fitted with wires; also very alert."
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ANALYZING",
-      "clue": "Examining closely, in the US",
-      "explanation": "Analyzing (analysing) means studying in detail."
+      "answer": "GANG",
+      "clue": "Group of friends",
+      "explanation": "A gang is a group of people."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "SAD",
-      "clue": "Unhappy",
-      "explanation": "Sad means feeling sorrow."
+      "answer": "OLDER",
+      "clue": "More aged",
+      "explanation": "Older means having lived longer."
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "COW",
-      "clue": "Milk producer",
-      "explanation": "A cow is a female cattle animal."
+      "answer": "WIN",
+      "clue": "Come first",
+      "explanation": "To win is to be victorious."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "CHARACTER",
-      "clue": "Role in a play",
-      "explanation": "A character is a person in a story; also personality."
+      "answer": "WAR",
+      "clue": "Conflict",
+      "explanation": "A war is armed conflict."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "OUT",
-      "clue": "Not at home",
-      "explanation": "Out means away; in cricket, dismissed."
+      "answer": "IRIS",
+      "clue": "Eye part",
+      "explanation": "The iris is the coloured part of the eye."
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "WEE",
-      "clue": "Tiny, in Scotland",
-      "explanation": "Wee means small."
+      "answer": "NINE",
+      "clue": "Cat's lives",
+      "explanation": "Cats have nine lives."
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "FINAL",
-      "clue": "Last",
-      "explanation": "Final means coming at the end."
+      "answer": "ORAL",
+      "clue": "Spoken rather than written",
+      "explanation": "An oral exam is spoken, not written."
     },
     {
       "number": 7,
-      "direction": "DOWN",
-      "answer": "FEE",
-      "clue": "Charge for a service",
-      "explanation": "A fee is a payment for work or entry."
-    },
-    {
-      "number": 8,
-      "direction": "DOWN",
-      "answer": "LIE",
-      "clue": "Fib",
-      "explanation": "A lie is something said that isn't true; to lie is also to recline."
-    },
-    {
-      "number": 9,
-      "direction": "ACROSS",
-      "answer": "HUE",
-      "clue": "Shade of colour",
-      "explanation": "A hue is a colour or tint."
-    },
-    {
-      "number": 10,
-      "direction": "ACROSS",
-      "answer": "ERADICATE",
-      "clue": "Wipe out",
-      "explanation": "To eradicate is to destroy completely."
-    },
-    {
-      "number": 11,
-      "direction": "DOWN",
-      "answer": "CRY",
-      "clue": "Shed tears",
-      "explanation": "To cry is to weep."
-    },
-    {
-      "number": 12,
-      "direction": "ACROSS",
-      "answer": "EEL",
-      "clue": "Slippery fish",
-      "explanation": "An eel is a long, snake-like fish."
-    },
-    {
-      "number": 13,
-      "direction": "ACROSS",
-      "answer": "ERR",
-      "clue": "Make a mistake",
-      "explanation": "\"To err is human\": to err means to be wrong."
-    },
-    {
-      "number": 14,
-      "direction": "ACROSS",
-      "answer": "DYE",
-      "clue": "Colour for fabric or hair",
-      "explanation": "Dye is a substance used to change the colour of something."
-    },
-    {
-      "number": 15,
-      "direction": "DOWN",
-      "answer": "EAT",
-      "clue": "Have a meal",
-      "explanation": "To eat is to consume food."
-    },
-    {
-      "number": 16,
-      "direction": "ACROSS",
-      "answer": "YAM",
-      "clue": "Sweet potato-like tuber",
-      "explanation": "A yam is a starchy root vegetable."
-    },
-    {
-      "number": 17,
-      "direction": "DOWN",
-      "answer": "MOOSE",
-      "clue": "Large antlered deer",
-      "explanation": "A moose is the largest deer."
-    },
-    {
-      "number": 18,
-      "direction": "ACROSS",
-      "answer": "ZAP",
-      "clue": "Destroy with a ray",
-      "explanation": "To zap is to hit quickly, as with a laser."
-    },
-    {
-      "number": 19,
-      "direction": "DOWN",
-      "answer": "PIT",
-      "clue": "Stone in a cherry",
-      "explanation": "A pit is a hole, or a fruit stone."
-    },
-    {
-      "number": 20,
-      "direction": "ACROSS",
-      "answer": "COO",
-      "clue": "Pigeon's sound",
-      "explanation": "A coo is the soft call of a dove or pigeon."
-    },
-    {
-      "number": 21,
       "direction": "DOWN",
       "answer": "ORE",
       "clue": "Rock containing metal",
       "explanation": "Ore is mined for the metal it contains."
     },
     {
-      "number": 22,
+      "number": 8,
       "direction": "ACROSS",
-      "answer": "INITIATOR",
-      "clue": "Instigator",
-      "explanation": "An initiator starts something."
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "RENDERING",
+      "clue": "Version",
+      "explanation": "A rendering is an interpretation."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ERUPT",
+      "clue": "Explode",
+      "explanation": "To erupt is to burst out."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "EAGER",
+      "clue": "Keen",
+      "explanation": "Eager means enthusiastic."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "RUN",
+      "clue": "Jog",
+      "explanation": "To run is to move fast on foot."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "NAIVE",
+      "clue": "Innocent and trusting",
+      "explanation": "Naive means lacking experience."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "IRON",
+      "clue": "Metal, or press clothes",
+      "explanation": "Iron is a metal; an iron smooths clothes."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "RAGE",
+      "clue": "Fury",
+      "explanation": "Rage is violent anger."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "PASTA",
+      "clue": "Spaghetti, e.g.",
+      "explanation": "Pasta is Italian noodles."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "SCAN",
+      "clue": "Look over quickly",
+      "explanation": "To scan is to glance through, or to make a digital image."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "TEND",
+      "clue": "Look after",
+      "explanation": "To tend is to care for."
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "ICE",
-      "clue": "Frozen water",
-      "explanation": "Ice is water that has frozen solid."
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
     },
     {
       "number": 23,
-      "direction": "DOWN",
-      "answer": "NAG",
-      "clue": "Keep on at someone",
-      "explanation": "To nag is to keep complaining; a nag is also an old horse."
+      "direction": "ACROSS",
+      "answer": "PRACTICED",
+      "clue": "Rehearsed",
+      "explanation": "Practiced means skilled."
     },
     {
       "number": 24,
       "direction": "DOWN",
-      "answer": "AHA",
-      "clue": "\"Eureka!\"",
-      "explanation": "Aha! is what you say when you suddenly understand something."
+      "answer": "CAT",
+      "clue": "Purring pet",
+      "explanation": "A cat is a small furry pet."
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "CAN",
-      "clue": "Tin for soup",
-      "explanation": "A can is a sealed metal container."
+      "answer": "TOGA",
+      "clue": "Roman robe",
+      "explanation": "A toga was worn in ancient Rome."
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "THESE",
-      "clue": "Those, but closer",
-      "explanation": "These refers to things near you."
+      "answer": "VANS",
+      "clue": "Lorries",
+      "explanation": "Vans carry goods."
     },
     {
       "number": 27,
       "direction": "ACROSS",
-      "answer": "EGG",
-      "clue": "Omelette ingredient",
-      "explanation": "Eggs are beaten to make an omelette."
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
     },
     {
       "number": 28,
       "direction": "ACROSS",
-      "answer": "ARE",
-      "clue": "\"You ___ here\" (map sign)",
-      "explanation": "Are is a form of the verb \"to be\"."
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
     }
   ]
 }

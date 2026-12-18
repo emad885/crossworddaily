@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-28-hard",
+  "title": "Hard · Friday 28 May 2027",
+  "date": "2027-05-28",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "BUS#DAD#SPAS#",
+    "ANT#EYE#CIRCA",
+    "LEE#AESTHETES",
+    "LAPEL#IRE#INK",
+    "ASPS##GAMEST#",
+    "DYES#INDENTS#",
+    "###AID#ERR###",
+    "#STYMIES#ORAL",
+    "#COSMOS##LODE",
+    "BED#UMP#GLOWS",
+    "UNDERSIDE#MAS",
+    "DELVE#EON#ERE",
+    "#SEED#SEE#DEN"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BUS",
+      "clue": "Double-decker, for one",
+      "explanation": "A bus is a large road vehicle for passengers."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BALLAD",
+      "clue": "Narrative song",
+      "explanation": "A ballad tells a story."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "UNEASY",
+      "clue": "Anxious",
+      "explanation": "Uneasy means worried."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "STEPPE",
+      "clue": "Russian grassland",
+      "explanation": "A steppe is a vast treeless plain."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DAD",
+      "clue": "Father, informally",
+      "explanation": "DAD is an everyday word for father."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DEAL",
+      "clue": "Bargain",
+      "explanation": "A good deal is a bargain; to deal is also to hand out playing cards."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AYE",
+      "clue": "Yes, in a vote",
+      "explanation": "Aye is an old word for yes, used in parliaments."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "DESIGN",
+      "clue": "Plan",
+      "explanation": "A design is a drawing or plan."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SPAS",
+      "clue": "Health resorts",
+      "explanation": "Spas offer relaxing treatments."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SCHEMER",
+      "clue": "Plotter",
+      "explanation": "A schemer plans craftily."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "PIE",
+      "clue": "Shepherd's ___",
+      "explanation": "A pie has a pastry crust."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ARTIST",
+      "clue": "Painter, perhaps",
+      "explanation": "An artist creates art."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SCENTS",
+      "clue": "Perfumes",
+      "explanation": "Scents are smells."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ANT",
+      "clue": "Picnic pest",
+      "explanation": "Ants are small insects that often find picnics."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "CIRCA",
+      "clue": "About",
+      "explanation": "Circa means approximately."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "AESTHETES",
+      "clue": "Art lovers",
+      "explanation": "Aesthetes appreciate beauty."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "TRADES",
+      "clue": "Crafts",
+      "explanation": "Trades are skilled jobs."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "LAPEL",
+      "clue": "Jacket fold",
+      "explanation": "A lapel is the folded front of a jacket."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "ESSAYS",
+      "clue": "Attempts, or school papers",
+      "explanation": "An essay is a short piece of writing; to essay is to try."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "INK",
+      "clue": "Squid's defence",
+      "explanation": "Ink is used for writing; squids squirt it."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ASPS",
+      "clue": "Nile serpents",
+      "explanation": "Asps are small venomous snakes."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "GAMEST",
+      "clue": "Most willing",
+      "explanation": "Gamest means pluckiest."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ENROLL",
+      "clue": "Register",
+      "explanation": "To enroll is to sign up."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "DYES",
+      "clue": "Colours fabric",
+      "explanation": "To dye is to change the colour of something by soaking it."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "INDENTS",
+      "clue": "Orders formally",
+      "explanation": "To indent is to requisition, or set text in."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "IDIOMS",
+      "clue": "Expressions like \"raining cats and dogs\"",
+      "explanation": "Idioms are phrases with non-literal meanings."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "AID",
+      "clue": "Relief",
+      "explanation": "Aid is help, especially for people in need."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "IMMURED",
+      "clue": "Walled in",
+      "explanation": "Immured means imprisoned."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "STYMIES",
+      "clue": "Thwarts",
+      "explanation": "To stymie is to obstruct."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "SCENES",
+      "clue": "Tantrums",
+      "explanation": "Scenes are parts of a play, or public displays of emotion."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "TODDLE",
+      "clue": "Totter",
+      "explanation": "To toddle is to walk unsteadily."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ESPIES",
+      "clue": "Spots",
+      "explanation": "To espy is to catch sight of."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ORAL",
+      "clue": "Spoken rather than written",
+      "explanation": "An oral exam is spoken, not written."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "ROOMED",
+      "clue": "Lodged",
+      "explanation": "Roomed means shared a room."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ADWARE",
+      "clue": "Pop-up software",
+      "explanation": "Adware shows unwanted adverts."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "LESSEN",
+      "clue": "Reduce",
+      "explanation": "To lessen is to diminish."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "COSMOS",
+      "clue": "Universe",
+      "explanation": "The cosmos is everything."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "LODE",
+      "clue": "Vein of ore",
+      "explanation": "A lode is a mineral deposit."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "BUD",
+      "clue": "Flower before it opens",
+      "explanation": "A bud is an unopened flower; also a friend."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "UMP",
+      "clue": "Referee, informally",
+      "explanation": "Ump is short for umpire."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "GLOWS",
+      "clue": "Shines softly",
+      "explanation": "To glow is to give off a steady light."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "GENE",
+      "clue": "Unit of heredity",
+      "explanation": "Genes are passed from parents to children and shape traits."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "UNDERSIDE",
+      "clue": "Bottom",
+      "explanation": "The underside is the lower surface."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "EVE",
+      "clue": "Night before a holiday",
+      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "MAS",
+      "clue": "Mums, informally",
+      "explanation": "Mas is the plural of ma."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "DELVE",
+      "clue": "Dig deeply into a subject",
+      "explanation": "To delve is to research or search thoroughly."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "EON",
+      "clue": "Very long time",
+      "explanation": "An eon (or aeon) is an immensely long period."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "SEED",
+      "clue": "Ranked player",
+      "explanation": "A seed is a ranked competitor; also what plants grow from."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    }
+  ]
+}

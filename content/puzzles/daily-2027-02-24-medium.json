@@ -6,240 +6,226 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "##BAR#BOY",
-    "MARIA#AWE",
-    "OVERRIDES",
-    "MOW#ELM##",
-    "#WET#LIT#",
-    "##RID#NEW",
-    "EPICENTER",
-    "GEE#LOONY",
-    "GAS#INN##"
+    "ACTS#APT#",
+    "GAIT#MOW#",
+    "ONCE#PLEA",
+    "###ROLLED",
+    "SATIRISTS",
+    "AMULET###",
+    "YETI#UNIT",
+    "#NOT#DINE",
+    "#DRY#ELSE"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "BAR",
-      "clue": "Chocolate unit",
-      "explanation": "A bar is a solid block, like chocolate; it is also a pub counter."
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "BREWERIES",
-      "clue": "Beer makers",
-      "explanation": "Breweries make beer."
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"long ago\"."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "AIR",
-      "clue": "What we breathe",
-      "explanation": "Air is the mixture of gases around the Earth."
+      "answer": "CAN",
+      "clue": "Tin for soup",
+      "explanation": "A can is a sealed metal container."
     },
     {
       "number": 3,
-      "direction": "DOWN",
-      "answer": "RARE",
-      "clue": "Uncommon",
-      "explanation": "Rare means unusual; rare steak is lightly cooked."
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "BOY",
-      "clue": "Young lad",
-      "explanation": "A boy is a male child."
-    },
-    {
-      "number": 4,
-      "direction": "DOWN",
-      "answer": "BADMINTON",
-      "clue": "Shuttlecock sport",
-      "explanation": "Badminton is played with rackets and a shuttlecock."
-    },
-    {
-      "number": 5,
-      "direction": "DOWN",
-      "answer": "OWE",
-      "clue": "Be in debt",
-      "explanation": "To owe is to have to pay."
-    },
-    {
-      "number": 6,
-      "direction": "DOWN",
-      "answer": "YES",
-      "clue": "Opposite of no",
-      "explanation": "Yes means agreement."
-    },
-    {
-      "number": 7,
-      "direction": "ACROSS",
-      "answer": "MARIA",
-      "clue": "\"West Side Story\" heroine",
-      "explanation": "Maria is the heroine of West Side Story."
-    },
-    {
-      "number": 7,
-      "direction": "DOWN",
-      "answer": "MOM",
-      "clue": "Mum, in America",
-      "explanation": "Mom is the American word for mum."
-    },
-    {
-      "number": 8,
-      "direction": "DOWN",
-      "answer": "AVOW",
-      "clue": "Declare openly",
-      "explanation": "To avow is to state openly."
-    },
-    {
-      "number": 9,
-      "direction": "ACROSS",
-      "answer": "AWE",
-      "clue": "Wonder mixed with respect",
-      "explanation": "Awe is a feeling of amazement."
-    },
-    {
-      "number": 10,
-      "direction": "ACROSS",
-      "answer": "OVERRIDES",
-      "clue": "Cancels",
-      "explanation": "To override is to overrule."
-    },
-    {
-      "number": 11,
-      "direction": "DOWN",
-      "answer": "ILL",
-      "clue": "Unwell",
-      "explanation": "Ill means sick."
-    },
-    {
-      "number": 12,
-      "direction": "ACROSS",
-      "answer": "MOW",
-      "clue": "Cut, as grass",
-      "explanation": "To mow is to cut grass."
-    },
-    {
-      "number": 13,
-      "direction": "ACROSS",
-      "answer": "ELM",
-      "clue": "Shade tree",
-      "explanation": "The elm is a tall tree with saw-edged leaves."
-    },
-    {
-      "number": 14,
-      "direction": "ACROSS",
-      "answer": "WET",
-      "clue": "Soaked",
-      "explanation": "Wet means covered in water."
-    },
-    {
-      "number": 15,
       "direction": "DOWN",
       "answer": "TIC",
       "clue": "Twitch",
       "explanation": "A tic is an involuntary movement."
     },
     {
-      "number": 16,
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "STERILITY",
+      "clue": "Germ-free state",
+      "explanation": "Sterility is cleanliness."
+    },
+    {
+      "number": 5,
       "direction": "ACROSS",
-      "answer": "LIT",
-      "clue": "Set alight",
-      "explanation": "Lit is the past tense of light."
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AMPLITUDE",
+      "clue": "Wave height",
+      "explanation": "Amplitude is magnitude."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "POLLS",
+      "clue": "Elections",
+      "explanation": "Polls are votes or surveys."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "TWEET",
+      "clue": "Bird call",
+      "explanation": "A tweet is a chirp."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "GAIT",
+      "clue": "Way of walking",
+      "explanation": "Your gait is the way you walk."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "MOW",
+      "clue": "Cut, as grass",
+      "explanation": "To mow is to cut grass."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "ONCE",
+      "clue": "One time",
+      "explanation": "Once means a single time, or formerly."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ROLLED",
+      "clue": "Rotated",
+      "explanation": "Rolled means turned over."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "SATIRISTS",
+      "clue": "Lampooners",
+      "explanation": "Satirists mock folly."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "SAY",
+      "clue": "Speak",
+      "explanation": "To say is to utter words."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "AMEND",
+      "clue": "Correct or improve",
+      "explanation": "To amend is to make changes to improve something, like a law."
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "TEEN",
-      "clue": "Adolescent",
-      "explanation": "A teen is aged 13 to 19."
+      "answer": "TUTOR",
+      "clue": "Teacher",
+      "explanation": "A tutor teaches."
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "RID",
-      "clue": "Get ___ of (throw away)",
-      "explanation": "To get rid of something is to remove it."
+      "answer": "AMULET",
+      "clue": "Charm",
+      "explanation": "An amulet wards off harm."
     },
     {
       "number": 19,
-      "direction": "DOWN",
-      "answer": "DELI",
-      "clue": "Sandwich shop",
-      "explanation": "A deli sells cold meats and cheeses."
+      "direction": "ACROSS",
+      "answer": "YETI",
+      "clue": "Abominable Snowman",
+      "explanation": "The yeti is a legendary creature of the Himalayas."
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "NEW",
-      "clue": "Fresh",
-      "explanation": "New means recently made."
+      "answer": "UNIT",
+      "clue": "Single item",
+      "explanation": "A unit is one thing."
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "WRY",
-      "clue": "Dryly amused",
-      "explanation": "Wry means mocking in a dry way."
-    },
-    {
-      "number": 22,
-      "direction": "ACROSS",
-      "answer": "EPICENTER",
-      "clue": "Quake's focus, in the US",
-      "explanation": "The epicenter (epicentre) is the point above an earthquake."
+      "answer": "NIL",
+      "clue": "Zero, in a football score",
+      "explanation": "Nil means nothing."
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "EGG",
-      "clue": "Omelette ingredient",
-      "explanation": "Eggs are beaten to make an omelette."
+      "answer": "INS",
+      "clue": "Ways ___ (entrances)",
+      "explanation": "Ins are ways in; the ins and outs are the details."
     },
     {
       "number": 23,
       "direction": "DOWN",
-      "answer": "PEA",
-      "clue": "Pod resident",
-      "explanation": "Peas grow in pods."
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
     },
     {
       "number": 24,
-      "direction": "DOWN",
-      "answer": "NON",
-      "clue": "Not, as a prefix",
-      "explanation": "Non- means not, as in nonsense."
+      "direction": "ACROSS",
+      "answer": "NOT",
+      "clue": "Negative word",
+      "explanation": "Not makes a statement negative."
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "GEE",
-      "clue": "Exclamation of surprise",
-      "explanation": "Gee! expresses mild surprise."
+      "answer": "DINE",
+      "clue": "Have dinner",
+      "explanation": "To dine is to eat a meal, especially dinner."
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "LOONY",
-      "clue": "Crazy, informally",
-      "explanation": "Loony means crazy or silly."
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
     },
     {
       "number": 27,
       "direction": "ACROSS",
-      "answer": "GAS",
-      "clue": "Oxygen or helium",
-      "explanation": "A gas is a substance that spreads to fill a space."
-    },
-    {
-      "number": 28,
-      "direction": "ACROSS",
-      "answer": "INN",
-      "clue": "Country pub with rooms",
-      "explanation": "An inn offers food, drink and lodging."
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
     }
   ]
 }

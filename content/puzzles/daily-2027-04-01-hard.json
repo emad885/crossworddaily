@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-01-hard",
+  "title": "Hard · Thursday 1 April 2027",
+  "date": "2027-04-01",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALDER##FRIARS",
+    "NAIVE##LIMPET",
+    "DWEEBS#AMPERE",
+    "###NEEDS##RUM",
+    "ICE#LARKS#INS",
+    "TOTALLY#MAT##",
+    "STYLI###EPICS",
+    "##MEN#DOLEFUL",
+    "TOO#GHOUL#STY",
+    "ILL##ACRID###",
+    "ADOPTS#SERIAL",
+    "REGRET##SERGE",
+    "ANYONE##TWEED"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALDER",
+      "clue": "Birch-family tree",
+      "explanation": "An alder grows by water."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LAW",
+      "clue": "Rule of the land",
+      "explanation": "A law is a rule made by a government."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DIE",
+      "clue": "One of a pair of dice",
+      "explanation": "DIE is the singular of 'dice'."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "EVEN",
+      "clue": "Like 2, 4 or 6",
+      "explanation": "Even numbers can be divided exactly by two."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "REBELLING",
+      "clue": "Revolting",
+      "explanation": "Rebelling means rising up."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "FRIARS",
+      "clue": "Brothers",
+      "explanation": "Friars are members of religious orders."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "FLASK",
+      "clue": "Hip ___",
+      "explanation": "A flask is a bottle."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "RIM",
+      "clue": "Edge",
+      "explanation": "A rim is a border."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "IMP",
+      "clue": "Little devil",
+      "explanation": "An imp is a mischievous sprite or child."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "APERITIFS",
+      "clue": "Pre-dinner drinks",
+      "explanation": "Aperitifs whet the appetite."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "RERUN",
+      "clue": "Repeat broadcast",
+      "explanation": "A rerun is a repeat."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "STEMS",
+      "clue": "Stalks",
+      "explanation": "Stems hold leaves."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "NAIVE",
+      "clue": "Innocent and trusting",
+      "explanation": "Naive means lacking experience."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "LIMPET",
+      "clue": "Clinging shellfish",
+      "explanation": "A limpet sticks to rocks."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "DWEEBS",
+      "clue": "Nerds",
+      "explanation": "Dweebs are bookish types."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "SEAL",
+      "clue": "Stamp of approval",
+      "explanation": "A seal is an official mark; also a marine mammal."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "AMPERE",
+      "clue": "Unit of current",
+      "explanation": "The ampere measures electric current."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "NEEDS",
+      "clue": "Requirements",
+      "explanation": "Needs are things you must have."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "RUM",
+      "clue": "Pirate's drink",
+      "explanation": "Rum is a spirit made from sugar cane."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "COT",
+      "clue": "Baby's bed, in Britain",
+      "explanation": "A cot is a baby's bed."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ETYMOLOGY",
+      "clue": "Word origin",
+      "explanation": "Etymology is the history of words."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "LARKS",
+      "clue": "Pranks",
+      "explanation": "Larks are songbirds, or fun."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "SMELLIEST",
+      "clue": "Most pungent",
+      "explanation": "Smelliest means stinkiest."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "INS",
+      "clue": "Ways ___ (entrances)",
+      "explanation": "Ins are ways in; the ins and outs are the details."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "TOTALLY",
+      "clue": "Completely",
+      "explanation": "Totally means entirely."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "MAT",
+      "clue": "Doormat or yoga accessory",
+      "explanation": "A mat is a small rug or pad."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "STYLI",
+      "clue": "Pens for tablets",
+      "explanation": "Styli is the plural of stylus."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "EPICS",
+      "clue": "Long poems",
+      "explanation": "Epics are heroic tales."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "CUT",
+      "clue": "Snip",
+      "explanation": "To cut is to divide with a blade."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "DOLEFUL",
+      "clue": "Mournful",
+      "explanation": "Doleful means sad."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "DOC",
+      "clue": "Medic",
+      "explanation": "Doc is short for doctor."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "OURS",
+      "clue": "Belonging to us",
+      "explanation": "Ours means the thing that belongs to us."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "TIARA",
+      "clue": "Jewelled headband",
+      "explanation": "A tiara is a small crown."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "OLDEN",
+      "clue": "Bygone",
+      "explanation": "Olden means of long ago."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "GHOUL",
+      "clue": "Ghost",
+      "explanation": "A ghoul is a spirit."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "HASTE",
+      "clue": "Speed that makes waste?",
+      "explanation": "Haste is hurry."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ACRID",
+      "clue": "Bitter, like smoke",
+      "explanation": "Acrid means sharp and unpleasant."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "DREW",
+      "clue": "Sketched",
+      "explanation": "Drew is the past of draw."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ADOPTS",
+      "clue": "Takes on",
+      "explanation": "To adopt is to take up."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "SERIAL",
+      "clue": "Episodic",
+      "explanation": "Serial means in instalments."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 51,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "REGRET",
+      "clue": "Rue",
+      "explanation": "To regret is to feel sorry about."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "SERGE",
+      "clue": "Twill fabric",
+      "explanation": "Serge is woollen cloth."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "ANYONE",
+      "clue": "Whoever",
+      "explanation": "Anyone means any person."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "TWEED",
+      "clue": "Rough woollen cloth",
+      "explanation": "Tweed is a rough fabric, originally from Scotland."
+    }
+  ]
+}

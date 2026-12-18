@@ -7,10 +7,10 @@
   "author": "Crossword Daily",
   "grid": [
     "#ALL#",
-    "GLOAT",
-    "ATONE",
-    "PENCE",
-    "#RYE#"
+    "PLAIN",
+    "LINGO",
+    "YACHT",
+    "#SET#"
   ],
   "clues": [
     {
@@ -23,65 +23,65 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ALTER",
-      "clue": "Change",
-      "explanation": "To alter is to change something, like the fit of clothes."
+      "answer": "ALIAS",
+      "clue": "False name",
+      "explanation": "An alias is a name someone uses instead of their own."
     },
     {
       "number": 2,
-      "direction": "DOWN",
-      "answer": "LOONY",
-      "clue": "Crazy, informally",
-      "explanation": "Loony means crazy or silly."
-    },
-    {
-      "number": 3,
       "direction": "DOWN",
       "answer": "LANCE",
       "clue": "Knight's long spear",
       "explanation": "A lance is a long spear used by knights on horseback."
     },
     {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LIGHT",
+      "clue": "Not heavy",
+      "explanation": "Light means not heavy; it also means brightness."
+    },
+    {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "GLOAT",
-      "clue": "Show smug delight",
-      "explanation": "To gloat is to take pleasure in someone else's misfortune."
+      "answer": "PLAIN",
+      "clue": "Simple",
+      "explanation": "Plain means simple, with no decoration."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "GAP",
-      "clue": "Space between two things",
-      "explanation": "A gap is an opening or break."
+      "answer": "PLY",
+      "clue": "Layer of tissue or wood",
+      "explanation": "Ply is a layer; three-ply tissue has three layers."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "TEE",
-      "clue": "Golf ball holder",
-      "explanation": "A tee holds a golf ball for the first shot."
+      "answer": "NOT",
+      "clue": "Word of refusal",
+      "explanation": "Not makes a statement negative."
     },
     {
       "number": 6,
       "direction": "ACROSS",
-      "answer": "ATONE",
-      "clue": "Make up for a wrong",
-      "explanation": "To atone is to make amends for something you did wrong."
+      "answer": "LINGO",
+      "clue": "Jargon",
+      "explanation": "Lingo is informal for a language or special vocabulary."
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "PENCE",
-      "clue": "Small British coins",
-      "explanation": "Pence is the plural of penny."
+      "answer": "YACHT",
+      "clue": "Sailing boat for pleasure",
+      "explanation": "A yacht is a boat used for racing or leisure."
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "RYE",
-      "clue": "Grain for dark bread",
-      "explanation": "Rye is a cereal grain used in bread and whisky."
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
     }
   ]
 }

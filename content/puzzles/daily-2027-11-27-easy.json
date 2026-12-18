@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-27-easy",
+  "title": "Easy · Saturday 27 November 2027",
+  "date": "2027-11-27",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#EAT#",
+    "ADORE",
+    "DIRER",
+    "OTTER",
+    "#SAD#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Dine",
+      "explanation": "To eat is to have food."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "EDITS",
+      "clue": "Corrects",
+      "explanation": "To edit is to change and improve writing."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AORTA",
+      "clue": "Main artery from the heart",
+      "explanation": "The aorta is the body's largest artery, carrying blood from the heart."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TREED",
+      "clue": "Cornered in the branches",
+      "explanation": "A treed animal has been chased up a tree."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ADORE",
+      "clue": "Love deeply",
+      "explanation": "To adore is to love or admire greatly."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "DIRER",
+      "clue": "More dreadful",
+      "explanation": "Direr means more dire, or more serious and urgent."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "OTTER",
+      "clue": "River swimmer",
+      "explanation": "An otter is a playful animal."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SAD",
+      "clue": "Unhappy",
+      "explanation": "Sad means sorrowful."
+    }
+  ]
+}

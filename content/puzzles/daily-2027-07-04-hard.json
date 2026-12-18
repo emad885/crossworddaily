@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-04-hard",
+  "title": "Hard · Sunday 4 July 2027",
+  "date": "2027-07-04",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#LABS#ASP#AHA",
+    "RIVET#CLEARED",
+    "ABATE#OUSTERS",
+    "GEL#PYRITE###",
+    "ERA##ONCE#PAS",
+    "#ANT#USERNAME",
+    "ITCH#####TRUE",
+    "COHERENT#HAS#",
+    "ERE#AREA##MEW",
+    "###ABRADE#EMO",
+    "SANDBAR#NICER",
+    "ERUDITE#DRINK",
+    "ACT#TAR#SEAT#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "LABS",
+      "clue": "Science rooms",
+      "explanation": "Labs are laboratories."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "LIBERATOR",
+      "clue": "Freer",
+      "explanation": "A liberator sets free."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AVALANCHE",
+      "clue": "Snow slide",
+      "explanation": "An avalanche is a mass of falling snow."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "BET",
+      "clue": "Wager",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "STEP",
+      "clue": "Stair",
+      "explanation": "A step is a single stair, or a pace."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ASP",
+      "clue": "Cleopatra's undoing",
+      "explanation": "An asp is a venomous snake; legend says one killed Cleopatra."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ACORNS",
+      "clue": "Oak nuts",
+      "explanation": "Acorns are oak seeds."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SLUICE",
+      "clue": "Floodgate",
+      "explanation": "A sluice controls water flow."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "PESTER",
+      "clue": "Badger",
+      "explanation": "To pester is to nag."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her is a pronoun."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "RIVET",
+      "clue": "Metal pin",
+      "explanation": "A rivet fastens; to rivet is to engross."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "RAGE",
+      "clue": "Fury",
+      "explanation": "Rage is violent anger."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "CLEARED",
+      "clue": "Acquitted",
+      "explanation": "Cleared means freed of blame."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ABATE",
+      "clue": "Die down",
+      "explanation": "To abate is to become less intense."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "OUSTERS",
+      "clue": "Removals",
+      "explanation": "Ousters are expulsions."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "GEL",
+      "clue": "Hair-styling product",
+      "explanation": "Gel is a jelly-like product used to style hair."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "PYRITE",
+      "clue": "Fool's gold",
+      "explanation": "Pyrite is iron sulphide."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "YOU",
+      "clue": "The reader",
+      "explanation": "You refers to the person being addressed."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ONCE",
+      "clue": "Formerly",
+      "explanation": "Once means at one time."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "PAS",
+      "clue": "Ballet step",
+      "explanation": "A pas is a step in ballet, as in pas de deux."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "PARAMECIA",
+      "clue": "Ciliate microbes",
+      "explanation": "Paramecia are single-celled."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "AMUSEMENT",
+      "clue": "Entertainment",
+      "explanation": "Amusement is enjoyment, or the feeling that something is funny."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ANT",
+      "clue": "Picnic pest",
+      "explanation": "Ants are small insects that often find picnics."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "USERNAME",
+      "clue": "Login name",
+      "explanation": "A username identifies an account."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "NTH",
+      "clue": "Utmost degree",
+      "explanation": "To the nth means to the utmost."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ITCH",
+      "clue": "Urge to scratch",
+      "explanation": "An itch makes you want to scratch."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "TRUE",
+      "clue": "Correct",
+      "explanation": "True means in line with the facts."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "COHERENT",
+      "clue": "Logical",
+      "explanation": "Coherent means consistent."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "RABBIT",
+      "clue": "Bunny",
+      "explanation": "A rabbit hops; to rabbit is to chatter."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ERRATA",
+      "clue": "List of corrections",
+      "explanation": "Errata is a list of errors in a printed book."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "NEARER",
+      "clue": "Closer",
+      "explanation": "Nearer means less far."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "TAD",
+      "clue": "Small amount",
+      "explanation": "A tad means a little bit."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "HAS",
+      "clue": "Owns",
+      "explanation": "Has is a form of have."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "MEW",
+      "clue": "Kitten's cry",
+      "explanation": "A mew is a soft cat's cry."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "WORK",
+      "clue": "Job",
+      "explanation": "Work is effort or employment."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ABRADE",
+      "clue": "Scrape away",
+      "explanation": "To abrade is to wear down by rubbing."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ENDS",
+      "clue": "Finishes",
+      "explanation": "The end is the final part."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "SANDBAR",
+      "clue": "Shoal",
+      "explanation": "A sandbar is a ridge of sand."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "ARC",
+      "clue": "Curved line",
+      "explanation": "An arc is part of the curve of a circle."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "NUT",
+      "clue": "Squirrel's snack",
+      "explanation": "A nut is a hard-shelled seed; also a bolt's partner."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "NICER",
+      "clue": "More pleasant",
+      "explanation": "Nicer means more agreeable."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ERUDITE",
+      "clue": "Scholarly",
+      "explanation": "Erudite means having great knowledge."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "DRINK",
+      "clue": "Beverage",
+      "explanation": "A drink is liquid refreshment."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "TAR",
+      "clue": "Sticky black road material",
+      "explanation": "Tar is a thick, black, sticky substance used to surface roads."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "SEAT",
+      "clue": "Parliamentary constituency",
+      "explanation": "A seat is a chair, or a place in parliament."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-23-medium",
+  "title": "Medium · Friday 23 July 2027",
+  "date": "2027-07-23",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ACT#ART",
+    "ALGAE#GEE",
+    "NARRATIVE",
+    "DUE#MET##",
+    "#DEW#NAY#",
+    "##MOD#TEA",
+    "SKEWERING",
+    "PEN#MOOSE",
+    "ANT#OWN##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AGREEMENT",
+      "clue": "Accord",
+      "explanation": "An agreement is a pact."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a road vehicle."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TEAM",
+      "clue": "Squad",
+      "explanation": "A team plays together."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "AGITATION",
+      "clue": "Nervous excitement",
+      "explanation": "Agitation is a state of anxiety or a stirring-up of feeling."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "REV",
+      "clue": "Rouse an engine",
+      "explanation": "To rev is to speed up an engine."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ALGAE",
+      "clue": "Pond scum",
+      "explanation": "Algae are simple plants that grow in water, like seaweed and pond scum."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "LAUD",
+      "clue": "Praise",
+      "explanation": "To laud is to extol."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "NARRATIVE",
+      "clue": "Story",
+      "explanation": "A narrative is an account of events."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "DUE",
+      "clue": "Owed",
+      "explanation": "Due means owed or expected at a certain time."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "MET",
+      "clue": "Came across",
+      "explanation": "Met is the past tense of meet."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "DEW",
+      "clue": "Morning moisture on grass",
+      "explanation": "Dew is water droplets that form on cool surfaces overnight."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "WOW",
+      "clue": "\"Amazing!\"",
+      "explanation": "Wow expresses surprise or admiration."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "NAY",
+      "clue": "No, old-style",
+      "explanation": "Nay means no."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "YENS",
+      "clue": "Yearnings",
+      "explanation": "Yens are longings."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "MOD",
+      "clue": "1960s style fan",
+      "explanation": "A mod was a stylish follower of 1960s British fashion."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "DEMO",
+      "clue": "Trial version of a song or game",
+      "explanation": "A demo is a demonstration recording or sample."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "SKEWERING",
+      "clue": "Spearing",
+      "explanation": "Skewering means piercing."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Health resort",
+      "explanation": "A spa offers treatments and relaxation."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "KEN",
+      "clue": "Range of knowledge",
+      "explanation": "Beyond your ken means outside what you know."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ROW",
+      "clue": "Line of seats, or a quarrel",
+      "explanation": "A row is a line; said differently, it's an argument."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "PEN",
+      "clue": "Writing tool",
+      "explanation": "A pen writes in ink."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "MOOSE",
+      "clue": "Large antlered deer",
+      "explanation": "A moose is the largest deer."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ANT",
+      "clue": "Picnic pest",
+      "explanation": "Ants are small insects that often find picnics."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "OWN",
+      "clue": "Possess",
+      "explanation": "To own is to have something as yours."
+    }
+  ]
+}

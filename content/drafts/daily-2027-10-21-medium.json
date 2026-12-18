@@ -6,238 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#ADD##AHA",
-    "ARROW#BED",
-    "NEIGHBORS",
-    "TAN#OUR##",
-    "#SKI#TIE#",
-    "##ACE#GAS",
-    "EMBELLISH",
-    "GAL#MONEY",
-    "ONE##WED#"
+    "#HOBO#SPA",
+    "SEPARATOR",
+    "PREDICATE",
+    "YEN#ERR##",
+    "###ONE###",
+    "##BUT#APE",
+    "ADORATION",
+    "HOLSTERED",
+    "ANT#EAST#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ADD",
+      "answer": "HOBO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "AREAS",
+      "answer": "HERE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "DRINKABLE",
+      "answer": "OPEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DOG",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "AHA",
+      "answer": "BAD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "ABORIGINE",
+      "answer": "ORIENTATE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "SPA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "HER",
+      "answer": "STAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "ADS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 7,
-      "direction": "ACROSS",
-      "answer": "ARROW",
+      "answer": "POT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "ANT",
+      "answer": "ARE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SEPARATOR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "WHO",
+      "answer": "SPY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "ACROSS",
-      "answer": "BED",
+      "direction": "DOWN",
+      "answer": "ACRE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "NEIGHBORS",
+      "answer": "PREDICATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "DOWN",
-      "answer": "BUT",
+      "direction": "ACROSS",
+      "answer": "YEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "TAN",
+      "answer": "ERR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "OUR",
+      "answer": "ONE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "OURS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "SKI",
+      "answer": "BUT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "BOLT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "APE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "ICE",
+      "answer": "AIRS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
-      "direction": "ACROSS",
-      "answer": "TIE",
+      "direction": "DOWN",
+      "answer": "POET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "EASED",
+      "answer": "END",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "ACE",
+      "answer": "ADORATION",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "AHA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "ELM",
+      "answer": "DON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "ACROSS",
-      "answer": "GAS",
+      "direction": "DOWN",
+      "answer": "TEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "SHY",
+      "direction": "ACROSS",
+      "answer": "HOLSTERED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "EMBELLISH",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 22,
-      "direction": "DOWN",
-      "answer": "EGO",
+      "answer": "ANT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
-      "direction": "DOWN",
-      "answer": "MAN",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 24,
-      "direction": "DOWN",
-      "answer": "LOW",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 25,
       "direction": "ACROSS",
-      "answer": "GAL",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "MONEY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 27,
-      "direction": "ACROSS",
-      "answer": "ONE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 28,
-      "direction": "ACROSS",
-      "answer": "WED",
+      "answer": "EAST",
       "clue": "",
       "explanation": ""
     }

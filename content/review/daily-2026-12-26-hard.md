@@ -39,7 +39,7 @@ S O O T H E █ S N I V E L
 | 27 | HEW | Chop | To hew is to cut with an axe. |
 | 28 | OWE | Be in debt | To owe is to have to pay. |
 | 30 | MOTE | Speck of dust | A mote is a tiny particle. |
-| 33 | ASHTRAY | Butt receptacle | An ashtray holds cigarette ash. |
+| 33 | ASHTRAY | Dish for cigarette ends | An ashtray holds cigarette ash. |
 | 37 | ERA | Historical period | An era is a long period of history, like the Victorian era. |
 | 38 | TRIO | Three musicians | A trio is a group of three. |
 | 39 | EMO | Angsty music genre | Emo is an emotional style of rock. |

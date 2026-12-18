@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-30-easy",
+  "title": "Easy · Friday 30 April 2027",
+  "date": "2027-04-30",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##RED",
+    "WEEDY",
+    "IMAGE",
+    "SIDES",
+    "TRY##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "READY",
+      "clue": "All set",
+      "explanation": "Ready means prepared."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DYES",
+      "clue": "Colours fabric",
+      "explanation": "To dye is to change the colour of something by soaking it."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "WEEDY",
+      "clue": "Scrawny",
+      "explanation": "Weedy means weak, or full of weeds."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "WIST",
+      "clue": "Knew, in old English",
+      "explanation": "Wist is an old past tense of wit."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "EMIR",
+      "clue": "Gulf ruler",
+      "explanation": "An emir is a Muslim ruler."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "IMAGE",
+      "clue": "Picture",
+      "explanation": "An image is a picture or likeness."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SIDES",
+      "clue": "Teams",
+      "explanation": "Sides are teams, or edges."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To try is to attempt something."
+    }
+  ]
+}

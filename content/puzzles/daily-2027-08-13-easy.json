@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-13-easy",
+  "title": "Easy · Friday 13 August 2027",
+  "date": "2027-08-13",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BAN#",
+    "ALLOT",
+    "POLIO",
+    "TOAST",
+    "#DYE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAN",
+      "clue": "Forbid",
+      "explanation": "To ban is to officially forbid something."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BLOOD",
+      "clue": "Red fluid",
+      "explanation": "Blood flows in veins."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALLAY",
+      "clue": "Calm",
+      "explanation": "To allay is to ease fears."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NOISE",
+      "clue": "Loud sound",
+      "explanation": "Noise is sound, especially an unpleasant one."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ALLOT",
+      "clue": "Share out",
+      "explanation": "To allot is to give out portions."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TOT",
+      "clue": "Little child",
+      "explanation": "A tot is a toddler."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "POLIO",
+      "clue": "Vaccine-beaten disease",
+      "explanation": "Polio is a viral disease."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TOAST",
+      "clue": "Grilled bread",
+      "explanation": "Toast is browned bread."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    }
+  ]
+}

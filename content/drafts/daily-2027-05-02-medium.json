@@ -6,224 +6,210 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "AND#LEG##",
-    "TEE#AROSE",
-    "ETERNALLY",
-    "##PAD#DOE",
-    "#TENSEST#",
-    "MAN#CAM##",
-    "OXIDATION",
-    "PINUP#TWO",
-    "##GEE#HER"
+    "AIM##GAP#",
+    "ICY##ABET",
+    "LET#DRONE",
+    "##HERALDS",
+    "GEOLOGIST",
+    "ATLASES##",
+    "SHOPS#HEW",
+    "PEGS##ERR",
+    "#RYE##DAY"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "AND",
+      "answer": "AIM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ATE",
+      "answer": "AIL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "NET",
+      "answer": "ICE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DEEPENING",
+      "answer": "MYTHOLOGY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "LEG",
+      "answer": "GAP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "LANDSCAPE",
+      "answer": "GARAGE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ERA",
+      "answer": "ABOLISHED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "GOLDSMITH",
+      "answer": "PENDS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "TEE",
+      "answer": "ICY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "AROSE",
+      "answer": "ABET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "SLOT",
+      "answer": "TEST",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
-      "direction": "DOWN",
-      "answer": "EYE",
+      "direction": "ACROSS",
+      "answer": "LET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "ETERNALLY",
+      "answer": "DRONE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "DROSS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
-      "direction": "DOWN",
-      "answer": "RAN",
+      "direction": "ACROSS",
+      "answer": "HERALDS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
-      "direction": "ACROSS",
-      "answer": "PAD",
+      "direction": "DOWN",
+      "answer": "ELAPSE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "DOE",
+      "answer": "GEOLOGIST",
       "clue": "",
       "explanation": ""
     },
     {
-      "number": 15,
-      "direction": "ACROSS",
-      "answer": "TENSEST",
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "GASP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "TAXI",
+      "answer": "ETHER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
-      "direction": "DOWN",
-      "answer": "EAT",
+      "direction": "ACROSS",
+      "answer": "ATLASES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "MAN",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 17,
-      "direction": "DOWN",
-      "answer": "MOP",
+      "answer": "SHOPS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "CAM",
+      "answer": "HEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
-      "direction": "ACROSS",
-      "answer": "OXIDATION",
+      "direction": "DOWN",
+      "answer": "ERA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "DUE",
+      "answer": "WRY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "OWE",
+      "direction": "ACROSS",
+      "answer": "PEGS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
-      "direction": "DOWN",
-      "answer": "NOR",
+      "direction": "ACROSS",
+      "answer": "ERR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "PINUP",
+      "answer": "RYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "TWO",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 25,
-      "direction": "ACROSS",
-      "answer": "GEE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "HER",
+      "answer": "DAY",
       "clue": "",
       "explanation": ""
     }

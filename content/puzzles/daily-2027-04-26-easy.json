@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-26-easy",
+  "title": "Easy · Monday 26 April 2027",
+  "date": "2027-04-26",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BAN#",
+    "ARROW",
+    "RADIO",
+    "KIOSK",
+    "#DRY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAN",
+      "clue": "Forbid",
+      "explanation": "To ban is to officially forbid something."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BRAID",
+      "clue": "Plait",
+      "explanation": "A braid is woven hair."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ARDOR",
+      "clue": "Great enthusiasm or passion",
+      "explanation": "Ardor (ardour in British spelling) means strong feeling or eagerness."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NOISY",
+      "clue": "Loud",
+      "explanation": "Noisy means making a lot of noise."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ARROW",
+      "clue": "Archer's missile",
+      "explanation": "An arrow is shot from a bow."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ARK",
+      "clue": "Noah's boat",
+      "explanation": "The ark carried animals two by two."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "WOK",
+      "clue": "Stir-fry pan",
+      "explanation": "A wok is a round pan."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "RADIO",
+      "clue": "Wireless set",
+      "explanation": "A radio plays broadcasts."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "KIOSK",
+      "clue": "Newsstand",
+      "explanation": "A kiosk is a small booth."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    }
+  ]
+}

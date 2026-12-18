@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-14-easy",
+  "title": "Easy · Friday 14 May 2027",
+  "date": "2027-05-14",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "EAT##",
+    "DROSS",
+    "GENIE",
+    "EAGLE",
+    "##SON"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Dine",
+      "explanation": "To eat is to have food."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TONGS",
+      "clue": "Barbecue grabbers",
+      "explanation": "Tongs pick things up."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DROSS",
+      "clue": "Rubbish",
+      "explanation": "Dross is worthless matter."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SILO",
+      "clue": "Grain store",
+      "explanation": "A silo stores grain."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SEEN",
+      "clue": "Spotted",
+      "explanation": "Seen is the past participle of see."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "GENIE",
+      "clue": "Granter of three wishes",
+      "explanation": "A genie is a spirit, often from a lamp, who grants wishes."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EAGLE",
+      "clue": "Bird of prey",
+      "explanation": "The eagle is a large hunting bird."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SON",
+      "clue": "Male child",
+      "explanation": "A son is someone's male child."
+    }
+  ]
+}

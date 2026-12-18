@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-17-easy",
+  "title": "Easy · Wednesday 17 March 2027",
+  "date": "2027-03-17",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#PLEA",
+    "#ROAR",
+    "MIDST",
+    "EDGE#",
+    "NEED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "PRIDE",
+      "clue": "Group of lions",
+      "explanation": "A pride is a lion family; also self-respect."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LODGE",
+      "clue": "Ski cabin",
+      "explanation": "A lodge is a small house."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EASED",
+      "clue": "Made less painful",
+      "explanation": "Eased means made easier or less severe."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Painting or sculpture",
+      "explanation": "Art is creative work like painting, drawing or sculpture."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ROAR",
+      "clue": "Lion's sound",
+      "explanation": "A roar is a loud, deep sound, like a lion's."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "MIDST",
+      "clue": "Middle",
+      "explanation": "In the midst means in the middle."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "NEED",
+      "clue": "Require",
+      "explanation": "To need is to require."
+    }
+  ]
+}

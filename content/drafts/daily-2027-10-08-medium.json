@@ -6,15 +6,15 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "DIE##BOW#",
-    "ACT#EERIE",
-    "BEHOLDING",
-    "##INK#GOO",
-    "#ACE#HIS#",
-    "OVA#BAN##",
-    "POLLUTANT",
-    "TILES#TOE",
-    "#DYE##ERA"
+    "DIE##WAS#",
+    "OLD#BANAL",
+    "ELUCIDATE",
+    "##CAT#TIE",
+    "#WAR#CON#",
+    "PAT#GUM##",
+    "ANIMATION",
+    "SNOOP#EWE",
+    "#AND##SET"
   ],
   "clues": [
     {
@@ -27,217 +27,217 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "DAB",
+      "answer": "DOE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ICE",
+      "answer": "ILL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "ETHICALLY",
+      "answer": "EDUCATION",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "BOW",
+      "answer": "WAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "BED",
+      "answer": "WAD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ORIGINATE",
+      "answer": "ANATOMIES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "WINOS",
+      "answer": "SATIN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "ACT",
+      "answer": "OLD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "EERIE",
+      "answer": "BANAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "ELK",
+      "answer": "BIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "EGO",
+      "answer": "LEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "BEHOLDING",
+      "answer": "ELUCIDATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "ONE",
+      "answer": "CAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "INK",
+      "answer": "CAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "GOO",
+      "answer": "TIE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "ACE",
+      "answer": "WAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "DOWN",
-      "answer": "AVOID",
+      "answer": "WANNA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "HIS",
+      "answer": "CON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "HAT",
+      "answer": "CUT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "OVA",
+      "answer": "PAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "OPT",
+      "answer": "PAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "BAN",
+      "answer": "GUM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "BUS",
+      "answer": "GAP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "POLLUTANT",
+      "answer": "ANIMATION",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "LEE",
+      "answer": "MOD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "NOR",
+      "answer": "OWE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "TEA",
+      "answer": "NET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "TILES",
+      "answer": "SNOOP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "TOE",
+      "answer": "EWE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "DYE",
+      "answer": "AND",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "ERA",
+      "answer": "SET",
       "clue": "",
       "explanation": ""
     }

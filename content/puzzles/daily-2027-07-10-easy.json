@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-10-easy",
+  "title": "Easy · Saturday 10 July 2027",
+  "date": "2027-07-10",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "DID##",
+    "ADORE",
+    "BELOW",
+    "SALVE",
+    "##YES"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DID",
+      "clue": "Carried out",
+      "explanation": "Did is the past of do."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DABS",
+      "clue": "Light touches",
+      "explanation": "Dabs are pats."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Thought or plan",
+      "explanation": "An idea is a thought or suggestion."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DOLLY",
+      "clue": "Toy figure",
+      "explanation": "A dolly is a doll."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ADORE",
+      "clue": "Love deeply",
+      "explanation": "To adore is to love or admire greatly."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ROVE",
+      "clue": "Wander",
+      "explanation": "To rove is to roam."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EWES",
+      "clue": "Mother sheep",
+      "explanation": "Ewes are female sheep."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BELOW",
+      "clue": "Underneath",
+      "explanation": "Below means lower than or under."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SALVE",
+      "clue": "Ointment",
+      "explanation": "A salve soothes."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    }
+  ]
+}

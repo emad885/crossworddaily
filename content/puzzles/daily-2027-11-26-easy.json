@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-26-easy",
+  "title": "Easy · Friday 26 November 2027",
+  "date": "2027-11-26",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#FOR#",
+    "ARRAY",
+    "SIDLE",
+    "KEELS",
+    "#DRY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FOR",
+      "clue": "In favour of",
+      "explanation": "For can mean supporting something, as in \"votes for\"."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FRIED",
+      "clue": "Cooked in oil",
+      "explanation": "Fried food is cooked in hot fat or oil."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ORDER",
+      "clue": "Ask for a meal",
+      "explanation": "To order is to request food, or to give a command."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RALLY",
+      "clue": "Long tennis exchange",
+      "explanation": "A rally is a series of shots in tennis, or a big gathering."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ARRAY",
+      "clue": "Impressive range or display",
+      "explanation": "An array is an ordered arrangement or a wide selection."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ASK",
+      "clue": "Enquire",
+      "explanation": "To ask is to put a question."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "SIDLE",
+      "clue": "Edge along sideways",
+      "explanation": "To sidle is to move sideways, often secretly."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "KEELS",
+      "clue": "Boat bottoms",
+      "explanation": "Keels run along hulls."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    }
+  ]
+}

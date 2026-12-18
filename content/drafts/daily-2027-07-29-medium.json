@@ -6,238 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#ADD##HOW",
-    "LIEU#GENE",
-    "IDLE#AXED",
-    "FEE#VIA##",
-    "ESTRANGES",
-    "##ION#OVA",
-    "MEOW#ANEW",
-    "URNS#MARS",
-    "GAS##PLY#"
+    "BAN##BALL",
+    "AGO#BELIE",
+    "REWRITING",
+    "###AGREE#",
+    "#ARM#AND#",
+    "#LORRY###",
+    "LIMOUSINE",
+    "EVADE#CAW",
+    "TENS##EYE"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ADD",
+      "answer": "BAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "AIDES",
+      "answer": "BAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "DELETIONS",
+      "answer": "AGE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DUE",
+      "answer": "NOW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "HOW",
+      "answer": "BALL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "HEXAGONAL",
+      "answer": "BETRAYS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ONE",
+      "answer": "ALIEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "WED",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 7,
-      "direction": "ACROSS",
-      "answer": "LIEU",
+      "answer": "LINED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "LIFE",
+      "answer": "LEG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "GENE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 8,
-      "direction": "DOWN",
-      "answer": "GAIN",
+      "answer": "AGO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "IDLE",
+      "answer": "BELIE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "BIG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "AXED",
+      "answer": "REWRITING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "ACROSS",
-      "answer": "FEE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 12,
-      "direction": "ACROSS",
-      "answer": "VIA",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 12,
       "direction": "DOWN",
-      "answer": "VAN",
+      "answer": "RAMRODS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "AGREE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "ESTRANGES",
+      "answer": "ARM",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "ALIVE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "DOWN",
-      "answer": "ROWS",
+      "answer": "ROMAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
-      "direction": "DOWN",
-      "answer": "EVERY",
+      "direction": "ACROSS",
+      "answer": "AND",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
-      "direction": "DOWN",
-      "answer": "SAWS",
+      "direction": "ACROSS",
+      "answer": "LORRY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
-      "direction": "ACROSS",
-      "answer": "ION",
+      "direction": "DOWN",
+      "answer": "RUE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "OVA",
+      "answer": "LIMOUSINE",
       "clue": "",
       "explanation": ""
     },
     {
-      "number": 19,
-      "direction": "ACROSS",
-      "answer": "MEOW",
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "LET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "MUG",
+      "answer": "ICE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "ERA",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 21,
-      "direction": "ACROSS",
-      "answer": "ANEW",
+      "answer": "NAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "AMP",
+      "answer": "EWE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "URNS",
+      "answer": "EVADE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "MARS",
+      "answer": "CAW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "GAS",
+      "answer": "TENS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "PLY",
+      "answer": "EYE",
       "clue": "",
       "explanation": ""
     }

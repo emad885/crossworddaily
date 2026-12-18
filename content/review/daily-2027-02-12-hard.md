@@ -48,7 +48,7 @@ O R D E R █ █ B E R R Y █
 | 48 | PENCE | Pennies | Pence is the plural of penny. |
 | 49 | TUREENS | Soup bowls | Tureens are deep serving dishes. |
 | 50 | ORDER | Ask for a meal | To order is to request food, or to give a command. |
-| 51 | BERRY | Strawberry or blackberry | A berry is a small juicy fruit. |
+| 51 | BERRY | Small juicy fruit | A berry is a small juicy fruit. |
 
 ## Down
 

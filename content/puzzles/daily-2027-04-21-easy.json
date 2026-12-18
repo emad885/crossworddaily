@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-21-easy",
+  "title": "Easy · Wednesday 21 April 2027",
+  "date": "2027-04-21",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#CAN#",
+    "HOBOS",
+    "AVAIL",
+    "MESSY",
+    "#SHE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CAN",
+      "clue": "Tin",
+      "explanation": "A can is a metal container."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "COVES",
+      "clue": "Little bays",
+      "explanation": "Coves are small inlets."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ABASH",
+      "clue": "Embarrass",
+      "explanation": "To abash is to make someone feel embarrassed."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NOISE",
+      "clue": "Loud sound",
+      "explanation": "Noise is sound, especially an unpleasant one."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HOBOS",
+      "clue": "Drifters",
+      "explanation": "Hobos travel looking for work."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HAM",
+      "clue": "Over-the-top actor",
+      "explanation": "Ham is cured pork; a ham overacts."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning",
+      "explanation": "Sly means clever in a sneaky way, like a fox."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "AVAIL",
+      "clue": "To no ___ (without success)",
+      "explanation": "\"To no avail\" means without any useful result."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "MESSY",
+      "clue": "Untidy",
+      "explanation": "Messy means disordered."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SHE",
+      "clue": "Her",
+      "explanation": "She is a female pronoun."
+    }
+  ]
+}

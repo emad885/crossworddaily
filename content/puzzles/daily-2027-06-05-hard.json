@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-05-hard",
+  "title": "Hard · Saturday 5 June 2027",
+  "date": "2027-06-05",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "EAT#AGO##RODE",
+    "DRILLED#RENEW",
+    "IMBIBED#ACUTE",
+    "TOIL####WISER",
+    "ORATORIO#PECS",
+    "RYE#WISPIEST#",
+    "####NOSED####",
+    "#MOISTURE#BAH",
+    "DARN#SEASHORE",
+    "UNITE####IOTA",
+    "SUGAR#SPOTTER",
+    "TRICE#ERASERS",
+    "SENT##TOR#EYE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "EDITOR",
+      "clue": "Newspaper boss",
+      "explanation": "An editor oversees content."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ARMORY",
+      "clue": "Arsenal, in the US",
+      "explanation": "An armory stores weapons."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TIBIAE",
+      "clue": "Shinbones",
+      "explanation": "Tibiae is the plural of tibia."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ALB",
+      "clue": "White vestment",
+      "explanation": "An alb is a priest's robe."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "RODE",
+      "clue": "Went by horse",
+      "explanation": "Rode is the past of ride."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "RECIPE",
+      "clue": "Formula",
+      "explanation": "A recipe gives cooking steps."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ONUSES",
+      "clue": "Burdens",
+      "explanation": "Onuses are responsibilities."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "DETECT",
+      "clue": "Discover",
+      "explanation": "To detect is to notice."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "EWERS",
+      "clue": "Large jugs",
+      "explanation": "Ewers are wide-mouthed pitchers."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "DRILLED",
+      "clue": "Bored",
+      "explanation": "Drilled means made holes, or trained."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "LILT",
+      "clue": "Cadence",
+      "explanation": "A lilt is a rise and fall of voice."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "RENEW",
+      "clue": "Extend, like a library book",
+      "explanation": "To renew is to extend or make new again."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "RAW",
+      "clue": "Uncooked",
+      "explanation": "Raw means not cooked."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "IMBIBED",
+      "clue": "Drank",
+      "explanation": "Imbibed means consumed."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ACUTE",
+      "clue": "Sharp or severe",
+      "explanation": "Acute means sharp or intense; an acute angle is less than 90 degrees."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "TOIL",
+      "clue": "Hard work",
+      "explanation": "Toil is long, tiring work."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "WISER",
+      "clue": "More sensible",
+      "explanation": "Wiser means more wise."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ORATORIO",
+      "clue": "Choral work",
+      "explanation": "An oratorio is a sacred piece."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "OWNS",
+      "clue": "Possesses",
+      "explanation": "Owns is a form of own."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "RIOTS",
+      "clue": "Disturbances",
+      "explanation": "Riots are violent protests."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ISSUE",
+      "clue": "Edition",
+      "explanation": "An issue is an edition, or a problem."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "OPERA",
+      "clue": "Sung drama",
+      "explanation": "An opera tells a story through music."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "PECS",
+      "clue": "Chest muscles",
+      "explanation": "Pecs are pectorals."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "WISPIEST",
+      "clue": "Thinnest",
+      "explanation": "Wispiest means most wispy."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "IDES",
+      "clue": "March 15, in old Rome",
+      "explanation": "The Ides of March was the day Caesar was killed."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "NOSED",
+      "clue": "Pried",
+      "explanation": "Nosed means snooped."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "MOISTURE",
+      "clue": "Dampness",
+      "explanation": "Moisture is wetness."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "MANURE",
+      "clue": "Fertiliser",
+      "explanation": "Manure is dung used on fields."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "ORIGIN",
+      "clue": "Source",
+      "explanation": "The origin is where something began."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "INTACT",
+      "clue": "Whole",
+      "explanation": "Intact means undamaged."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "BAH",
+      "clue": "\"Humbug!\"",
+      "explanation": "Bah expresses scorn."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "BOOTEE",
+      "clue": "Baby's sock",
+      "explanation": "A bootee is a knitted shoe."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ARTERY",
+      "clue": "Main road",
+      "explanation": "An artery carries blood, or traffic."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "HEARSE",
+      "clue": "Funeral vehicle",
+      "explanation": "A hearse carries a coffin."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "DARN",
+      "clue": "Mend",
+      "explanation": "To darn is to sew a hole."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "DUSTS",
+      "clue": "Wipes",
+      "explanation": "To dust is to clean."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "SEASHORE",
+      "clue": "Beach",
+      "explanation": "The seashore is the coast."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "HITS",
+      "clue": "Chart successes",
+      "explanation": "Hits are popular songs; also blows."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "UNITE",
+      "clue": "Join forces",
+      "explanation": "To unite is to come together."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "IOTA",
+      "clue": "Smallest amount",
+      "explanation": "An iota is a tiny amount; also a Greek letter."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "SUGAR",
+      "clue": "Sweetener",
+      "explanation": "Sugar is sweet."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "SPOTTER",
+      "clue": "Observer",
+      "explanation": "A spotter watches."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "OAR",
+      "clue": "Rowing blade",
+      "explanation": "An oar propels a rowing boat."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "TRICE",
+      "clue": "Instant",
+      "explanation": "In a trice means quickly."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ERASERS",
+      "clue": "Rubbers, in the US",
+      "explanation": "Erasers remove pencil marks."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "SENT",
+      "clue": "Dispatched",
+      "explanation": "Sent is the past of send."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "TOR",
+      "clue": "Rocky hilltop",
+      "explanation": "A tor is a rocky peak, especially on Dartmoor."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    }
+  ]
+}

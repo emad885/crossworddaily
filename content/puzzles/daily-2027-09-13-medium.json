@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-13-medium",
+  "title": "Medium · Monday 13 September 2027",
+  "date": "2027-09-13",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "BET##HIT#",
+    "AVOW#IDEA",
+    "RELEASING",
+    "#NERD#ODE",
+    "##REALM##",
+    "AHA#GOAD#",
+    "RETREATED",
+    "TREE#MIME",
+    "#ODD##COW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BET",
+      "clue": "Wager",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BAR",
+      "clue": "Chocolate unit",
+      "explanation": "A bar is a solid block, like chocolate; it is also a pub counter."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EVEN",
+      "clue": "Like 2, 4 or 6",
+      "explanation": "Even numbers can be divided exactly by two."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TOLERATED",
+      "clue": "Put up with",
+      "explanation": "Tolerated means allowed."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HIT",
+      "clue": "Chart-topper",
+      "explanation": "A hit is a successful song, film or show."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His shows something belongs to a man or boy."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "IDIOMATIC",
+      "clue": "Natural-sounding",
+      "explanation": "Idiomatic means using natural phrases."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TEND",
+      "clue": "Look after",
+      "explanation": "To tend is to care for."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AVOW",
+      "clue": "Declare openly",
+      "explanation": "To avow is to state openly."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "WERE",
+      "clue": "\"If I ___ you...\"",
+      "explanation": "Were is a past form of \"to be\"."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "RELEASING",
+      "clue": "Freeing",
+      "explanation": "Releasing means letting go."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ADAGE",
+      "clue": "Proverb",
+      "explanation": "An adage is a traditional saying."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "NERD",
+      "clue": "Geek",
+      "explanation": "A nerd is an enthusiast."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "REALM",
+      "clue": "Kingdom",
+      "explanation": "A realm is a kingdom or field."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "LOAM",
+      "clue": "Rich soil",
+      "explanation": "Loam is fertile soil."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "HERO",
+      "clue": "Champion",
+      "explanation": "A hero is admired for courage."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "GOAD",
+      "clue": "Prod",
+      "explanation": "To goad is to provoke."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "DEMO",
+      "clue": "Trial version of a song or game",
+      "explanation": "A demo is a demonstration recording or sample."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "RETREATED",
+      "clue": "Withdrew",
+      "explanation": "Retreated means moved back."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "DEW",
+      "clue": "Morning moisture on grass",
+      "explanation": "Dew is water droplets that form on cool surfaces overnight."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "TREE",
+      "clue": "Oak or elm",
+      "explanation": "A tree is a large woody plant."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "MIME",
+      "clue": "Silent act",
+      "explanation": "Mime uses gestures."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "COW",
+      "clue": "Milk producer",
+      "explanation": "A cow is a female cattle animal."
+    }
+  ]
+}

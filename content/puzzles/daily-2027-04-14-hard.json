@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-14-hard",
+  "title": "Hard · Wednesday 14 April 2027",
+  "date": "2027-04-14",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "FRANC#DUN#CAP",
+    "LEMUR#IRE#OWE",
+    "EMBRYONIC#NEW",
+    "AILS#PECKED##",
+    "#TEEMED##QUAY",
+    "###MEN##SUITE",
+    "SMEARS#SLATES",
+    "EERIE##TOT###",
+    "THUD##ARGOTS#",
+    "##PSEUDO#REAP",
+    "ROT#WRAPPINGS",
+    "HIE#EGG#EASES",
+    "OLD#SEE#ALERT"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FRANC",
+      "clue": "Old French money",
+      "explanation": "The franc was France's currency."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FLEA",
+      "clue": "Jumping pest",
+      "explanation": "A flea is a tiny insect."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "REMIT",
+      "clue": "Area of responsibility",
+      "explanation": "A remit is the scope of a job."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "AMBLE",
+      "clue": "Mosey",
+      "explanation": "To amble is to walk at a slow, relaxed pace."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "NURSEMAIDS",
+      "clue": "Nannies",
+      "explanation": "Nursemaids look after children."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "CRY",
+      "clue": "Shed tears",
+      "explanation": "To cry is to weep."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "DUN",
+      "clue": "Greyish brown",
+      "explanation": "Dun is a dull brown colour; to dun is to demand payment."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "DINED",
+      "clue": "Ate",
+      "explanation": "Dined means had dinner."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "URIC",
+      "clue": "___ acid",
+      "explanation": "Uric acid is found in the body."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "NECK",
+      "clue": "Gall",
+      "explanation": "Neck is cheek; also part of the body."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "CAP",
+      "clue": "Peaked hat",
+      "explanation": "A cap is a soft hat; also a lid."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "CONDUIT",
+      "clue": "Channel",
+      "explanation": "A conduit carries water or cables."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "AWE",
+      "clue": "Wonder mixed with respect",
+      "explanation": "Awe is a feeling of amazement."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "PEW",
+      "clue": "Church bench",
+      "explanation": "A pew is a church seat."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "LEMUR",
+      "clue": "Madagascan primate",
+      "explanation": "A lemur has a ringed tail."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "OWE",
+      "clue": "Be in debt",
+      "explanation": "To owe is to have to pay."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "EMBRYONIC",
+      "clue": "Undeveloped",
+      "explanation": "Embryonic means at an early stage."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "OPENS",
+      "clue": "Unlocks",
+      "explanation": "To open is to make something not closed."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "AILS",
+      "clue": "Is under the weather",
+      "explanation": "To ail is to be unwell."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "PECKED",
+      "clue": "Nibbled",
+      "explanation": "Pecked means struck with a beak."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "EQUATORIAL",
+      "clue": "Tropical",
+      "explanation": "Equatorial means near the equator."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "TEEMED",
+      "clue": "Poured",
+      "explanation": "Teemed means rained heavily."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "MERE",
+      "clue": "Only",
+      "explanation": "Mere means nothing more than."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "QUAY",
+      "clue": "Wharf",
+      "explanation": "A quay is a landing place."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "SUITE",
+      "clue": "Hotel rooms",
+      "explanation": "A suite is a set of rooms."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "SLOG",
+      "clue": "Hard work",
+      "explanation": "A slog is a long tiring task."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "SMEARS",
+      "clue": "Slanders",
+      "explanation": "Smears are damaging accusations."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "MEH",
+      "clue": "Unenthusiastic grunt",
+      "explanation": "Meh expresses indifference."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ERUPTED",
+      "clue": "Exploded",
+      "explanation": "Erupted means burst forth."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "SLATES",
+      "clue": "Lists of candidates",
+      "explanation": "Slates are lists, or roofing stones."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "STROP",
+      "clue": "Razor strap",
+      "explanation": "A strop sharpens; also a sulk."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "EERIE",
+      "clue": "Spooky",
+      "explanation": "Eerie means strange and frightening."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "TOT",
+      "clue": "Small child",
+      "explanation": "A tot is a toddler; also a small drink."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "THUD",
+      "clue": "Thump",
+      "explanation": "A thud is a dull sound."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "ARGOTS",
+      "clue": "Slangs",
+      "explanation": "Argots are slangs."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ADAGE",
+      "clue": "Old saw",
+      "explanation": "An adage is a traditional saying, like \"more haste, less speed\"."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "TENSE",
+      "clue": "On edge",
+      "explanation": "Tense means stressed, or a verb form."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "SAGER",
+      "clue": "Wiser",
+      "explanation": "Sager means more sage."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "PSEUDO",
+      "clue": "Fake",
+      "explanation": "Pseudo means sham."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "EWES",
+      "clue": "Female sheep",
+      "explanation": "Ewes are mother sheep."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "URGE",
+      "clue": "Impulse",
+      "explanation": "An urge is a strong desire."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "REAP",
+      "clue": "Harvest",
+      "explanation": "To reap is to gather a crop."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "PSST",
+      "clue": "\"Over here, quietly!\"",
+      "explanation": "Psst is used to get attention discreetly."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ROT",
+      "clue": "Decay",
+      "explanation": "To rot is to decompose."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "RHO",
+      "clue": "Greek letter after pi",
+      "explanation": "Rho is the 17th letter of the Greek alphabet."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "WRAPPINGS",
+      "clue": "Packaging",
+      "explanation": "Wrappings cover."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "HIE",
+      "clue": "Hasten",
+      "explanation": "To hie is to hurry."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "EASES",
+      "clue": "Relieves",
+      "explanation": "To ease is to soothe."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "ALERT",
+      "clue": "Wide awake",
+      "explanation": "Alert means watchful; an alert is also a warning."
+    }
+  ]
+}

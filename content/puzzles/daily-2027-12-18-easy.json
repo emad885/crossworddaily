@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-18-easy",
+  "title": "Easy · Saturday 18 December 2027",
+  "date": "2027-12-18",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALL##",
+    "SIEVE",
+    "KNEEL",
+    "SECTS",
+    "##HOE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Everything",
+      "explanation": "All means the whole amount."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ASKS",
+      "clue": "Enquires",
+      "explanation": "To ask is to question."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LINE",
+      "clue": "Queue",
+      "explanation": "A line is a row."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LEECH",
+      "clue": "Bloodsucker",
+      "explanation": "A leech is a worm, or a hanger-on."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SIEVE",
+      "clue": "Strainer",
+      "explanation": "A sieve sifts flour."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "VETO",
+      "clue": "Block",
+      "explanation": "A veto is a ban."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "KNEEL",
+      "clue": "Genuflect",
+      "explanation": "To kneel is to bend."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SECTS",
+      "clue": "Factions",
+      "explanation": "Sects are groups."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "HOE",
+      "clue": "Garden tool",
+      "explanation": "A hoe weeds."
+    }
+  ]
+}

@@ -27,5 +27,5 @@ N O D E S
 | 1 | TIN | Metal element with the symbol Sn | Tin is a metal; its symbol Sn comes from its Latin name, stannum. |
 | 2 | AROSE | Got out of bed | Arose is the past tense of arise. |
 | 3 | CODED | Written as a computer program | Coded means written in code. |
-| 4 | KNEED | Hit with a knee | Kneed means struck with the knee. |
+| 4 | KNEED | Struck with a leg joint | Kneed means struck with the knee. |
 | 7 | SKY | It's blue because sunlight scatters | Air scatters blue light more than red, so the sky looks blue. |

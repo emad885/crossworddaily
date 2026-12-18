@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-24-easy",
+  "title": "Easy · Wednesday 24 November 2027",
+  "date": "2027-11-24",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BAN#",
+    "RIGOR",
+    "ABATE",
+    "PLIED",
+    "#END#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAN",
+      "clue": "Forbid",
+      "explanation": "To ban is to officially forbid something."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BIBLE",
+      "clue": "Holy book",
+      "explanation": "The Bible is the Christian scripture; also an essential guide."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AGAIN",
+      "clue": "One more time",
+      "explanation": "Again means once more."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NOTED",
+      "clue": "Famous",
+      "explanation": "Noted means well known."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "RIGOR",
+      "clue": "Strictness, in the US",
+      "explanation": "Rigor is thoroughness."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "RAP",
+      "clue": "Knock",
+      "explanation": "A rap is a tap."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ABATE",
+      "clue": "Ease off",
+      "explanation": "To abate is to lessen."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PLIED",
+      "clue": "Worked at, as a trade",
+      "explanation": "Plied means practised."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end is the final part of something."
+    }
+  ]
+}

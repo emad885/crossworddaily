@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-31-hard",
+  "title": "Hard · Saturday 31 July 2027",
+  "date": "2027-07-31",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#NIGHT##APPLE",
+    "VENEERS#BROOD",
+    "ABSTAIN#YOUNG",
+    "NUT#ROOTS#TEE",
+    "#LAD#SWAM####",
+    "SOLO###PALATE",
+    "PULSES#SLICER",
+    "ASSERT###SCAR",
+    "####ROAD#TOR#",
+    "ATE#APRON#SOD",
+    "GIVEN#ELECTOR",
+    "EMEND#ALCHEMY",
+    "SENDS##SKIDS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "NIGHT",
+      "clue": "Darkness",
+      "explanation": "Night is after dark."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "NEBULOUS",
+      "clue": "Vague",
+      "explanation": "Nebulous means hazy."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INSTALLS",
+      "clue": "Sets up",
+      "explanation": "To install is to fit."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "GET",
+      "clue": "Obtain",
+      "explanation": "To get is to receive or acquire."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HEAR",
+      "clue": "Catch",
+      "explanation": "To hear is to perceive sound."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TRIOS",
+      "clue": "Threesomes",
+      "explanation": "Trios are groups of three."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "APPLE",
+      "clue": "Fruit that \"keeps the doctor away\"",
+      "explanation": "\"An apple a day keeps the doctor away\" is a famous saying."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ABYSMAL",
+      "clue": "Dreadful",
+      "explanation": "Abysmal means extremely bad."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "POUT",
+      "clue": "Sulky face",
+      "explanation": "A pout is a pushed-out lip in sulking."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "LONE",
+      "clue": "Solitary",
+      "explanation": "Lone means single or by itself."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "VENEERS",
+      "clue": "Facades",
+      "explanation": "Veneers are thin coverings."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "VAN",
+      "clue": "Delivery vehicle",
+      "explanation": "A van carries goods."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "SNOW",
+      "clue": "Winter flakes",
+      "explanation": "Snow is frozen water falling as flakes."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "BROOD",
+      "clue": "Mope",
+      "explanation": "To brood is to sulk; a brood is offspring."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ABSTAIN",
+      "clue": "Refrain",
+      "explanation": "To abstain is to hold back."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "YOUNG",
+      "clue": "Not old",
+      "explanation": "Young means at an early stage of life."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "NUT",
+      "clue": "Squirrel's snack",
+      "explanation": "A nut is a hard-shelled seed; also a bolt's partner."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ROOTS",
+      "clue": "Origins",
+      "explanation": "Roots are underground parts, or heritage."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "TAPS",
+      "clue": "Faucets",
+      "explanation": "Taps release water."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "LAD",
+      "clue": "Young fellow",
+      "explanation": "A lad is a boy."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "DOSE",
+      "clue": "Measured amount",
+      "explanation": "A dose is a quantity of medicine."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "SWAM",
+      "clue": "Did lengths",
+      "explanation": "Swam is the past of swim."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "SOLO",
+      "clue": "Done alone",
+      "explanation": "A solo is a performance by one person."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "PALATE",
+      "clue": "Sense of taste",
+      "explanation": "The palate is taste, or the mouth's roof."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "LIST",
+      "clue": "Lean, as a ship",
+      "explanation": "A list is a tilt; also a series of items."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ACCOSTED",
+      "clue": "Waylaid",
+      "explanation": "Accosted means approached aggressively."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "TEAROOMS",
+      "clue": "Cafés",
+      "explanation": "Tearooms serve tea."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "PULSES",
+      "clue": "Lentils and beans",
+      "explanation": "Pulses are legumes, or beats."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ERRANDS",
+      "clue": "Chores",
+      "explanation": "Errands are short trips."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "STOP",
+      "clue": "Halt",
+      "explanation": "To stop is to come to an end."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "SLICER",
+      "clue": "Bread cutter",
+      "explanation": "A slicer cuts slices."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ASSERT",
+      "clue": "Claim",
+      "explanation": "To assert is to declare."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SCAR",
+      "clue": "Mark from a healed wound",
+      "explanation": "A scar remains after a cut heals."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "ROAD",
+      "clue": "Street",
+      "explanation": "A road is a route for vehicles."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "DOLLS",
+      "clue": "Toy figures",
+      "explanation": "Dolls are playthings."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "TOR",
+      "clue": "Rocky hilltop",
+      "explanation": "A tor is a rocky peak, especially on Dartmoor."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "AGES",
+      "clue": "A very long time, informally",
+      "explanation": "\"It took ages\" means it took a very long time."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "TIME",
+      "clue": "Clock reading",
+      "explanation": "Time is measured by clocks."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "EVEN",
+      "clue": "Like 2, 4 or 6",
+      "explanation": "Even numbers can be divided exactly by two."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "APRON",
+      "clue": "Pinny",
+      "explanation": "An apron protects clothes."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "NECK",
+      "clue": "Gall",
+      "explanation": "Neck is cheek; also part of the body."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "SOD",
+      "clue": "Turf",
+      "explanation": "Sod is grass with soil attached."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "GIVEN",
+      "clue": "Presented as a gift",
+      "explanation": "Given is the past participle of give."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ELECTOR",
+      "clue": "Voter",
+      "explanation": "An elector votes."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "EMEND",
+      "clue": "Correct, as a text",
+      "explanation": "To emend is to edit."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ALCHEMY",
+      "clue": "Lead-into-gold art",
+      "explanation": "Alchemy was early chemistry."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "SENDS",
+      "clue": "Dispatches",
+      "explanation": "To send is to post."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "SKIDS",
+      "clue": "Slides",
+      "explanation": "Skids are slips."
+    }
+  ]
+}

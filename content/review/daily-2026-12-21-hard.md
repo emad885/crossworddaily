@@ -3,87 +3,85 @@
 `daily-2026-12-21-hard` · HARD · 13×13
 
 ```
-A L L █ █ T U B E █ B E E
-L E I █ C E S A R E A N S
-L A M █ H E A D R E S T S
-E D I T I N G █ █ L I R A
-G E N E █ S E A T █ N A Y
-E R G S █ █ █ G R A S P █
-█ █ █ T O O █ E Y E █ █ █
-█ R E S I N █ █ █ R A M P
-H E R █ L E F T █ I D E A
-A T O P █ █ R E R E A D S
-V I D E O T A P E █ P I T
-E N E R V A T E D █ T A R
-S A D █ A P S E █ █ S L Y
+A R E █ A P T █ █ A L L █
+I O N █ B E A U █ R E A P
+D E V E L O P S █ M U T E
+█ S Y N O P S E S █ K E N
+█ █ █ S O L █ █ A R E N A
+A S S U M E S █ W O M E N
+S T I R █ S A T █ D I S C
+S A N E R █ D I S E A S E
+A N I S E █ █ R A N █ █ █
+I D S █ D E T E N T E S █
+L O T S █ L O D E S T A R
+S U E T █ K E E L █ C R Y
+█ T R Y █ █ D R Y █ H I E
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | ALL | Every single one | All means the whole quantity. |
-| 4 | TUBE | London Underground | The Tube is London's metro. |
-| 8 | BEE | Spelling contest | A spelling bee is a contest; a bee is also an insect. |
-| 11 | LEI | Hawaiian garland | A lei is a flower necklace. |
-| 12 | CESAREANS | Some deliveries | Caesareans are births by surgical incision. |
-| 14 | LAM | On the ___ (fleeing) | On the lam means escaping. |
-| 15 | HEADRESTS | Car seat cushions | Headrests support the head. |
-| 16 | EDITING | Blue-pencilling | Editing is preparing text for publication. |
-| 18 | LIRA | Turkish currency | The lira is the currency of Turkey. |
-| 19 | GENE | Unit of heredity | Genes are passed from parents to children and shape traits. |
-| 20 | SEAT | Parliamentary constituency | A seat is a chair, or a place in parliament. |
-| 23 | NAY | No, old-style | Nay means no. |
-| 24 | ERGS | Units of work | An erg is a small unit of energy. |
-| 25 | GRASP | Comprehend | To grasp is to grip or understand. |
-| 27 | TOO | Also | Too means as well, or excessively. |
-| 30 | EYE | Organ of sight | You see with your eyes. |
-| 31 | RESIN | Sticky sap | Resin is tree sap. |
-| 33 | RAMP | Incline | A ramp is a slope. |
-| 37 | HER | That woman | Her is a pronoun. |
-| 38 | LEFT | Opposite of right | Left is a direction; it also means departed. |
-| 41 | IDEA | Bright thought | An idea is a plan or thought. |
-| 42 | ATOP | Perched on | Atop means on top of. |
-| 44 | REREADS | Goes over again | Rereads means reads again. |
-| 46 | VIDEOTAPE | Record on cassette | Videotape stores video. |
-| 49 | PIT | Stone in a peach | A pit is a stone or a hole. |
-| 50 | ENERVATED | Drained of energy | Enervated means weakened. |
-| 51 | TAR | Sticky black road material | Tar is a thick, black, sticky substance used to surface roads. |
-| 52 | SAD | Blue | Sad means unhappy. |
-| 53 | APSE | Church recess | An apse is a semicircular recess, often behind the altar. |
-| 54 | SLY | Cunning, like a fox | Foxes are traditionally described as sly, meaning cunning. |
+| 1 | ARE | Exist | 'We are' means 'we exist'; ARE is a form of 'to be'. |
+| 4 | APT | Fitting | Apt means suitable. |
+| 7 | ALL | Every single one | All means the whole quantity. |
+| 10 | ION | Charged particle | An ion is an atom with an electric charge. |
+| 11 | BEAU | Suitor | A beau is a boyfriend. |
+| 13 | REAP | Harvest | To reap is to gather a crop. |
+| 15 | DEVELOPS | Grows | To develop is to evolve. |
+| 17 | MUTE | Silent | Mute means speechless. |
+| 18 | SYNOPSES | Summaries | Synopses are outlines. |
+| 20 | KEN | Range of knowledge | Beyond your ken means outside what you know. |
+| 21 | SOL | Do-re-mi note | Sol is the fifth note of the scale. |
+| 22 | ARENA | Stadium for sports or concerts | An arena is a large enclosed space for events. |
+| 24 | ASSUMES | Takes for granted | To assume is to suppose. |
+| 28 | WOMEN | Ladies | Women are adult females. |
+| 29 | STIR | Mix | To stir is to mix with a spoon. |
+| 30 | SAT | Took a seat | SAT is the past tense of 'sit'. |
+| 32 | DISC | Record | A disc is a flat circle. |
+| 33 | SANER | More sensible | Saner means more reasonable. |
+| 35 | DISEASE | Illness | A disease is a sickness. |
+| 37 | ANISE | Liquorice flavour | Anise is a spice. |
+| 38 | RAN | Sprinted | Ran is the past tense of run. |
+| 39 | IDS | Passports, e.g. | IDs are identity documents. |
+| 40 | DETENTES | Easings of tension | Détentes are thaws in relations. |
+| 45 | LOTS | Heaps | Lots means a large amount. |
+| 47 | LODESTAR | Guiding star | A lodestar is a guide. |
+| 49 | SUET | Pudding fat | Suet is beef fat. |
+| 50 | KEEL | Boat's backbone | A keel runs along the bottom of a boat. |
+| 51 | CRY | Shed tears | To cry is to weep. |
+| 52 | TRY | Have a go | To have a go at something is to try it. |
+| 53 | DRY | Not wet | Dry means free from moisture. |
+| 54 | HIE | Hasten | To hie is to hurry. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | ALLEGE | Claim without proof | To allege is to assert without evidence. |
-| 2 | LEADER | Head | A leader guides others. |
-| 3 | LIMING | Treating soil with chalk | Liming adds lime to soil. |
-| 4 | TEENS | Adolescents | Teens are teenagers. |
-| 5 | USAGE | How something is used | Usage is the way a word or thing is used. |
-| 6 | BAD | Like a rotten apple | Bad means poor or spoiled. |
-| 7 | ERR | Make a mistake | "To err is human": to err means to be wrong. |
-| 8 | BASINS | Sinks, or river drainage areas | Basins are bowls or low-lying regions. |
-| 9 | ENTRAP | Ensnare | To entrap is to catch. |
-| 10 | ESSAY | Attempt, or composition | An essay is a short piece of writing; to essay is to try. |
-| 12 | CHI | Greek letter that looks like X | Chi is the 22nd letter of the Greek alphabet. |
-| 13 | EEL | Slippery fish | An eel is a long, snake-like fish. |
-| 17 | TESTS | Exams | Tests are assessments. |
-| 21 | AGE | Bronze or Iron, say | The Bronze Age and the Iron Age are periods of prehistory. |
-| 22 | TRY | Have a go | To have a go at something is to try it. |
-| 26 | AERIE | Eyrie, in the US | An aerie is an eagle's nest high up. |
-| 28 | OIL | Olive product | Oil is pressed from olives and seeds. |
-| 29 | ONE | Single unit | One is the first number. |
-| 31 | RETINA | Eye's light-sensitive layer | The retina lines the back of the eye. |
-| 32 | ERODED | Worn away | Eroded means gradually destroyed. |
-| 34 | ADAPTS | Changes to suit | Adapts means adjusts. |
-| 35 | MEDIAL | Middle | Medial means in the middle. |
-| 36 | PASTRY | Pie crust | Pastry is dough for pies. |
-| 37 | HAVES | Not have-nots | The haves are the wealthy. |
-| 39 | FRATS | Campus houses, in the US | Frats are fraternities. |
-| 40 | TEPEE | Conical tent | A tepee is a Native American tent. |
-| 43 | PER | For each | Per means for every, as in per hour. |
-| 45 | RED | Colour of a strawberry | Red is the colour of ripe strawberries. |
-| 47 | OVA | Eggs, scientifically | Ova is the plural of ovum, an egg cell. |
-| 48 | TAP | Faucet | A tap controls water flow; to tap is to knock lightly. |
+| 1 | AID | Relief | Aid is help, especially for people in need. |
+| 2 | ROES | Fish eggs | Roes are masses of fish eggs; also small deer. |
+| 3 | ENVY | Jealousy | Envy is wanting what someone else has. |
+| 4 | ABLOOM | In flower | Abloom means blossoming. |
+| 5 | PEOPLES | Nations | Peoples are populations. |
+| 6 | TAPS | Faucets | Taps release water. |
+| 7 | ARM | Branch of a company | An arm is a limb or a division of an organisation. |
+| 8 | LEUKEMIA | Blood cancer | Leukemia affects white blood cells. |
+| 9 | LATENESS | Tardiness | Lateness is being late. |
+| 12 | USE | Employ | To use is to put to work. |
+| 14 | PENANCE | Atonement | Penance is self-punishment. |
+| 16 | ENSURES | Guarantees | To ensure is to make sure. |
+| 19 | SAW | Carpenter's cutter | A saw cuts wood; saw is also the past of see. |
+| 23 | RODENTS | Rats and mice | Rodents gnaw. |
+| 24 | ASSAILS | Attacks | To assail is to assault. |
+| 25 | STANDOUT | Star performer | A standout is exceptional. |
+| 26 | SINISTER | Menacing | Sinister means threatening. |
+| 27 | SAD | Blue | Sad means unhappy. |
+| 31 | TIREDER | More weary | Tireder means more tired. |
+| 34 | RED | Colour of a strawberry | Red is the colour of ripe strawberries. |
+| 36 | SANELY | Rationally | Sanely means sensibly. |
+| 41 | ELK | Large deer | The elk is a big deer. |
+| 42 | TOED | ___ the line (conformed) | To toe the line is to obey the rules. |
+| 43 | ETCH | Engrave with acid | To etch is to cut a design into a surface. |
+| 44 | SARI | Draped Indian garment | A sari is a long piece of cloth worn draped around the body. |
+| 46 | STY | Pig pen | A sty houses pigs. |
+| 48 | RYE | Grain for dark bread | Rye is a cereal grain used in bread and whisky. |

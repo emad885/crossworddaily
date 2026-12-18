@@ -6,452 +6,452 @@
   "difficulty": "HARD",
   "author": "Crossword Daily",
   "grid": [
-    "AGES##AGO#BAT",
-    "DELIVERED#IVY",
-    "DEFLECTED#TAP",
-    "###OIL#KETTLE",
-    "SEE#NIL#RHEAS",
-    "OVA##PIP#URN#",
-    "NEST#SLY#SECS",
-    "#NTH#EAT##SHE",
-    "STEAM#CHI#TEA",
-    "TURNIP#ONE###",
-    "RAN#SAUNTERED",
-    "ATE#DISSOLUTE",
-    "PER#ORE##STAB"
+    "ALL#ALTAR#BAT",
+    "COASTLINE#EGO",
+    "EGGPLANTS#GIN",
+    "###YAM##USING",
+    "AMP#SAMPLING#",
+    "PEEP##OATEN##",
+    "THRU#ANY#VIED",
+    "##IMAGE##ENVY",
+    "#EMPLOYEE#GEE",
+    "CREST##LAW###",
+    "ART#ENVISAGED",
+    "ROE#REITERATE",
+    "ERR#STEEL#PAN"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "AGES",
+      "answer": "ALL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ADD",
+      "answer": "ACE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "GEE",
+      "answer": "LOG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "ELF",
+      "answer": "LAG",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ALTAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "SILO",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 5,
-      "direction": "ACROSS",
-      "answer": "AGO",
+      "answer": "ATLAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ART",
+      "answer": "LLAMA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "GEEK",
+      "answer": "TIN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "ODDER",
+      "answer": "ANT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
+      "direction": "DOWN",
+      "answer": "RESULT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 9,
       "direction": "ACROSS",
       "answer": "BAT",
       "clue": "",
       "explanation": ""
     },
     {
-      "number": 8,
-      "direction": "DOWN",
-      "answer": "BITTEREST",
-      "clue": "",
-      "explanation": ""
-    },
-    {
       "number": 9,
       "direction": "DOWN",
-      "answer": "AVALANCHE",
+      "answer": "BEGINNING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "DOWN",
-      "answer": "TYPES",
+      "answer": "AGING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "ACROSS",
-      "answer": "DELIVERED",
+      "direction": "DOWN",
+      "answer": "TONG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
-      "direction": "DOWN",
-      "answer": "VEIN",
+      "direction": "ACROSS",
+      "answer": "COASTLINE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "DOWN",
-      "answer": "ECLIPSE",
+      "answer": "SPY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "IVY",
+      "answer": "EGO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "DEFLECTED",
+      "answer": "EGGPLANTS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "TAP",
+      "answer": "GIN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "OIL",
+      "answer": "YAM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "KETTLE",
+      "answer": "USING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "THUS",
+      "answer": "SIEVE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "SEE",
+      "answer": "AMP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "SON",
+      "answer": "APT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "EVENTUATE",
+      "answer": "MEH",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "EASTERNER",
+      "answer": "PERIMETER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "NIL",
+      "answer": "SAMPLING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "DOWN",
-      "answer": "LILAC",
+      "answer": "MONEY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
-      "direction": "ACROSS",
-      "answer": "RHEAS",
+      "direction": "DOWN",
+      "answer": "PAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "OVA",
+      "answer": "PEEP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 27,
-      "direction": "ACROSS",
-      "answer": "PIP",
+      "direction": "DOWN",
+      "answer": "PUMPS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 28,
-      "direction": "DOWN",
-      "answer": "PYTHONS",
+      "direction": "ACROSS",
+      "answer": "OATEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 29,
       "direction": "ACROSS",
-      "answer": "URN",
+      "answer": "THRU",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 30,
       "direction": "ACROSS",
-      "answer": "NEST",
+      "answer": "ANY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "AGO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 31,
-      "direction": "DOWN",
-      "answer": "THAN",
+      "direction": "ACROSS",
+      "answer": "VIED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 32,
-      "direction": "ACROSS",
-      "answer": "SLY",
+      "direction": "DOWN",
+      "answer": "EVE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 33,
-      "direction": "ACROSS",
-      "answer": "SECS",
+      "direction": "DOWN",
+      "answer": "DYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 34,
-      "direction": "DOWN",
-      "answer": "SEA",
+      "direction": "ACROSS",
+      "answer": "IMAGE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 35,
-      "direction": "ACROSS",
-      "answer": "NTH",
+      "direction": "DOWN",
+      "answer": "ALTERS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 36,
       "direction": "ACROSS",
-      "answer": "EAT",
+      "answer": "ENVY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 37,
       "direction": "ACROSS",
-      "answer": "SHE",
+      "answer": "EMPLOYEE",
       "clue": "",
       "explanation": ""
     },
     {
-      "number": 38,
-      "direction": "ACROSS",
-      "answer": "STEAM",
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "ERROR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 38,
       "direction": "DOWN",
-      "answer": "STRAP",
+      "answer": "ELITE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 39,
       "direction": "DOWN",
-      "answer": "MISDO",
+      "answer": "EASEL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 40,
       "direction": "ACROSS",
-      "answer": "CHI",
+      "answer": "GEE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "CREST",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 41,
       "direction": "DOWN",
-      "answer": "INTO",
+      "answer": "CARE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 42,
       "direction": "ACROSS",
-      "answer": "TEA",
+      "answer": "LAW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 43,
-      "direction": "ACROSS",
-      "answer": "TURNIP",
+      "direction": "DOWN",
+      "answer": "WAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 44,
-      "direction": "DOWN",
-      "answer": "PAIR",
+      "direction": "ACROSS",
+      "answer": "ART",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 45,
       "direction": "ACROSS",
-      "answer": "ONE",
+      "answer": "ENVISAGED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 46,
       "direction": "DOWN",
-      "answer": "EELS",
+      "answer": "NET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 47,
-      "direction": "ACROSS",
-      "answer": "RAN",
+      "direction": "DOWN",
+      "answer": "VIE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 48,
-      "direction": "ACROSS",
-      "answer": "SAUNTERED",
+      "direction": "DOWN",
+      "answer": "GAP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 49,
       "direction": "DOWN",
-      "answer": "USE",
+      "answer": "ETA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 50,
       "direction": "DOWN",
-      "answer": "RUT",
+      "answer": "DEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 51,
-      "direction": "DOWN",
-      "answer": "ETA",
+      "direction": "ACROSS",
+      "answer": "ROE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 52,
-      "direction": "DOWN",
-      "answer": "DEB",
+      "direction": "ACROSS",
+      "answer": "REITERATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 53,
       "direction": "ACROSS",
-      "answer": "ATE",
+      "answer": "ERR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 54,
       "direction": "ACROSS",
-      "answer": "DISSOLUTE",
+      "answer": "STEEL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 55,
       "direction": "ACROSS",
-      "answer": "PER",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 56,
-      "direction": "ACROSS",
-      "answer": "ORE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 57,
-      "direction": "ACROSS",
-      "answer": "STAB",
+      "answer": "PAN",
       "clue": "",
       "explanation": ""
     }

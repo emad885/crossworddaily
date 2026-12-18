@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-15-hard",
+  "title": "Hard · Tuesday 15 June 2027",
+  "date": "2027-06-15",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#GEMS#ARM#SOL",
+    "MONOLOGUE#ERE",
+    "ABSTINENT#PIG",
+    "SLUICE###ATOM",
+    "SERVE##NEBULA",
+    "#TEA##FIREMEN",
+    "###TITULAR###",
+    "ASPIRIN##ROT#",
+    "STROKE##DARES",
+    "LAIN###PATINE",
+    "ELM#FLEECIEST",
+    "EEL#EARPHONES",
+    "PRY#EGG#ANTS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "GEMS",
+      "clue": "Jewels",
+      "explanation": "Gems are precious stones."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "GOBLET",
+      "clue": "Chalice",
+      "explanation": "A goblet is a drinking cup."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ENSURE",
+      "clue": "Make certain",
+      "explanation": "To ensure is to guarantee."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MOTIVATION",
+      "clue": "Drive",
+      "explanation": "Motivation is incentive."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SLICE",
+      "clue": "Piece of cake",
+      "explanation": "A slice is a thin piece."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ARM",
+      "clue": "Branch of a company",
+      "explanation": "An arm is a limb or a division of an organisation."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "RUN",
+      "clue": "Jog",
+      "explanation": "To run is to move fast on foot."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "MET",
+      "clue": "Came across",
+      "explanation": "Met is the past tense of meet."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SOL",
+      "clue": "Do-re-mi note",
+      "explanation": "Sol is the fifth note of the scale."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SEPTUM",
+      "clue": "Nasal divider",
+      "explanation": "A septum separates nostrils."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ORIOLE",
+      "clue": "Golden songbird",
+      "explanation": "An oriole is a bright bird."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "LEGMAN",
+      "clue": "Reporter's assistant",
+      "explanation": "A legman gathers news."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "MONOLOGUE",
+      "clue": "Solo speech",
+      "explanation": "A monologue is a long speech."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "MASS",
+      "clue": "Weight, in physics",
+      "explanation": "Mass is the amount of matter in an object."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ABSTINENT",
+      "clue": "Teetotal",
+      "explanation": "Abstinent means refraining."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "PIG",
+      "clue": "Hog",
+      "explanation": "A pig is a farm animal."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "SLUICE",
+      "clue": "Floodgate",
+      "explanation": "A sluice controls water flow."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ATOM",
+      "clue": "Smallest unit of an element",
+      "explanation": "An atom is the smallest particle of an element."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ABERRATION",
+      "clue": "Anomaly",
+      "explanation": "An aberration is a departure from the norm."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SERVE",
+      "clue": "Start a tennis point",
+      "explanation": "Every point in tennis starts with a serve."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "NEBULA",
+      "clue": "Cloud in space",
+      "explanation": "A nebula is a cloud of gas and dust."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "NIL",
+      "clue": "Zero, in a football score",
+      "explanation": "Nil means nothing."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "FIREMEN",
+      "clue": "Blaze tacklers",
+      "explanation": "Firemen fight fires."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "FUN",
+      "clue": "Enjoyment",
+      "explanation": "Fun is amusement."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "TITULAR",
+      "clue": "In name only",
+      "explanation": "Titular means nominal."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "IRK",
+      "clue": "Annoy",
+      "explanation": "To irk is to irritate."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ASPIRIN",
+      "clue": "Headache pill",
+      "explanation": "Aspirin is a drug that relieves pain."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ASLEEP",
+      "clue": "Out like a light",
+      "explanation": "Asleep means sleeping."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "STALER",
+      "clue": "Less fresh",
+      "explanation": "Staler means more stale."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "PRIMLY",
+      "clue": "Prudishly",
+      "explanation": "Primly means stiffly properly."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ROT",
+      "clue": "Decay",
+      "explanation": "To rot is to decompose."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ORIENT",
+      "clue": "Get one's bearings",
+      "explanation": "To orient is to align; the Orient is the East."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "TENSES",
+      "clue": "Past and present",
+      "explanation": "Tenses show time in verbs."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "STROKE",
+      "clue": "Caress",
+      "explanation": "A stroke is a pat, or a swimming style."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "DARES",
+      "clue": "Challenges",
+      "explanation": "Dares are challenges."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "DACHA",
+      "clue": "Russian country cottage",
+      "explanation": "A dacha is a holiday home in the Russian countryside."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "SETS",
+      "clue": "Hardens, as concrete",
+      "explanation": "Sets are groups; sets also means solidifies."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "LAIN",
+      "clue": "Reclined",
+      "explanation": "Lain is the past participle of lie."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "PATINE",
+      "clue": "Give a sheen to",
+      "explanation": "To patine is to give a patina."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "PEP",
+      "clue": "Vim",
+      "explanation": "Pep is energy."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ELM",
+      "clue": "Shade tree",
+      "explanation": "The elm is a tall tree with saw-edged leaves."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "FLEECIEST",
+      "clue": "Woolliest",
+      "explanation": "Fleeciest means softest."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "FEE",
+      "clue": "Charge for a service",
+      "explanation": "A fee is a payment for work or entry."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "LAG",
+      "clue": "Fall behind",
+      "explanation": "To lag is to fall behind; jet lag is tiredness after a flight."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "EARPHONES",
+      "clue": "Headset",
+      "explanation": "Earphones play sound."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "PRY",
+      "clue": "Be nosy",
+      "explanation": "To pry is to look into someone's private business."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ANTS",
+      "clue": "Picnic pests",
+      "explanation": "Ants are small insects that live in colonies."
+    }
+  ]
+}

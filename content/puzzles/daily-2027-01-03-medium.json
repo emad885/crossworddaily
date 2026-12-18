@@ -6,212 +6,240 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "ACT##CHEW",
-    "BOA#ALONE",
-    "LOT#TILDE",
-    "ESTATES##",
-    "##EVENT##",
-    "##RENTERS",
-    "THIRD#RAP",
-    "AUNTS#ERA",
-    "BEGS##DEN"
+    "#ADD##OFF",
+    "ALERT#SEA",
+    "POLYESTER",
+    "THE#AIR##",
+    "#AGE#PAS#",
+    "##AYE#CHI",
+    "ATTENTION",
+    "ROE#DOZEN",
+    "MOD##YES#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ACT",
-      "clue": "Part of a play",
-      "explanation": "A play is divided into acts; to act is also to perform."
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ABLE",
-      "clue": "Competent",
-      "explanation": "Able means having the skill or power to do something."
+      "answer": "ALOHA",
+      "clue": "Hawaiian hello",
+      "explanation": "Aloha means hello and goodbye."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "COOS",
-      "clue": "Sounds like a dove",
-      "explanation": "To coo is to make a soft murmuring sound."
+      "answer": "DELEGATED",
+      "clue": "Handed over",
+      "explanation": "Delegated means assigned."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "TATTERING",
-      "clue": "Tearing into rags",
-      "explanation": "Tattering means becoming ragged."
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "CHEW",
-      "clue": "Use one's molars",
-      "explanation": "To chew is to grind food with your teeth."
+      "answer": "OFF",
+      "clue": "Not on",
+      "explanation": "Off means not switched on."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "CLIENT",
-      "clue": "Customer of a lawyer",
-      "explanation": "A client is someone who pays for professional services."
+      "answer": "OSTRACIZE",
+      "clue": "Shun",
+      "explanation": "To ostracize is to exclude."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "HOLSTERED",
-      "clue": "Put away, as a pistol",
-      "explanation": "Holstered means placed in a holster."
+      "answer": "FEE",
+      "clue": "Charge for a service",
+      "explanation": "A fee is a payment for work or entry."
     },
     {
       "number": 6,
+      "direction": "DOWN",
+      "answer": "FAR",
+      "clue": "Distant",
+      "explanation": "Far means a long way away."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ALERT",
+      "clue": "Watchful",
+      "explanation": "Alert means wide awake."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "POLYESTER",
+      "clue": "Synthetic fabric",
+      "explanation": "Polyester is a man-made fibre."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "SIP",
+      "clue": "Small drink",
+      "explanation": "A sip is a tiny mouthful."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "PAS",
+      "clue": "Ballet step",
+      "explanation": "A pas is a step in ballet, as in pas de deux."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "SHOES",
+      "clue": "Footwear",
+      "explanation": "Shoes protect feet."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "AYE",
+      "clue": "Yes, in a vote",
+      "explanation": "Aye is an old word for yes, used in parliaments."
+    },
+    {
+      "number": 19,
       "direction": "DOWN",
       "answer": "END",
       "clue": "Finish",
       "explanation": "The end of something is where it finishes."
     },
     {
-      "number": 7,
-      "direction": "DOWN",
-      "answer": "WEE",
-      "clue": "Tiny, in Scotland",
-      "explanation": "Wee means small."
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "BOA",
-      "clue": "Feathery scarf, or a big snake",
-      "explanation": "A boa is a large constricting snake, or a fluffy scarf."
-    },
-    {
-      "number": 9,
-      "direction": "ACROSS",
-      "answer": "ALONE",
-      "clue": "On your own",
-      "explanation": "Alone means without anyone else."
-    },
-    {
-      "number": 9,
-      "direction": "DOWN",
-      "answer": "ATTENDS",
-      "clue": "Goes to, as school",
-      "explanation": "To attend is to be present at something."
-    },
-    {
-      "number": 10,
-      "direction": "ACROSS",
-      "answer": "LOT",
-      "clue": "Auction item",
-      "explanation": "A lot is an item at auction; it also means a large amount."
-    },
-    {
-      "number": 11,
-      "direction": "ACROSS",
-      "answer": "TILDE",
-      "clue": "Mark over an n in Spanish",
-      "explanation": "A tilde (~) changes the sound of the letter n in Spanish."
-    },
-    {
-      "number": 12,
-      "direction": "ACROSS",
-      "answer": "ESTATES",
-      "clue": "Large properties",
-      "explanation": "An estate is a large area of land with a big house."
-    },
-    {
-      "number": 13,
-      "direction": "DOWN",
-      "answer": "AVERTS",
-      "clue": "Turns away, as one's eyes",
-      "explanation": "To avert is to turn away or to prevent something happening."
-    },
-    {
-      "number": 14,
-      "direction": "ACROSS",
-      "answer": "EVENT",
-      "clue": "Occasion",
-      "explanation": "An event is something that happens, especially something important."
-    },
-    {
-      "number": 15,
-      "direction": "ACROSS",
-      "answer": "RENTERS",
-      "clue": "Tenants",
-      "explanation": "Renters pay to live in a property."
-    },
-    {
-      "number": 16,
-      "direction": "DOWN",
-      "answer": "RARE",
-      "clue": "Uncommon",
-      "explanation": "Rare means unusual; rare steak is lightly cooked."
-    },
-    {
-      "number": 17,
-      "direction": "DOWN",
-      "answer": "SPAN",
-      "clue": "Length from end to end",
-      "explanation": "A span is the full extent of something, like a bridge."
-    },
-    {
-      "number": 18,
-      "direction": "ACROSS",
-      "answer": "THIRD",
-      "clue": "Bronze medal position",
-      "explanation": "Third place wins the bronze medal."
-    },
-    {
-      "number": 18,
-      "direction": "DOWN",
-      "answer": "TAB",
-      "clue": "Bill at a bar",
-      "explanation": "A tab is a bill; also a small flap or a browser page."
-    },
-    {
-      "number": 19,
-      "direction": "DOWN",
-      "answer": "HUE",
-      "clue": "Shade of colour",
-      "explanation": "A hue is a colour or tint."
-    },
-    {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "RAP",
-      "clue": "Rhythmic spoken music",
-      "explanation": "Rap is a style of music; a rap is also a sharp knock."
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
     },
     {
       "number": 21,
-      "direction": "ACROSS",
-      "answer": "AUNTS",
-      "clue": "Some relatives",
-      "explanation": "Aunts are the sisters of your parents."
+      "direction": "DOWN",
+      "answer": "INN",
+      "clue": "Country pub with rooms",
+      "explanation": "An inn offers food, drink and lodging."
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "ERA",
-      "clue": "Historical period",
-      "explanation": "An era is a long period of history, like the Victorian era."
+      "answer": "ATTENTION",
+      "clue": "Focus",
+      "explanation": "Attention is the act of concentrating on something."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ARM",
+      "clue": "Limb with an elbow",
+      "explanation": "Your arm runs from shoulder to hand."
     },
     {
       "number": 23,
-      "direction": "ACROSS",
-      "answer": "BEGS",
-      "clue": "Pleads",
-      "explanation": "To beg is to ask for something earnestly."
+      "direction": "DOWN",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
     },
     {
       "number": 24,
+      "direction": "DOWN",
+      "answer": "TOY",
+      "clue": "Plaything",
+      "explanation": "A toy is something children play with."
+    },
+    {
+      "number": 25,
       "direction": "ACROSS",
-      "answer": "DEN",
-      "clue": "Lion's home",
-      "explanation": "A den is a wild animal's lair, or a cosy room."
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "DOZEN",
+      "clue": "Twelve",
+      "explanation": "A dozen is 12."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "MOD",
+      "clue": "1960s style fan",
+      "explanation": "A mod was a stylish follower of 1960s British fashion."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
     }
   ]
 }

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-28-easy",
+  "title": "Easy · Tuesday 28 September 2027",
+  "date": "2027-09-28",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#FIT#",
+    "DIMER",
+    "INANE",
+    "PAGED",
+    "#LET#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FIT",
+      "clue": "In good shape",
+      "explanation": "Someone who is fit is healthy and in good physical condition."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FINAL",
+      "clue": "Last",
+      "explanation": "Final means at the end."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IMAGE",
+      "clue": "Picture",
+      "explanation": "An image is a picture or likeness."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TENET",
+      "clue": "Principle",
+      "explanation": "A tenet is a belief."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DIMER",
+      "clue": "Molecule pair, in chemistry",
+      "explanation": "A dimer is two molecules joined."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DIP",
+      "clue": "Dunk",
+      "explanation": "To dip is to dunk; a dip is also a sauce."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "INANE",
+      "clue": "Silly",
+      "explanation": "Inane means pointless."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PAGED",
+      "clue": "Called",
+      "explanation": "Paged means summoned."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    }
+  ]
+}

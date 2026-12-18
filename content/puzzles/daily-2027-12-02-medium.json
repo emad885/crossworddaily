@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-02-medium",
+  "title": "Medium · Thursday 2 December 2027",
+  "date": "2027-12-02",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "YOGA##ADO",
+    "EPIC#IRON",
+    "TENTATIVE",
+    "INS#CEDE#",
+    "###AIM###",
+    "#BIRD#TWO",
+    "BOOTSTRAP",
+    "ANTS#HURT",
+    "TEA##YEPS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "YOGA",
+      "clue": "Stretching practice",
+      "explanation": "Yoga is exercise with poses and breathing."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "YETI",
+      "clue": "Abominable Snowman",
+      "explanation": "The yeti is a legendary creature of the Himalayas."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "OPEN",
+      "clue": "Unlocked",
+      "explanation": "Open means not closed."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "GINS",
+      "clue": "Cotton machines",
+      "explanation": "Gins separate cotton seeds; gin is also a spirit."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ARID",
+      "clue": "Very dry",
+      "explanation": "Arid means having little or no rain."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "DOVE",
+      "clue": "Peace bird",
+      "explanation": "A dove is a pigeon-like bird."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EPIC",
+      "clue": "Heroic poem",
+      "explanation": "An epic is a long story of heroic deeds."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "IRON",
+      "clue": "Metal, or press clothes",
+      "explanation": "Iron is a metal; an iron smooths clothes."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ITEM",
+      "clue": "Article",
+      "explanation": "An item is a single thing."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "TENTATIVE",
+      "clue": "Hesitant",
+      "explanation": "Tentative means uncertain or provisional."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ACIDS",
+      "clue": "Corrosive liquids",
+      "explanation": "Acids have low pH."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "INS",
+      "clue": "Ways ___ (entrances)",
+      "explanation": "Ins are ways in; the ins and outs are the details."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "CEDE",
+      "clue": "Hand over",
+      "explanation": "To cede is to give up."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "AIM",
+      "clue": "Goal",
+      "explanation": "An aim is a purpose; to aim is to point."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "ARTS",
+      "clue": "Humanities",
+      "explanation": "The arts include painting and music."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "BIRD",
+      "clue": "Feathered friend",
+      "explanation": "A bird has wings."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "BONE",
+      "clue": "Skeleton part",
+      "explanation": "A bone is hard tissue."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "IOTA",
+      "clue": "Tiny bit",
+      "explanation": "An iota is a very small amount."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "TWO",
+      "clue": "Pair",
+      "explanation": "Two is one plus one."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "TRUE",
+      "clue": "Correct",
+      "explanation": "True means in line with the facts."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "WARP",
+      "clue": "Distort",
+      "explanation": "To warp is to bend."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "OPTS",
+      "clue": "Chooses",
+      "explanation": "To opt is to choose."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "BOOTSTRAP",
+      "clue": "Self-starting process",
+      "explanation": "To bootstrap is to start with little help."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "BAT",
+      "clue": "Cricket club",
+      "explanation": "A bat hits the ball; it's also a flying mammal."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "THY",
+      "clue": "Your, old-style",
+      "explanation": "Thy is an old form of your."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ANTS",
+      "clue": "Picnic pests",
+      "explanation": "Ants are small insects that live in colonies."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "HURT",
+      "clue": "Injured",
+      "explanation": "Hurt means harmed."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "YEPS",
+      "clue": "Casual agreements",
+      "explanation": "Yeps are yeses."
+    }
+  ]
+}

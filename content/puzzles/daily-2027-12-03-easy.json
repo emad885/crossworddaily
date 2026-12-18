@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-03-easy",
+  "title": "Easy · Friday 3 December 2027",
+  "date": "2027-12-03",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ADD",
+    "AGREE",
+    "RERAN",
+    "MEALY",
+    "SKY##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Total up",
+      "explanation": "To add is to sum."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARRAY",
+      "clue": "Impressive range or display",
+      "explanation": "An array is an ordered arrangement or a wide selection."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DEAL",
+      "clue": "Bargain",
+      "explanation": "A deal is an agreement."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DENY",
+      "clue": "Refuse",
+      "explanation": "To deny is to say no."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AGREE",
+      "clue": "Say yes to",
+      "explanation": "To agree is to share an opinion."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ARMS",
+      "clue": "Weapons",
+      "explanation": "Arms are limbs, or weapons."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GEEK",
+      "clue": "Computer whiz",
+      "explanation": "A geek is a tech enthusiast."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "RERAN",
+      "clue": "Repeated",
+      "explanation": "Reran means showed again."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "MEALY",
+      "clue": "Floury",
+      "explanation": "Mealy means powdery."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SKY",
+      "clue": "Blue overhead",
+      "explanation": "The sky is above us."
+    }
+  ]
+}

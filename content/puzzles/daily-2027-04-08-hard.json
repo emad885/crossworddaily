@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-08-hard",
+  "title": "Hard · Thursday 8 April 2027",
+  "date": "2027-04-08",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALPHA#ERA#WHO",
+    "RELIC#VET#EAT",
+    "MEANT#ELEMENT",
+    "ARID#TRY#EDGE",
+    "DENSER###NEAR",
+    "ADS#AIM#BURR#",
+    "###ASPIRES###",
+    "#OBIT#LED#VIA",
+    "BRED###ASKING",
+    "ACRE#ALL#RAKE",
+    "SHADOWY#ROBIN",
+    "SIT#WAR#INLET",
+    "ODE#EYE#PEERS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALPHA",
+      "clue": "First Greek letter",
+      "explanation": "Alpha is the first letter of the Greek alphabet."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARMADA",
+      "clue": "Fleet",
+      "explanation": "An armada is a large fleet."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LEERED",
+      "clue": "Ogled nastily",
+      "explanation": "Leered means looked suggestively."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "PLAINS",
+      "clue": "Prairies",
+      "explanation": "Plains are flat lands."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HINDS",
+      "clue": "Female deer",
+      "explanation": "Hinds are does."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EVER",
+      "clue": "At any time",
+      "explanation": "Ever means at any time."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "RELY",
+      "clue": "Count (on)",
+      "explanation": "To rely on someone is to count on them."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "WHO",
+      "clue": "Which person?",
+      "explanation": "Who asks about a person."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "WEEDER",
+      "clue": "Garden tool",
+      "explanation": "A weeder removes weeds."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "HANGAR",
+      "clue": "Plane shed",
+      "explanation": "A hangar houses aircraft."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "OTTER",
+      "clue": "Playful river swimmer",
+      "explanation": "Otters are playful mammals that live by rivers."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "RELIC",
+      "clue": "Ancient artefact",
+      "explanation": "A relic survives from the past."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "VET",
+      "clue": "Check out",
+      "explanation": "To vet is to examine; a vet treats animals."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "MEANT",
+      "clue": "Intended",
+      "explanation": "Meant means intended."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ELEMENT",
+      "clue": "Iron or neon",
+      "explanation": "An element is a basic chemical substance."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "MENUS",
+      "clue": "Bills of fare",
+      "explanation": "Menus list dishes or options."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ARID",
+      "clue": "Very dry",
+      "explanation": "Arid means having little or no rain."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "TRIP",
+      "clue": "Journey",
+      "explanation": "A trip is a journey; to trip is to stumble."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "DENSER",
+      "clue": "Thicker",
+      "explanation": "Denser means more compact."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "EAST",
+      "clue": "Where the sun rises",
+      "explanation": "The sun rises in the east."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "NEAR",
+      "clue": "Close",
+      "explanation": "Near means not far."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "MIL",
+      "clue": "Thousandth of an inch",
+      "explanation": "A mil is a small unit."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "BURR",
+      "clue": "Prickly seed case",
+      "explanation": "A burr sticks to clothing; also a rolled r sound."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "BEDS",
+      "clue": "Garden plots",
+      "explanation": "Beds are plots for growing flowers."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ASPIRES",
+      "clue": "Has ambitions",
+      "explanation": "To aspire is to aim to achieve something."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "AIDED",
+      "clue": "Helped",
+      "explanation": "Aided means gave help to."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "REAL",
+      "clue": "Genuine",
+      "explanation": "Real means true."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "OBIT",
+      "clue": "Death notice",
+      "explanation": "An obit is an obituary."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ORCHID",
+      "clue": "Exotic bloom",
+      "explanation": "An orchid is an elegant flower."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "BERATE",
+      "clue": "Scold",
+      "explanation": "To berate is to tell off."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "VIABLE",
+      "clue": "Workable",
+      "explanation": "Viable means feasible."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "INKIER",
+      "clue": "Blacker",
+      "explanation": "Inkier means darker."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "AGENTS",
+      "clue": "Spies",
+      "explanation": "Agents act for others; secret agents are spies."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "BRED",
+      "clue": "Raised, as livestock",
+      "explanation": "Bred is the past of breed."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "BASSO",
+      "clue": "Deep singer",
+      "explanation": "A basso sings bass."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ASKING",
+      "clue": "Price before haggling?",
+      "explanation": "The 'asking price' is what a seller requests before any bargaining."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "KRONE",
+      "clue": "Danish money",
+      "explanation": "The krone is Denmark's currency."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ACRE",
+      "clue": "Unit of farmland",
+      "explanation": "An acre is a unit of land, about 4,047 square metres."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "AWAY",
+      "clue": "Not at home",
+      "explanation": "Away means absent, or at the opponent's ground."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "LYRE",
+      "clue": "Ancient harp",
+      "explanation": "A lyre is a stringed instrument."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "RAKE",
+      "clue": "Leaf gatherer",
+      "explanation": "A rake is a garden tool; also a rogue."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "SHADOWY",
+      "clue": "Mysterious",
+      "explanation": "Shadowy means dark."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "OWE",
+      "clue": "Be in debt",
+      "explanation": "To owe is to have to pay."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ROBIN",
+      "clue": "Red-breasted bird",
+      "explanation": "A robin is a garden bird."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "RIP",
+      "clue": "Tear",
+      "explanation": "To rip is to tear quickly."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "SIT",
+      "clue": "Pose",
+      "explanation": "To sit is to be seated, or model."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "WAR",
+      "clue": "Conflict",
+      "explanation": "War is armed fighting."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "INLET",
+      "clue": "Creek",
+      "explanation": "An inlet is a small bay."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "PEERS",
+      "clue": "Equals",
+      "explanation": "Your peers are people of the same age or rank."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-24-easy",
+  "title": "Easy · Friday 24 September 2027",
+  "date": "2027-09-24",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#DRY#",
+    "GOOEY",
+    "ALGAE",
+    "BLURT",
+    "#YES#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DOLLY",
+      "clue": "Toy figure",
+      "explanation": "A dolly is a doll."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROGUE",
+      "clue": "Lovable rascal",
+      "explanation": "A rogue is a mischievous or dishonest person."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YEARS",
+      "clue": "Decades contain ten",
+      "explanation": "A year is 365 days."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GOOEY",
+      "clue": "Sticky and soft",
+      "explanation": "Gooey means soft and sticky."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GAB",
+      "clue": "Chatter",
+      "explanation": "To gab is to talk a lot."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ALGAE",
+      "clue": "Green growth in a pond",
+      "explanation": "Algae are simple plants that grow in water."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BLURT",
+      "clue": "Say without thinking",
+      "explanation": "To blurt is to speak suddenly."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    }
+  ]
+}

@@ -38,7 +38,7 @@ S E A S █ W A N D E R E R
 | 25 | IDS | Passports, e.g. | IDs are identity documents. |
 | 26 | OHS | Sounds of surprise | Ohs are exclamations. |
 | 27 | ACT | Part of a play | A play is divided into acts; to act is also to perform. |
-| 30 | CADETS | Academy trainees | Cadets are young people in training. |
+| 30 | CADETS | Trainee officers | Cadets are young people in training. |
 | 33 | IRE | Anger | Ire is wrath. |
 | 34 | ASSURE | Put one's mind at rest | To assure someone is to tell them confidently so they stop worrying. |
 | 37 | ATRIA | Heart chambers | Atria are the two upper chambers of the heart. |

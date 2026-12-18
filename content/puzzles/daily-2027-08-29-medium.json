@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-29-medium",
+  "title": "Medium · Sunday 29 August 2027",
+  "date": "2027-08-29",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#CUP#CAN#",
+    "MENU#AREA",
+    "EDITORIAL",
+    "NET#PEARL",
+    "###YES###",
+    "APRON#OFF",
+    "PLAUSIBLE",
+    "TORN#REED",
+    "#PEG#EYE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CUP",
+      "clue": "Trophy",
+      "explanation": "A cup is a drinking vessel or a trophy."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CEDE",
+      "clue": "Hand over",
+      "explanation": "To cede is to give up."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "UNIT",
+      "clue": "Single item",
+      "explanation": "A unit is one thing."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "PUT",
+      "clue": "Placed",
+      "explanation": "Put means set down."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "CAN",
+      "clue": "Tin for soup",
+      "explanation": "A can is a sealed metal container."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "CARES",
+      "clue": "Worries",
+      "explanation": "Cares are concerns."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "NEAR",
+      "clue": "Close by",
+      "explanation": "Near means not far."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "MENU",
+      "clue": "Restaurant list",
+      "explanation": "A menu lists the dishes available."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "EDITORIAL",
+      "clue": "Opinion piece",
+      "explanation": "An editorial gives a newspaper's view."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "OPENS",
+      "clue": "Unlocks",
+      "explanation": "To open is to make something not closed."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "PEARL",
+      "clue": "Oyster's gem",
+      "explanation": "A pearl forms in oysters."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "YOUNG",
+      "clue": "Not old",
+      "explanation": "Young means at an early stage of life."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "APRON",
+      "clue": "Cook's cover",
+      "explanation": "An apron protects clothes."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "PLOP",
+      "clue": "Drop with a sound",
+      "explanation": "A plop is a soft splash."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "RARE",
+      "clue": "Uncommon",
+      "explanation": "Rare means unusual; rare steak is lightly cooked."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "OFF",
+      "clue": "Not on",
+      "explanation": "Off means not switched on."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "OBEY",
+      "clue": "Follow orders",
+      "explanation": "To obey is to do as you are told."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "FLEE",
+      "clue": "Run away",
+      "explanation": "To flee is to escape from danger."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "FED",
+      "clue": "Gave a meal to",
+      "explanation": "FED is the past tense of 'feed'."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "PLAUSIBLE",
+      "clue": "Believable",
+      "explanation": "Plausible means credible."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "TORN",
+      "clue": "Ripped",
+      "explanation": "Torn means pulled apart, or undecided."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "REED",
+      "clue": "Clarinet part",
+      "explanation": "A reed vibrates in a woodwind."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "PEG",
+      "clue": "Clothes-line clip",
+      "explanation": "A peg holds washing on a line."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    }
+  ]
+}

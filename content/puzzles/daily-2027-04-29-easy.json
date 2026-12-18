@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-29-easy",
+  "title": "Easy · Thursday 29 April 2027",
+  "date": "2027-04-29",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#PLEA",
+    "#AIRS",
+    "SPOOK",
+    "HAND#",
+    "ELSE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "PAPAL",
+      "clue": "Of the Pope",
+      "explanation": "Papal relates to the Pope."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LIONS",
+      "clue": "Kings of the jungle",
+      "explanation": "Lions are big cats."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ERODE",
+      "clue": "Wear away slowly, like a cliff",
+      "explanation": "To erode is to be gradually worn away by wind or water."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ASK",
+      "clue": "Enquire",
+      "explanation": "To ask is to put a question."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "AIRS",
+      "clue": "Tunes",
+      "explanation": "Airs are melodies; putting on airs is showing off."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "SPOOK",
+      "clue": "Ghost",
+      "explanation": "A spook is a ghost; to spook is to frighten."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SHE",
+      "clue": "Her",
+      "explanation": "She is a female pronoun."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "HAND",
+      "clue": "Part of the arm with fingers",
+      "explanation": "Your hand is at the end of your arm."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    }
+  ]
+}

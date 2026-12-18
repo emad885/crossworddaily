@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-27-easy",
+  "title": "Easy · Saturday 27 March 2027",
+  "date": "2027-03-27",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "AGE##",
+    "REAMS",
+    "EASEL",
+    "ARENA",
+    "##DUB"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GEAR",
+      "clue": "Equipment",
+      "explanation": "Gear is kit; also a toothed wheel."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EASED",
+      "clue": "Made less painful",
+      "explanation": "Eased means made easier or less severe."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "REAMS",
+      "clue": "Lots of paper",
+      "explanation": "A ream is 500 sheets."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "MENU",
+      "clue": "List of dishes",
+      "explanation": "A menu lists the food available in a restaurant."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SLAB",
+      "clue": "Thick, flat piece",
+      "explanation": "A slab is a thick, flat piece of stone, cake or concrete."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "EASEL",
+      "clue": "Artist's stand",
+      "explanation": "An easel is a stand that holds a painting while the artist works."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ARENA",
+      "clue": "Stadium for sports or concerts",
+      "explanation": "An arena is a large enclosed space for events."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "DUB",
+      "clue": "Add new voices to a film",
+      "explanation": "To dub a film is to replace its dialogue, often in another language."
+    }
+  ]
+}

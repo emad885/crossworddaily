@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-12-easy",
+  "title": "Easy · Friday 12 November 2027",
+  "date": "2027-11-12",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ADD",
+    "ABLER",
+    "RELAY",
+    "MEALS",
+    "SPY##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Total up",
+      "explanation": "To add is to sum."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALLAY",
+      "clue": "Calm",
+      "explanation": "To allay is to ease fears."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DEAL",
+      "clue": "Bargain",
+      "explanation": "A deal is an agreement."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DRYS",
+      "clue": "Teetotallers",
+      "explanation": "Drys oppose alcohol."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ABLER",
+      "clue": "More skilled",
+      "explanation": "Abler means more able."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ARMS",
+      "clue": "Weapons",
+      "explanation": "Arms are limbs, or weapons."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "BEEP",
+      "clue": "Honk",
+      "explanation": "A beep is a short sound."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "RELAY",
+      "clue": "Team race",
+      "explanation": "A relay passes a baton."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "MEALS",
+      "clue": "Dinners",
+      "explanation": "Meals are times of eating."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secrets."
+    }
+  ]
+}

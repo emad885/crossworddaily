@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-20-easy",
+  "title": "Easy · Monday 20 September 2027",
+  "date": "2027-09-20",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##TEN",
+    "STALE",
+    "POSSE",
+    "ANTED",
+    "SEE##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "TEN",
+      "clue": "Number of fingers",
+      "explanation": "Most people have ten fingers."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "TASTE",
+      "clue": "Flavour",
+      "explanation": "Taste is a sense."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NEED",
+      "clue": "Require",
+      "explanation": "To need is to require."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "STALE",
+      "clue": "No longer fresh, like old bread",
+      "explanation": "Bread that is stale has gone dry and hard."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SPAS",
+      "clue": "Health resorts",
+      "explanation": "Spas offer relaxing treatments."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TONE",
+      "clue": "Sound quality",
+      "explanation": "Tone is pitch or mood."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "POSSE",
+      "clue": "Gang",
+      "explanation": "A posse is a group."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ANTED",
+      "clue": "Put in chips",
+      "explanation": "Anted means paid a stake in poker."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    }
+  ]
+}

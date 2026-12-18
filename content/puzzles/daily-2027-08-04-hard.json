@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-04-hard",
+  "title": "Hard · Wednesday 4 August 2027",
+  "date": "2027-08-04",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "REACT##SUBBED",
+    "UNBAR##ANYONE",
+    "STONY#SCIENCE",
+    "HID##BEST#GOD",
+    "ERE#TEN###ODE",
+    "DESIRED#BASED",
+    "###OUR#SON###",
+    "BORNE#LENDING",
+    "APE###END#SEA",
+    "OPT#CHAT##OWL",
+    "BOYHOOD#REBEL",
+    "ASPIRE##ERASE",
+    "BEEPED##PARTY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "REACT",
+      "clue": "Respond",
+      "explanation": "To react is to respond."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "RUSHED",
+      "clue": "Hurried",
+      "explanation": "Rushed means hasty."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ENTIRE",
+      "clue": "Whole",
+      "explanation": "Entire means complete."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ABODES",
+      "clue": "Dwellings",
+      "explanation": "Abodes are homes."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "CAN",
+      "clue": "Tin for soup",
+      "explanation": "A can is a sealed metal container."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "SUBBED",
+      "clue": "Stood in",
+      "explanation": "Subbed means substituted."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SACS",
+      "clue": "Pouches",
+      "explanation": "Sacs are bags in plants or animals."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "UNIT",
+      "clue": "Module",
+      "explanation": "A unit is a single thing or measure."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "BYE",
+      "clue": "Farewell",
+      "explanation": "Bye is short for goodbye."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "BONGOS",
+      "clue": "Pair of drums",
+      "explanation": "Bongos are played by hand."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ENCODE",
+      "clue": "Convert to cipher",
+      "explanation": "To encode is to put into code."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "DEEDED",
+      "clue": "Transferred by legal document",
+      "explanation": "Deeded means given to someone by a deed."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "UNBAR",
+      "clue": "Unbolt",
+      "explanation": "To unbar is to open."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ANYONE",
+      "clue": "Whoever",
+      "explanation": "Anyone means any person."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "STONY",
+      "clue": "Rocky",
+      "explanation": "Stony means full of stones, or cold and unfeeling."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "SCIENCE",
+      "clue": "Lab subject",
+      "explanation": "Science studies nature."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "SEND",
+      "clue": "Dispatch",
+      "explanation": "To send is to cause to go."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "HID",
+      "clue": "Concealed",
+      "explanation": "Hid is the past of hide."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "BEST",
+      "clue": "Finest",
+      "explanation": "Best means better than all others."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "BEER",
+      "clue": "Lager, say",
+      "explanation": "Beer is an alcoholic drink brewed from grain."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "GOD",
+      "clue": "Zeus, for one",
+      "explanation": "Zeus was the king of the Greek gods."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TRUE",
+      "clue": "Correct",
+      "explanation": "True means in line with the facts."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "DESIRED",
+      "clue": "Wanted",
+      "explanation": "Desired means longed for."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ION",
+      "clue": "Charged particle",
+      "explanation": "An ion is an atom with an electric charge."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "BASED",
+      "clue": "Located",
+      "explanation": "Based means having headquarters somewhere."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "BOND",
+      "clue": "Tie",
+      "explanation": "A bond is a link, or an IOU."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "OUR",
+      "clue": "Belonging to us",
+      "explanation": "OUR means belonging to us."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "SON",
+      "clue": "Male child",
+      "explanation": "A son is someone's male child."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "SENT",
+      "clue": "Dispatched",
+      "explanation": "Sent is the past of send."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "BORNE",
+      "clue": "Carried",
+      "explanation": "Borne is the past participle of bear."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "BAOBAB",
+      "clue": "African tree with a bulbous trunk",
+      "explanation": "The baobab stores water in its huge trunk."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "OPPOSE",
+      "clue": "Resist",
+      "explanation": "To oppose is to go against."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "RETYPE",
+      "clue": "Key in again",
+      "explanation": "To retype is to type again."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "LENDING",
+      "clue": "Loaning",
+      "explanation": "Lending means giving temporarily."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "LEAD",
+      "clue": "Pencil filling",
+      "explanation": "Lead is graphite, or a metal."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ISOBAR",
+      "clue": "Weather map line",
+      "explanation": "An isobar joins points of equal pressure."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "NEWEST",
+      "clue": "Latest",
+      "explanation": "Newest means most recent."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "GALLEY",
+      "clue": "Ship's kitchen",
+      "explanation": "A galley is where sailors cook."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "OPT",
+      "clue": "Choose",
+      "explanation": "To opt is to make a choice."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "CHAT",
+      "clue": "Natter",
+      "explanation": "A chat is a casual talk."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "CORE",
+      "clue": "Centre",
+      "explanation": "The core is the heart of something."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "HOED",
+      "clue": "Weeded the garden",
+      "explanation": "To hoe is to loosen soil and remove weeds."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "OWL",
+      "clue": "Night hunter that hoots",
+      "explanation": "The owl is a nocturnal bird."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "BOYHOOD",
+      "clue": "Youth",
+      "explanation": "Boyhood is being a boy."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "HIP",
+      "clue": "Trendy",
+      "explanation": "Hip means fashionable; also a joint."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "REBEL",
+      "clue": "Insurgent",
+      "explanation": "A rebel opposes authority."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "REP",
+      "clue": "Sales person, for short",
+      "explanation": "A rep is a representative."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ASPIRE",
+      "clue": "Aim high",
+      "explanation": "To aspire is to hope to achieve."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ERASE",
+      "clue": "Rub out",
+      "explanation": "To erase is to remove."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "BEEPED",
+      "clue": "Honked",
+      "explanation": "Beeped means sounded a horn."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "PARTY",
+      "clue": "Celebration",
+      "explanation": "A party is a gathering."
+    }
+  ]
+}

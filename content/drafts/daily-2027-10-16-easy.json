@@ -7,10 +7,10 @@
   "author": "Crossword Daily",
   "grid": [
     "##ALL",
-    "IGLOO",
-    "FOIST",
-    "FRATS",
-    "YES##"
+    "SPREE",
+    "ALOFT",
+    "GUSTS",
+    "AGE##"
   ],
   "clues": [
     {
@@ -23,63 +23,63 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ALIAS",
+      "answer": "AROSE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "LOST",
+      "answer": "LEFT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "LOTS",
+      "answer": "LETS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "IGLOO",
+      "answer": "SPREE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "IFFY",
+      "answer": "SAGA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "GORE",
+      "answer": "PLUG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "ACROSS",
-      "answer": "FOIST",
+      "answer": "ALOFT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "FRATS",
+      "answer": "GUSTS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "YES",
+      "answer": "AGE",
       "clue": "",
       "explanation": ""
     }

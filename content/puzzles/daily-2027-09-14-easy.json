@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-14-easy",
+  "title": "Easy · Tuesday 14 September 2027",
+  "date": "2027-09-14",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "BUT##",
+    "ENACT",
+    "STRAW",
+    "TORSO",
+    "##YES"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BUT",
+      "clue": "However",
+      "explanation": "But joins two contrasting ideas."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BEST",
+      "clue": "Top",
+      "explanation": "Best means finest."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "UNTO",
+      "clue": "\"Do ___ others...\"",
+      "explanation": "Unto is an old word for \"to\"."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TARRY",
+      "clue": "Linger",
+      "explanation": "To tarry is to delay."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ENACT",
+      "clue": "Perform",
+      "explanation": "To enact is to act out."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "CASE",
+      "clue": "Suitcase",
+      "explanation": "A case is a container, or an instance."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TWOS",
+      "clue": "Pairs",
+      "explanation": "Twos are pairs."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "STRAW",
+      "clue": "Drinking tube",
+      "explanation": "A straw sips drinks."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TORSO",
+      "clue": "Trunk of the body",
+      "explanation": "The torso is the body without limbs."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    }
+  ]
+}

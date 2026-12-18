@@ -6,226 +6,240 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#HAD##WEE",
-    "BELOW#HOG",
-    "ALIGHTING",
-    "ALE#AIMS#",
-    "##NAMES##",
-    "#FARM#IFS",
-    "BUTTERCUP",
-    "ONE#DIARY",
-    "ADD##PLY#"
+    "#BET#PER#",
+    "TEAR#IDEA",
+    "EASYGOING",
+    "ARE#OUTDO",
+    "###HAS###",
+    "ASSET#CHI",
+    "MAELSTROM",
+    "PREP#HEMP",
+    "#INS#EWE#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "HAD",
-      "clue": "Owned",
-      "explanation": "Had is the past of have."
+      "answer": "BET",
+      "clue": "Wager",
+      "explanation": "A bet is money risked on an outcome."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "HELL",
-      "clue": "Fiery underworld",
-      "explanation": "Hell is a place of punishment in some religions."
+      "answer": "BEAR",
+      "clue": "Grizzly, for one",
+      "explanation": "A bear is a large furry animal; to bear also means to put up with."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ALIENATED",
-      "clue": "Isolated or estranged",
-      "explanation": "Alienated means made to feel apart."
+      "answer": "EASE",
+      "clue": "Comfort",
+      "explanation": "Ease is freedom from difficulty."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DOG",
-      "clue": "Man's best friend",
-      "explanation": "The dog is a loyal pet."
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "WEE",
-      "clue": "Tiny, in Scotland",
-      "explanation": "Wee means small."
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "WHIMSICAL",
-      "clue": "Playfully quaint",
-      "explanation": "Whimsical means fanciful."
+      "answer": "PIOUS",
+      "clue": "Devout",
+      "explanation": "Pious means deeply religious."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "EONS",
-      "clue": "Ages and ages",
-      "explanation": "An eon is an extremely long period of time."
+      "answer": "EDIT",
+      "clue": "Revise a text",
+      "explanation": "To edit is to correct and improve writing."
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "EGG",
-      "clue": "Omelette ingredient",
-      "explanation": "Eggs are beaten to make an omelette."
+      "answer": "REND",
+      "clue": "Tear apart",
+      "explanation": "To rend is to tear violently."
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "BELOW",
-      "clue": "Underneath",
-      "explanation": "Below means lower than or under."
+      "answer": "TEAR",
+      "clue": "Rip, or a drop from the eye",
+      "explanation": "A tear can be a rip or a drop of crying."
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "BAA",
-      "clue": "Sheep's call",
-      "explanation": "Baa is the sound a sheep makes."
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
     },
     {
       "number": 8,
-      "direction": "DOWN",
-      "answer": "WHAMMED",
-      "clue": "Hit hard",
-      "explanation": "Whammed means struck forcefully."
+      "direction": "ACROSS",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
     },
     {
       "number": 9,
-      "direction": "ACROSS",
-      "answer": "HOG",
-      "clue": "Keep for oneself",
-      "explanation": "To hog is to take more than your share; a hog is a pig."
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"long ago\"."
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "ALIGHTING",
-      "clue": "Getting off, as a bus",
-      "explanation": "Alighting means stepping down from a vehicle."
+      "answer": "EASYGOING",
+      "clue": "Laid-back",
+      "explanation": "Easygoing means relaxed and tolerant."
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "TIE",
-      "clue": "Draw",
-      "explanation": "A tie is a draw; also a neckwear item."
+      "answer": "GOATS",
+      "clue": "Kids' parents",
+      "explanation": "Young goats are called kids."
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "ALE",
-      "clue": "Pub pint",
-      "explanation": "Ale is a type of beer."
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "AIMS",
-      "clue": "Targets",
-      "explanation": "Aims are goals."
+      "answer": "OUTDO",
+      "clue": "Do better than",
+      "explanation": "To outdo is to be better than someone else."
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "NAMES",
-      "clue": "Calls",
-      "explanation": "Names are what people are called."
+      "answer": "HAS",
+      "clue": "Owns",
+      "explanation": "Has is a form of have."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "HELPS",
+      "clue": "Assists",
+      "explanation": "To help is to make things easier for someone."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ASSET",
+      "clue": "Valuable resource",
+      "explanation": "An asset is something useful or valuable."
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "ART",
-      "clue": "Gallery display",
-      "explanation": "Art is painting, sculpture and other creative work."
-    },
-    {
-      "number": 16,
-      "direction": "ACROSS",
-      "answer": "FARM",
-      "clue": "Ranch",
-      "explanation": "A farm grows crops or rears animals."
+      "answer": "AMP",
+      "clue": "Electric current unit",
+      "explanation": "The amp (ampere) measures current."
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "FUND",
-      "clue": "Pool of money",
-      "explanation": "A fund is money set aside."
+      "answer": "SARI",
+      "clue": "Indian wrap-around dress",
+      "explanation": "A sari is a long cloth draped as a dress, worn in South Asia."
     },
     {
       "number": 17,
+      "direction": "DOWN",
+      "answer": "SEEN",
+      "clue": "Spotted",
+      "explanation": "Seen is the past participle of see."
+    },
+    {
+      "number": 18,
       "direction": "ACROSS",
-      "answer": "IFS",
-      "clue": "Conditions",
-      "explanation": "\"No ifs or buts\" means no excuses."
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "FURY",
-      "clue": "Rage",
-      "explanation": "Fury is wild anger."
+      "answer": "CREW",
+      "clue": "Rowing team",
+      "explanation": "A crew rows a boat or staffs a ship."
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "SPY",
-      "clue": "Secret agent",
-      "explanation": "A spy gathers secret information."
-    },
-    {
-      "number": 20,
-      "direction": "ACROSS",
-      "answer": "BUTTERCUP",
-      "clue": "Yellow meadow flower",
-      "explanation": "A buttercup is a small yellow wildflower."
+      "answer": "HOME",
+      "clue": "Where the heart is",
+      "explanation": "Home is where you live."
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "BOA",
-      "clue": "Feathery scarf, or a big snake",
-      "explanation": "A boa is a large constricting snake, or a fluffy scarf."
+      "answer": "IMP",
+      "clue": "Little devil",
+      "explanation": "An imp is a mischievous sprite or child."
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "RIP",
-      "clue": "Tear",
-      "explanation": "To rip is to tear quickly."
+      "direction": "ACROSS",
+      "answer": "MAELSTROM",
+      "clue": "Whirlpool",
+      "explanation": "A maelstrom is a powerful whirlpool, or turmoil."
     },
     {
       "number": 22,
-      "direction": "ACROSS",
-      "answer": "ONE",
-      "clue": "Single unit",
-      "explanation": "One is the first number."
+      "direction": "DOWN",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "DIARY",
-      "clue": "Daily journal",
-      "explanation": "A diary records daily events."
+      "answer": "PREP",
+      "clue": "Homework, at school",
+      "explanation": "Prep is preparation."
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "ADD",
-      "clue": "Tot up",
-      "explanation": "To add is to put numbers together to find a total."
+      "answer": "HEMP",
+      "clue": "Rope fibre",
+      "explanation": "Hemp is a plant used to make rope."
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "PLY",
-      "clue": "Layer of wood or tissue",
-      "explanation": "A ply is a layer, as in two-ply tissue."
+      "answer": "INS",
+      "clue": "Ways ___ (entrances)",
+      "explanation": "Ins are ways in; the ins and outs are the details."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "EWE",
+      "clue": "Female sheep",
+      "explanation": "A ewe is a female sheep."
     }
   ]
 }

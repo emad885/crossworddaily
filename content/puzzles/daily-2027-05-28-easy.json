@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-28-easy",
+  "title": "Easy · Friday 28 May 2027",
+  "date": "2027-05-28",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#FISH",
+    "#INTO",
+    "UNFIT",
+    "SEER#",
+    "ERRS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FISH",
+      "clue": "Salmon or trout",
+      "explanation": "Salmon and trout are both kinds of fish."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FINER",
+      "clue": "Better",
+      "explanation": "Finer means of higher quality."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INFER",
+      "clue": "Deduce",
+      "explanation": "To infer is to conclude."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "STIRS",
+      "clue": "Mixes",
+      "explanation": "To stir is to mix."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HOT",
+      "clue": "Scorching",
+      "explanation": "Hot means very warm."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "UNFIT",
+      "clue": "Out of shape",
+      "explanation": "Unfit means unhealthy."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to utilise."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SEER",
+      "clue": "Fortune teller",
+      "explanation": "A seer sees the future."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ERRS",
+      "clue": "Slips up",
+      "explanation": "To err is to make a mistake."
+    }
+  ]
+}

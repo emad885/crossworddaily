@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-24-hard",
+  "title": "Hard · Wednesday 24 March 2027",
+  "date": "2027-03-24",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#FLASK##DYES#",
+    "ORIGIN#SIESTA",
+    "KIMONO#TRACER",
+    "RAP##WAIT#AWE",
+    "ARENA#WRY#PEA",
+    "#STAGGER#REDS",
+    "###MEASURE###",
+    "CORE#SOPHISM#",
+    "ORE#ISM#ONION",
+    "BIG#DIES##TIE",
+    "REGAIN#ATTIRE",
+    "ANALOG#LEANED",
+    "#TEEM##TANGS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FLASK",
+      "clue": "Hip ___",
+      "explanation": "A flask is a bottle."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FRIARS",
+      "clue": "Brothers",
+      "explanation": "Friars are members of religious orders."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LIMPET",
+      "clue": "Clinging shellfish",
+      "explanation": "A limpet sticks to rocks."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SIN",
+      "clue": "Wrongdoing",
+      "explanation": "A sin is a moral wrong."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "KNOW",
+      "clue": "Be aware",
+      "explanation": "To know is to have information."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "DYES",
+      "clue": "Colours fabric",
+      "explanation": "To dye is to change the colour of something by soaking it."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "DIRTY",
+      "clue": "Grubby",
+      "explanation": "Dirty means unclean."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "YEA",
+      "clue": "Yes vote",
+      "explanation": "Yea is an old word for yes."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ESCAPE",
+      "clue": "Break out",
+      "explanation": "To escape is to get free."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "STEWED",
+      "clue": "Simmered",
+      "explanation": "Stewed means cooked slowly."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "ORIGIN",
+      "clue": "Source",
+      "explanation": "The origin is where something began."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "OKRA",
+      "clue": "Gumbo vegetable",
+      "explanation": "Okra is a green pod vegetable."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "SIESTA",
+      "clue": "Afternoon nap",
+      "explanation": "A siesta is a rest after lunch."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "STIRRUP",
+      "clue": "Rider's footrest",
+      "explanation": "A stirrup holds the foot."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "AREAS",
+      "clue": "Zones",
+      "explanation": "Areas are regions."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "KIMONO",
+      "clue": "Japanese robe",
+      "explanation": "A kimono is a long robe."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TRACER",
+      "clue": "Bullet that glows",
+      "explanation": "A tracer leaves a trail."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "RAP",
+      "clue": "Rhythmic spoken music",
+      "explanation": "Rap is a style of music; a rap is also a sharp knock."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "WAIT",
+      "clue": "Hold on",
+      "explanation": "To wait is to stay until."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "AWESOME",
+      "clue": "Awe-inspiring",
+      "explanation": "Awesome means impressive."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "AWE",
+      "clue": "Wonder mixed with respect",
+      "explanation": "Awe is a feeling of amazement."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ARENA",
+      "clue": "Stadium for sports or concerts",
+      "explanation": "An arena is a large enclosed space for events."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "NAME",
+      "clue": "Title",
+      "explanation": "A name identifies someone."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "WRY",
+      "clue": "Dryly amused",
+      "explanation": "Wry means mocking in a dry way."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "STAGGER",
+      "clue": "Lurch",
+      "explanation": "To stagger is to totter; also to spread out."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "GASSING",
+      "clue": "Chatting idly",
+      "explanation": "Gassing means talking at length."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "REDS",
+      "clue": "Wines like claret",
+      "explanation": "Reds are red wines."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "REIN",
+      "clue": "Horse's strap",
+      "explanation": "A rein controls a horse."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "MEASURE",
+      "clue": "Gauge",
+      "explanation": "To measure is to size up."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "RHO",
+      "clue": "Greek letter after pi",
+      "explanation": "Rho is the 17th letter of the Greek alphabet."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "CORE",
+      "clue": "Centre",
+      "explanation": "The core is the heart of something."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "COBRA",
+      "clue": "Hooded snake",
+      "explanation": "A cobra is a venomous snake."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ORIENT",
+      "clue": "Get one's bearings",
+      "explanation": "To orient is to align; the Orient is the East."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "REGGAE",
+      "clue": "Jamaican music",
+      "explanation": "Reggae has an offbeat rhythm."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "SOPHISM",
+      "clue": "Specious argument",
+      "explanation": "A sophism is a clever but false argument."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "SITING",
+      "clue": "Locating",
+      "explanation": "Siting means placing."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "MOIRES",
+      "clue": "Watered silks",
+      "explanation": "Moirés are rippled fabrics."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ISM",
+      "clue": "Doctrine",
+      "explanation": "An ism is a belief system."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "IDIOM",
+      "clue": "Expression",
+      "explanation": "An idiom is a figurative phrase."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ONION",
+      "clue": "Shallot's relative",
+      "explanation": "An onion is a pungent bulb."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "NEED",
+      "clue": "Necessity",
+      "explanation": "A need is something required."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "BIG",
+      "clue": "Large",
+      "explanation": "Big means large in size."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "DIES",
+      "clue": "Metal-stamping tools",
+      "explanation": "Dies are tools used to cut or shape metal; to die is also to stop living."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "SALT",
+      "clue": "Seasoning from the sea",
+      "explanation": "Salt flavours food."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "REGAIN",
+      "clue": "Get back",
+      "explanation": "To regain is to recover."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ATTIRE",
+      "clue": "Garb",
+      "explanation": "Attire means clothing."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "TAN",
+      "clue": "Brown from the sun",
+      "explanation": "A tan is skin darkened by the sun."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ANALOG",
+      "clue": "Not digital, in the US",
+      "explanation": "Analog (analogue) uses continuous signals, like a dial watch."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "LEANED",
+      "clue": "Tilted",
+      "explanation": "Leaned means inclined."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "TEEM",
+      "clue": "Swarm",
+      "explanation": "To teem is to be full of."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "TANGS",
+      "clue": "Sharp tastes",
+      "explanation": "Tangs are strong flavours."
+    }
+  ]
+}

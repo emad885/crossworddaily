@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-14-easy",
+  "title": "Easy · Tuesday 14 December 2027",
+  "date": "2027-12-14",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#NET#",
+    "LOBES",
+    "ATONE",
+    "DENSE",
+    "#DYE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's mesh",
+      "explanation": "A net is a mesh used in goals, fishing and tennis."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "NOTED",
+      "clue": "Famous",
+      "explanation": "Noted means well known."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EBONY",
+      "clue": "Black wood",
+      "explanation": "Ebony is dark timber."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TENSE",
+      "clue": "Edgy",
+      "explanation": "Tense means nervous."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "LOBES",
+      "clue": "Rounded parts of ears",
+      "explanation": "Lobes are rounded parts."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "LAD",
+      "clue": "Boy",
+      "explanation": "A lad is a young man."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ATONE",
+      "clue": "Make up for a wrong",
+      "explanation": "To atone is to make amends for something you did wrong."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DENSE",
+      "clue": "Thick, as fog",
+      "explanation": "Dense means closely packed."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    }
+  ]
+}

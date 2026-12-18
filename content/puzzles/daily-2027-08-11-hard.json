@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-11-hard",
+  "title": "Hard · Wednesday 11 August 2027",
+  "date": "2027-08-11",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ERR#SPA#EGG",
+    "SCREECHES#NOR",
+    "LORDSHIPS#CUE",
+    "EMO#TIN#USAGE",
+    "EARS###AMUSED",
+    "PSST##SCENERY",
+    "###EASIEST###",
+    "SCARLET##AMPS",
+    "THREAT###NOON",
+    "ROTOR#END#VIA",
+    "ARE#MEDIATING",
+    "PAR#EGGPLANTS",
+    "SLY#DOE#ERG##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ERRORS",
+      "clue": "Mistakes",
+      "explanation": "Errors are faults."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "REST",
+      "clue": "Take a break",
+      "explanation": "To rest is to relax or stop working."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SHIN",
+      "clue": "Front of the leg",
+      "explanation": "The shin is below the knee."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "PEP",
+      "clue": "Vim",
+      "explanation": "Pep is energy."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ASSUMES",
+      "clue": "Takes for granted",
+      "explanation": "To assume is to suppose."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ENCASE",
+      "clue": "Enclose fully",
+      "explanation": "To encase is to surround."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "GOUGER",
+      "clue": "Overcharger",
+      "explanation": "A gouger rips people off."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "GREEDY",
+      "clue": "Grasping",
+      "explanation": "Greedy means wanting too much."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "SCREECHES",
+      "clue": "Shrieks",
+      "explanation": "Screeches are harsh cries."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SLEEP",
+      "clue": "Kip",
+      "explanation": "Sleep is rest when the body is unconscious."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "COMAS",
+      "clue": "Deep sleeps",
+      "explanation": "Comas are unconscious states."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "LORDSHIPS",
+      "clue": "Peers' titles",
+      "explanation": "Lordships are titles."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "CUE",
+      "clue": "Snooker stick",
+      "explanation": "A cue is a stick in snooker, or a signal."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "TIN",
+      "clue": "Can",
+      "explanation": "Tin is a metal and a food container."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "USAGE",
+      "clue": "How something is used",
+      "explanation": "Usage is the way a word or thing is used."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "SUNTAN",
+      "clue": "Bronzed skin",
+      "explanation": "A suntan comes from sunlight."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "EARS",
+      "clue": "Corn heads",
+      "explanation": "Ears are for hearing, or cereal spikes."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "STEREO",
+      "clue": "Hi-fi",
+      "explanation": "A stereo plays music."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "AMUSED",
+      "clue": "Like Queen Victoria, famously not",
+      "explanation": "\"We are not amused\" is attributed to Queen Victoria."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "PSST",
+      "clue": "\"Over here, quietly!\"",
+      "explanation": "Psst is used to get attention discreetly."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "SCENERY",
+      "clue": "Landscape",
+      "explanation": "Scenery is the view."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "SIT",
+      "clue": "Pose",
+      "explanation": "To sit is to be seated, or model."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "EASIEST",
+      "clue": "Least difficult",
+      "explanation": "Easiest means requiring the least effort."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ALARMED",
+      "clue": "Worried",
+      "explanation": "Alarmed means frightened."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "SCARLET",
+      "clue": "Bright red",
+      "explanation": "Scarlet is vivid red."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "STRAPS",
+      "clue": "Belts",
+      "explanation": "Straps hold things."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "CHORAL",
+      "clue": "Sung by a choir",
+      "explanation": "Choral relates to a choir."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ARTERY",
+      "clue": "Main road",
+      "explanation": "An artery carries blood, or traffic."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "AMPS",
+      "clue": "They make guitars louder",
+      "explanation": "Amps (amplifiers) make the sound of electric guitars louder."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "MOVING",
+      "clue": "Touching",
+      "explanation": "Moving means emotional, or in motion."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "POINT",
+      "clue": "Tip",
+      "explanation": "A point is a sharp end, or a unit of score."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "SNAGS",
+      "clue": "Hitches",
+      "explanation": "Snags are problems."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "THREAT",
+      "clue": "Menace",
+      "explanation": "A threat is a danger."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "NOON",
+      "clue": "Midday",
+      "explanation": "Noon is 12 o'clock."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ROTOR",
+      "clue": "Helicopter blade",
+      "explanation": "A rotor spins."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "NIP",
+      "clue": "Pinch",
+      "explanation": "A nip is a small bite or a little sip."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "DALE",
+      "clue": "Yorkshire valley",
+      "explanation": "A dale is a valley, especially in northern England."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "MEDIATING",
+      "clue": "Arbitrating",
+      "explanation": "Mediating means helping settle."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "TAR",
+      "clue": "Sticky black road material",
+      "explanation": "Tar is a thick, black, sticky substance used to surface roads."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "PAR",
+      "clue": "Golf standard",
+      "explanation": "Par is the expected number of strokes for a golf hole."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "EGGPLANTS",
+      "clue": "Aubergines",
+      "explanation": "Eggplants are purple vegetables."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    }
+  ]
+}

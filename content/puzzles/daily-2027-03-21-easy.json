@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-21-easy",
+  "title": "Easy · Sunday 21 March 2027",
+  "date": "2027-03-21",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AID#",
+    "HUMOR",
+    "ERASE",
+    "WAGED",
+    "#LED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AID",
+      "clue": "Help",
+      "explanation": "Aid is assistance."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AURAL",
+      "clue": "Of hearing",
+      "explanation": "Aural relates to the ear."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IMAGE",
+      "clue": "Picture",
+      "explanation": "An image is a picture or likeness."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DOSED",
+      "clue": "Given medicine",
+      "explanation": "To be dosed is to be given a measured amount of medicine."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HUMOR",
+      "clue": "Wit, in the US",
+      "explanation": "Humor is comedy."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HEW",
+      "clue": "Chop",
+      "explanation": "To hew is to cut."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ERASE",
+      "clue": "Rub out",
+      "explanation": "To erase is to remove completely."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "WAGED",
+      "clue": "Carried on",
+      "explanation": "Waged means conducted."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "LED",
+      "clue": "Guided",
+      "explanation": "Led is the past of lead."
+    }
+  ]
+}

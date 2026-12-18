@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-12-medium",
+  "title": "Medium · Thursday 12 August 2027",
+  "date": "2027-08-12",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#WEAR#SPA",
+    "SIGNIFIED",
+    "PLODDINGS",
+    "YES#IRK##",
+    "###ICE###",
+    "##FLU#DUO",
+    "SHELLFISH",
+    "OURSELVES",
+    "DEN#DYES#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "WEAR",
+      "clue": "Have on",
+      "explanation": "To wear is to dress in."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "WILE",
+      "clue": "Trick",
+      "explanation": "A wile is a cunning trick."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EGOS",
+      "clue": "Self-esteem",
+      "explanation": "Egos are senses of self."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "RIDICULED",
+      "clue": "Mocked",
+      "explanation": "Ridiculed means made fun of."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Health resort",
+      "explanation": "A spa offers treatments and relaxation."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SINK",
+      "clue": "Basin",
+      "explanation": "A sink is a basin; to sink is to go down."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "PEG",
+      "clue": "Clothes-line clip",
+      "explanation": "A peg holds washing on a line."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SIGNIFIED",
+      "clue": "Meant",
+      "explanation": "Signified means indicated."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secret information."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "FIRE",
+      "clue": "Sack",
+      "explanation": "To fire is to dismiss; fire burns."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "PLODDINGS",
+      "clue": "Slow walks",
+      "explanation": "Ploddings are heavy steps."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "IRK",
+      "clue": "Vex",
+      "explanation": "To irk is to annoy."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "ILLS",
+      "clue": "Troubles",
+      "explanation": "Ills are problems."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "FLU",
+      "clue": "Winter illness",
+      "explanation": "Flu (influenza) is a viral infection."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "FERN",
+      "clue": "Fronded plant",
+      "explanation": "A fern has fronds."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "DUO",
+      "clue": "Pair of performers",
+      "explanation": "A duo is two people together."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "DIVE",
+      "clue": "Plunge",
+      "explanation": "To dive is to jump head first."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "USES",
+      "clue": "Puts to work",
+      "explanation": "To use is to employ for a purpose."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "OHS",
+      "clue": "Sounds of surprise",
+      "explanation": "Ohs are exclamations."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SHELLFISH",
+      "clue": "Lobsters and crabs",
+      "explanation": "Shellfish have shells."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "SOD",
+      "clue": "Turf",
+      "explanation": "Sod is grass with soil attached."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "HUE",
+      "clue": "Shade of colour",
+      "explanation": "A hue is a colour or tint."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "FLY",
+      "clue": "Buzzing insect",
+      "explanation": "A fly is an insect."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "OURSELVES",
+      "clue": "You and I, reflexively",
+      "explanation": "Ourselves refers back to \"we\"."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "DYES",
+      "clue": "Colours fabric",
+      "explanation": "To dye is to change the colour of something by soaking it."
+    }
+  ]
+}

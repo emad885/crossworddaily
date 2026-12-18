@@ -3,29 +3,29 @@
 `daily-2027-02-14-easy` · EASY · 5×5
 
 ```
-█ A L L █
-G L O A T
-A T O N E
-P E N C E
-█ R Y E █
+█ A I D █
+O W N E R
+D A N C E
+D R E A D
+█ D R Y █
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | ALL | Everything | All means the whole amount. |
-| 4 | GLOAT | Show smug delight | To gloat is to take pleasure in someone else's misfortune. |
-| 6 | ATONE | Make up for a wrong | To atone is to make amends for something you did wrong. |
-| 7 | PENCE | Small British coins | Pence is the plural of penny. |
-| 8 | RYE | Grain for dark bread | Rye is a cereal grain used in bread and whisky. |
+| 1 | AID | Help | Aid is assistance. |
+| 4 | OWNER | Possessor | An owner is the person something belongs to. |
+| 6 | DANCE | Waltz | A dance moves to music. |
+| 7 | DREAD | Great fear | Dread is great fear about something that might happen. |
+| 8 | DRY | Not wet | Dry means free from moisture. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | ALTER | Change | To alter is to change something, like the fit of clothes. |
-| 2 | LOONY | Crazy, informally | Loony means crazy or silly. |
-| 3 | LANCE | Knight's long spear | A lance is a long spear used by knights on horseback. |
-| 4 | GAP | Space between two things | A gap is an opening or break. |
-| 5 | TEE | Golf ball holder | A tee holds a golf ball for the first shot. |
+| 1 | AWARD | Prize | An award is a prize for achievement. |
+| 2 | INNER | On the inside | Inner means inside or closer to the centre. |
+| 3 | DECAY | Rot | To decay is to rot or break down slowly. |
+| 4 | ODD | Strange | Odd means strange; odd numbers can't be divided by two. |
+| 5 | RED | Colour of a strawberry | Red is the colour of ripe strawberries. |

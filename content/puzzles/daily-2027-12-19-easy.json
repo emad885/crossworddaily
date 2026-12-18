@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-19-easy",
+  "title": "Easy · Sunday 19 December 2027",
+  "date": "2027-12-19",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "HAT##",
+    "AWARE",
+    "RARED",
+    "TYPED",
+    "##SKY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HAT",
+      "clue": "Cap",
+      "explanation": "A hat covers the head."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HART",
+      "clue": "Stag",
+      "explanation": "A hart is a male deer."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AWAY",
+      "clue": "Not at home",
+      "explanation": "Away means absent or at a distance."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TARPS",
+      "clue": "Waterproof covers",
+      "explanation": "Tarps are tarpaulins."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AWARE",
+      "clue": "Conscious (of)",
+      "explanation": "Aware means knowing about something."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "REEK",
+      "clue": "Stink",
+      "explanation": "To reek is to smell bad."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EDDY",
+      "clue": "Little whirlpool",
+      "explanation": "An eddy is a circular current of water."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "RARED",
+      "clue": "Reared up",
+      "explanation": "Rared means rose eagerly."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TYPED",
+      "clue": "Keyed in",
+      "explanation": "Typed means wrote on a keyboard."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SKY",
+      "clue": "Blue overhead",
+      "explanation": "The sky is above us."
+    }
+  ]
+}

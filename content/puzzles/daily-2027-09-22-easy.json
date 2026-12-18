@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-22-easy",
+  "title": "Easy · Wednesday 22 September 2027",
+  "date": "2027-09-22",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "HAIR#",
+    "ELSE#",
+    "RESIN",
+    "#RUNE",
+    "#TEST"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HAIR",
+      "clue": "Locks",
+      "explanation": "Hair grows on your head."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her refers to a woman or girl already mentioned."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALERT",
+      "clue": "Watchful",
+      "explanation": "Alert means wide awake."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ISSUE",
+      "clue": "Edition of a magazine",
+      "explanation": "An issue is one edition of a magazine; it also means a problem."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "REINS",
+      "clue": "Horse straps",
+      "explanation": "Reins steer a horse."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "RESIN",
+      "clue": "Tree gum",
+      "explanation": "Resin is sticky sap."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "NET",
+      "clue": "Goal's mesh",
+      "explanation": "A net is a mesh used in goals, fishing and tennis."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RUNE",
+      "clue": "Ancient letter, carved in stone",
+      "explanation": "Runes were letters used by early Germanic peoples like the Vikings."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "TEST",
+      "clue": "Exam",
+      "explanation": "A test, like an exam, checks what you know."
+    }
+  ]
+}

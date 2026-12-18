@@ -17,7 +17,7 @@ T R E E D
 | 1 | AGO | In the past | Ago means before now, as in "two days ago". |
 | 4 | ADORN | Decorate | To adorn is to make something prettier with decorations. |
 | 6 | CONDO | Apartment, in the US | A condo (condominium) is an apartment that the resident owns. |
-| 7 | TREED | Chased up a tree | A treed animal has been chased up a tree. |
+| 7 | TREED | Cornered in the branches | A treed animal has been chased up a tree. |
 | 8 | ERR | Make a mistake | "To err is human": to err means to be wrong. |
 
 ## Down

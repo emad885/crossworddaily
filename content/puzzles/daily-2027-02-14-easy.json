@@ -6,82 +6,82 @@
   "difficulty": "EASY",
   "author": "Crossword Daily",
   "grid": [
-    "#ALL#",
-    "GLOAT",
-    "ATONE",
-    "PENCE",
-    "#RYE#"
+    "#AID#",
+    "OWNER",
+    "DANCE",
+    "DREAD",
+    "#DRY#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ALL",
-      "clue": "Everything",
-      "explanation": "All means the whole amount."
+      "answer": "AID",
+      "clue": "Help",
+      "explanation": "Aid is assistance."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ALTER",
-      "clue": "Change",
-      "explanation": "To alter is to change something, like the fit of clothes."
+      "answer": "AWARD",
+      "clue": "Prize",
+      "explanation": "An award is a prize for achievement."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "LOONY",
-      "clue": "Crazy, informally",
-      "explanation": "Loony means crazy or silly."
+      "answer": "INNER",
+      "clue": "On the inside",
+      "explanation": "Inner means inside or closer to the centre."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "LANCE",
-      "clue": "Knight's long spear",
-      "explanation": "A lance is a long spear used by knights on horseback."
+      "answer": "DECAY",
+      "clue": "Rot",
+      "explanation": "To decay is to rot or break down slowly."
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "GLOAT",
-      "clue": "Show smug delight",
-      "explanation": "To gloat is to take pleasure in someone else's misfortune."
+      "answer": "OWNER",
+      "clue": "Possessor",
+      "explanation": "An owner is the person something belongs to."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "GAP",
-      "clue": "Space between two things",
-      "explanation": "A gap is an opening or break."
+      "answer": "ODD",
+      "clue": "Strange",
+      "explanation": "Odd means strange; odd numbers can't be divided by two."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "TEE",
-      "clue": "Golf ball holder",
-      "explanation": "A tee holds a golf ball for the first shot."
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
     },
     {
       "number": 6,
       "direction": "ACROSS",
-      "answer": "ATONE",
-      "clue": "Make up for a wrong",
-      "explanation": "To atone is to make amends for something you did wrong."
+      "answer": "DANCE",
+      "clue": "Waltz",
+      "explanation": "A dance moves to music."
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "PENCE",
-      "clue": "Small British coins",
-      "explanation": "Pence is the plural of penny."
+      "answer": "DREAD",
+      "clue": "Great fear",
+      "explanation": "Dread is great fear about something that might happen."
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "RYE",
-      "clue": "Grain for dark bread",
-      "explanation": "Rye is a cereal grain used in bread and whisky."
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
     }
   ]
 }

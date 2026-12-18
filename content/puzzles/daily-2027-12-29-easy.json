@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-29-easy",
+  "title": "Easy · Wednesday 29 December 2027",
+  "date": "2027-12-29",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ADD",
+    "SPREE",
+    "EATEN",
+    "WISPY",
+    "SLY##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Total up",
+      "explanation": "To add is to sum."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARTSY",
+      "clue": "Arty, in the US",
+      "explanation": "Artsy means interested in the arts."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DEEP",
+      "clue": "Not shallow",
+      "explanation": "Deep means far down."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DENY",
+      "clue": "Refuse",
+      "explanation": "To deny is to say no."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SPREE",
+      "clue": "Shopping binge",
+      "explanation": "A spree is a burst of activity."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SEWS",
+      "clue": "Stitches",
+      "explanation": "To sew is to stitch."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "PAIL",
+      "clue": "Bucket",
+      "explanation": "A pail holds water."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "EATEN",
+      "clue": "Consumed",
+      "explanation": "Eaten means had as food."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "WISPY",
+      "clue": "Feathery",
+      "explanation": "Wispy means thin and light."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning",
+      "explanation": "Sly means clever in a sneaky way, like a fox."
+    }
+  ]
+}

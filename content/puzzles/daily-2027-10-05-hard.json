@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-05-hard",
+  "title": "Hard · Tuesday 5 October 2027",
+  "date": "2027-10-05",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALIVE#ATE#PET",
+    "RETOUCHES#ERA",
+    "MISTRIALS#NUT",
+    "###EON#LAMED#",
+    "MOUSSE##YETI#",
+    "URN##MAD#ARTS",
+    "CART#AGE#NAIL",
+    "KNEW#SOD##TOO",
+    "#GLIB##URGENT",
+    "#EAGLE#CAR###",
+    "PAT#UNDERUSED",
+    "ODE#EVIDENTLY",
+    "LED#RYE#STYLE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALIVE",
+      "clue": "Living, not dead",
+      "explanation": "Something alive is living."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARM",
+      "clue": "Branch of a company",
+      "explanation": "An arm is a limb or a division of an organisation."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LEI",
+      "clue": "Hawaiian garland",
+      "explanation": "A lei is a flower necklace."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "VOTES",
+      "clue": "Ballots",
+      "explanation": "Votes elect."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "EUROS",
+      "clue": "Continental money",
+      "explanation": "The euro is used in much of Europe."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "TELL",
+      "clue": "Inform",
+      "explanation": "To tell is to say something to someone."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ESSAY",
+      "clue": "Attempt, or composition",
+      "explanation": "An essay is a short piece of writing; to essay is to try."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "PET",
+      "clue": "Hamster or goldfish",
+      "explanation": "A pet is an animal kept for company."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "PENETRATE",
+      "clue": "Pierce",
+      "explanation": "To penetrate is to get into."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ERUDITION",
+      "clue": "Learning",
+      "explanation": "Erudition is scholarship."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "TAT",
+      "clue": "Rubbish ornaments",
+      "explanation": "Tat is tasteless junk."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "RETOUCHES",
+      "clue": "Touches up",
+      "explanation": "To retouch is to improve."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "CINEMAS",
+      "clue": "Picture houses",
+      "explanation": "Cinemas show films."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "MISTRIALS",
+      "clue": "Void trials",
+      "explanation": "Mistrials are invalid trials."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "NUT",
+      "clue": "Squirrel's snack",
+      "explanation": "A nut is a hard-shelled seed; also a bolt's partner."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "EON",
+      "clue": "Very long time",
+      "explanation": "An eon (or aeon) is an immensely long period."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "LAMED",
+      "clue": "Hobbled",
+      "explanation": "Lamed means made lame."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "MEAN",
+      "clue": "Stingy",
+      "explanation": "Mean means miserly, or average."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "MOUSSE",
+      "clue": "Airy dessert",
+      "explanation": "A mousse is light and fluffy."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "MUCK",
+      "clue": "Filth",
+      "explanation": "Muck is dirt."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ORANGEADE",
+      "clue": "Citrus drink",
+      "explanation": "Orangeade is fizzy orange."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "UNRELATED",
+      "clue": "Unconnected",
+      "explanation": "Unrelated means not linked."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "YETI",
+      "clue": "Abominable Snowman",
+      "explanation": "The yeti is a legendary creature of the Himalayas."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "URN",
+      "clue": "Tea dispenser",
+      "explanation": "An urn is a large container for hot drinks or ashes."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "MAD",
+      "clue": "Angry, informally",
+      "explanation": "Mad means insane, or angry."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "DEDUCED",
+      "clue": "Worked out",
+      "explanation": "Deduced means inferred."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ARTS",
+      "clue": "Humanities",
+      "explanation": "The arts include painting, music and literature."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "SLOT",
+      "clue": "Coin opening",
+      "explanation": "A slot is a narrow opening."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "CART",
+      "clue": "Shopping trolley, in the US",
+      "explanation": "A cart is a wheeled vehicle."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "TWIG",
+      "clue": "Cotton on",
+      "explanation": "To twig is to realise; a twig is also a small branch."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "NAIL",
+      "clue": "Fingertip covering",
+      "explanation": "A nail is on a finger, or a metal pin."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "KNEW",
+      "clue": "Was aware",
+      "explanation": "Knew is the past of know."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "SOD",
+      "clue": "Turf",
+      "explanation": "Sod is grass with soil attached."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "GLIB",
+      "clue": "Slick",
+      "explanation": "Glib means smooth but shallow."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "BLUER",
+      "clue": "More sad",
+      "explanation": "Bluer means more blue."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "URGENT",
+      "clue": "Pressing",
+      "explanation": "Urgent means needing quick action."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "RARES",
+      "clue": "Like some steaks",
+      "explanation": "Rare means lightly cooked."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "GRUNT",
+      "clue": "Snort",
+      "explanation": "A grunt is a low noise."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "EAGLE",
+      "clue": "Bird of prey",
+      "explanation": "The eagle is a large hunting bird."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ENVY",
+      "clue": "Jealousy",
+      "explanation": "Envy is wanting what someone else has."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a road vehicle."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "PAT",
+      "clue": "Butter portion",
+      "explanation": "A pat is a gentle tap, or a small piece of butter."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "POL",
+      "clue": "Politician, informally",
+      "explanation": "A pol is a politician."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "UNDERUSED",
+      "clue": "Neglected",
+      "explanation": "Underused means not used enough."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "DIE",
+      "clue": "One of a pair of dice",
+      "explanation": "DIE is the singular of 'dice'."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "ELL",
+      "clue": "Building wing at a right angle",
+      "explanation": "An ell is an extension at right angles; also an old length."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "EVIDENTLY",
+      "clue": "Clearly",
+      "explanation": "Evidently means obviously."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "STYLE",
+      "clue": "Flair",
+      "explanation": "Style is elegance."
+    }
+  ]
+}

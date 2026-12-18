@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-12-hard",
+  "title": "Hard · Tuesday 12 October 2027",
+  "date": "2027-10-12",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AND#NEAR#MAS#",
+    "BEE#ORNAMENT#",
+    "REV#NETWORKED",
+    "ADOBE###DELAY",
+    "DILL#CAT##EKE",
+    "ENVISAGING###",
+    "#GENERATIONS#",
+    "###DEATHTRAPS",
+    "HER##TEE#STEW",
+    "ALIBI###DEICE",
+    "DIPLOMATA#VIA",
+    "#TEENAGER#EAT",
+    "#END#DONE#SLY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ABRADE",
+      "clue": "Scrape away",
+      "explanation": "To abrade is to wear down by rubbing."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NEEDING",
+      "clue": "Requiring",
+      "explanation": "Needing means lacking something essential."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DEVOLVE",
+      "clue": "Delegate",
+      "explanation": "To devolve is to pass down."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "NEAR",
+      "clue": "Close",
+      "explanation": "Near means not far."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "NONE",
+      "clue": "Not any",
+      "explanation": "None means not one."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ANT",
+      "clue": "Picnic pest",
+      "explanation": "Ants are small insects that often find picnics."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "RAW",
+      "clue": "Uncooked",
+      "explanation": "Raw means not cooked."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "MAS",
+      "clue": "Mums, informally",
+      "explanation": "Mas is the plural of ma."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "MERE",
+      "clue": "Only",
+      "explanation": "Mere means nothing more than."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ANKLE",
+      "clue": "Foot joint",
+      "explanation": "The ankle joins foot to leg."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "STEAK",
+      "clue": "Sirloin, e.g.",
+      "explanation": "A steak is a cut of beef."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "BEE",
+      "clue": "Spelling contest",
+      "explanation": "A spelling bee is a contest; a bee is also an insect."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ORNAMENT",
+      "clue": "Bauble",
+      "explanation": "An ornament is a decoration."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "MOD",
+      "clue": "1960s style fan",
+      "explanation": "A mod was a stylish follower of 1960s British fashion."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "REV",
+      "clue": "Rouse an engine",
+      "explanation": "To rev is to speed up an engine."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "NETWORKED",
+      "clue": "Connected",
+      "explanation": "Networked means linked up."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ADOBE",
+      "clue": "Sun-dried brick",
+      "explanation": "Adobe is clay brick."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "BLIND",
+      "clue": "Window shade",
+      "explanation": "A blind covers a window."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "DELAY",
+      "clue": "Hold-up",
+      "explanation": "A delay is a period of waiting longer than expected."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "DILL",
+      "clue": "Pickle herb",
+      "explanation": "Dill is a feathery herb."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "CAT",
+      "clue": "Purring pet",
+      "explanation": "A cat is a small furry pet."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "CARAT",
+      "clue": "Unit for weighing diamonds",
+      "explanation": "A carat is a unit of weight for gems, equal to 0.2 grams."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "AGATE",
+      "clue": "Banded stone",
+      "explanation": "Agate is a striped gemstone."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "TITHE",
+      "clue": "Tenth part",
+      "explanation": "A tithe is a church tax."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "EKE",
+      "clue": "Make (out) a living, barely",
+      "explanation": "To eke out a living is to just about get by."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ENVISAGING",
+      "clue": "Imagining",
+      "explanation": "Envisaging means foreseeing."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "NIT",
+      "clue": "Louse egg",
+      "explanation": "A nit is the egg of a louse."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "GORSE",
+      "clue": "Prickly yellow-flowered shrub",
+      "explanation": "Gorse grows on heaths."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "GENERATIONS",
+      "clue": "Age groups",
+      "explanation": "Generations span about 25 years."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "NATIVES",
+      "clue": "Locals",
+      "explanation": "Natives were born there."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "SPECIAL",
+      "clue": "Exceptional",
+      "explanation": "Special means distinctive."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "DEATHTRAPS",
+      "clue": "Dangerous places",
+      "explanation": "Deathtraps are hazards."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "SWEATY",
+      "clue": "Clammy",
+      "explanation": "Sweaty means damp with sweat."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her is a pronoun."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "HAD",
+      "clue": "Owned",
+      "explanation": "Had is the past of have."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ELITE",
+      "clue": "The very best group",
+      "explanation": "The elite are the most skilled or powerful members of a group."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "RIPEN",
+      "clue": "Mature",
+      "explanation": "To ripen is to become ripe."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "STEW",
+      "clue": "Casserole",
+      "explanation": "A stew is slow-cooked meat and vegetables."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ALIBI",
+      "clue": "Proof you were elsewhere",
+      "explanation": "An alibi shows you weren't at the scene of a crime."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "BLED",
+      "clue": "Ran, as colours",
+      "explanation": "Bled means leaked."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ION",
+      "clue": "Charged particle",
+      "explanation": "An ion is an atom with an electric charge."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "DEICE",
+      "clue": "Clear of frost",
+      "explanation": "To deice is to remove ice."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "DARE",
+      "clue": "Challenge",
+      "explanation": "A dare is a challenge to do something brave."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "DIPLOMATA",
+      "clue": "Official documents",
+      "explanation": "Diplomata are charters."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "MAD",
+      "clue": "Angry, informally",
+      "explanation": "Mad means insane, or angry."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "TEENAGER",
+      "clue": "Adolescent",
+      "explanation": "A teenager is 13 to 19."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "DONE",
+      "clue": "Finished",
+      "explanation": "Done means completed."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    }
+  ]
+}

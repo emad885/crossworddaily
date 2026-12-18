@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-01-hard",
+  "title": "Hard · Monday 1 March 2027",
+  "date": "2027-03-01",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#LAMBDA#ALIBI",
+    "CATALOG#NAMES",
+    "OUTRAGE#GNARL",
+    "BRATS###LEMME",
+    "#ECSTASIES###",
+    "BAH#SLAT##PRO",
+    "ATE##OWE##LEA",
+    "RED##HEMS#AFT",
+    "###HEADSTONE#",
+    "BEGIN###ULTRA",
+    "AMEND#CADDIED",
+    "SINGE#ALIENED",
+    "STEED#REORGS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "LAMBDA",
+      "clue": "Greek letter L",
+      "explanation": "Lambda is the Greek letter for L."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "LAUREATE",
+      "clue": "Prizewinner",
+      "explanation": "A laureate has won honours."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ATTACHED",
+      "clue": "Fond (of)",
+      "explanation": "Attached means fastened, or devoted."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MARTS",
+      "clue": "Markets",
+      "explanation": "Marts are trading places."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BLASTS",
+      "clue": "Explosions",
+      "explanation": "Blasts are bangs, or gusts."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DOG",
+      "clue": "Man's best friend",
+      "explanation": "The dog is a loyal pet."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ALIBI",
+      "clue": "Proof you were elsewhere",
+      "explanation": "An alibi shows you weren't at the scene of a crime."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ANGLE",
+      "clue": "Corner measured in degrees",
+      "explanation": "An angle is the space between two meeting lines."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "LANES",
+      "clue": "Bowling alleys",
+      "explanation": "Lanes are narrow roads."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "IMAM",
+      "clue": "Mosque leader",
+      "explanation": "An imam leads prayers."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "BERM",
+      "clue": "Raised bank",
+      "explanation": "A berm is a ledge or mound."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ISLE",
+      "clue": "Small island",
+      "explanation": "An isle is an island, usually a small one."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "CATALOG",
+      "clue": "Mail-order book, in the US",
+      "explanation": "A catalog lists items."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "COB",
+      "clue": "Corn centre, or male swan",
+      "explanation": "A cob is the core of an ear of corn, and also a male swan."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "NAMES",
+      "clue": "Calls",
+      "explanation": "Names are what people are called."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "OUTRAGE",
+      "clue": "Fury",
+      "explanation": "Outrage is anger."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "GNARL",
+      "clue": "Knot in wood",
+      "explanation": "A gnarl is a knotty lump."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "BRATS",
+      "clue": "Unruly children",
+      "explanation": "Brats are badly behaved kids."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "LEMME",
+      "clue": "\"Let me,\" casually",
+      "explanation": "Lemme is let me."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ECSTASIES",
+      "clue": "Raptures",
+      "explanation": "Ecstasies are feelings of great joy."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "ALOHA",
+      "clue": "Hawaiian hello",
+      "explanation": "Aloha means hello and goodbye in Hawaiian."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "SAWED",
+      "clue": "Cut timber",
+      "explanation": "Sawed means cut with a saw."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ITEMS",
+      "clue": "Things on a list",
+      "explanation": "Each thing on a list is an item."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "BAH",
+      "clue": "\"Humbug!\"",
+      "explanation": "Bah expresses scorn."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "BAR",
+      "clue": "Chocolate unit",
+      "explanation": "A bar is a solid block, like chocolate; it is also a pub counter."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "SLAT",
+      "clue": "Blind strip",
+      "explanation": "A slat is a thin strip of wood or metal."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "PLANTING",
+      "clue": "Sowing",
+      "explanation": "Planting means putting in the ground."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "REFEREES",
+      "clue": "Officials",
+      "explanation": "Referees enforce the rules."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "OAT",
+      "clue": "Porridge grain",
+      "explanation": "Oats are used for porridge."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "OWE",
+      "clue": "Be in debt",
+      "explanation": "To owe is to have to pay."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "LEA",
+      "clue": "Meadow, poetically",
+      "explanation": "A lea is open grassland."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "HEMS",
+      "clue": "Garment edges",
+      "explanation": "Hems are folded edges of cloth."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "STUDIO",
+      "clue": "Artist's room",
+      "explanation": "A studio is a workroom."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "AFT",
+      "clue": "Towards the back of a boat",
+      "explanation": "Aft means at the stern."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "HEADSTONE",
+      "clue": "Grave marker",
+      "explanation": "A headstone marks a grave."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "HINGE",
+      "clue": "Door pivot",
+      "explanation": "A hinge lets a door swing."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ENDED",
+      "clue": "Finished",
+      "explanation": "Ended is the past tense of end."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "OLDER",
+      "clue": "More aged",
+      "explanation": "Older means having lived longer."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "BEGIN",
+      "clue": "Start",
+      "explanation": "To begin is to start something."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "BASS",
+      "clue": "Lowest singing voice",
+      "explanation": "Bass is the lowest male voice; also a fish."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "EMIT",
+      "clue": "Give off",
+      "explanation": "To emit is to send out, like light or smoke."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "GENE",
+      "clue": "Unit of heredity",
+      "explanation": "Genes are passed from parents to children and shape traits."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ULTRA",
+      "clue": "Extreme",
+      "explanation": "Ultra means extremely; an ultra is also an extreme supporter."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "AMEND",
+      "clue": "Correct or improve",
+      "explanation": "To amend is to make changes to improve something, like a law."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "CADDIED",
+      "clue": "Carried clubs",
+      "explanation": "Caddied means worked as a golfer's assistant."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a road vehicle."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "SINGE",
+      "clue": "Scorch",
+      "explanation": "To singe is to burn slightly."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ALIENED",
+      "clue": "Transferred, legally",
+      "explanation": "To alien is an old word for alienate."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "STEED",
+      "clue": "Horse",
+      "explanation": "A steed is a horse."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "REORGS",
+      "clue": "Restructurings, informally",
+      "explanation": "Reorgs are reorganisations."
+    }
+  ]
+}

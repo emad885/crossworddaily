@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-18-easy",
+  "title": "Easy · Wednesday 18 August 2027",
+  "date": "2027-08-18",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##EAT",
+    "GENRE",
+    "UTTER",
+    "SCRAM",
+    "THY##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Dine",
+      "explanation": "To eat is to have food."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ENTRY",
+      "clue": "Way in",
+      "explanation": "An entry is a way in, or an item in a list or diary."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TERM",
+      "clue": "School period",
+      "explanation": "A term is part of the school year."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GENRE",
+      "clue": "Kind of art",
+      "explanation": "A genre is a category."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GUST",
+      "clue": "Blast of wind",
+      "explanation": "A gust is a sudden wind."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ETCH",
+      "clue": "Engrave",
+      "explanation": "To etch is to cut a design."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "UTTER",
+      "clue": "Say",
+      "explanation": "To utter is to speak."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SCRAM",
+      "clue": "Go away!",
+      "explanation": "Scram means leave quickly."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "THY",
+      "clue": "Your, old-style",
+      "explanation": "Thy is an old word for your."
+    }
+  ]
+}

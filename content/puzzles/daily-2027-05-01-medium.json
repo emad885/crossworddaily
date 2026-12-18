@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-01-medium",
+  "title": "Medium · Saturday 1 May 2027",
+  "date": "2027-05-01",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ALL##AYE",
+    "OBOES#FOE",
+    "WONDERFUL",
+    "LUG#EAR##",
+    "#TIE#NOR#",
+    "##TOE#NET",
+    "YOUNGSTER",
+    "END#GEEKY",
+    "TEE##ADS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ABOUT",
+      "clue": "Roughly",
+      "explanation": "About means approximately, or concerning."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LONGITUDE",
+      "clue": "Meridian measure",
+      "explanation": "Longitude measures east–west position."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AYE",
+      "clue": "Yes, in a vote",
+      "explanation": "Aye is an old word for yes, used in parliaments."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "AFFRONTED",
+      "clue": "Insulted",
+      "explanation": "Affronted means offended."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "YOU",
+      "clue": "The reader",
+      "explanation": "You refers to the person being addressed."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "OBOES",
+      "clue": "Reed instruments",
+      "explanation": "Oboes are woodwinds."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "OWL",
+      "clue": "Night hunter that hoots",
+      "explanation": "The owl is a nocturnal bird."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "FOE",
+      "clue": "Adversary",
+      "explanation": "A foe is an enemy."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "WONDERFUL",
+      "clue": "Marvellous",
+      "explanation": "Wonderful means excellent."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "RAN",
+      "clue": "Sprinted",
+      "explanation": "Ran is the past tense of run."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "LUG",
+      "clue": "Haul",
+      "explanation": "To lug is to carry with effort."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "EAR",
+      "clue": "Hearing organ",
+      "explanation": "You hear with your ears."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw; also a neckwear item."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "EON",
+      "clue": "Very long time",
+      "explanation": "An eon (or aeon) is an immensely long period."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "REEKS",
+      "clue": "Stinks",
+      "explanation": "To reek is to smell strongly."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "TOE",
+      "clue": "Foot digit",
+      "explanation": "Your toes are at the end of your feet."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "YOUNGSTER",
+      "clue": "Child",
+      "explanation": "A youngster is a young person."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "GEEKY",
+      "clue": "Nerdy",
+      "explanation": "Geeky means obsessive about a hobby."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    }
+  ]
+}

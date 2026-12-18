@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-14-hard",
+  "title": "Hard · Sunday 14 March 2027",
+  "date": "2027-03-14",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ARE#WAGED#ALL",
+    "VAN#OSIER#DOE",
+    "ARTLESSLY#DUD",
+    "SERE#ITS#PEN#",
+    "TRYING##LINGO",
+    "####AND#ENDED",
+    "OUT#PSALM#ADD",
+    "PLANE#YAM####",
+    "TUXES##REDCAP",
+    "#LIT#LEG#ULNA",
+    "SAC#HIDEBOUND",
+    "ETA#ARISE#BUD",
+    "WEB#MATTE#SLY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AVAST",
+      "clue": "\"Stop!\" at sea",
+      "explanation": "Avast is a nautical command to stop."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RARER",
+      "clue": "Less common",
+      "explanation": "Rarer means more unusual."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ENTRY",
+      "clue": "Way in",
+      "explanation": "An entry is a way in, or an item in a list or diary."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "WAGED",
+      "clue": "Carried on, as war",
+      "explanation": "Waged means conducted."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "WOE",
+      "clue": "Sorrow",
+      "explanation": "Woe is great sadness."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ASSIGNS",
+      "clue": "Allots",
+      "explanation": "To assign is to allocate."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "GIST",
+      "clue": "Main point",
+      "explanation": "The gist is the essential meaning."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "EELS",
+      "clue": "Snakelike swimmers",
+      "explanation": "Eels are long, slippery fish."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ADDENDA",
+      "clue": "Supplements at the back of a book",
+      "explanation": "Addenda is the plural of addendum, an addition to a document."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "LOUNGED",
+      "clue": "Lazed",
+      "explanation": "Lounged means relaxed."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "VAN",
+      "clue": "Delivery vehicle",
+      "explanation": "A van carries goods."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "OSIER",
+      "clue": "Willow for baskets",
+      "explanation": "An osier is a willow used in basketry."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ARTLESSLY",
+      "clue": "Naively",
+      "explanation": "Artlessly means without guile."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "LEI",
+      "clue": "Hawaiian garland",
+      "explanation": "A lei is a flower necklace."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "DUD",
+      "clue": "Flop",
+      "explanation": "A dud is a failure."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SERE",
+      "clue": "Withered",
+      "explanation": "Sere means dry."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "PEN",
+      "clue": "Writing tool",
+      "explanation": "A pen writes in ink."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "PIN",
+      "clue": "Bowling target",
+      "explanation": "Pins are knocked down in bowling."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "TRYING",
+      "clue": "Taxing",
+      "explanation": "Trying means difficult."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "NAPES",
+      "clue": "Necks' backs",
+      "explanation": "Napes are the backs of necks."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "LINGO",
+      "clue": "Jargon",
+      "explanation": "Lingo is informal for a language or special vocabulary."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "LEMME",
+      "clue": "\"Let me,\" casually",
+      "explanation": "Lemme is let me."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "DAY",
+      "clue": "Twenty-four hours",
+      "explanation": "A day is 24 hours."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ENDED",
+      "clue": "Finished",
+      "explanation": "Ended is the past tense of end."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "OUT",
+      "clue": "Not at home",
+      "explanation": "Out means away; in cricket, dismissed."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "OPT",
+      "clue": "Choose",
+      "explanation": "To opt is to make a choice."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "ULULATE",
+      "clue": "Howl",
+      "explanation": "To ululate is to wail."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "TAXICAB",
+      "clue": "Hackney carriage",
+      "explanation": "A taxicab carries passengers."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "PSALM",
+      "clue": "Sacred song",
+      "explanation": "A psalm is a hymn from the Bible."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "LARGEST",
+      "clue": "Biggest",
+      "explanation": "Largest means greatest in size."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "PLANE",
+      "clue": "Jet, for example",
+      "explanation": "A plane is a flying vehicle with wings."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "YAM",
+      "clue": "Sweet potato-like tuber",
+      "explanation": "A yam is a starchy root vegetable."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "TUXES",
+      "clue": "Dinner jackets",
+      "explanation": "Tuxes are tuxedos."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "REDCAP",
+      "clue": "Military police officer",
+      "explanation": "A redcap is a British military policeman."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "DUO",
+      "clue": "Pair of performers",
+      "explanation": "A duo is two people together."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "CLUBS",
+      "clue": "Card suit",
+      "explanation": "Clubs is a suit; clubs are also societies."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ANNUL",
+      "clue": "Declare void",
+      "explanation": "To annul is to cancel officially."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "PADDY",
+      "clue": "Rice field",
+      "explanation": "A paddy is a flooded field."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "LIT",
+      "clue": "Set alight",
+      "explanation": "Lit is the past tense of light."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "LEG",
+      "clue": "Limb for walking",
+      "explanation": "Your legs are the limbs you walk on."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "LIRA",
+      "clue": "Turkish currency",
+      "explanation": "The lira is the currency of Turkey."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "EDIT",
+      "clue": "Cut, perhaps",
+      "explanation": "To edit is to revise."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ULNA",
+      "clue": "Forearm bone",
+      "explanation": "The ulna is one of two forearm bones."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "SAC",
+      "clue": "Pouch in a plant or animal",
+      "explanation": "A sac is a small bag-like part of a living thing."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "SEW",
+      "clue": "Stitch",
+      "explanation": "To sew is to join fabric with a needle and thread."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "HIDEBOUND",
+      "clue": "Narrow-minded",
+      "explanation": "Hidebound means rigidly conventional."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "HAM",
+      "clue": "Cured pork",
+      "explanation": "Ham is meat from a pig's leg."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "BEE",
+      "clue": "Spelling contest",
+      "explanation": "A spelling bee is a contest; a bee is also an insect."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ARISE",
+      "clue": "Get up; come about",
+      "explanation": "To arise is to stand up, or for something to happen."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "BUD",
+      "clue": "Flower before it opens",
+      "explanation": "A bud is an unopened flower; also a friend."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "WEB",
+      "clue": "Spider's trap",
+      "explanation": "A web is spun by a spider; the web is also the internet."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "MATTE",
+      "clue": "Not glossy",
+      "explanation": "A matte finish is dull rather than shiny."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    }
+  ]
+}

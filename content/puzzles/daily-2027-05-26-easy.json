@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-26-easy",
+  "title": "Easy · Wednesday 26 May 2027",
+  "date": "2027-05-26",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ABLE#",
+    "ROAR#",
+    "TODAY",
+    "#ELSE",
+    "#DEEP"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ABLE",
+      "clue": "Capable",
+      "explanation": "Able means having the skill to do something."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Painting or sculpture",
+      "explanation": "Art is creative work like painting, drawing or sculpture."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "BOOED",
+      "clue": "Jeered",
+      "explanation": "Booed means shouted disapproval."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LADLE",
+      "clue": "Soup spoon",
+      "explanation": "A ladle serves soup."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ERASE",
+      "clue": "Rub out",
+      "explanation": "To erase is to remove completely."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ROAR",
+      "clue": "Lion's sound",
+      "explanation": "A roar is a loud, deep sound, like a lion's."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "TODAY",
+      "clue": "This day",
+      "explanation": "Today is the present day."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "YEP",
+      "clue": "Yes, casually",
+      "explanation": "Yep means yes."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "DEEP",
+      "clue": "Not shallow",
+      "explanation": "Deep means far down."
+    }
+  ]
+}

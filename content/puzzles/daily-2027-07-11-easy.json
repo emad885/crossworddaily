@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-11-easy",
+  "title": "Easy · Sunday 11 July 2027",
+  "date": "2027-07-11",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AGE#",
+    "AVOID",
+    "CARGO",
+    "TIGHT",
+    "#LET#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AVAIL",
+      "clue": "To no ___ (without success)",
+      "explanation": "\"To no avail\" means without any useful result."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GORGE",
+      "clue": "Ravine",
+      "explanation": "A gorge is a narrow valley."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EIGHT",
+      "clue": "Octet number",
+      "explanation": "Eight is 8."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AVOID",
+      "clue": "Steer clear of",
+      "explanation": "To avoid is to keep away from."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DOT",
+      "clue": "Spot",
+      "explanation": "A dot is a small mark."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "CARGO",
+      "clue": "Freight",
+      "explanation": "Cargo is goods carried."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TIGHT",
+      "clue": "Snug",
+      "explanation": "Tight means close-fitting."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    }
+  ]
+}

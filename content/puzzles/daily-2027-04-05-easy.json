@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-05-easy",
+  "title": "Easy · Monday 5 April 2027",
+  "date": "2027-04-05",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#CRY#",
+    "WHEEL",
+    "AISLE",
+    "SLEPT",
+    "#ITS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CRY",
+      "clue": "Weep",
+      "explanation": "To cry is to shed tears."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CHILI",
+      "clue": "Spicy pepper",
+      "explanation": "A chili adds heat."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RESET",
+      "clue": "Restart a device",
+      "explanation": "To reset is to set again, often to the starting state."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YELPS",
+      "clue": "Puppy cries",
+      "explanation": "Yelps are short sharp cries."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "WHEEL",
+      "clue": "Rolling circle",
+      "explanation": "A wheel turns on an axle."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "WAS",
+      "clue": "Existed",
+      "explanation": "Was is past of is."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "AISLE",
+      "clue": "Gap between rows of seats",
+      "explanation": "An aisle is a passage between seats or shelves."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SLEPT",
+      "clue": "Snoozed",
+      "explanation": "Slept means was asleep."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its means of it."
+    }
+  ]
+}

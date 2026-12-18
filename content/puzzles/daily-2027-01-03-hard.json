@@ -6,440 +6,440 @@
   "difficulty": "HARD",
   "author": "Crossword Daily",
   "grid": [
-    "ROOM##LIE#STY",
-    "INVASIONS#IRE",
-    "SCAPEGOAT#TEA",
-    "EEL#PUPPETEER",
-    "###ETA#TRY###",
-    "HEAVEN###PRAY",
-    "ERRATA#OPIATE",
-    "REED###BONNET",
-    "###EAT#LOG###",
-    "HANDLEBAR#PAP",
-    "ORE#IRATENESS",
-    "WEE#ASTERISKS",
-    "SAD#SEE##LOST"
+    "ALL#BAA##SAGO",
+    "TAILING#WOWED",
+    "ENTENTE#HALED",
+    "#DEEDS#MAP###",
+    "FOR###NOTICES",
+    "AWAY#GAS#EARL",
+    "UNTO#USE#SLUE",
+    "NEED#LAY#TIDE",
+    "ARSENAL###PIP",
+    "###LEG#TWEET#",
+    "HABIT#SHEARER",
+    "ICONS#IRATELY",
+    "STAG##CUR#DYE"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ROOM",
-      "clue": "Space",
-      "explanation": "A room is a part of a building; room also means space."
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
     },
     {
       "number": 1,
-      "direction": "DOWN",
-      "answer": "RISE",
-      "clue": "Go up",
-      "explanation": "To rise is to move upward."
-    },
-    {
-      "number": 2,
-      "direction": "DOWN",
-      "answer": "ONCE",
-      "clue": "Formerly",
-      "explanation": "Once means at one time."
-    },
-    {
-      "number": 3,
-      "direction": "DOWN",
-      "answer": "OVAL",
-      "clue": "Egg shape",
-      "explanation": "An oval is a rounded, elongated shape."
-    },
-    {
-      "number": 4,
-      "direction": "DOWN",
-      "answer": "MAP",
-      "clue": "Atlas page",
-      "explanation": "A map shows the layout of an area."
-    },
-    {
-      "number": 5,
-      "direction": "ACROSS",
-      "answer": "LIE",
-      "clue": "Porky",
-      "explanation": "A lie is an untruth."
-    },
-    {
-      "number": 5,
-      "direction": "DOWN",
-      "answer": "LOOP",
-      "clue": "Circle of rope",
-      "explanation": "A loop is a curved shape that crosses itself."
-    },
-    {
-      "number": 6,
-      "direction": "DOWN",
-      "answer": "INAPT",
-      "clue": "Unsuitable",
-      "explanation": "Inapt means not appropriate."
-    },
-    {
-      "number": 7,
-      "direction": "DOWN",
-      "answer": "ESTER",
-      "clue": "Fruity-smelling compound",
-      "explanation": "An ester is a chemical compound, often with a fruity smell."
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "STY",
-      "clue": "Pig pen",
-      "explanation": "A sty houses pigs."
-    },
-    {
-      "number": 8,
-      "direction": "DOWN",
-      "answer": "SITE",
-      "clue": "Location",
-      "explanation": "A site is a place."
-    },
-    {
-      "number": 9,
-      "direction": "DOWN",
-      "answer": "TREE",
-      "clue": "Family diagram",
-      "explanation": "A tree is a woody plant; also a family tree."
-    },
-    {
-      "number": 10,
-      "direction": "DOWN",
-      "answer": "YEAR",
-      "clue": "365 days",
-      "explanation": "A year has 365 days (366 in a leap year)."
-    },
-    {
-      "number": 11,
-      "direction": "ACROSS",
-      "answer": "INVASIONS",
-      "clue": "Incursions",
-      "explanation": "Invasions are armed entries into another country."
-    },
-    {
-      "number": 12,
-      "direction": "DOWN",
-      "answer": "SEPTET",
-      "clue": "Group of seven",
-      "explanation": "A septet is a group of seven musicians."
-    },
-    {
-      "number": 13,
-      "direction": "DOWN",
-      "answer": "IGUANA",
-      "clue": "Large tropical lizard",
-      "explanation": "An iguana is a large lizard from the Americas."
-    },
-    {
-      "number": 14,
-      "direction": "ACROSS",
-      "answer": "IRE",
-      "clue": "Anger",
-      "explanation": "Ire is wrath."
-    },
-    {
-      "number": 15,
-      "direction": "ACROSS",
-      "answer": "SCAPEGOAT",
-      "clue": "Fall guy",
-      "explanation": "A scapegoat is blamed for others' wrongs."
-    },
-    {
-      "number": 16,
-      "direction": "ACROSS",
-      "answer": "TEA",
-      "clue": "Afternoon brew",
-      "explanation": "Tea is a drink made from leaves."
-    },
-    {
-      "number": 17,
-      "direction": "ACROSS",
-      "answer": "EEL",
-      "clue": "Slippery fish",
-      "explanation": "An eel is a long, snake-like fish."
-    },
-    {
-      "number": 18,
-      "direction": "ACROSS",
-      "answer": "PUPPETEER",
-      "clue": "String puller",
-      "explanation": "A puppeteer controls puppets."
-    },
-    {
-      "number": 19,
-      "direction": "DOWN",
-      "answer": "TYPING",
-      "clue": "Keyboarding",
-      "explanation": "Typing is writing with a keyboard."
-    },
-    {
-      "number": 20,
-      "direction": "ACROSS",
-      "answer": "ETA",
-      "clue": "Greek H",
-      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
-    },
-    {
-      "number": 20,
-      "direction": "DOWN",
-      "answer": "EVADED",
-      "clue": "Sidestepped",
-      "explanation": "Evaded means avoided."
-    },
-    {
-      "number": 21,
-      "direction": "ACROSS",
-      "answer": "TRY",
-      "clue": "Have a go",
-      "explanation": "To have a go at something is to try it."
-    },
-    {
-      "number": 22,
-      "direction": "ACROSS",
-      "answer": "HEAVEN",
-      "clue": "Paradise",
-      "explanation": "Heaven is a place of bliss."
-    },
-    {
-      "number": 22,
-      "direction": "DOWN",
-      "answer": "HER",
-      "clue": "That woman",
-      "explanation": "Her is a pronoun."
-    },
-    {
-      "number": 23,
-      "direction": "DOWN",
-      "answer": "ERE",
-      "clue": "Before, poetically",
-      "explanation": "Ere means before."
-    },
-    {
-      "number": 24,
-      "direction": "DOWN",
-      "answer": "ARE",
-      "clue": "Exist",
-      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
-    },
-    {
-      "number": 25,
-      "direction": "ACROSS",
-      "answer": "PRAY",
-      "clue": "Say grace",
-      "explanation": "To pray is to speak to a god."
-    },
-    {
-      "number": 26,
-      "direction": "DOWN",
-      "answer": "RAN",
-      "clue": "Sprinted",
-      "explanation": "Ran is the past tense of run."
-    },
-    {
-      "number": 27,
       "direction": "DOWN",
       "answer": "ATE",
       "clue": "Had dinner",
       "explanation": "ATE is the past tense of 'eat'."
     },
     {
-      "number": 28,
+      "number": 2,
       "direction": "DOWN",
-      "answer": "YET",
-      "clue": "So far",
-      "explanation": "Yet means up until now."
+      "answer": "LANDOWNER",
+      "clue": "Estate holder",
+      "explanation": "A landowner owns land."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LITERATES",
+      "clue": "Readers",
+      "explanation": "Literates can read."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "BAA",
+      "clue": "Sheep's call",
+      "explanation": "Baa is the sound a sheep makes."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BIND",
+      "clue": "Tie",
+      "explanation": "To bind is to fasten; a bind is a predicament."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ANTS",
+      "clue": "Picnic pests",
+      "explanation": "Ants are small insects that live in colonies."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SAGO",
+      "clue": "Pudding starch",
+      "explanation": "Sago comes from palms."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SOAPIEST",
+      "clue": "Most lathery",
+      "explanation": "Soapiest means most soapy."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "AWL",
+      "clue": "Leatherworker's piercer",
+      "explanation": "An awl is a pointed tool for making holes."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "TAILING",
+      "clue": "Following",
+      "explanation": "Tailing means shadowing."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "WOWED",
+      "clue": "Amazed",
+      "explanation": "Wowed means impressed."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "WHAT",
+      "clue": "Pardon?",
+      "explanation": "What asks for information."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ENTENTE",
+      "clue": "Friendly understanding between nations",
+      "explanation": "An entente is an informal alliance."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "HALED",
+      "clue": "Hauled",
+      "explanation": "Haled means dragged."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "DEEDS",
+      "clue": "Exploits, or property papers",
+      "explanation": "Deeds are actions or legal documents."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "MAP",
+      "clue": "Atlas page",
+      "explanation": "A map shows the layout of an area."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "MOSEY",
+      "clue": "Amble",
+      "explanation": "To mosey is to stroll."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "FOR",
+      "clue": "In favour of",
+      "explanation": "If you're for an idea, you support it."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "FAUNA",
+      "clue": "Wildlife",
+      "explanation": "Fauna is animal life."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "NOTICES",
+      "clue": "Spots",
+      "explanation": "To notice is to see."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "NASAL",
+      "clue": "Of the nose",
+      "explanation": "Nasal means relating to the nose."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "CALIPERED",
+      "clue": "Measured precisely",
+      "explanation": "Calipered means measured with calipers."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ERUDITELY",
+      "clue": "Learnedly",
+      "explanation": "Eruditely means scholarly."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SLEEP",
+      "clue": "Kip",
+      "explanation": "Sleep is rest when the body is unconscious."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "AWAY",
+      "clue": "Not at home",
+      "explanation": "Away means absent, or at the opponent's ground."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "YODELING",
+      "clue": "Alpine singing",
+      "explanation": "Yodeling alternates pitches."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "GULAG",
+      "clue": "Soviet labour camp",
+      "explanation": "A gulag was a prison camp."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "EARL",
+      "clue": "British noble",
+      "explanation": "An earl is a British nobleman."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "UNTO",
+      "clue": "\"Do ___ others...\"",
+      "explanation": "Unto is an old word for \"to\"."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
     },
     {
       "number": 29,
       "direction": "ACROSS",
-      "answer": "ERRATA",
-      "clue": "List of corrections",
-      "explanation": "Errata is a list of errors in a printed book."
+      "answer": "SLUE",
+      "clue": "Swing round",
+      "explanation": "To slue is to turn."
     },
     {
       "number": 30,
       "direction": "ACROSS",
-      "answer": "OPIATE",
-      "clue": "Narcotic painkiller",
-      "explanation": "An opiate is a drug derived from opium."
-    },
-    {
-      "number": 30,
-      "direction": "DOWN",
-      "answer": "OBLATE",
-      "clue": "Flattened at the poles, as Earth",
-      "explanation": "Oblate means slightly squashed like Earth."
-    },
-    {
-      "number": 31,
-      "direction": "DOWN",
-      "answer": "POORER",
-      "clue": "Less wealthy",
-      "explanation": "Poorer means having less money."
-    },
-    {
-      "number": 32,
-      "direction": "ACROSS",
-      "answer": "REED",
-      "clue": "Clarinet part",
-      "explanation": "A reed vibrates to make sound in a woodwind instrument."
-    },
-    {
-      "number": 33,
-      "direction": "ACROSS",
-      "answer": "BONNET",
-      "clue": "Car hood, in Britain",
-      "explanation": "A bonnet is a car's engine cover, or a hat."
-    },
-    {
-      "number": 34,
-      "direction": "ACROSS",
-      "answer": "EAT",
-      "clue": "Have a meal",
-      "explanation": "To eat is to consume food."
-    },
-    {
-      "number": 35,
-      "direction": "DOWN",
-      "answer": "ALIAS",
-      "clue": "False name",
-      "explanation": "An alias is a name someone uses instead of their own."
-    },
-    {
-      "number": 36,
-      "direction": "DOWN",
-      "answer": "TERSE",
-      "clue": "Brief and curt",
-      "explanation": "Terse means short and to the point."
-    },
-    {
-      "number": 37,
-      "direction": "ACROSS",
-      "answer": "LOG",
-      "clue": "Captain's record",
-      "explanation": "A log is a record; also a piece of a tree."
-    },
-    {
-      "number": 38,
-      "direction": "ACROSS",
-      "answer": "HANDLEBAR",
-      "clue": "Kind of moustache",
-      "explanation": "A handlebar moustache curls at the ends."
-    },
-    {
-      "number": 38,
-      "direction": "DOWN",
-      "answer": "HOWS",
-      "clue": "Ways and means",
-      "explanation": "The hows are the methods."
-    },
-    {
-      "number": 39,
-      "direction": "DOWN",
-      "answer": "AREA",
-      "clue": "Length times width",
-      "explanation": "Area is the size of a surface, found by multiplying length by width."
-    },
-    {
-      "number": 40,
-      "direction": "DOWN",
       "answer": "NEED",
       "clue": "Necessity",
       "explanation": "A need is something required."
     },
     {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "LAY",
+      "clue": "Put down",
+      "explanation": "To lay is to place."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "TIDE",
+      "clue": "Ebb and flow",
+      "explanation": "The tide is the rise and fall of the sea."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ARSENAL",
+      "clue": "Weapons store",
+      "explanation": "An arsenal is a stock of weapons."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "NETS",
+      "clue": "Earns, after deductions",
+      "explanation": "Nets are meshes, or clear profit."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "PIP",
+      "clue": "Seed",
+      "explanation": "A pip is a small seed."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "LEG",
+      "clue": "Limb for walking",
+      "explanation": "Your legs are the limbs you walk on."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "TWEET",
+      "clue": "Chirp",
+      "explanation": "A tweet is a bird sound, or a post."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "THRU",
+      "clue": "Through, informally",
+      "explanation": "Thru is a shortened spelling."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "WEAR",
+      "clue": "Have on",
+      "explanation": "To wear is to dress in."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "HABIT",
+      "clue": "Routine",
+      "explanation": "A habit is a regular practice."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His is a possessive."
+    },
+    {
       "number": 41,
       "direction": "DOWN",
-      "answer": "BATE",
-      "clue": "With ___ breath",
-      "explanation": "With bated breath means in suspense."
-    },
-    {
-      "number": 42,
-      "direction": "ACROSS",
-      "answer": "PAP",
-      "clue": "Soft, bland food",
-      "explanation": "Pap is mushy food, or reading matter with little value."
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
     },
     {
       "number": 42,
       "direction": "DOWN",
-      "answer": "PESO",
-      "clue": "Mexican money",
-      "explanation": "The peso is the currency of Mexico and others."
+      "answer": "BOA",
+      "clue": "Feathery scarf, or a big snake",
+      "explanation": "A boa is a large constricting snake, or a fluffy scarf."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "SHEARER",
+      "clue": "Sheep clipper",
+      "explanation": "A shearer shears wool."
     },
     {
       "number": 43,
       "direction": "DOWN",
-      "answer": "ASKS",
-      "clue": "Questions",
-      "explanation": "To ask is to put a question to someone."
+      "answer": "SIC",
+      "clue": "Thus, in a quote",
+      "explanation": "Sic marks an error copied exactly."
     },
     {
       "number": 44,
       "direction": "DOWN",
-      "answer": "PSST",
-      "clue": "\"Over here, quietly!\"",
-      "explanation": "Psst is used to get attention discreetly."
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
     },
     {
       "number": 45,
       "direction": "ACROSS",
-      "answer": "ORE",
-      "clue": "Rock containing metal",
-      "explanation": "Ore is mined for the metal it contains."
+      "answer": "ICONS",
+      "clue": "Legends",
+      "explanation": "Icons are revered figures."
     },
     {
       "number": 46,
       "direction": "ACROSS",
-      "answer": "IRATENESS",
-      "clue": "Fury",
-      "explanation": "Irateness is the state of being angry."
+      "answer": "IRATELY",
+      "clue": "Angrily",
+      "explanation": "Irately means in an angry way."
     },
     {
       "number": 47,
-      "direction": "DOWN",
-      "answer": "NIL",
-      "clue": "Zero, in a football score",
-      "explanation": "Nil means nothing."
+      "direction": "ACROSS",
+      "answer": "STAG",
+      "clue": "Buck",
+      "explanation": "A stag is a male deer."
     },
     {
       "number": 48,
       "direction": "ACROSS",
-      "answer": "WEE",
-      "clue": "Tiny, in Scotland",
-      "explanation": "Wee means small."
+      "answer": "CUR",
+      "clue": "Mongrel",
+      "explanation": "A cur is a scruffy dog."
     },
     {
       "number": 49,
       "direction": "ACROSS",
-      "answer": "ASTERISKS",
-      "clue": "Star-shaped symbols",
-      "explanation": "An asterisk (*) marks a note or footnote."
-    },
-    {
-      "number": 50,
-      "direction": "ACROSS",
-      "answer": "SAD",
-      "clue": "Blue",
-      "explanation": "Sad means unhappy."
-    },
-    {
-      "number": 51,
-      "direction": "ACROSS",
-      "answer": "SEE",
-      "clue": "Look at",
-      "explanation": "To see is to notice with your eyes."
-    },
-    {
-      "number": 52,
-      "direction": "ACROSS",
-      "answer": "LOST",
-      "clue": "Can't find the way",
-      "explanation": "Lost means unable to find your way."
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
     }
   ]
 }

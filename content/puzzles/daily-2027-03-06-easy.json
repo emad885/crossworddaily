@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-06-easy",
+  "title": "Easy · Saturday 6 March 2027",
+  "date": "2027-03-06",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ODD#",
+    "SPREE",
+    "PEONY",
+    "AROSE",
+    "#APE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ODD",
+      "clue": "Strange",
+      "explanation": "Odd means strange; odd numbers can't be divided by two."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "OPERA",
+      "clue": "Sung drama",
+      "explanation": "An opera tells a story through music."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DROOP",
+      "clue": "Sag",
+      "explanation": "To droop is to hang down."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DENSE",
+      "clue": "Thick, as fog",
+      "explanation": "Dense means closely packed."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SPREE",
+      "clue": "Shopping binge",
+      "explanation": "A spree is a burst of activity."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Health resort",
+      "explanation": "A spa offers treatments."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Window to the soul",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "PEONY",
+      "clue": "Big frilly flower",
+      "explanation": "A peony has large blooms."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AROSE",
+      "clue": "Got out of bed",
+      "explanation": "Arose is the past tense of arise."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "APE",
+      "clue": "Copy",
+      "explanation": "To ape is to imitate; an ape is a primate."
+    }
+  ]
+}

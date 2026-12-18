@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-23-hard",
+  "title": "Hard · Thursday 23 December 2027",
+  "date": "2027-12-23",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "IMPS#WHO#IDS#",
+    "TART#AIRPORT#",
+    "ARIA#STEADIES",
+    "LIEGE##SNIVEL",
+    "INSERT###ZERO",
+    "CAT#GONE#ELSE",
+    "###MOTIVES###",
+    "SAGA#SLED#SPA",
+    "PROS###NIECES",
+    "ABASES##TERNS",
+    "NOTARIES#RICE",
+    "#REGATTA#IBIS",
+    "#SEE#EAT#EELS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "IMPS",
+      "clue": "Little devils",
+      "explanation": "Imps are mischievous sprites."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ITALIC",
+      "clue": "Slanted type",
+      "explanation": "Italic text slopes."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "MARINA",
+      "clue": "Yacht harbour",
+      "explanation": "A marina has moorings."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "PRIEST",
+      "clue": "Clergyman",
+      "explanation": "A priest leads worship."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "STAGE",
+      "clue": "Platform",
+      "explanation": "A stage is for performing."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "WHO",
+      "clue": "Which person?",
+      "explanation": "Who asks about a person."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "WAS",
+      "clue": "Existed",
+      "explanation": "Was is a past form of be."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "HIT",
+      "clue": "Chart-topper",
+      "explanation": "A hit is a successful song, film or show."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ORES",
+      "clue": "Mined rocks",
+      "explanation": "Ores contain metals."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "IDS",
+      "clue": "Passports, e.g.",
+      "explanation": "IDs are identity documents."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "IODIZES",
+      "clue": "Adds a halogen to, as salt",
+      "explanation": "To iodize is to add iodine."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "DRIVEL",
+      "clue": "Nonsense",
+      "explanation": "Drivel is twaddle."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "STEERS",
+      "clue": "Guides",
+      "explanation": "To steer is to direct; steers are also young bulls."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "TART",
+      "clue": "Sharp",
+      "explanation": "Tart means sour; a tart is a pastry."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "AIRPORT",
+      "clue": "Terminal",
+      "explanation": "An airport handles flights."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "PAN",
+      "clue": "Frying ___",
+      "explanation": "A pan is a cooking vessel."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "STEADIES",
+      "clue": "Stabilises",
+      "explanation": "To steady is to calm."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "SLOE",
+      "clue": "Gin flavouring berry",
+      "explanation": "The sloe is the fruit of the blackthorn."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "LIEGE",
+      "clue": "Feudal lord",
+      "explanation": "A liege is a lord owed loyalty."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ERGO",
+      "clue": "Therefore, in Latin",
+      "explanation": "Ergo means \"therefore\", as in \"I think, ergo I am\"."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SNIVEL",
+      "clue": "Whimper",
+      "explanation": "To snivel is to cry pathetically."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "INSERT",
+      "clue": "Put in",
+      "explanation": "To insert is to place inside."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "TOTS",
+      "clue": "Toddlers",
+      "explanation": "Tots are children."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ZERO",
+      "clue": "Nought",
+      "explanation": "Zero is nothing."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "CAT",
+      "clue": "Purring pet",
+      "explanation": "A cat is a small furry pet."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "GONE",
+      "clue": "Departed",
+      "explanation": "Gone means left."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "NIL",
+      "clue": "Zero, in a football score",
+      "explanation": "Nil means nothing."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "EVEN",
+      "clue": "Like 2, 4 or 6",
+      "explanation": "Even numbers can be divided exactly by two."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "MOTIVES",
+      "clue": "Reasons",
+      "explanation": "Motives drive actions."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "MASSAGE",
+      "clue": "Rub-down",
+      "explanation": "A massage kneads muscles."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "EDIT",
+      "clue": "Cut, perhaps",
+      "explanation": "To edit is to revise."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "SAGA",
+      "clue": "Long story",
+      "explanation": "A saga is a long tale of heroic deeds."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "SPAN",
+      "clue": "Length from end to end",
+      "explanation": "A span is the full extent of something, like a bridge."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "ARBORS",
+      "clue": "Bowers",
+      "explanation": "Arbors are shady retreats."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "GOATEE",
+      "clue": "Chin beard",
+      "explanation": "A goatee is a small beard."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "SLED",
+      "clue": "Toboggan",
+      "explanation": "A sled slides over snow."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "SCRIBE",
+      "clue": "Copyist",
+      "explanation": "A scribe writes by hand."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "PENCIL",
+      "clue": "Graphite writer",
+      "explanation": "A pencil writes."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "ASSESS",
+      "clue": "Evaluate",
+      "explanation": "To assess is to judge."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "PROS",
+      "clue": "Advantages",
+      "explanation": "Pros are points in favour."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "NIECES",
+      "clue": "Siblings' daughters",
+      "explanation": "Nieces are your brothers' or sisters' daughters."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "EERIE",
+      "clue": "Spooky",
+      "explanation": "Eerie means strange and frightening."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ABASES",
+      "clue": "Humbles",
+      "explanation": "To abase is to degrade."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "SITE",
+      "clue": "Location",
+      "explanation": "A site is a place."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "TERNS",
+      "clue": "Seabirds",
+      "explanation": "Terns are gull-like."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "NOTARIES",
+      "clue": "Document certifiers",
+      "explanation": "Notaries witness signatures."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "RICE",
+      "clue": "Paddy crop",
+      "explanation": "Rice is a cereal grain."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "REGATTA",
+      "clue": "Boat race",
+      "explanation": "A regatta is a series of races."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "IBIS",
+      "clue": "Sacred bird of Egypt",
+      "explanation": "The ibis was revered in ancient Egypt."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "EELS",
+      "clue": "Snakelike swimmers",
+      "explanation": "Eels are long, slippery fish."
+    }
+  ]
+}

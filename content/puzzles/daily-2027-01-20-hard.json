@@ -6,440 +6,398 @@
   "difficulty": "HARD",
   "author": "Crossword Daily",
   "grid": [
-    "ATE#TILE#PAST",
-    "RED#WOES#ALTO",
-    "TRACINGS#STAR",
-    "#SMUG##ESSAYS",
-    "SEAT##INTERS#",
-    "ELM#FISCAL###",
-    "EYE#ONSET#SEA",
-    "###CLAUSE#END",
-    "#CHOICE##WETS",
-    "TEAPOT##AIDE#",
-    "ELLS#IODIZING",
-    "SLOE#OVER#ETA",
-    "TOSS#NABS#REP"
+    "OCTAL##HEADED",
+    "CHINOS#ARRIVE",
+    "CANYON#DRIVEL",
+    "USE#SIS##DINE",
+    "RESPECT###NET",
+    "###INKIER#ERE",
+    "##STEEPNESS##",
+    "BUT#DREDGE###",
+    "EMU###NEITHER",
+    "APPS##DAM#AGE",
+    "VIOLAS#RETIRE",
+    "ERRATA#SNORED",
+    "RESTED##TESTS"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
+      "answer": "OCTAL",
+      "clue": "Base-eight",
+      "explanation": "Octal is a number system using eight digits."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "OCCUR",
+      "clue": "Happen",
+      "explanation": "To occur is to happen."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CHASE",
+      "clue": "Pursue",
+      "explanation": "To chase is to run after."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TINES",
+      "clue": "Prongs",
+      "explanation": "Tines are fork points."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LOOSENED",
+      "clue": "Slackened",
+      "explanation": "Loosened means made looser."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "HEADED",
+      "clue": "Went",
+      "explanation": "Headed means went in a direction."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "HAD",
+      "clue": "Owned",
+      "explanation": "Had is the past of have."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ARID",
+      "clue": "Very dry",
+      "explanation": "Arid means having little or no rain."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "DIVINES",
+      "clue": "Guesses",
+      "explanation": "To divine is to foretell."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "EVENER",
+      "clue": "Smoother",
+      "explanation": "Evener means more even."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "DELETE",
+      "clue": "Remove, as a file",
+      "explanation": "To delete is to remove."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "CHINOS",
+      "clue": "Cotton trousers",
+      "explanation": "Chinos are casual trousers."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "SNICKER",
+      "clue": "Snigger",
+      "explanation": "A snicker is a sly laugh."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ARRIVE",
+      "clue": "Turn up",
+      "explanation": "To arrive is to reach a destination."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "CANYON",
+      "clue": "Gorge",
+      "explanation": "A canyon is a deep valley with steep sides."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "DRIVEL",
+      "clue": "Nonsense",
+      "explanation": "Drivel is twaddle."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SIS",
+      "clue": "Bro's sibling",
+      "explanation": "Sis is short for sister."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "STIPEND",
+      "clue": "Allowance",
+      "explanation": "A stipend is a fixed payment."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "DINE",
+      "clue": "Have dinner",
+      "explanation": "To dine is to eat a meal, especially dinner."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "RESPECT",
+      "clue": "Esteem",
+      "explanation": "Respect is regard."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "PIT",
+      "clue": "Stone in a peach",
+      "explanation": "A pit is a stone or a hole."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "INKIER",
+      "clue": "Blacker",
+      "explanation": "Inkier means darker."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ENDEARS",
+      "clue": "Makes beloved",
+      "explanation": "To endear is to make liked."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "REGIMENT",
+      "clue": "Army unit",
+      "explanation": "A regiment is a corps."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "STEEPNESS",
+      "clue": "Sharp incline",
+      "explanation": "Steepness is gradient."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "STUPORS",
+      "clue": "Dazes",
+      "explanation": "Stupors are trances."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "BUT",
+      "clue": "However",
+      "explanation": "But introduces a contrast."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "BEAVER",
+      "clue": "Dam builder",
+      "explanation": "A beaver gnaws trees."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "UMPIRE",
+      "clue": "Referee",
+      "explanation": "An umpire officiates."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "DREDGE",
+      "clue": "Clear a river bed",
+      "explanation": "To dredge is to scoop mud and debris from the bottom of a waterway."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "EMU",
+      "clue": "Big flightless bird",
+      "explanation": "The emu is a large Australian bird."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "NEITHER",
+      "clue": "Not either",
+      "explanation": "Neither means not one or the other."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "HAIRS",
+      "clue": "Strands",
+      "explanation": "Hairs grow on heads."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "EGRET",
+      "clue": "White wading bird",
+      "explanation": "An egret is a heron with white plumes."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "REEDS",
+      "clue": "Bulrushes",
+      "explanation": "Reeds grow by water."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "APPS",
+      "clue": "Phone programs",
+      "explanation": "Apps are applications."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "SLAT",
+      "clue": "Blind strip",
+      "explanation": "A slat is a thin strip of wood or metal."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "DAM",
+      "clue": "Beaver's barrier",
+      "explanation": "A dam holds back water."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "VIOLAS",
+      "clue": "Alto strings",
+      "explanation": "Violas are string instruments."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
       "answer": "ATE",
       "clue": "Had dinner",
       "explanation": "ATE is the past tense of 'eat'."
     },
     {
-      "number": 1,
-      "direction": "DOWN",
-      "answer": "ART",
-      "clue": "Gallery display",
-      "explanation": "Art is painting, sculpture and other creative work."
-    },
-    {
-      "number": 2,
-      "direction": "DOWN",
-      "answer": "TERSELY",
-      "clue": "Curtly",
-      "explanation": "Tersely means briefly and abruptly."
-    },
-    {
-      "number": 3,
-      "direction": "DOWN",
-      "answer": "EDAMAME",
-      "clue": "Steamed soybeans",
-      "explanation": "Edamame are young soybeans in the pod."
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "TILE",
-      "clue": "Roof slate",
-      "explanation": "A tile is a thin covering piece."
-    },
-    {
-      "number": 4,
-      "direction": "DOWN",
-      "answer": "TWIG",
-      "clue": "Cotton on",
-      "explanation": "To twig is to realise; a twig is also a small branch."
-    },
-    {
-      "number": 5,
-      "direction": "DOWN",
-      "answer": "ION",
-      "clue": "Charged particle",
-      "explanation": "An ion is an atom with an electric charge."
-    },
-    {
-      "number": 6,
-      "direction": "DOWN",
-      "answer": "LEG",
-      "clue": "Limb for walking",
-      "explanation": "Your legs are the limbs you walk on."
-    },
-    {
-      "number": 7,
-      "direction": "DOWN",
-      "answer": "ESSENCES",
-      "clue": "Extracts",
-      "explanation": "Essences are concentrated flavours or core qualities."
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "PAST",
-      "clue": "Bygone",
-      "explanation": "The past is time gone by."
-    },
-    {
-      "number": 8,
-      "direction": "DOWN",
-      "answer": "PASSEL",
-      "clue": "Large group",
-      "explanation": "A passel is a large number."
-    },
-    {
-      "number": 9,
-      "direction": "DOWN",
-      "answer": "ALTAR",
-      "clue": "Church table",
-      "explanation": "An altar is a table used in religious ceremonies."
-    },
-    {
-      "number": 10,
-      "direction": "DOWN",
-      "answer": "STAYS",
-      "clue": "Corset supports",
-      "explanation": "Stays are corset stiffeners; to stay is to remain."
-    },
-    {
-      "number": 11,
-      "direction": "DOWN",
-      "answer": "TORS",
-      "clue": "Dartmoor peaks",
-      "explanation": "Tors are rocky hilltops."
-    },
-    {
-      "number": 12,
-      "direction": "ACROSS",
-      "answer": "RED",
-      "clue": "Colour of a strawberry",
-      "explanation": "Red is the colour of ripe strawberries."
-    },
-    {
-      "number": 13,
-      "direction": "ACROSS",
-      "answer": "WOES",
-      "clue": "Troubles",
-      "explanation": "Woes are sorrows."
-    },
-    {
-      "number": 14,
-      "direction": "ACROSS",
-      "answer": "ALTO",
-      "clue": "Low female singing voice",
-      "explanation": "An alto sings the lower part for women's voices."
-    },
-    {
-      "number": 15,
-      "direction": "ACROSS",
-      "answer": "TRACINGS",
-      "clue": "Copies made through thin paper",
-      "explanation": "Tracings are copies made by drawing over an image."
-    },
-    {
-      "number": 16,
-      "direction": "DOWN",
-      "answer": "CUT",
-      "clue": "Snip",
-      "explanation": "To cut is to divide with a blade."
-    },
-    {
-      "number": 17,
-      "direction": "ACROSS",
-      "answer": "STAR",
-      "clue": "Headliner",
-      "explanation": "A star is a celebrity or a sun."
-    },
-    {
-      "number": 18,
-      "direction": "ACROSS",
-      "answer": "SMUG",
-      "clue": "Self-satisfied",
-      "explanation": "Smug means too pleased with oneself."
-    },
-    {
-      "number": 19,
-      "direction": "ACROSS",
-      "answer": "ESSAYS",
-      "clue": "Attempts, or school papers",
-      "explanation": "An essay is a short piece of writing; to essay is to try."
-    },
-    {
-      "number": 20,
-      "direction": "DOWN",
-      "answer": "STATE",
-      "clue": "Condition",
-      "explanation": "A state is a condition, or a nation."
-    },
-    {
-      "number": 21,
-      "direction": "ACROSS",
-      "answer": "SEAT",
-      "clue": "Parliamentary constituency",
-      "explanation": "A seat is a chair, or a place in parliament."
-    },
-    {
-      "number": 21,
-      "direction": "DOWN",
-      "answer": "SEE",
-      "clue": "Look at",
-      "explanation": "To see is to notice with your eyes."
-    },
-    {
-      "number": 22,
-      "direction": "ACROSS",
-      "answer": "INTERS",
-      "clue": "Buries",
-      "explanation": "To inter is to bury."
-    },
-    {
-      "number": 22,
-      "direction": "DOWN",
-      "answer": "ISSUE",
-      "clue": "Edition",
-      "explanation": "An issue is an edition, or a problem."
-    },
-    {
-      "number": 23,
-      "direction": "ACROSS",
-      "answer": "ELM",
-      "clue": "Shade tree",
-      "explanation": "The elm is a tall tree with saw-edged leaves."
-    },
-    {
-      "number": 24,
-      "direction": "ACROSS",
-      "answer": "FISCAL",
-      "clue": "Of public revenue",
-      "explanation": "Fiscal relates to government finances."
-    },
-    {
-      "number": 24,
-      "direction": "DOWN",
-      "answer": "FOLIO",
-      "clue": "Page number",
-      "explanation": "A folio is a sheet or page number in a book."
-    },
-    {
-      "number": 25,
-      "direction": "DOWN",
-      "answer": "INACTION",
-      "clue": "Doing nothing",
-      "explanation": "Inaction is failing to act."
-    },
-    {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "EYE",
-      "clue": "Organ of sight",
-      "explanation": "You see with your eyes."
-    },
-    {
-      "number": 27,
-      "direction": "ACROSS",
-      "answer": "ONSET",
-      "clue": "Beginning",
-      "explanation": "The onset is the start of something, often unwelcome."
-    },
-    {
-      "number": 28,
-      "direction": "ACROSS",
-      "answer": "SEA",
-      "clue": "Big body of salt water",
-      "explanation": "The sea covers much of the Earth."
-    },
-    {
-      "number": 28,
-      "direction": "DOWN",
-      "answer": "SEEDIER",
-      "clue": "More run-down",
-      "explanation": "Seedier means shabbier."
-    },
-    {
-      "number": 29,
-      "direction": "DOWN",
-      "answer": "ENTENTE",
-      "clue": "Friendly understanding between nations",
-      "explanation": "An entente is an informal alliance."
-    },
-    {
-      "number": 30,
-      "direction": "DOWN",
-      "answer": "ADS",
-      "clue": "Commercials",
-      "explanation": "Ads are advertisements."
-    },
-    {
-      "number": 31,
-      "direction": "ACROSS",
-      "answer": "CLAUSE",
-      "clue": "Contract provision",
-      "explanation": "A clause is part of a sentence or a legal document."
-    },
-    {
-      "number": 31,
-      "direction": "DOWN",
-      "answer": "COPSES",
-      "clue": "Small woods",
-      "explanation": "A copse is a small group of trees."
-    },
-    {
-      "number": 32,
-      "direction": "ACROSS",
-      "answer": "END",
-      "clue": "Finish",
-      "explanation": "The end of something is where it finishes."
-    },
-    {
-      "number": 33,
-      "direction": "ACROSS",
-      "answer": "CHOICE",
-      "clue": "Pick",
-      "explanation": "A choice is an option, or the act of choosing."
-    },
-    {
-      "number": 33,
-      "direction": "DOWN",
-      "answer": "CELLO",
-      "clue": "Instrument held between the knees",
-      "explanation": "The cello is a large string instrument."
-    },
-    {
-      "number": 34,
-      "direction": "DOWN",
-      "answer": "HALOS",
-      "clue": "Saints' rings",
-      "explanation": "Halos are rings of light around holy figures."
-    },
-    {
-      "number": 35,
-      "direction": "ACROSS",
-      "answer": "WETS",
-      "clue": "Moistens",
-      "explanation": "To wet is to make damp."
-    },
-    {
-      "number": 35,
-      "direction": "DOWN",
-      "answer": "WIZ",
-      "clue": "Expert, informally",
-      "explanation": "A wiz is a whizz, someone very skilled."
-    },
-    {
-      "number": 36,
-      "direction": "ACROSS",
-      "answer": "TEAPOT",
-      "clue": "Brewing vessel",
-      "explanation": "A teapot is for making tea."
-    },
-    {
-      "number": 36,
-      "direction": "DOWN",
-      "answer": "TEST",
-      "clue": "Exam",
-      "explanation": "A test, like an exam, checks what you know."
-    },
-    {
-      "number": 37,
-      "direction": "ACROSS",
-      "answer": "AIDE",
-      "clue": "Assistant to an official",
-      "explanation": "An aide helps a person in an important job."
-    },
-    {
-      "number": 37,
-      "direction": "DOWN",
-      "answer": "AIRS",
-      "clue": "Pretentious manners",
-      "explanation": "To put on airs is to act superior; airs are also tunes."
-    },
-    {
-      "number": 38,
-      "direction": "ACROSS",
-      "answer": "ELLS",
-      "clue": "Old cloth measures",
-      "explanation": "An ell was a unit of length for cloth."
-    },
-    {
-      "number": 39,
-      "direction": "ACROSS",
-      "answer": "IODIZING",
-      "clue": "Adding iodine to, as salt",
-      "explanation": "Iodizing means treating with iodine."
-    },
-    {
-      "number": 40,
-      "direction": "DOWN",
-      "answer": "OVA",
-      "clue": "Eggs, scientifically",
-      "explanation": "Ova is the plural of ovum, an egg cell."
-    },
-    {
-      "number": 41,
-      "direction": "DOWN",
-      "answer": "DEB",
-      "clue": "Society girl, for short",
-      "explanation": "A deb is a debutante."
-    },
-    {
-      "number": 42,
-      "direction": "DOWN",
-      "answer": "GAP",
-      "clue": "Space between two things",
-      "explanation": "A gap is an opening or break."
-    },
-    {
-      "number": 43,
-      "direction": "ACROSS",
-      "answer": "SLOE",
-      "clue": "Gin flavouring berry",
-      "explanation": "The sloe is the fruit of the blackthorn."
-    },
-    {
       "number": 44,
-      "direction": "ACROSS",
-      "answer": "OVER",
-      "clue": "Finished",
-      "explanation": "Over means ended; in cricket, it's six balls."
+      "direction": "DOWN",
+      "answer": "SAD",
+      "clue": "Blue",
+      "explanation": "Sad means unhappy."
     },
     {
       "number": 45,
       "direction": "ACROSS",
-      "answer": "ETA",
-      "clue": "Greek H",
-      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+      "answer": "RETIRE",
+      "clue": "Stop working",
+      "explanation": "To retire is to withdraw."
     },
     {
       "number": 46,
-      "direction": "ACROSS",
-      "answer": "TOSS",
-      "clue": "Flip",
-      "explanation": "To toss is to throw lightly."
+      "direction": "DOWN",
+      "answer": "TOE",
+      "clue": "Foot digit",
+      "explanation": "Your toes are at the end of your feet."
     },
     {
       "number": 47,
       "direction": "ACROSS",
-      "answer": "NABS",
-      "clue": "Grabs",
-      "explanation": "To nab is to catch or arrest."
+      "answer": "ERRATA",
+      "clue": "List of corrections",
+      "explanation": "Errata is a list of errors in a printed book."
     },
     {
       "number": 48,
       "direction": "ACROSS",
-      "answer": "REP",
-      "clue": "Sales person, for short",
-      "explanation": "A rep is a representative."
+      "answer": "SNORED",
+      "clue": "Slept noisily",
+      "explanation": "Snored means breathed loudly."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "RESTED",
+      "clue": "Relaxed",
+      "explanation": "Rested means refreshed."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "TESTS",
+      "clue": "Exams",
+      "explanation": "Tests are assessments."
     }
   ]
 }

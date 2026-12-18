@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-11-hard",
+  "title": "Hard · Tuesday 11 May 2027",
+  "date": "2027-05-11",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ACID#MAUL#WAR",
+    "GALA#ALSO#ADO",
+    "ONLY#DIETETIC",
+    "###SIDES#MEEK",
+    "PER#DEN#ECRU#",
+    "AGE#INS#NEW##",
+    "RODEOS#CREATE",
+    "##HAM#TOO#YET",
+    "#HERS#ALL#SEA",
+    "PEAL#TROLL###",
+    "LADYBUGS#EYES",
+    "ERE#ONES#TARO",
+    "ADD#YETI#SPAN"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACID",
+      "clue": "Lemon juice, chemically speaking",
+      "explanation": "Lemon juice contains citric acid, which gives it its sour taste."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CAN",
+      "clue": "Tin for soup",
+      "explanation": "A can is a sealed metal container."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DAYS",
+      "clue": "Times",
+      "explanation": "Days are periods of 24 hours."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "MAUL",
+      "clue": "Savage, as a bear might",
+      "explanation": "To maul is to attack and injure."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "MADDENS",
+      "clue": "Infuriates",
+      "explanation": "To madden is to drive mad."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ALIENS",
+      "clue": "Little green men",
+      "explanation": "Aliens are beings from elsewhere."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "USES",
+      "clue": "Puts to work",
+      "explanation": "To use is to employ for a purpose."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "LOT",
+      "clue": "Auction item",
+      "explanation": "A lot is an item at auction; it also means a large amount."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "WAR",
+      "clue": "Conflict",
+      "explanation": "War is armed fighting."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "WATERWAYS",
+      "clue": "Canals",
+      "explanation": "Waterways are navigable channels."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ADIEU",
+      "clue": "Farewell, in French",
+      "explanation": "Adieu means goodbye."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ROCK",
+      "clue": "Stone",
+      "explanation": "Rock is stone, or a music style."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "GALA",
+      "clue": "Festive event",
+      "explanation": "A gala is a celebration."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ALSO",
+      "clue": "In addition",
+      "explanation": "Also means as well."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ONLY",
+      "clue": "Sole",
+      "explanation": "Only means alone."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "DIETETIC",
+      "clue": "Of nutrition",
+      "explanation": "Dietetic relates to diet."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "EMCEE",
+      "clue": "Host of a show",
+      "explanation": "An emcee (from MC, master of ceremonies) introduces acts."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SIDES",
+      "clue": "Teams",
+      "explanation": "Sides are teams, or edges."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "IDIOMS",
+      "clue": "Expressions like \"raining cats and dogs\"",
+      "explanation": "Idioms are phrases with non-literal meanings."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "MEEK",
+      "clue": "Timid",
+      "explanation": "Meek means quiet and gentle."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "PAR",
+      "clue": "Golf standard",
+      "explanation": "Par is the expected number of strokes for a golf hole."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "REDHEADED",
+      "clue": "Ginger-haired",
+      "explanation": "Redheaded means having red hair."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ECRU",
+      "clue": "Beige",
+      "explanation": "Ecru is unbleached colour."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ENROLL",
+      "clue": "Register",
+      "explanation": "To enroll is to sign up."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "INS",
+      "clue": "Ways ___ (entrances)",
+      "explanation": "Ins are ways in; the ins and outs are the details."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "RODEOS",
+      "clue": "Bucking contests",
+      "explanation": "Rodeos show cowboy skills."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "EARLY",
+      "clue": "Before the expected time",
+      "explanation": "Early means ahead of time."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "CREATE",
+      "clue": "Make",
+      "explanation": "To create is to produce."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "COLOSSI",
+      "clue": "Giant statues",
+      "explanation": "Colossi are huge figures."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "HAM",
+      "clue": "Cured pork",
+      "explanation": "Ham is meat from a pig's leg."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "TARGET",
+      "clue": "Goal",
+      "explanation": "A target is an aim."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "HERS",
+      "clue": "Not his",
+      "explanation": "Hers means belonging to her."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "HEARD",
+      "clue": "Listened",
+      "explanation": "Heard is the past of hear."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "PEAL",
+      "clue": "Ring of bells",
+      "explanation": "A peal is a loud ringing."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "TROLL",
+      "clue": "Bridge-dwelling monster",
+      "explanation": "A troll lives under a bridge in tales."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "TUNE",
+      "clue": "Melody",
+      "explanation": "A tune is a song."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "LETS",
+      "clue": "Permits",
+      "explanation": "To let is to allow; also to rent out."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "LADYBUGS",
+      "clue": "Spotted beetles",
+      "explanation": "Ladybugs are ladybirds."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "BOY",
+      "clue": "Young lad",
+      "explanation": "A boy is a male child."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "EYES",
+      "clue": "Potato spots",
+      "explanation": "Eyes are the buds on a potato; also organs of sight."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "YAP",
+      "clue": "Small dog's bark",
+      "explanation": "A yap is a high-pitched bark."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "SON",
+      "clue": "Male child",
+      "explanation": "A son is someone's male child."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ONES",
+      "clue": "Single notes",
+      "explanation": "Ones are single units."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "TARO",
+      "clue": "Tropical root",
+      "explanation": "Taro is an edible root."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "YETI",
+      "clue": "Abominable Snowman",
+      "explanation": "The yeti is a legendary creature of the Himalayas."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "SPAN",
+      "clue": "Length from end to end",
+      "explanation": "A span is the full extent of something, like a bridge."
+    }
+  ]
+}

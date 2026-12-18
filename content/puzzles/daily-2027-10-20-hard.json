@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-20-hard",
+  "title": "Hard · Wednesday 20 October 2027",
+  "date": "2027-10-20",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "HAUL###LAUGH#",
+    "OWNER#TIPPLED",
+    "WANNA#REEDIER",
+    "#KETTLE##ABLY",
+    "FEE##ASCOT###",
+    "END#EMPOWERED",
+    "TEE#WEAVE#EMO",
+    "ADDRESSES#HID",
+    "###ARTSY##EGO",
+    "ASKS##ISOBAR#",
+    "CONTAIN#ARRAY",
+    "TREEING#TASTE",
+    "#TERMS###GEES"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HAUL",
+      "clue": "Catch",
+      "explanation": "A haul is a take; to haul is to drag."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HOW",
+      "clue": "In what way?",
+      "explanation": "How asks about the method."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AWAKENED",
+      "clue": "Roused",
+      "explanation": "Awakened means woken."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "UNNEEDED",
+      "clue": "Superfluous",
+      "explanation": "Unneeded means not required."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "LENT",
+      "clue": "Period before Easter",
+      "explanation": "Lent is forty days of fasting before Easter."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "LAUGH",
+      "clue": "Chuckle",
+      "explanation": "A laugh shows amusement."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LIE",
+      "clue": "Porky",
+      "explanation": "A lie is an untruth."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "UPDATE",
+      "clue": "Bring current",
+      "explanation": "To update is to make up to date."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "GLIB",
+      "clue": "Slick",
+      "explanation": "Glib means smooth but shallow."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "HEEL",
+      "clue": "Back of the foot",
+      "explanation": "The heel is the back of the foot."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "OWNER",
+      "clue": "Proprietor",
+      "explanation": "An owner possesses."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "RAT",
+      "clue": "Rodent",
+      "explanation": "A rat is a large rodent."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "TIPPLED",
+      "clue": "Imbibed",
+      "explanation": "Tippled means drank."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "TRESPASSING",
+      "clue": "Intruding",
+      "explanation": "Trespassing means entering unlawfully."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "WANNA",
+      "clue": "Want to, informally",
+      "explanation": "Wanna means want to."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "REEDIER",
+      "clue": "Thinner-toned",
+      "explanation": "Reedier means more reedy."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "KETTLE",
+      "clue": "Boiler for tea",
+      "explanation": "A kettle boils water."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "LAMEST",
+      "clue": "Weakest",
+      "explanation": "Lamest means least convincing."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ABLY",
+      "clue": "Competently",
+      "explanation": "Ably means skilfully."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "FEE",
+      "clue": "Charge for a service",
+      "explanation": "A fee is a payment for work or entry."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "FETA",
+      "clue": "Greek cheese",
+      "explanation": "Feta is crumbly."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ASCOT",
+      "clue": "Wide neck scarf, or a famous racecourse",
+      "explanation": "An ascot is a broad tie or scarf, named after Ascot racecourse in England."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "COVEYS",
+      "clue": "Groups of partridges",
+      "explanation": "Coveys are small flocks."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "OWES",
+      "clue": "Is in debt",
+      "explanation": "To owe is to be obliged to pay."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "EMPOWERED",
+      "clue": "Enabled",
+      "explanation": "Empowered means given power."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "EWER",
+      "clue": "Water jug",
+      "explanation": "A ewer is a large jug."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "REHEARSE",
+      "clue": "Practise",
+      "explanation": "To rehearse is to run through."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "EMIGRATE",
+      "clue": "Move abroad",
+      "explanation": "To emigrate is to leave one's country."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "DODO",
+      "clue": "Extinct bird",
+      "explanation": "The dodo died out."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "WEAVE",
+      "clue": "Make cloth on a loom",
+      "explanation": "To weave is to interlace threads."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ADDRESSES",
+      "clue": "Speaks to formally",
+      "explanation": "To address an audience is to speak to it; addresses are also where people live."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "RASTER",
+      "clue": "Grid of pixels",
+      "explanation": "A raster is a dot pattern."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "HID",
+      "clue": "Concealed",
+      "explanation": "Hid is the past of hide."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "ARTSY",
+      "clue": "Pretentiously creative",
+      "explanation": "Artsy (or arty) describes something showily artistic."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ASKS",
+      "clue": "Questions",
+      "explanation": "To ask is to put a question to someone."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "SORT",
+      "clue": "Kind",
+      "explanation": "A sort is a type."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "KNEE",
+      "clue": "Patella's place",
+      "explanation": "The kneecap is the patella."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ISOBAR",
+      "clue": "Weather map line",
+      "explanation": "An isobar joins points of equal pressure."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "OAT",
+      "clue": "Porridge grain",
+      "explanation": "Oats are used for porridge."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "BRAG",
+      "clue": "Boast",
+      "explanation": "To brag is to boast."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "CONTAIN",
+      "clue": "Hold",
+      "explanation": "To contain is to include."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "INS",
+      "clue": "Ways ___ (entrances)",
+      "explanation": "Ins are ways in; the ins and outs are the details."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ARRAY",
+      "clue": "Impressive range or display",
+      "explanation": "An array is an ordered arrangement or a wide selection."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "TREEING",
+      "clue": "Cornering",
+      "explanation": "Treeing means chasing up a tree."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "TASTE",
+      "clue": "Flavour",
+      "explanation": "Taste is the sense of flavour; also style."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "TERMS",
+      "clue": "Conditions",
+      "explanation": "Terms are conditions."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "GEES",
+      "clue": "Exclamations of surprise",
+      "explanation": "Gees are mild exclamations."
+    }
+  ]
+}

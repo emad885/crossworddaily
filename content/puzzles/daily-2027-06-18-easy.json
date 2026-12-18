@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-18-easy",
+  "title": "Easy · Friday 18 June 2027",
+  "date": "2027-06-18",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ARIA#",
+    "SORT#",
+    "KOALA",
+    "#STAR",
+    "#TEST"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARIA",
+      "clue": "Opera solo",
+      "explanation": "An aria is a song for one voice in an opera."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ASK",
+      "clue": "Enquire",
+      "explanation": "To ask is to put a question."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROOST",
+      "clue": "Perch",
+      "explanation": "A roost is where birds rest."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "IRATE",
+      "clue": "Very angry",
+      "explanation": "Irate means furious."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ATLAS",
+      "clue": "Map book",
+      "explanation": "An atlas is a book of maps."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "SORT",
+      "clue": "Kind",
+      "explanation": "A sort is a type."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "KOALA",
+      "clue": "Eucalyptus eater",
+      "explanation": "A koala is an Australian marsupial."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Painting or sculpture",
+      "explanation": "Art is creative work like painting, drawing or sculpture."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "STAR",
+      "clue": "Celebrity",
+      "explanation": "A star is a famous person or a sun."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "TEST",
+      "clue": "Exam",
+      "explanation": "A test, like an exam, checks what you know."
+    }
+  ]
+}

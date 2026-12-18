@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-20-hard",
+  "title": "Hard · Thursday 20 May 2027",
+  "date": "2027-05-20",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AGO#TAP#SAGO#",
+    "GONDOLA#ALIVE",
+    "ETERNAL#CAGEY",
+    "###EASED#RARE",
+    "CRAWL##IAMBS#",
+    "HEW##SENT#YET",
+    "INK#THREE#TEA",
+    "PEW#HEAR##ERR",
+    "#GAPED##LASSO",
+    "MARE#STILL###",
+    "UDDER#AMASSED",
+    "DELVE#PANOPLY",
+    "#DYED#EMO#ALE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GOT",
+      "clue": "Received",
+      "explanation": "Got is the past tense of get."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "TAP",
+      "clue": "Faucet",
+      "explanation": "A tap controls water flow; to tap is to knock lightly."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TONAL",
+      "clue": "Of musical tone",
+      "explanation": "Tonal relates to tone."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ALAS",
+      "clue": "\"Sadly...\"",
+      "explanation": "Alas expresses sorrow."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "PALE",
+      "clue": "Wan",
+      "explanation": "Pale means pallid."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SAGO",
+      "clue": "Pudding starch",
+      "explanation": "Sago comes from palms."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SAC",
+      "clue": "Pouch in a plant or animal",
+      "explanation": "A sac is a small bag-like part of a living thing."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ALARM",
+      "clue": "It might go off before you do in the morning",
+      "explanation": "An alarm clock rings before you leave home."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "GIGABYTES",
+      "clue": "Data units",
+      "explanation": "Gigabytes are billions of bytes."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "OVERSEERS",
+      "clue": "Supervisors",
+      "explanation": "Overseers manage."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "GONDOLA",
+      "clue": "Venetian boat",
+      "explanation": "A gondola is punted."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "DREW",
+      "clue": "Sketched",
+      "explanation": "Drew is the past of draw."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ALIVE",
+      "clue": "Living, not dead",
+      "explanation": "Something alive is living."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ETERNAL",
+      "clue": "Never-ending",
+      "explanation": "Eternal means everlasting."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "CAGEY",
+      "clue": "Secretive",
+      "explanation": "Cagey means unwilling to give information."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "EASED",
+      "clue": "Relieved",
+      "explanation": "Eased means made less severe."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "DINER",
+      "clue": "Roadside restaurant",
+      "explanation": "A diner is a café; also someone eating."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "RARE",
+      "clue": "Uncommon",
+      "explanation": "Rare means unusual; rare steak is lightly cooked."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "CRAWL",
+      "clue": "Creep",
+      "explanation": "To crawl is to move on hands and knees."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "CHIP",
+      "clue": "Fry",
+      "explanation": "A chip is a fried potato, or a microchip."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "RENEGADED",
+      "clue": "Defected",
+      "explanation": "Renegaded means turned traitor."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "AWKWARDLY",
+      "clue": "Clumsily",
+      "explanation": "Awkwardly means ungainly."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "IAMBS",
+      "clue": "Feet in poetry",
+      "explanation": "Iambs are unstressed-stressed pairs."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "HEW",
+      "clue": "Chop",
+      "explanation": "To hew is to cut with an axe."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "SENT",
+      "clue": "Dispatched",
+      "explanation": "Sent is the past of send."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "SHEDS",
+      "clue": "Huts",
+      "explanation": "Sheds store tools."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "TARO",
+      "clue": "Tropical root",
+      "explanation": "Taro is an edible root."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "INK",
+      "clue": "Squid's defence",
+      "explanation": "Ink is used for writing; squids squirt it."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "THREE",
+      "clue": "Trio number",
+      "explanation": "Three is 3."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "PEW",
+      "clue": "Church bench",
+      "explanation": "A pew is a church seat."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "HEAR",
+      "clue": "Catch",
+      "explanation": "To hear is to perceive sound."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "GAPED",
+      "clue": "Stared",
+      "explanation": "Gaped means gawped."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "PEEVE",
+      "clue": "Annoyance",
+      "explanation": "A peeve irritates."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "LASSO",
+      "clue": "Cowboy's rope",
+      "explanation": "A lasso catches cattle."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "LLANO",
+      "clue": "South American plain",
+      "explanation": "A llano is a grassy plain."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ALSO",
+      "clue": "In addition",
+      "explanation": "Also means as well."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "MARE",
+      "clue": "Female horse",
+      "explanation": "A mare is a female horse."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "MUD",
+      "clue": "Wet earth",
+      "explanation": "Mud is soft, wet soil."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "STILL",
+      "clue": "Motionless",
+      "explanation": "Still means calm; also yet."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "TAPE",
+      "clue": "Sticky strip",
+      "explanation": "Tape sticks things together."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "IMAM",
+      "clue": "Mosque leader",
+      "explanation": "An imam leads prayers."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "UDDER",
+      "clue": "Cow's milk bag",
+      "explanation": "An udder holds milk."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "AMASSED",
+      "clue": "Gathered",
+      "explanation": "Amassed means accumulated."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "ELL",
+      "clue": "Building wing at a right angle",
+      "explanation": "An ell is an extension at right angles; also an old length."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "DELVE",
+      "clue": "Dig deeply into a subject",
+      "explanation": "To delve is to research or search thoroughly."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "PANOPLY",
+      "clue": "Array",
+      "explanation": "A panoply is a full range."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "DYED",
+      "clue": "Coloured, as hair",
+      "explanation": "Dyed means changed in colour with a dye."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    }
+  ]
+}

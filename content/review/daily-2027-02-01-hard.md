@@ -3,89 +3,89 @@
 `daily-2027-02-01-hard` · HARD · 13×13
 
 ```
-A I R █ █ S W A Y █ D A M
-I C E █ █ T I R E S O M E
-M E N █ T I N C T U R E S
-█ B O D I N G █ █ M Y N A
-M O V I N G █ P R O █ █ █
-E X A M S █ B E E █ O R E
-N E T █ E W E R S █ V I A
-U S E █ L O G █ O P E N S
-█ █ █ A S K █ C L E R G Y
-B U R R █ █ R I V A L S █
-O R I E N T A T E █ O I L
-N E G A T I V E █ █ O D E
-G A S █ H E E D █ █ K E G
+█ T U B E █ S A P █ B Y E
+R E L A X A N T S █ R O B
+I N T R I G U E S █ A D O
+C U R █ T U G █ T O K E N
+E R A █ █ E L M █ R E L Y
+D E S K S █ Y A R D S █ █
+█ █ █ N U N █ D U E █ █ █
+█ █ W O M E N █ B R A C T
+E P I C █ W I N █ █ C O O
+R A N K S █ C A R █ T I N
+A P T █ I T E M I Z I N G
+S E E █ N O S E D I V E S
+E R R █ G O T █ S P E D █
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | AIR | What we breathe | Air is the mixture of gases around the Earth. |
-| 4 | SWAY | Influence | Sway is power; to sway is to swing. |
-| 8 | DAM | Beaver's barrier | A dam holds back water. |
-| 11 | ICE | Frozen water | Ice is water that has frozen solid. |
-| 12 | TIRESOME | Wearisome | Tiresome means annoying. |
-| 14 | MEN | Gentlemen | Men is the plural of man. |
-| 15 | TINCTURES | Herbal extracts | Tinctures are medicines in alcohol. |
-| 16 | BODING | Foreboding | Boding means warning of something. |
-| 18 | MYNA | Talking bird | A myna is a bird that mimics speech. |
-| 19 | MOVING | Touching | Moving means emotional, or in motion. |
-| 20 | PRO | Expert | A pro is a professional. |
-| 22 | EXAMS | Finals, say | Exams are tests. |
-| 23 | BEE | Spelling contest | A spelling bee is a contest; a bee is also an insect. |
-| 24 | ORE | Rock containing metal | Ore is mined for the metal it contains. |
-| 27 | NET | Goal's back, or after-tax pay | A goal has a net behind it; net pay is what's left after deductions. |
-| 28 | EWERS | Large jugs | Ewers are wide-mouthed pitchers. |
-| 30 | VIA | By way of | Via means through. |
-| 31 | USE | Employ | To use is to put to work. |
-| 32 | LOG | Captain's record | A log is a record; also a piece of a tree. |
-| 33 | OPENS | Unlocks | To open is to make something not closed. |
-| 35 | ASK | Pose a question | To ask is to request information. |
-| 36 | CLERGY | Ministers | The clergy are religious leaders. |
-| 37 | BURR | Prickly seed case | A burr sticks to clothing; also a rolled r sound. |
-| 40 | RIVALS | Competitors | Rivals compete. |
-| 41 | ORIENTATE | Get one's bearings | To orientate is to find your position. |
-| 44 | OIL | Olive product | Oil is pressed from olives and seeds. |
-| 46 | NEGATIVE | Pessimistic | Negative means bad, or less than zero. |
-| 47 | ODE | Poem of praise | An ode is a poem addressed to a person or thing. |
-| 48 | GAS | Oxygen or helium | A gas is a substance that spreads to fill a space. |
-| 49 | HEED | Pay attention to | To heed advice is to follow it. |
-| 50 | KEG | Beer barrel | A keg is a small barrel. |
+| 1 | TUBE | London Underground | The Tube is London's metro. |
+| 5 | SAP | Tree's juice | Sap is the fluid in plants. |
+| 8 | BYE | Farewell | Bye is short for goodbye. |
+| 11 | RELAXANTS | Calming drugs | Relaxants loosen muscles. |
+| 13 | ROB | Steal from | To rob is to take property unlawfully. |
+| 14 | INTRIGUES | Fascinates | To intrigue is to interest; also plots. |
+| 15 | ADO | Fuss, as in "Much ___ About Nothing" | Ado means fuss or bother; Shakespeare used it in a comedy title. |
+| 16 | CUR | Mongrel | A cur is a scruffy dog. |
+| 17 | TUG | Pull | A tug is a pull, or a boat. |
+| 18 | TOKEN | Symbol | A token is a sign, or a voucher. |
+| 20 | ERA | Historical period | An era is a long period of history, like the Victorian era. |
+| 21 | ELM | Shade tree | The elm is a tall tree with saw-edged leaves. |
+| 23 | RELY | Count (on) | To rely on someone is to count on them. |
+| 24 | DESKS | Office furniture | A desk is a table for writing or working. |
+| 27 | YARDS | Gardens, in the US | Yards are measures, or gardens. |
+| 29 | NUN | Convent resident | A nun is a member of a religious order of women. |
+| 31 | DUE | Owed | Due means payable or expected. |
+| 32 | WOMEN | Ladies | Women are adult females. |
+| 34 | BRACT | Leaf at a flower's base | A bract is a modified leaf. |
+| 38 | EPIC | Heroic poem | An epic is a long story of heroic deeds. |
+| 40 | WIN | Come first | To win is to be victorious. |
+| 42 | COO | Pigeon's sound | A coo is the soft call of a dove or pigeon. |
+| 43 | RANKS | Levels | Ranks are positions in order. |
+| 45 | CAR | Vehicle with four wheels | A car is a road vehicle. |
+| 47 | TIN | Can | Tin is a metal and a food container. |
+| 48 | APT | Fitting | Apt means suitable. |
+| 49 | ITEMIZING | Listing | Itemizing means detailing. |
+| 52 | SEE | Look at | To see is to notice with your eyes. |
+| 53 | NOSEDIVES | Plunges | Nosedives are steep falls. |
+| 54 | ERR | Make a mistake | "To err is human": to err means to be wrong. |
+| 55 | GOT | Received | Got is the past tense of get. |
+| 56 | SPED | Raced | Sped is the past of speed. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | AIM | Target | An aim is a goal; to aim is to point at a target. |
-| 2 | ICEBOXES | Old-fashioned fridges | Iceboxes kept food cold with ice. |
-| 3 | RENOVATE | Do up | To renovate is to restore. |
-| 4 | STING | Bee's weapon | A sting is a sharp pain, or a con. |
-| 5 | WING | Hospital section | A wing is a limb for flying, or part of a building. |
-| 6 | ARC | Curved line | An arc is part of the curve of a circle. |
-| 7 | YET | So far | Yet means up until now. |
-| 8 | DORY | John ___ (fish) | A dory is a fish; also a small boat. |
-| 9 | AMEN | Final word of a prayer | Amen means "so be it". |
-| 10 | MESA | Flat-topped hill | A mesa is a hill with a flat top. |
-| 13 | SUMO | Japanese wrestling | Sumo is a Japanese style of wrestling. |
-| 15 | TINSELS | Decorates with glitter | Tinsel is sparkly decoration. |
-| 17 | DIM | Not bright | Dim means faintly lit; also slow-witted. |
-| 19 | MENU | Restaurant list | A menu lists the dishes available. |
-| 20 | PER | For each | Per means for every, as in per hour. |
-| 21 | RESOLVE | Determination | Resolve is firm purpose. |
-| 23 | BEG | Plead, like a dog for treats | To beg is to ask for something earnestly. |
-| 24 | OVERLOOK | Miss | To overlook is to fail to notice. |
-| 25 | RINGSIDE | Front-row at a boxing match | Ringside is next to the ring. |
-| 26 | EASY | Not difficult | Easy means simple to do, like this puzzle! |
-| 29 | WOK | Stir-fry pan | A wok is a bowl-shaped Chinese pan. |
-| 34 | PEA | Pod resident | Peas grow in pods. |
-| 35 | AREA | Length times width | Area is the size of a surface, found by multiplying length by width. |
-| 36 | CITED | Quoted | Cited means referred to as evidence. |
-| 37 | BONG | Big Ben's sound | A bong is a deep ringing sound. |
-| 38 | UREA | Fertiliser compound | Urea is a nitrogen compound used in fertilisers. |
-| 39 | RIGS | Oil platforms | Rigs are platforms or equipment. |
-| 40 | RAVE | Glowing review | A rave is high praise, or a dance party. |
-| 42 | NTH | Utmost degree | To the nth means to the utmost. |
-| 43 | TIE | Draw | A tie is a draw, or a neckpiece. |
-| 45 | LEG | Limb for walking | Your legs are the limbs you walk on. |
+| 1 | TENURE | Job security | Tenure is holding a post. |
+| 2 | ULTRAS | Extremists | Ultras are hardliners. |
+| 3 | BAR | Chocolate unit | A bar is a solid block, like chocolate; it is also a pub counter. |
+| 4 | EXIT | Way out | An exit is a way out. |
+| 5 | SNUGLY | Cosily | Snugly means warmly. |
+| 6 | ATE | Had dinner | ATE is the past tense of 'eat'. |
+| 7 | PSST | "Over here, quietly!" | Psst is used to get attention discreetly. |
+| 8 | BRAKES | Stoppers | Brakes slow vehicles. |
+| 9 | YODEL | Alpine singing | To yodel is to sing with breaks. |
+| 10 | EBONY | Black wood | Ebony is dark hardwood. |
+| 11 | RICED | Mashed through a sieve | Riced means pressed. |
+| 12 | AGUE | Fever with shivers | Ague is a fever. |
+| 19 | ORDER | Ask for a meal | To order is to request food, or to give a command. |
+| 22 | MAD | Angry, informally | Mad means insane, or angry. |
+| 25 | KNOCK | Rap on a door | A knock is a sharp blow. |
+| 26 | SUM | Total | A sum is the result of adding. |
+| 28 | RUB | Massage | To rub is to move a hand back and forth on something. |
+| 30 | NEW | Fresh | New means recently made. |
+| 32 | WINTER | Cold season | Winter is the coldest season. |
+| 33 | NICEST | Kindest | Nicest means most pleasant. |
+| 35 | ACTIVE | Busy | Active means energetic. |
+| 36 | COINED | Invented | Coined means created a word. |
+| 37 | TONGS | Barbecue tool | Tongs grip food. |
+| 38 | ERASE | Rub out | To erase is to remove. |
+| 39 | PAPER | Essay | A paper is a document, or a newspaper. |
+| 41 | NAME | Title | A name identifies someone. |
+| 44 | SING | Croon | To sing is to vocalise. |
+| 46 | RIDS | Clears | To rid is to free. |
+| 50 | TOO | Also | Too means as well, or excessively. |
+| 51 | ZIP | Fastener | A zip closes clothes. |

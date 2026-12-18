@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-11-easy",
+  "title": "Easy · Wednesday 11 August 2027",
+  "date": "2027-08-11",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "BED##",
+    "ADAPT",
+    "IGLOO",
+    "TELLS",
+    "##YES"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Place to sleep",
+      "explanation": "A bed is furniture for sleeping on."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BAIT",
+      "clue": "Worm on a hook",
+      "explanation": "Bait is food used to attract fish or animals."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DALLY",
+      "clue": "Dawdle",
+      "explanation": "To dally is to waste time."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ADAPT",
+      "clue": "Adjust to fit",
+      "explanation": "To adapt is to change to suit new conditions."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "POLE",
+      "clue": "Long rod",
+      "explanation": "A pole is a long stick; also a point on a globe."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TOSS",
+      "clue": "Throw",
+      "explanation": "To toss is to fling."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "IGLOO",
+      "clue": "Snow house",
+      "explanation": "An igloo is built of snow."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TELLS",
+      "clue": "Says",
+      "explanation": "To tell is to inform."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    }
+  ]
+}

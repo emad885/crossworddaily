@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-01-hard",
+  "title": "Hard · Thursday 1 July 2027",
+  "date": "2027-07-01",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "CANOED##SAILS",
+    "UNABLE##ADMIT",
+    "TYPIST##COMMA",
+    "###TEENS#BEER",
+    "APPS#ROOMED##",
+    "SEA#SMILE#IFS",
+    "PER#WISER#ALL",
+    "SPA#ANIME#TEE",
+    "##SATEEN#HEAD",
+    "SPIN#DRIVE###",
+    "OUTGO##ZINGER",
+    "FRILL##ENCORE",
+    "ARCED##DEEDED"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CANOED",
+      "clue": "Paddled",
+      "explanation": "Canoed means travelled by canoe."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CUT",
+      "clue": "Snip",
+      "explanation": "To cut is to divide with a blade."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NAP",
+      "clue": "Forty winks",
+      "explanation": "A nap is a short sleep."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "OBITS",
+      "clue": "Death notices",
+      "explanation": "Obits are obituaries."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "DETERMINED",
+      "clue": "Resolute",
+      "explanation": "Determined means firm."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SAILS",
+      "clue": "Canvas sheets",
+      "explanation": "Sails catch wind."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SAC",
+      "clue": "Pouch in a plant or animal",
+      "explanation": "A sac is a small bag-like part of a living thing."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ADOBE",
+      "clue": "Sun-dried brick",
+      "explanation": "Adobe is clay brick."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "IMMEDIATE",
+      "clue": "Instant",
+      "explanation": "Immediate means at once."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "LIME",
+      "clue": "Citrus fruit",
+      "explanation": "A lime is green."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "STAR",
+      "clue": "Headliner",
+      "explanation": "A star is a celebrity or a sun."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "UNABLE",
+      "clue": "Incapable",
+      "explanation": "Unable means not able."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ADMIT",
+      "clue": "Confess",
+      "explanation": "To admit is to agree something is true, or to let in."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TYPIST",
+      "clue": "Keyboard worker",
+      "explanation": "A typist types."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "COMMA",
+      "clue": "Pause mark",
+      "explanation": "A comma (,) marks a short pause in a sentence."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "TEENS",
+      "clue": "Adolescents",
+      "explanation": "Teens are teenagers."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "NOISIER",
+      "clue": "More rackety",
+      "explanation": "Noisier means louder."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "SOLEMNIZED",
+      "clue": "Formally celebrated",
+      "explanation": "Solemnized means performed ceremonially."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "BEER",
+      "clue": "Lager, say",
+      "explanation": "Beer is an alcoholic drink brewed from grain."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "APPS",
+      "clue": "Phone programs",
+      "explanation": "Apps are applications."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "ASPS",
+      "clue": "Nile serpents",
+      "explanation": "Asps are small venomous snakes."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "PEEP",
+      "clue": "Quick look",
+      "explanation": "A peep is a glance; also a chirp."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "PARASITIC",
+      "clue": "Living off a host",
+      "explanation": "Parasitic means living on or in another organism."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ROOMED",
+      "clue": "Lodged",
+      "explanation": "Roomed means shared a room."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "MERE",
+      "clue": "Only",
+      "explanation": "Mere means nothing more than."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "SMILE",
+      "clue": "Beam",
+      "explanation": "A smile shows happiness."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "SWAT",
+      "clue": "Hit a fly",
+      "explanation": "To swat is to slap."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "IFS",
+      "clue": "Conditions",
+      "explanation": "Ifs are uncertainties."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "FLEA",
+      "clue": "Jumping pest",
+      "explanation": "A flea is a tiny insect."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "SLED",
+      "clue": "Toboggan",
+      "explanation": "A sled slides over snow."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "WISER",
+      "clue": "More sensible",
+      "explanation": "Wiser means more wise."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "ANIME",
+      "clue": "Japanese cartoon style",
+      "explanation": "Anime is Japanese animation."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "SATEEN",
+      "clue": "Glossy cotton",
+      "explanation": "Sateen is satin-like fabric."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "ANGLE",
+      "clue": "Corner measured in degrees",
+      "explanation": "An angle is the space between two meeting lines."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "HEAD",
+      "clue": "Boss",
+      "explanation": "The head is the top of the body, or a leader."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "HENCE",
+      "clue": "Therefore",
+      "explanation": "Hence means for this reason."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "SPIN",
+      "clue": "Twirl",
+      "explanation": "To spin is to turn quickly."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "SOFA",
+      "clue": "Couch",
+      "explanation": "A sofa seats several people."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "PURR",
+      "clue": "Cat's hum",
+      "explanation": "A purr shows contentment."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "DRIVE",
+      "clue": "Ambition",
+      "explanation": "Drive is motivation, or a journey."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "VINE",
+      "clue": "Grape plant",
+      "explanation": "A vine climbs."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "OUTGO",
+      "clue": "Expenditure",
+      "explanation": "Outgo is outlay."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ZINGER",
+      "clue": "Witty remark",
+      "explanation": "A zinger is a one-liner."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "GOD",
+      "clue": "Zeus, for one",
+      "explanation": "Zeus was the king of the Greek gods."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "FRILL",
+      "clue": "Ruffle",
+      "explanation": "A frill is a trimming."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ENCORE",
+      "clue": "\"More!\" at a concert",
+      "explanation": "An encore is an extra performance demanded by the audience."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ARCED",
+      "clue": "Curved",
+      "explanation": "Arced means formed an arc."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "DEEDED",
+      "clue": "Transferred by legal document",
+      "explanation": "Deeded means given to someone by a deed."
+    }
+  ]
+}

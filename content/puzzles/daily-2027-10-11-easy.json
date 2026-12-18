@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-11-easy",
+  "title": "Easy · Monday 11 October 2027",
+  "date": "2027-10-11",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#FED#",
+    "TIRES",
+    "EERIE",
+    "ALOFT",
+    "#DRY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FED",
+      "clue": "Gave food to",
+      "explanation": "Fed is the past tense of feed."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FIELD",
+      "clue": "Meadow",
+      "explanation": "A field is open land."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ERROR",
+      "clue": "Mistake",
+      "explanation": "An error is something done wrongly."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DEIFY",
+      "clue": "Worship",
+      "explanation": "To deify is to treat as a god."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "TIRES",
+      "clue": "Wheels' rubber rings, in the US",
+      "explanation": "Tires is the American spelling of tyres."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Cuppa",
+      "explanation": "Tea is a hot drink."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "EERIE",
+      "clue": "Spooky",
+      "explanation": "Eerie means strange and frightening."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ALOFT",
+      "clue": "Up in the air",
+      "explanation": "Aloft means high up, especially in the air."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    }
+  ]
+}

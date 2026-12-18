@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-12-hard",
+  "title": "Hard · Friday 12 March 2027",
+  "date": "2027-03-12",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AND#FRAYS#SAY",
+    "ROE#REPACKAGE",
+    "EMO#OVERRIDES",
+    "AIDES##NUT###",
+    "SNORTED#BEATS",
+    "#ARGYLE###PRO",
+    "ETA##KEY##PAY",
+    "YEN###MERGED#",
+    "ESTER#STOUTER",
+    "###AIR##ANIME",
+    "MUDSLIDES#TAP",
+    "AGREEMENT#ERA",
+    "THY#SENDS#SKY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AREAS",
+      "clue": "Zones",
+      "explanation": "Areas are regions."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NOMINATES",
+      "clue": "Proposes",
+      "explanation": "To nominate is to put forward."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DEODORANT",
+      "clue": "Underarm spray",
+      "explanation": "Deodorant masks smells."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "FRAYS",
+      "clue": "Unravels",
+      "explanation": "To fray is to wear thin; frays are brawls."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "FROSTY",
+      "clue": "Icy",
+      "explanation": "Frosty means cold."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "REV",
+      "clue": "Rouse an engine",
+      "explanation": "To rev is to speed up an engine."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "YARN",
+      "clue": "Tall tale",
+      "explanation": "A yarn is a story or thread."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SCRUB",
+      "clue": "Scour",
+      "explanation": "To scrub is to clean hard."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SAY",
+      "clue": "Speak",
+      "explanation": "To say is to utter words."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SAD",
+      "clue": "Blue",
+      "explanation": "Sad means unhappy."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "REPACKAGE",
+      "clue": "Rebrand",
+      "explanation": "To repackage is to present anew."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "KITE",
+      "clue": "Flying toy",
+      "explanation": "A kite flies on a string; also a bird of prey."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "OVERRIDES",
+      "clue": "Cancels",
+      "explanation": "To override is to overrule."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "AIDES",
+      "clue": "Assistants",
+      "explanation": "Aides help officials."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "NUT",
+      "clue": "Squirrel's snack",
+      "explanation": "A nut is a hard-shelled seed; also a bolt's partner."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "SNORTED",
+      "clue": "Scoffed",
+      "explanation": "Snorted means made a derisive noise."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ELK",
+      "clue": "Large deer",
+      "explanation": "The elk is a big deer."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "DEEMS",
+      "clue": "Considers",
+      "explanation": "To deem is to judge."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "BEATS",
+      "clue": "Rhythms",
+      "explanation": "Beats are the pulses in music; also defeats."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "APPETITES",
+      "clue": "Hungers",
+      "explanation": "Appetites are desires for food."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "TRADEMARK",
+      "clue": "Brand logo",
+      "explanation": "A trademark identifies a brand."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "SOY",
+      "clue": "Bean in tofu",
+      "explanation": "Soy is a bean."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ARGYLE",
+      "clue": "Diamond pattern",
+      "explanation": "Argyle is a knitting pattern."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "KEY",
+      "clue": "Piano part, or lock opener",
+      "explanation": "A key opens locks; pianos have keys."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "PAY",
+      "clue": "Wages",
+      "explanation": "Pay is earnings."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "YEN",
+      "clue": "Japanese currency",
+      "explanation": "The yen is Japan's currency; a yen is also a longing."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "MERGED",
+      "clue": "Combined",
+      "explanation": "Merged means joined."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ROASTS",
+      "clue": "Joints of meat",
+      "explanation": "Roasts are cooked meats."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "GUN",
+      "clue": "Starting pistol at a race, say",
+      "explanation": "A starting gun signals the beginning of a race."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ESTER",
+      "clue": "Fruity-smelling compound",
+      "explanation": "An ester is a chemical compound, often with a fruity smell."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "EASE",
+      "clue": "Comfort",
+      "explanation": "Ease is freedom from difficulty."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "RILES",
+      "clue": "Irks",
+      "explanation": "To rile is to annoy."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "STOUTER",
+      "clue": "More portly",
+      "explanation": "Stouter means fatter or sturdier."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "REPAY",
+      "clue": "Pay back",
+      "explanation": "To repay is to return money."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "RIME",
+      "clue": "Frost",
+      "explanation": "Rime is ice on surfaces."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "ANIME",
+      "clue": "Japanese cartoon style",
+      "explanation": "Anime is Japanese animation."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "MUDSLIDES",
+      "clue": "Landslips",
+      "explanation": "Mudslides are flows of mud."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "MAT",
+      "clue": "Doormat or yoga accessory",
+      "explanation": "A mat is a small rug or pad."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "UGH",
+      "clue": "Expression of disgust",
+      "explanation": "Ugh! shows distaste."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "TAP",
+      "clue": "Faucet",
+      "explanation": "A tap controls water flow; to tap is to knock lightly."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "AGREEMENT",
+      "clue": "Deal",
+      "explanation": "An agreement is a pact."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "THY",
+      "clue": "Your, old-style",
+      "explanation": "Thy is an old form of your."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "SENDS",
+      "clue": "Dispatches",
+      "explanation": "To send is to post."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "SKY",
+      "clue": "Where clouds float",
+      "explanation": "The sky is the space above the Earth."
+    }
+  ]
+}

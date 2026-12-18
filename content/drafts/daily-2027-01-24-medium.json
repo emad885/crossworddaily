@@ -6,210 +6,238 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "CAN###ASK",
-    "AGED##SKI",
-    "ROGUE#SUN",
-    "##OPERAND",
-    "ASTERISKS",
-    "RAISINS##",
-    "OVA#EDITS",
-    "MET##SNIP",
-    "ARE###SEA"
+    "DATA##HUM",
+    "INANE#ARE",
+    "RECYCLING",
+    "TWO#OARS#",
+    "###FLY###",
+    "#TRIO#FLU",
+    "WRONGDOER",
+    "HEW#YOUNG",
+    "YES##ELSE"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "CAN",
+      "answer": "DATA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "CAR",
+      "answer": "DIRT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "AGO",
+      "answer": "ANEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "NEGOTIATE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "ASK",
+      "answer": "TACO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "ASSASSINS",
+      "answer": "ANY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "HUM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "SKUNK",
+      "answer": "HAIR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "KINDS",
+      "answer": "URNS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
-      "direction": "ACROSS",
-      "answer": "AGED",
+      "direction": "DOWN",
+      "answer": "MEG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
-      "direction": "DOWN",
-      "answer": "DUPES",
+      "direction": "ACROSS",
+      "answer": "INANE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "ACROSS",
-      "answer": "SKI",
+      "direction": "DOWN",
+      "answer": "ECOLOGY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "ROGUE",
+      "answer": "ARE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "DOWN",
-      "answer": "EERIE",
+      "direction": "ACROSS",
+      "answer": "RECYCLING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
-      "direction": "ACROSS",
-      "answer": "SUN",
+      "direction": "DOWN",
+      "answer": "LAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "OPERAND",
+      "answer": "TWO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
-      "direction": "DOWN",
-      "answer": "RINDS",
+      "direction": "ACROSS",
+      "answer": "OARS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "ASTERISKS",
+      "answer": "FLY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "AROMA",
+      "answer": "FIN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "TRIO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "SAVER",
+      "answer": "TREE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
-      "direction": "ACROSS",
-      "answer": "RAISINS",
+      "direction": "DOWN",
+      "answer": "ROWS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "OVA",
+      "answer": "FLU",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "FOUL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
-      "direction": "ACROSS",
-      "answer": "EDITS",
+      "direction": "DOWN",
+      "answer": "LENS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "TIE",
+      "answer": "URGE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "WRONGDOER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "SPA",
+      "answer": "WHY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
-      "direction": "ACROSS",
-      "answer": "MET",
+      "direction": "DOWN",
+      "answer": "DOE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "SNIP",
+      "answer": "HEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "ARE",
+      "answer": "YOUNG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "SEA",
+      "answer": "YES",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ELSE",
       "clue": "",
       "explanation": ""
     }

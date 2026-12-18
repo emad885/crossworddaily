@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-19-hard",
+  "title": "Hard · Friday 19 November 2027",
+  "date": "2027-11-19",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BIBLE#STRAFE",
+    "ORDAIN#ERASER",
+    "RAINED#CIPHER",
+    "EGO###DOE####",
+    "##MOD#INDULGE",
+    "#PAROLED#LEEK",
+    "DOTAGE#LOCATE",
+    "UNIT#SLYNESS#",
+    "DECEASE#ERE##",
+    "####BET###HAT",
+    "RAISIN#MEMOIR",
+    "UPSIDE#ORALLY",
+    "TEMPED#BANDS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BIBLE",
+      "clue": "Holy book",
+      "explanation": "The Bible is the Christian scripture; also an essential guide."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BRAG",
+      "clue": "Boast",
+      "explanation": "To brag is to boast."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IDIOMATIC",
+      "clue": "Natural-sounding",
+      "explanation": "Idiomatic means using natural phrases."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "BAN",
+      "clue": "Forbid",
+      "explanation": "To ban is to officially prohibit."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "LIE",
+      "clue": "Porky",
+      "explanation": "A lie is an untruth."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "STRAFE",
+      "clue": "Attack from low-flying aircraft",
+      "explanation": "To strafe is to fire on from the air."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SECONDLY",
+      "clue": "Next",
+      "explanation": "Secondly means in second place."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "TRIED",
+      "clue": "Attempted",
+      "explanation": "Tried means tested."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "RAP",
+      "clue": "Rhythmic spoken music",
+      "explanation": "Rap is a style of music; a rap is also a sharp knock."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "FEE",
+      "clue": "Charge for a service",
+      "explanation": "A fee is a payment for work or entry."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ORDAIN",
+      "clue": "Decree",
+      "explanation": "To ordain is to order; also to make a priest."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ERASER",
+      "clue": "Pencil's partner",
+      "explanation": "An eraser rubs out pencil marks."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "RAINED",
+      "clue": "Poured",
+      "explanation": "Rained means fell as rain."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "CIPHER",
+      "clue": "Code",
+      "explanation": "A cipher is a secret writing."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "DIE",
+      "clue": "One of a pair of dice",
+      "explanation": "DIE is the singular of 'dice'."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "MOD",
+      "clue": "1960s style fan",
+      "explanation": "A mod was a stylish follower of 1960s British fashion."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "ORATE",
+      "clue": "Speechify",
+      "explanation": "To orate is to give a formal speech."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "DOG",
+      "clue": "Man's best friend",
+      "explanation": "The dog is a loyal pet."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "INDULGE",
+      "clue": "Pamper",
+      "explanation": "To indulge is to treat."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ULCER",
+      "clue": "Sore",
+      "explanation": "An ulcer is a lesion."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "LEASEHOLD",
+      "clue": "Rented tenure",
+      "explanation": "Leasehold is a fixed-term lease."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "GETS",
+      "clue": "Understands",
+      "explanation": "To get is to obtain or understand."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "EKE",
+      "clue": "Make (out) a living, barely",
+      "explanation": "To eke out a living is to just about get by."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "PAROLED",
+      "clue": "Released early",
+      "explanation": "Paroled means freed on condition."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "PONE",
+      "clue": "Corn bread",
+      "explanation": "Pone is cornbread."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "LESSENED",
+      "clue": "Reduced",
+      "explanation": "Lessened means decreased."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "LEEK",
+      "clue": "Welsh emblem vegetable",
+      "explanation": "The leek is a national symbol of Wales."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "DOTAGE",
+      "clue": "Old age",
+      "explanation": "Dotage is senility."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "DUD",
+      "clue": "Flop",
+      "explanation": "A dud is a failure."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "LOCATE",
+      "clue": "Find",
+      "explanation": "To locate is to find."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "UNIT",
+      "clue": "Module",
+      "explanation": "A unit is a single thing or measure."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "SLYNESS",
+      "clue": "Cunning",
+      "explanation": "Slyness is craftiness."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "DECEASE",
+      "clue": "Demise",
+      "explanation": "Decease means death."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "ABIDE",
+      "clue": "Put up with",
+      "explanation": "To abide something is to tolerate it."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "BET",
+      "clue": "Wager",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "HAT",
+      "clue": "Bowler or beret",
+      "explanation": "A hat is a covering for the head."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "AILS",
+      "clue": "Is under the weather",
+      "explanation": "To ail is to be unwell."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "RAISIN",
+      "clue": "Dried grape",
+      "explanation": "A raisin is a dried grape."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "RUT",
+      "clue": "Routine",
+      "explanation": "A rut is a groove, or a dull routine."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "ISM",
+      "clue": "Doctrine",
+      "explanation": "An ism is a belief system."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "SIP",
+      "clue": "Small drink",
+      "explanation": "A sip is a tiny mouthful."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "MEMOIR",
+      "clue": "Autobiography",
+      "explanation": "A memoir is an account of one's life."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "MOB",
+      "clue": "Unruly crowd",
+      "explanation": "A mob is a large disorderly crowd."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "MAN",
+      "clue": "Crew",
+      "explanation": "To man is to staff."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "UPSIDE",
+      "clue": "Advantage",
+      "explanation": "The upside is the benefit."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ORALLY",
+      "clue": "By mouth",
+      "explanation": "Orally means spoken, or swallowed."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "TEMPED",
+      "clue": "Worked as a stand-in",
+      "explanation": "Temped means did temp work."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "BANDS",
+      "clue": "Groups",
+      "explanation": "Bands are ensembles."
+    }
+  ]
+}

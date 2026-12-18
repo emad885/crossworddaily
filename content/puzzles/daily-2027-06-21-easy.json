@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-21-easy",
+  "title": "Easy · Monday 21 June 2027",
+  "date": "2027-06-21",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#LAMB",
+    "#LIEU",
+    "CARAT",
+    "AMEN#",
+    "PADS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "LAMB",
+      "clue": "Young sheep",
+      "explanation": "A lamb is a baby sheep."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "LLAMA",
+      "clue": "Woolly South American animal",
+      "explanation": "A llama is a woolly animal from the Andes, related to the camel."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AIRED",
+      "clue": "Broadcast",
+      "explanation": "Aired means shown on TV or radio."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MEANS",
+      "clue": "Way",
+      "explanation": "Means is a method."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BUT",
+      "clue": "However",
+      "explanation": "But joins two contrasting ideas."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "LIEU",
+      "clue": "In ___ of (instead of)",
+      "explanation": "In lieu of means instead of."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "CARAT",
+      "clue": "Unit for weighing diamonds",
+      "explanation": "A carat is a unit of weight for gems, equal to 0.2 grams."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "CAP",
+      "clue": "Peaked hat",
+      "explanation": "A cap is a soft hat; also a lid."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AMEN",
+      "clue": "Prayer ending",
+      "explanation": "Amen means so be it."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "PADS",
+      "clue": "Notebooks, or cushions",
+      "explanation": "Pads are paper blocks or soft cushions."
+    }
+  ]
+}

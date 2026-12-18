@@ -6,224 +6,238 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "NOW##ADDS",
-    "OVA##DIAL",
-    "NETS#SARI",
-    "#REED#MET",
-    "#PREENED#",
-    "MOM#NOTE#",
-    "AWAY#REVS",
-    "MERE##RIP",
-    "ARKS##SLY"
+    "ARE##ITS#",
+    "ROD#ARENA",
+    "TWITTERED",
+    "##TIE#RED",
+    "#TON#SIR#",
+    "HER#OAF##",
+    "IMITATION",
+    "SPARK#EWE",
+    "#SLY##DEW"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "NOW",
+      "answer": "ARE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "NON",
+      "answer": "ART",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "OVERPOWER",
+      "answer": "ROW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "WATERMARK",
+      "answer": "EDITORIAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "ADDS",
+      "answer": "ITS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "ADS",
+      "answer": "IRE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "DIAMETERS",
+      "answer": "TERRIFIED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "DAREDEVIL",
+      "answer": "SNEER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
-      "direction": "DOWN",
-      "answer": "SLIT",
+      "direction": "ACROSS",
+      "answer": "ROD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "OVA",
+      "answer": "ARENA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "ACROSS",
-      "answer": "DIAL",
+      "direction": "DOWN",
+      "answer": "ADD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "NETS",
+      "answer": "TWITTERED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "SEE",
+      "answer": "TIN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "SARI",
+      "answer": "TIE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "REED",
+      "answer": "RED",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "DOWN",
-      "answer": "DEN",
+      "answer": "TEMPS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "MET",
+      "answer": "SIR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "SAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "PREENED",
+      "answer": "HER",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "HIS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "OAF",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "NOR",
+      "answer": "OAK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "MOM",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 18,
-      "direction": "DOWN",
-      "answer": "MAMA",
+      "answer": "IMITATION",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
-      "direction": "ACROSS",
-      "answer": "NOTE",
+      "direction": "DOWN",
+      "answer": "TRY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "ACROSS",
-      "answer": "AWAY",
+      "direction": "DOWN",
+      "answer": "OWE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "YES",
+      "answer": "NEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "REVS",
+      "answer": "SPARK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
-      "direction": "DOWN",
-      "answer": "SPY",
+      "direction": "ACROSS",
+      "answer": "EWE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "MERE",
+      "answer": "SLY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "RIP",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "ARKS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 27,
-      "direction": "ACROSS",
-      "answer": "SLY",
+      "answer": "DEW",
       "clue": "",
       "explanation": ""
     }

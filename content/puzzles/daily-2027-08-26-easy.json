@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-26-easy",
+  "title": "Easy · Thursday 26 August 2027",
+  "date": "2027-08-26",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AGE#",
+    "STEAM",
+    "ULTRA",
+    "MAULS",
+    "#SPY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ATLAS",
+      "clue": "Map book",
+      "explanation": "An atlas is a book of maps."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GETUP",
+      "clue": "Costume",
+      "explanation": "A getup is an outfit."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EARLY",
+      "clue": "Before the expected time",
+      "explanation": "Early means ahead of time."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "STEAM",
+      "clue": "Vapour",
+      "explanation": "Steam is hot water vapour."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SUM",
+      "clue": "Total",
+      "explanation": "A sum is an addition."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "MAS",
+      "clue": "Mums",
+      "explanation": "Mas are mothers."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ULTRA",
+      "clue": "Extreme",
+      "explanation": "Ultra means extremely; an ultra is also an extreme supporter."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "MAULS",
+      "clue": "Mangles",
+      "explanation": "To maul is to attack savagely."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secrets."
+    }
+  ]
+}

@@ -6,210 +6,238 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "DUE###LAG",
-    "UPS##WINO",
-    "NOT#LEMON",
-    "ENAMELING",
-    "##BOAST##",
-    "POLISHING",
-    "ARISE#NIL",
-    "PEST##GNU",
-    "ASH###SEE"
+    "BLOB##APT",
+    "LIMIT#CAR",
+    "EVIDENTLY",
+    "WET#TOSS#",
+    "###FAR###",
+    "#OPEN#PAT",
+    "GRADUALLY",
+    "EAR#SWEEP",
+    "ELK##EASE"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "DUE",
+      "answer": "BLOB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "DUNE",
+      "answer": "BLEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "UPON",
+      "answer": "LIVE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "ESTABLISH",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "LAG",
+      "answer": "OMIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "LIMITINGS",
+      "answer": "BID",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "APT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ANON",
+      "answer": "ACTS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "GONG",
+      "answer": "PALS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
-      "direction": "ACROSS",
-      "answer": "UPS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "WINO",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 8,
       "direction": "DOWN",
-      "answer": "WELSH",
+      "answer": "TRY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "LIMIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "ACROSS",
-      "answer": "NOT",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 10,
-      "direction": "ACROSS",
-      "answer": "LEMON",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 10,
       "direction": "DOWN",
-      "answer": "LEASE",
+      "answer": "TETANUS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "CAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "ENAMELING",
+      "answer": "EVIDENTLY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "DOWN",
-      "answer": "MOIST",
+      "answer": "NOR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "BOAST",
+      "answer": "WET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "POLISHING",
+      "answer": "TOSS",
       "clue": "",
       "explanation": ""
     },
     {
-      "number": 14,
-      "direction": "DOWN",
-      "answer": "PAPA",
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "FAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "ORES",
+      "answer": "FED",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "OPEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "NINE",
+      "answer": "ORAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "GLUE",
+      "answer": "PARK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "ARISE",
+      "answer": "PAT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "PLEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
-      "direction": "ACROSS",
-      "answer": "NIL",
+      "direction": "DOWN",
+      "answer": "ALES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "ACROSS",
-      "answer": "PEST",
+      "direction": "DOWN",
+      "answer": "TYPE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "ACROSS",
-      "answer": "GNU",
+      "answer": "GRADUALLY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "GEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
-      "direction": "ACROSS",
-      "answer": "ASH",
+      "direction": "DOWN",
+      "answer": "AWE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "SEE",
+      "answer": "EAR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "SWEEP",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ELK",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "EASE",
       "clue": "",
       "explanation": ""
     }

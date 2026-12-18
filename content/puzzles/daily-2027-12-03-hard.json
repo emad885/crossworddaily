@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-03-hard",
+  "title": "Hard · Friday 3 December 2027",
+  "date": "2027-12-03",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "MEDIA###TAFFY",
+    "AVENGE#COLLIE",
+    "MENDED#ORIENT",
+    "ANTE#GAP#BEE#",
+    "###ELECTRIC##",
+    "PANDA#TEE#ITS",
+    "EGO#SPIRE#EAT",
+    "NON#TOO#DERBY",
+    "##FASTNESS###",
+    "#DAD#ASK#TUBA",
+    "MUTANT#ERASER",
+    "ADAGIO#DETECT",
+    "TELEX###PERKS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "MEDIA",
+      "clue": "Press and TV",
+      "explanation": "The media are news outlets."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "MAMA",
+      "clue": "Mother",
+      "explanation": "Mama is mum."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EVEN",
+      "clue": "Like 2, 4 or 6",
+      "explanation": "Even numbers can be divided exactly by two."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DENT",
+      "clue": "Small dip in a car door",
+      "explanation": "A dent is a hollow made by a knock."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "INDEED",
+      "clue": "Truly",
+      "explanation": "Indeed means really."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "TAFFY",
+      "clue": "Chewy sweet",
+      "explanation": "Taffy is toffee."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TOR",
+      "clue": "Rocky hilltop",
+      "explanation": "A tor is a rocky peak, especially on Dartmoor."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ALIBI",
+      "clue": "Proof you were elsewhere",
+      "explanation": "An alibi shows you weren't at the scene of a crime."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "FLEECIER",
+      "clue": "Woollier",
+      "explanation": "Fleecier means more fleecy."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "FINE",
+      "clue": "Penalty payment",
+      "explanation": "A fine is a payment for breaking rules; fine also means good."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "AVENGE",
+      "clue": "Pay back",
+      "explanation": "To avenge is to take revenge for."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "COLLIE",
+      "clue": "Sheepdog",
+      "explanation": "A collie herds sheep."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "COPTER",
+      "clue": "Chopper",
+      "explanation": "Copter is short for helicopter."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "MENDED",
+      "clue": "Repaired",
+      "explanation": "Mended means fixed."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ORIENT",
+      "clue": "Get one's bearings",
+      "explanation": "To orient is to align; the Orient is the East."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ANTE",
+      "clue": "Poker stake",
+      "explanation": "An ante is the bet each player puts in before a hand is dealt."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ACTIONS",
+      "clue": "Deeds",
+      "explanation": "Actions are acts."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "BEE",
+      "clue": "Spelling contest",
+      "explanation": "A spelling bee is a contest; a bee is also an insect."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ELECTRIC",
+      "clue": "Thrilling",
+      "explanation": "Electric means exciting, or powered."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "LASTS",
+      "clue": "Endures",
+      "explanation": "To last is to continue."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "REEDS",
+      "clue": "Bulrushes",
+      "explanation": "Reeds grow by water."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "PANDA",
+      "clue": "Bamboo eater",
+      "explanation": "A panda is a black-and-white bear."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "PEN",
+      "clue": "Writing tool",
+      "explanation": "A pen writes in ink."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "NONFATAL",
+      "clue": "Survivable",
+      "explanation": "Nonfatal means not deadly."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "TAB",
+      "clue": "Bill at a bar",
+      "explanation": "A tab is a bill; also a small flap or a browser page."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "SPIRE",
+      "clue": "Steeple",
+      "explanation": "A spire is a pointed tower."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "POTATO",
+      "clue": "Spud",
+      "explanation": "A potato is a tuber."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "NON",
+      "clue": "Not, as a prefix",
+      "explanation": "Non- means not, as in nonsense."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "DERBY",
+      "clue": "Horse race",
+      "explanation": "A derby is a race, or a local match."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "ESTATE",
+      "clue": "Inheritance",
+      "explanation": "An estate is property left after death, or a large property."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "FASTNESS",
+      "clue": "Stronghold",
+      "explanation": "A fastness is a fortress."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ADAGE",
+      "clue": "Old saw",
+      "explanation": "An adage is a traditional saying, like \"more haste, less speed\"."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "EKED",
+      "clue": "Scraped (out)",
+      "explanation": "To eke out is to make last."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "DAD",
+      "clue": "Father, informally",
+      "explanation": "DAD is an everyday word for father."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "DUDE",
+      "clue": "Guy",
+      "explanation": "A dude is a man, informally."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "TUBA",
+      "clue": "Big brass",
+      "explanation": "A tuba is a deep horn."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "USER",
+      "clue": "Consumer",
+      "explanation": "A user uses something."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "BECK",
+      "clue": "At one's ___ and call",
+      "explanation": "Beck means a nod or a stream."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "ARTS",
+      "clue": "Humanities",
+      "explanation": "The arts include painting, music and literature."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "MUTANT",
+      "clue": "Freak of nature",
+      "explanation": "A mutant has a mutation."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "MAT",
+      "clue": "Doormat or yoga accessory",
+      "explanation": "A mat is a small rug or pad."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "NIX",
+      "clue": "Veto",
+      "explanation": "To nix is to cancel."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ERASER",
+      "clue": "Pencil's partner",
+      "explanation": "An eraser rubs out pencil marks."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "REP",
+      "clue": "Sales person, for short",
+      "explanation": "A rep is a representative."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ADAGIO",
+      "clue": "Slow movement, musically",
+      "explanation": "Adagio is a musical direction meaning slowly."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "DETECT",
+      "clue": "Discover",
+      "explanation": "To detect is to notice."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "TELEX",
+      "clue": "Message from an old printing machine",
+      "explanation": "A telex was a typed message."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "PERKS",
+      "clue": "Benefits",
+      "explanation": "Perks are fringe benefits."
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-24-hard",
+  "title": "Hard · Saturday 24 July 2027",
+  "date": "2027-07-24",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALIAS#FAN#LIP",
+    "PENINSULA#EMO",
+    "PATROLMEN#APE",
+    "AGE#BYE#NAPES",
+    "LUGS##SAINTLY",
+    "LEEK###HEY###",
+    "##RISK#ASHY##",
+    "###LEE###OARS",
+    "GALLANT##WRIT",
+    "AMASS#OHO#DOE",
+    "MUD#IRRADIATE",
+    "USE#DISGORGED",
+    "TEN#EGO#REEDS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALIAS",
+      "clue": "False name",
+      "explanation": "An alias is a name someone uses instead of their own."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "APPALL",
+      "clue": "Horrify",
+      "explanation": "To appall is to shock."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LEAGUE",
+      "clue": "Premier ___",
+      "explanation": "A league is a group of teams."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "INTEGER",
+      "clue": "Whole number",
+      "explanation": "An integer has no fraction."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SNOB",
+      "clue": "Elitist",
+      "explanation": "A snob looks down on others."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "FAN",
+      "clue": "Supporter",
+      "explanation": "A fan is an enthusiastic supporter; also a cooling device."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "FUMES",
+      "clue": "Seethes",
+      "explanation": "To fume is to rage; fumes are vapours."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "NANNIES",
+      "clue": "Childminders",
+      "explanation": "Nannies look after children."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "LIP",
+      "clue": "Cheek",
+      "explanation": "Lip means insolence; also part of the mouth."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "LEAPT",
+      "clue": "Jumped",
+      "explanation": "Leapt means sprang."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "IMPEL",
+      "clue": "Drive forward",
+      "explanation": "To impel is to force or urge."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "POESY",
+      "clue": "Poetry, old-style",
+      "explanation": "Poesy means poetry."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "PENINSULA",
+      "clue": "Land almost surrounded by water",
+      "explanation": "A peninsula juts out."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "PATROLMEN",
+      "clue": "Beat officers",
+      "explanation": "Patrolmen walk a beat."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "BYE",
+      "clue": "Farewell",
+      "explanation": "Bye is short for goodbye."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "NAPES",
+      "clue": "Necks' backs",
+      "explanation": "Napes are the backs of necks."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "ANYHOW",
+      "clue": "Regardless",
+      "explanation": "Anyhow means anyway."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "LUGS",
+      "clue": "Hauls",
+      "explanation": "To lug is to carry heavily."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SKILLS",
+      "clue": "Abilities",
+      "explanation": "Skills are talents."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "SAINTLY",
+      "clue": "Pious",
+      "explanation": "Saintly means very good."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "LEEK",
+      "clue": "Welsh emblem vegetable",
+      "explanation": "The leek is a national symbol of Wales."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "HEY",
+      "clue": "\"Over here!\"",
+      "explanation": "Hey is used to get attention."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "RISK",
+      "clue": "Gamble",
+      "explanation": "A risk is a chance of danger."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "SEASIDE",
+      "clue": "Coast",
+      "explanation": "The seaside is the shore."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "KEN",
+      "clue": "Range of knowledge",
+      "explanation": "Beyond your ken means outside what you know."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ASHY",
+      "clue": "Pale",
+      "explanation": "Ashy means grey like ash."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "YARDAGE",
+      "clue": "Distance gained",
+      "explanation": "Yardage is length in yards."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "OARS",
+      "clue": "Rowers' blades",
+      "explanation": "Oars propel a rowing boat."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "RIOTED",
+      "clue": "Ran amok",
+      "explanation": "Rioted means caused disorder."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "STEEDS",
+      "clue": "Chargers",
+      "explanation": "Steeds are horses."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "GALLANT",
+      "clue": "Chivalrous",
+      "explanation": "Gallant means brave."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "GAMUT",
+      "clue": "Full range",
+      "explanation": "The gamut is the complete scale."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "AMUSE",
+      "clue": "Make laugh",
+      "explanation": "To amuse is to entertain."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "LADEN",
+      "clue": "Loaded",
+      "explanation": "Laden means burdened."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "TORSO",
+      "clue": "Upper body",
+      "explanation": "The torso is the trunk of the body."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "WRIT",
+      "clue": "Court order",
+      "explanation": "A writ is a legal document."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "AMASS",
+      "clue": "Pile up",
+      "explanation": "To amass is to gather a large quantity."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "OHO",
+      "clue": "\"Caught you!\"",
+      "explanation": "Oho expresses surprise or triumph."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "HAG",
+      "clue": "Witch in a fairy tale",
+      "explanation": "A hag is an ugly old woman in stories."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "ODOR",
+      "clue": "Scent, in American spelling",
+      "explanation": "ODOR is the American spelling of 'odour'."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "MUD",
+      "clue": "Wet earth",
+      "explanation": "Mud is soft, wet soil."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "IRRADIATE",
+      "clue": "Expose to rays",
+      "explanation": "To irradiate is to illuminate."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "RIG",
+      "clue": "Fix",
+      "explanation": "To rig is to manipulate."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "DISGORGED",
+      "clue": "Spewed",
+      "explanation": "Disgorged means poured out."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "REEDS",
+      "clue": "Bulrushes",
+      "explanation": "Reeds grow by water."
+    }
+  ]
+}

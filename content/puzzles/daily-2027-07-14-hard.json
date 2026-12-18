@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-14-hard",
+  "title": "Hard · Wednesday 14 July 2027",
+  "date": "2027-07-14",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#WANT#HIS#STY",
+    "CAGEY#OPT#EWE",
+    "OVERPOWER#PEA",
+    "LINDEN#CASTER",
+    "AND#DETAILED#",
+    "#GAS##OCTETS#",
+    "###IMPASSE###",
+    "#MURALS##PAY#",
+    "#OPERATES#TIE",
+    "ETHNIC#TESTER",
+    "LIE#TARANTULA",
+    "SOL#ATE#SANDS",
+    "END#LED#EYES#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "WANT",
+      "clue": "Desire",
+      "explanation": "To want is to wish for."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "WAVING",
+      "clue": "Gesturing",
+      "explanation": "Waving means signalling."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AGENDA",
+      "clue": "Meeting order",
+      "explanation": "An agenda lists items to discuss."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NERD",
+      "clue": "Geek",
+      "explanation": "A nerd is an enthusiast."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TYPED",
+      "clue": "Keyed in",
+      "explanation": "Typed means wrote on a keyboard."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His is a possessive."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HOW",
+      "clue": "In what way?",
+      "explanation": "How asks about the method."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "IPECACS",
+      "clue": "Emetics",
+      "explanation": "Ipecacs are plant medicines."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "STRAITS",
+      "clue": "Difficulties",
+      "explanation": "Dire straits; also sea channels."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SEPTET",
+      "clue": "Group of seven",
+      "explanation": "A septet is a group of seven musicians."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "TWEEDS",
+      "clue": "Woollen suits",
+      "explanation": "Tweeds are rough cloth."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "YEAR",
+      "clue": "365 days",
+      "explanation": "A year has 365 days (366 in a leap year)."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "CAGEY",
+      "clue": "Secretive",
+      "explanation": "Cagey means unwilling to give information."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "COLA",
+      "clue": "Fizzy brown drink",
+      "explanation": "Cola is a sweet carbonated drink."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "OPT",
+      "clue": "Choose",
+      "explanation": "To opt is to make a choice."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "EWE",
+      "clue": "Female sheep",
+      "explanation": "A ewe is a female sheep."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "OVERPOWER",
+      "clue": "Subdue",
+      "explanation": "To overpower is to defeat."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "LINDEN",
+      "clue": "Lime tree",
+      "explanation": "A linden is a shade tree."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "CASTER",
+      "clue": "Furniture wheel",
+      "explanation": "A caster is a small wheel."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "SLEEP",
+      "clue": "Kip",
+      "explanation": "Sleep is rest when the body is unconscious."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "DETAILED",
+      "clue": "Thorough",
+      "explanation": "Detailed means full."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "TOAST",
+      "clue": "Raise a glass to",
+      "explanation": "A toast is a tribute, or grilled bread."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "SIREN",
+      "clue": "Alarm",
+      "explanation": "A siren is a warning sound; also a temptress."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "OCTETS",
+      "clue": "Groups of eight",
+      "explanation": "Octets are eights."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "IMPASSE",
+      "clue": "Deadlock",
+      "explanation": "An impasse is a stalemate."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "MARITAL",
+      "clue": "Conjugal",
+      "explanation": "Marital relates to marriage."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "PLACATE",
+      "clue": "Pacify",
+      "explanation": "To placate is to calm."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "MURALS",
+      "clue": "Wall paintings",
+      "explanation": "Murals are painted on walls."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "MOTION",
+      "clue": "Proposal",
+      "explanation": "A motion is a proposal, or movement."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "UPHELD",
+      "clue": "Supported",
+      "explanation": "Upheld means maintained."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "PAY",
+      "clue": "Wages",
+      "explanation": "Pay is earnings."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ATTUNE",
+      "clue": "Bring into harmony",
+      "explanation": "To attune is to make aware or in tune."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "YIELDS",
+      "clue": "Gives way",
+      "explanation": "To yield is to surrender."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "OPERATES",
+      "clue": "Runs",
+      "explanation": "To operate is to work."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "SENSE",
+      "clue": "Sight or touch",
+      "explanation": "The senses are sight, hearing, smell, taste and touch."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ERAS",
+      "clue": "Historical periods",
+      "explanation": "An era is a period of history."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ETHNIC",
+      "clue": "Cultural",
+      "explanation": "Ethnic relates to shared heritage."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "TESTER",
+      "clue": "Sample",
+      "explanation": "A tester is a trial product."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "STAY",
+      "clue": "Remain",
+      "explanation": "To stay is to not leave."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "LIE",
+      "clue": "Porky",
+      "explanation": "A lie is an untruth."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "TARANTULA",
+      "clue": "Hairy spider",
+      "explanation": "A tarantula is large."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "SOL",
+      "clue": "Do-re-mi note",
+      "explanation": "Sol is the fifth note of the scale."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "SANDS",
+      "clue": "Beach",
+      "explanation": "Sands are beaches."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "EYES",
+      "clue": "Potato spots",
+      "explanation": "Eyes are the buds on a potato; also organs of sight."
+    }
+  ]
+}

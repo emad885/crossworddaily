@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-24-hard",
+  "title": "Hard · Thursday 24 June 2027",
+  "date": "2027-06-24",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#RAGA#AGE#TWO",
+    "PARALEGAL#RIP",
+    "ANGSTROMS#ONE",
+    "STUPOR#EERIER",
+    "TEE##OHS#OKRA",
+    "ADS#FRY#AWAY#",
+    "####USERS####",
+    "#THEN#NAP#REP",
+    "DOOR#LAW##EAR",
+    "AMORAL#ESTATE",
+    "TAR#MASSEUSES",
+    "ETA#IMITATORS",
+    "SOY#DAM#TUNS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "RAGA",
+      "clue": "Indian musical mode",
+      "explanation": "A raga is a melodic framework."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "RANTED",
+      "clue": "Raved angrily",
+      "explanation": "Ranted means spoke loudly and angrily."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ARGUES",
+      "clue": "Makes a case",
+      "explanation": "Argues means reasons or disputes."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "GASP",
+      "clue": "Sharp intake of breath",
+      "explanation": "A gasp shows shock."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ALTO",
+      "clue": "Low female singing voice",
+      "explanation": "An alto sings the lower part for women's voices."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "GAMES",
+      "clue": "Sports",
+      "explanation": "Games are contests."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TWO",
+      "clue": "Pair",
+      "explanation": "Two is one plus one."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "TROIKA",
+      "clue": "Group of three leaders",
+      "explanation": "A troika is a trio, or a Russian three-horse carriage."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "WINERY",
+      "clue": "Vineyard business",
+      "explanation": "A winery makes wine."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "OPERA",
+      "clue": "Sung drama",
+      "explanation": "An opera tells a story through music."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "PARALEGAL",
+      "clue": "Lawyer's assistant",
+      "explanation": "A paralegal does legal work under a lawyer."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "PASTA",
+      "clue": "Penne or fusilli",
+      "explanation": "Pasta is Italian dough food."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ERRORS",
+      "clue": "Mistakes",
+      "explanation": "Errors are faults."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "RIP",
+      "clue": "Tear",
+      "explanation": "To rip is to tear quickly."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ANGSTROMS",
+      "clue": "Tiny length units",
+      "explanation": "Angstroms measure atoms."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "STUPOR",
+      "clue": "Daze",
+      "explanation": "A stupor is a state of near-unconsciousness."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "EERIER",
+      "clue": "More uncanny",
+      "explanation": "Eerier means stranger and spookier."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ROW",
+      "clue": "Line of seats, or a quarrel",
+      "explanation": "A row is a line; said differently, it's an argument."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "OHS",
+      "clue": "Sounds of surprise",
+      "explanation": "Ohs are exclamations."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "HYENA",
+      "clue": "Laughing scavenger",
+      "explanation": "A hyena is an African carnivore."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "OKRA",
+      "clue": "Gumbo vegetable",
+      "explanation": "Okra is a green pod vegetable."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "FRY",
+      "clue": "Cook in hot oil",
+      "explanation": "To fry is to cook food in hot fat or oil."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "FUN",
+      "clue": "Enjoyment",
+      "explanation": "Fun is amusement."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "AWAY",
+      "clue": "Not at home",
+      "explanation": "Away means absent, or at the opponent's ground."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ASP",
+      "clue": "Cleopatra's undoing",
+      "explanation": "An asp is a venomous snake; legend says one killed Cleopatra."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "USERS",
+      "clue": "People using an app",
+      "explanation": "Users are people who use something."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "RAWEST",
+      "clue": "Most uncooked",
+      "explanation": "Rawest means least cooked."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "THEN",
+      "clue": "Next",
+      "explanation": "Then means after that."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "TOMATO",
+      "clue": "Salad fruit",
+      "explanation": "A tomato is red."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "HOORAY",
+      "clue": "\"Yippee!\"",
+      "explanation": "Hooray is a cheer."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "NAP",
+      "clue": "Forty winks",
+      "explanation": "A nap is a short sleep."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "REP",
+      "clue": "Sales person, for short",
+      "explanation": "A rep is a representative."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "REASON",
+      "clue": "Logic",
+      "explanation": "Reason is good sense."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "EATERS",
+      "clue": "Diners",
+      "explanation": "Eaters eat."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "PRESS",
+      "clue": "Media",
+      "explanation": "The press is journalism."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "DOOR",
+      "clue": "Entrance",
+      "explanation": "A door opens into a room."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "DATES",
+      "clue": "Calendar entries, or sweet fruits",
+      "explanation": "Dates are days on a calendar, and also the fruit of the date palm."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "LAW",
+      "clue": "Rule of the land",
+      "explanation": "A law is a rule made by a government."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "LLAMA",
+      "clue": "Woolly South American animal",
+      "explanation": "A llama is a woolly animal from the Andes, related to the camel."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "EAR",
+      "clue": "Hearing organ",
+      "explanation": "You hear with your ears."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "AMORAL",
+      "clue": "Without morals",
+      "explanation": "Amoral means lacking moral sense."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "AMID",
+      "clue": "Surrounded by",
+      "explanation": "Amid means in the middle of."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ESTATE",
+      "clue": "Inheritance",
+      "explanation": "An estate is property left after death, or a large property."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "SEAT",
+      "clue": "Parliamentary constituency",
+      "explanation": "A seat is a chair, or a place in parliament."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "TUTU",
+      "clue": "Ballet skirt",
+      "explanation": "A tutu is a ballerina's skirt."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "TAR",
+      "clue": "Sticky black road material",
+      "explanation": "Tar is a thick, black, sticky substance used to surface roads."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "MASSEUSES",
+      "clue": "Back rubbers",
+      "explanation": "Masseuses give massages."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "SIM",
+      "clue": "Phone card",
+      "explanation": "A SIM card identifies a mobile phone."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "IMITATORS",
+      "clue": "Copycats",
+      "explanation": "Imitators copy."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "SOY",
+      "clue": "Bean in tofu",
+      "explanation": "Soy is a bean."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "DAM",
+      "clue": "Beaver's barrier",
+      "explanation": "A dam holds back water."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "TUNS",
+      "clue": "Large casks",
+      "explanation": "Tuns are big barrels."
+    }
+  ]
+}

@@ -6,238 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "AID##FOG#",
-    "ICY#GORE#",
-    "RESTORING",
-    "##EAT#ERA",
-    "HUNG#ONES",
-    "ANT#WIT##",
-    "STERILIZE",
-    "#IRON#NON",
-    "#EYE##GOD"
+    "BEEF##BIB",
+    "EAVE##ROE",
+    "TROWELING",
+    "ALL#MOMS#",
+    "##UNITS##",
+    "#STIR#TOP",
+    "HAILSTONE",
+    "AGO##INTO",
+    "MAN##NEON"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "AID",
+      "answer": "BEEF",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "AIR",
+      "answer": "BETA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ICE",
+      "answer": "EARL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DYSENTERY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "FOG",
+      "answer": "EVOLUTION",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "FOR",
+      "answer": "FEW",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "BIB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ORIENTING",
+      "answer": "BRIMSTONE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "GENRE",
+      "answer": "IONS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
-      "direction": "ACROSS",
-      "answer": "ICY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "GORE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 8,
       "direction": "DOWN",
-      "answer": "GOT",
+      "answer": "BEG",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EAVE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "RESTORING",
+      "answer": "ROE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
-      "direction": "DOWN",
-      "answer": "TAG",
+      "direction": "ACROSS",
+      "answer": "TROWELING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "GAS",
+      "answer": "EMIRS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
-      "direction": "ACROSS",
-      "answer": "EAT",
+      "direction": "DOWN",
+      "answer": "LOT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "ERA",
+      "answer": "ALL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "HUNG",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 14,
-      "direction": "DOWN",
-      "answer": "HAS",
+      "answer": "MOMS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
-      "direction": "DOWN",
-      "answer": "UNTIE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 16,
       "direction": "ACROSS",
-      "answer": "ONES",
+      "answer": "UNITS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "OIL",
+      "answer": "NIL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "ANT",
+      "answer": "STIR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "SAGA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "WIT",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 18,
-      "direction": "DOWN",
-      "answer": "WIN",
+      "answer": "TOP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
-      "direction": "ACROSS",
-      "answer": "STERILIZE",
+      "direction": "DOWN",
+      "answer": "ONTO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "ROE",
+      "answer": "PEON",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "HAILSTONE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "ZOO",
+      "answer": "HAM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "END",
+      "answer": "TIN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "IRON",
+      "answer": "AGO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "NON",
+      "answer": "INTO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "EYE",
+      "answer": "MAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "GOD",
+      "answer": "NEON",
       "clue": "",
       "explanation": ""
     }

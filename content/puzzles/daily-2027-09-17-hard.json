@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-17-hard",
+  "title": "Hard · Friday 17 September 2027",
+  "date": "2027-09-17",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "FARES#ICE#SPA",
+    "EVENT#DEW#TOP",
+    "WITTY#ENEMIES",
+    "#ARE#EAT#ANTE",
+    "STARED##NITS#",
+    "HOC#VICTIM###",
+    "ERE#ETHIC#EGG",
+    "###INSIDE#BAA",
+    "#WINS##ERRORS",
+    "CANT#DID#AND#",
+    "OTTOMAN#ADIEU",
+    "TEE#ARC#MIENS",
+    "ERR#NTH#POSSE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FARES",
+      "clue": "Gets on",
+      "explanation": "To fare is to manage; fares are ticket prices."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FEW",
+      "clue": "Not many",
+      "explanation": "Few means a small number."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AVIATOR",
+      "clue": "Pilot",
+      "explanation": "An aviator flies."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RETRACE",
+      "clue": "Go back over",
+      "explanation": "To retrace is to follow again."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ENTER",
+      "clue": "Go in",
+      "explanation": "To enter is to come or go into a place."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "CENT",
+      "clue": "Hundredth of a dollar",
+      "explanation": "A cent is a coin."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "EWE",
+      "clue": "Female sheep",
+      "explanation": "A ewe is a female sheep."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "STINT",
+      "clue": "Spell",
+      "explanation": "A stint is a period of work."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "POETS",
+      "clue": "Versifiers",
+      "explanation": "Poets write poems."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "APSE",
+      "clue": "Church recess",
+      "explanation": "An apse is a semicircular recess, often behind the altar."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "EVENT",
+      "clue": "Occasion",
+      "explanation": "An event is something that happens, especially something important."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "DEW",
+      "clue": "Morning moisture",
+      "explanation": "Dew forms on grass overnight."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TOP",
+      "clue": "Best",
+      "explanation": "At the top means the best."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "WITTY",
+      "clue": "Clever",
+      "explanation": "Witty means amusing."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ENEMIES",
+      "clue": "Foes",
+      "explanation": "Enemies oppose."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "MAIM",
+      "clue": "Injure badly",
+      "explanation": "To maim is to disable."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "EDITS",
+      "clue": "Revises",
+      "explanation": "To edit is to correct and improve text."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ANTE",
+      "clue": "Poker stake",
+      "explanation": "An ante is the bet each player puts in before a hand is dealt."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "STARED",
+      "clue": "Gaped",
+      "explanation": "Stared means looked fixedly."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "EVENS",
+      "clue": "Fifty-fifty odds",
+      "explanation": "Evens means equal chance."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "NITS",
+      "clue": "Louse eggs",
+      "explanation": "Nits are lice eggs."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "NICER",
+      "clue": "More pleasant",
+      "explanation": "Nicer means more agreeable."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "HOC",
+      "clue": "Ad ___",
+      "explanation": "Ad hoc means for this purpose."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "VICTIM",
+      "clue": "Casualty",
+      "explanation": "A victim suffers."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "TIDED",
+      "clue": "Got (over)",
+      "explanation": "Tided over means helped through."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ETHIC",
+      "clue": "Moral principle",
+      "explanation": "An ethic is a moral code."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "EBONIES",
+      "clue": "Black woods",
+      "explanation": "Ebonies are dark timbers."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "GARDENS",
+      "clue": "Plots",
+      "explanation": "Gardens grow plants."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "INSIDE",
+      "clue": "Interior",
+      "explanation": "Inside means within."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "BAA",
+      "clue": "Sheep's call",
+      "explanation": "Baa is the sound a sheep makes."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "WINS",
+      "clue": "Victories",
+      "explanation": "Wins are successes."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "WATER",
+      "clue": "H2O",
+      "explanation": "Water is the liquid of rivers and seas."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "INTER",
+      "clue": "Bury",
+      "explanation": "To inter is to place in a grave."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ERRORS",
+      "clue": "Mistakes",
+      "explanation": "Errors are faults."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "RADIO",
+      "clue": "Wireless",
+      "explanation": "A radio receives broadcasts."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "CANT",
+      "clue": "Hypocritical talk",
+      "explanation": "Cant is insincere moral talk, or jargon."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "COTE",
+      "clue": "Dovecote",
+      "explanation": "A cote is a shelter."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "DID",
+      "clue": "Performed",
+      "explanation": "Did is the past tense of do."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "DART",
+      "clue": "Feathered missile",
+      "explanation": "A dart is thrown at a board."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "INCH",
+      "clue": "Creep forward",
+      "explanation": "To inch is to move slowly; an inch is about 2.5 cm."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "OTTOMAN",
+      "clue": "Footstool",
+      "explanation": "An ottoman is a padded seat."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "MAN",
+      "clue": "Crew",
+      "explanation": "To man is to staff."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ADIEU",
+      "clue": "Farewell, in French",
+      "explanation": "Adieu means goodbye."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "AMP",
+      "clue": "Electric current unit",
+      "explanation": "The amp (ampere) measures current."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ARC",
+      "clue": "Curved line",
+      "explanation": "An arc is part of the curve of a circle."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "MIENS",
+      "clue": "Bearings",
+      "explanation": "Miens are expressions or manners."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "NTH",
+      "clue": "Utmost degree",
+      "explanation": "To the nth means to the utmost."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "POSSE",
+      "clue": "Gang",
+      "explanation": "A posse is a group."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-12-easy",
+  "title": "Easy · Sunday 12 December 2027",
+  "date": "2027-12-12",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "BUS##",
+    "APPLE",
+    "CORAL",
+    "KNITS",
+    "##GEE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BUS",
+      "clue": "Vehicle with a route",
+      "explanation": "A bus carries passengers along a fixed route."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BACK",
+      "clue": "Rear",
+      "explanation": "The back is behind."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "UPON",
+      "clue": "On",
+      "explanation": "Upon means on top of."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "SPRIG",
+      "clue": "Small stem",
+      "explanation": "A sprig is a twig."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "APPLE",
+      "clue": "Fruit that \"keeps the doctor away\"",
+      "explanation": "\"An apple a day keeps the doctor away\" is a famous saying."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LATE",
+      "clue": "Tardy",
+      "explanation": "Late means not on time."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "CORAL",
+      "clue": "Reef builder",
+      "explanation": "Coral forms reefs."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "KNITS",
+      "clue": "Makes a jumper",
+      "explanation": "To knit is to work wool."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "GEE",
+      "clue": "\"Wow!\"",
+      "explanation": "Gee expresses surprise."
+    }
+  ]
+}

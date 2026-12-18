@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-01-easy",
+  "title": "Easy · Wednesday 1 September 2027",
+  "date": "2027-09-01",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "DASH#",
+    "ALTO#",
+    "YEARS",
+    "#RISE",
+    "#TREE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DASH",
+      "clue": "Rush",
+      "explanation": "To dash is to hurry."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DAY",
+      "clue": "24 hours",
+      "explanation": "A day lasts 24 hours."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALERT",
+      "clue": "Watchful",
+      "explanation": "Alert means wide awake."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "STAIR",
+      "clue": "Step",
+      "explanation": "A stair is one step."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HORSE",
+      "clue": "Pony's big cousin",
+      "explanation": "A horse is ridden or used for work."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ALTO",
+      "clue": "Low female singing voice",
+      "explanation": "An alto sings the lower part for women's voices."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "YEARS",
+      "clue": "Decades contain ten",
+      "explanation": "A year is 365 days."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RISE",
+      "clue": "Go up",
+      "explanation": "To rise is to ascend."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "TREE",
+      "clue": "Oak or elm",
+      "explanation": "A tree is a large woody plant."
+    }
+  ]
+}

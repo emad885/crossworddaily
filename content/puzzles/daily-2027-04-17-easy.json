@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-17-easy",
+  "title": "Easy · Saturday 17 April 2027",
+  "date": "2027-04-17",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ASK#",
+    "DRONE",
+    "IDLER",
+    "MOVER",
+    "#RED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ASK",
+      "clue": "Enquire",
+      "explanation": "To ask is to put a question."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARDOR",
+      "clue": "Great enthusiasm or passion",
+      "explanation": "Ardor (ardour in British spelling) means strong feeling or eagerness."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "SOLVE",
+      "clue": "Work out",
+      "explanation": "To solve is to find the answer."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "KNEED",
+      "clue": "Struck with a leg joint",
+      "explanation": "Kneed means struck with the knee."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DRONE",
+      "clue": "Male bee",
+      "explanation": "A drone is a bee, or a flying gadget."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DIM",
+      "clue": "Not bright",
+      "explanation": "Dim means faint, or slow."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "IDLER",
+      "clue": "Lazybones",
+      "explanation": "An idler avoids work."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "MOVER",
+      "clue": "Removal worker",
+      "explanation": "A mover helps move house."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    }
+  ]
+}

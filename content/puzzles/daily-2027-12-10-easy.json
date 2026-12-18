@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-10-easy",
+  "title": "Easy · Friday 10 December 2027",
+  "date": "2027-12-10",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BED#",
+    "TONES",
+    "UNTIL",
+    "BEEFY",
+    "#DRY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Place to sleep",
+      "explanation": "A bed is furniture for sleeping on."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BONED",
+      "clue": "Like fillets ready to cook",
+      "explanation": "Boned fish has had its bones removed."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ENTER",
+      "clue": "Go in",
+      "explanation": "To enter is to come or go into a place."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DEIFY",
+      "clue": "Worship",
+      "explanation": "To deify is to treat as a god."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "TONES",
+      "clue": "Musical sounds",
+      "explanation": "A tone is a musical sound."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TUB",
+      "clue": "Bath, or ice cream container",
+      "explanation": "A tub is an open container, such as a bathtub."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning",
+      "explanation": "Sly means clever in a sneaky way, like a fox."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "UNTIL",
+      "clue": "Till",
+      "explanation": "Until means up to."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BEEFY",
+      "clue": "Muscular",
+      "explanation": "Beefy means brawny."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    }
+  ]
+}

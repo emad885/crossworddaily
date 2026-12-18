@@ -6,238 +6,238 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#ANY#CROP",
-    "OBOE#HELL",
-    "VAST#EDDY",
-    "ACT#BED##",
-    "#KAYAKED#",
-    "##LEG#NET",
-    "TOGA#SILO",
-    "HAIR#ENVY",
-    "ERAS#AGE#"
+    "CAT##NET#",
+    "AGE#MINOR",
+    "NOSTALGIA",
+    "##TOP#ELM",
+    "#FIT#INS#",
+    "ELF#AND##",
+    "NOISINESS",
+    "DREAM#ROE",
+    "#ADD##SPA"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ANY",
+      "answer": "CAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ABACK",
+      "answer": "CAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "NOSTALGIA",
+      "answer": "AGO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "YET",
+      "answer": "TESTIFIED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
-      "direction": "ACROSS",
-      "answer": "CROP",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 4,
-      "direction": "DOWN",
-      "answer": "CHEEK",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 5,
-      "direction": "DOWN",
-      "answer": "REDDENING",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 6,
-      "direction": "DOWN",
-      "answer": "OLD",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 7,
-      "direction": "DOWN",
-      "answer": "PLY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "OBOE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 8,
-      "direction": "DOWN",
-      "answer": "OVA",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 9,
-      "direction": "ACROSS",
-      "answer": "HELL",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 10,
-      "direction": "ACROSS",
-      "answer": "VAST",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 11,
-      "direction": "ACROSS",
-      "answer": "EDDY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 12,
-      "direction": "ACROSS",
-      "answer": "ACT",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 13,
-      "direction": "ACROSS",
-      "answer": "BED",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 13,
-      "direction": "DOWN",
-      "answer": "BAG",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 14,
-      "direction": "ACROSS",
-      "answer": "KAYAKED",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 15,
-      "direction": "DOWN",
-      "answer": "YEARS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 16,
-      "direction": "DOWN",
-      "answer": "DELVE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 17,
-      "direction": "ACROSS",
-      "answer": "LEG",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 18,
       "direction": "ACROSS",
       "answer": "NET",
       "clue": "",
       "explanation": ""
     },
     {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "NIL",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ENGENDERS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TOILS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "MINOR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "MAP",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "RAM",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "NOSTALGIA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "TOT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "TOP",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ELM",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "FIT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "FLORA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "INS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "INN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ELF",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "AND",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "AIM",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "NOISINESS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
       "number": 19,
       "direction": "DOWN",
-      "answer": "TOY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 20,
-      "direction": "ACROSS",
-      "answer": "TOGA",
+      "answer": "SAD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "THE",
+      "answer": "SOP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "OAR",
+      "answer": "SEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "SILO",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 22,
-      "direction": "DOWN",
-      "answer": "SEA",
+      "answer": "DREAM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "HAIR",
+      "answer": "ROE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "ENVY",
+      "answer": "ADD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "ERAS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "AGE",
+      "answer": "SPA",
       "clue": "",
       "explanation": ""
     }

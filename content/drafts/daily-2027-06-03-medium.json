@@ -6,210 +6,210 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#ACT##BOA",
-    "SILO#URNS",
-    "EMIR#PATH",
-    "ESPRESSO#",
-    "##BEATS##",
-    "#CONTAINS",
-    "FLAT#REEK",
-    "OURS#TRAY",
-    "RED##SET#"
+    "DIE###END",
+    "INNER#DUO",
+    "DECLARING",
+    "#PLANET##",
+    "#TOT#COD#",
+    "##SEVERE#",
+    "CRUSADING",
+    "OUR#TEASE",
+    "ONE###LET"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ACT",
+      "answer": "DIE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "AIMS",
+      "answer": "DID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "CLIPBOARD",
+      "answer": "INEPT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "TORRENTS",
+      "answer": "ENCLOSURE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "BOA",
+      "answer": "END",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "BRASSIERE",
+      "answer": "EDITORIAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ONTO",
+      "answer": "NUN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "ASH",
+      "answer": "DOG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "SILO",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 7,
-      "direction": "DOWN",
-      "answer": "SEE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "URNS",
+      "answer": "INNER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "UPSTARTS",
+      "answer": "ELATES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "ACROSS",
-      "answer": "EMIR",
+      "direction": "DOWN",
+      "answer": "RAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "PATH",
+      "answer": "DUO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "ESPRESSO",
+      "answer": "DECLARING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "DOWN",
-      "answer": "EAT",
+      "answer": "RECEDE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "BEATS",
+      "answer": "PLANET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "CONTAINS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 14,
-      "direction": "DOWN",
-      "answer": "CLUE",
+      "answer": "TOT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
-      "direction": "DOWN",
-      "answer": "NEAT",
+      "direction": "ACROSS",
+      "answer": "COD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "SKY",
+      "answer": "DENSE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "FLAT",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 17,
-      "direction": "DOWN",
-      "answer": "FOR",
+      "answer": "SEVERE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
-      "direction": "ACROSS",
-      "answer": "REEK",
+      "direction": "DOWN",
+      "answer": "VAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "ACROSS",
-      "answer": "OURS",
+      "answer": "CRUSADING",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "COO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "ACROSS",
-      "answer": "TRAY",
+      "direction": "DOWN",
+      "answer": "RUN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "ACROSS",
-      "answer": "RED",
+      "direction": "DOWN",
+      "answer": "GET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "SET",
+      "answer": "OUR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "TEASE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "LET",
       "clue": "",
       "explanation": ""
     }

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-08-easy",
+  "title": "Easy · Monday 8 November 2027",
+  "date": "2027-11-08",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ART#",
+    "GLARE",
+    "ALIEN",
+    "POSED",
+    "#WED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Painting or sculpture",
+      "explanation": "Art is creative work like painting, drawing or sculpture."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALLOW",
+      "clue": "Let",
+      "explanation": "To allow is to permit."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RAISE",
+      "clue": "Lift up",
+      "explanation": "To raise is to lift something higher."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TREED",
+      "clue": "Cornered in the branches",
+      "explanation": "A treed animal has been chased up a tree."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GLARE",
+      "clue": "Fierce stare",
+      "explanation": "A glare is an angry look."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end is the final part of something."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ALIEN",
+      "clue": "Martian, say",
+      "explanation": "An alien is from elsewhere."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "POSED",
+      "clue": "Stood for a photo",
+      "explanation": "To pose is to hold a position for a picture."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "WED",
+      "clue": "Marry",
+      "explanation": "To wed is to marry."
+    }
+  ]
+}

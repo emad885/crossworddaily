@@ -6,224 +6,238 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#HAD##WEE",
-    "BELOW#HOG",
-    "ALIGHTING",
-    "ALE#AIMS#",
-    "##NAMES##",
-    "#FARM#IFS",
-    "BUTTERCUP",
-    "ONE#DIARY",
-    "ADD##PLY#"
+    "#BET#PER#",
+    "TEAR#IDEA",
+    "EASYGOING",
+    "ARE#OUTDO",
+    "###HAS###",
+    "ASSET#CHI",
+    "MAELSTROM",
+    "PREP#HEMP",
+    "#INS#EWE#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "HAD",
+      "answer": "BET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "HELL",
+      "answer": "BEAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ALIENATED",
+      "answer": "EASE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DOG",
+      "answer": "TRY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "WEE",
+      "answer": "PER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "WHIMSICAL",
+      "answer": "PIOUS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "EONS",
+      "answer": "EDIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "EGG",
+      "answer": "REND",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "BELOW",
+      "answer": "TEAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "BAA",
+      "answer": "TEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
-      "direction": "DOWN",
-      "answer": "WHAMMED",
+      "direction": "ACROSS",
+      "answer": "IDEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "ACROSS",
-      "answer": "HOG",
+      "direction": "DOWN",
+      "answer": "AGO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "ALIGHTING",
+      "answer": "EASYGOING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "TIE",
+      "answer": "GOATS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "ALE",
+      "answer": "ARE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "AIMS",
+      "answer": "OUTDO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "NAMES",
+      "answer": "HAS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "HELPS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ASSET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "ART",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 16,
-      "direction": "ACROSS",
-      "answer": "FARM",
+      "answer": "AMP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "FUND",
+      "answer": "SARI",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
+      "direction": "DOWN",
+      "answer": "SEEN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 18,
       "direction": "ACROSS",
-      "answer": "IFS",
+      "answer": "CHI",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "FURY",
+      "answer": "CREW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "SPY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 20,
-      "direction": "ACROSS",
-      "answer": "BUTTERCUP",
+      "answer": "HOME",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "BOA",
+      "answer": "IMP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "RIP",
+      "direction": "ACROSS",
+      "answer": "MAELSTROM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
-      "direction": "ACROSS",
-      "answer": "ONE",
+      "direction": "DOWN",
+      "answer": "THE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "DIARY",
+      "answer": "PREP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "ADD",
+      "answer": "HEMP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "PLY",
+      "answer": "INS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "EWE",
       "clue": "",
       "explanation": ""
     }

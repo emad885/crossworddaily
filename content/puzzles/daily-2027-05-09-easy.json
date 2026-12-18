@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-09-easy",
+  "title": "Easy · Sunday 9 May 2027",
+  "date": "2027-05-09",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##AGE",
+    "PANEL",
+    "RUNTS",
+    "AROSE",
+    "MAY##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ANNOY",
+      "clue": "Bug",
+      "explanation": "To annoy is to irritate."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GETS",
+      "clue": "Obtains",
+      "explanation": "To get is to receive or obtain."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PANEL",
+      "clue": "Board of experts",
+      "explanation": "A panel is a group, or a flat section."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PRAM",
+      "clue": "Baby carriage",
+      "explanation": "A pram is a pushchair."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AURA",
+      "clue": "Glow",
+      "explanation": "An aura is a special feeling around someone."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "RUNTS",
+      "clue": "Litter's smallest",
+      "explanation": "Runts are the weakest young."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AROSE",
+      "clue": "Got out of bed",
+      "explanation": "Arose is the past tense of arise."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "MAY",
+      "clue": "Spring month",
+      "explanation": "May comes after April."
+    }
+  ]
+}

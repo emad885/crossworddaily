@@ -6,238 +6,210 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "AGO##OFF#",
-    "REV#AVAIL",
-    "ETERNALLY",
-    "##RID#SEE",
-    "#GEM#HID#",
-    "PEA#OAF##",
-    "INTRUSION",
-    "GREET#EWE",
-    "#END##SET"
+    "DARE##HOP",
+    "ONES##ODE",
+    "EDITS#NOW",
+    "##TATTERS",
+    "#BETRAYS#",
+    "FOREARM##",
+    "ERA#WOOFS",
+    "ANT##TORE",
+    "TEE##SNOW"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "AGO",
+      "answer": "DARE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ARE",
+      "answer": "DOE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "GET",
+      "answer": "AND",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "OVEREATEN",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "OFF",
+      "answer": "REITERATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "OVA",
+      "answer": "ESTATE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "HOP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "FALSIFIES",
+      "answer": "HONEYMOON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "FILED",
+      "answer": "ODORS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
-      "direction": "ACROSS",
-      "answer": "REV",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "AVAIL",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 8,
       "direction": "DOWN",
-      "answer": "AND",
+      "answer": "PEWS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ONES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "DOWN",
-      "answer": "LYE",
+      "direction": "ACROSS",
+      "answer": "ODE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "ETERNALLY",
+      "answer": "EDITS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "RIM",
+      "answer": "STRAW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "RID",
+      "answer": "NOW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "SEE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 14,
-      "direction": "ACROSS",
-      "answer": "GEM",
+      "answer": "TATTERS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "DOWN",
-      "answer": "GENRE",
+      "answer": "TAROTS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "HID",
+      "answer": "BETRAYS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "HAS",
+      "answer": "BORNE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "PEA",
+      "answer": "FOREARM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "PIG",
+      "answer": "FEAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "OAF",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 17,
-      "direction": "DOWN",
-      "answer": "OUT",
+      "answer": "ERA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "INTRUSION",
+      "answer": "WOOFS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "RED",
+      "answer": "FRO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "OWE",
+      "answer": "SEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "NET",
+      "direction": "ACROSS",
+      "answer": "ANT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "GREET",
+      "answer": "TORE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "EWE",
+      "answer": "TEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "END",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 25,
-      "direction": "ACROSS",
-      "answer": "SET",
+      "answer": "SNOW",
       "clue": "",
       "explanation": ""
     }

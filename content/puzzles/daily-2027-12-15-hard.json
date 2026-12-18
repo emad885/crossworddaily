@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-15-hard",
+  "title": "Hard · Wednesday 15 December 2027",
+  "date": "2027-12-15",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "FUN#AHA#FARCE",
+    "UNEATEN#ABEAM",
+    "SIGNERS#SETUP",
+    "STAY##WETTEST",
+    "YET#IBEX##LAY",
+    "##ENTIRE#ALL#",
+    "###ASK#MAD###",
+    "#PAY#EMPLOY##",
+    "FAR##RATE#ERR",
+    "EGOTISM##SLOE",
+    "ROMAN#MODULUS",
+    "ADAPT#ADIPOSE",
+    "LASSO#LEE#WET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FUN",
+      "clue": "Enjoyment",
+      "explanation": "Fun is amusement."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FUSSY",
+      "clue": "Picky",
+      "explanation": "Fussy means particular."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "UNITE",
+      "clue": "Join forces",
+      "explanation": "To unite is to come together."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NEGATE",
+      "clue": "Nullify",
+      "explanation": "To negate is to cancel."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her is a pronoun."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ANSWER",
+      "clue": "Reply",
+      "explanation": "An answer is a response."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "FARCE",
+      "clue": "Ridiculous situation",
+      "explanation": "A farce is a comedy of absurd events, or a sham."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "FAST",
+      "clue": "Quick, or go without food",
+      "explanation": "Fast means speedy; to fast is to not eat."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ABET",
+      "clue": "Help with a crime",
+      "explanation": "To abet is to help or encourage someone to do wrong."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "RETELL",
+      "clue": "Recount",
+      "explanation": "To retell is to tell again."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "CAUSAL",
+      "clue": "Explaining why things happen",
+      "explanation": "Causal means relating to cause."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "EMPTY",
+      "clue": "Vacant",
+      "explanation": "Empty means hollow."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "UNEATEN",
+      "clue": "Left on the plate",
+      "explanation": "Uneaten means not consumed."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ABEAM",
+      "clue": "At right angles to a ship",
+      "explanation": "Abeam means level with the middle of a ship."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "SIGNERS",
+      "clue": "Endorsers",
+      "explanation": "Signers sign."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "SETUP",
+      "clue": "Arrangement",
+      "explanation": "A setup is a configuration, or a trap."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "STAY",
+      "clue": "Remain",
+      "explanation": "To stay is to not leave."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "WETTEST",
+      "clue": "Rainiest",
+      "explanation": "Wettest means most wet."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "EXEMPT",
+      "clue": "Excused",
+      "explanation": "Exempt means free from."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "IBEX",
+      "clue": "Alpine goat",
+      "explanation": "An ibex is a wild mountain goat."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "BIKERS",
+      "clue": "Motorcyclists",
+      "explanation": "Bikers ride."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "LAY",
+      "clue": "Put down",
+      "explanation": "To lay is to place."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ENTIRE",
+      "clue": "Whole",
+      "explanation": "Entire means complete."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "NAY",
+      "clue": "No, old-style",
+      "explanation": "Nay means no."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "MAD",
+      "clue": "Angry, informally",
+      "explanation": "Mad means insane, or angry."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "PAY",
+      "clue": "Wages",
+      "explanation": "Pay is earnings."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "PAGODA",
+      "clue": "Tiered tower",
+      "explanation": "A pagoda is an Asian temple."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "AROMAS",
+      "clue": "Scents",
+      "explanation": "Aromas are smells."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "EMPLOY",
+      "clue": "Hire",
+      "explanation": "To employ is to give work to."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "MAMMAL",
+      "clue": "Warm-blooded animal",
+      "explanation": "A mammal suckles its young."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "YELLOW",
+      "clue": "Cowardly, colour-wise",
+      "explanation": "Yellow is a colour; also slang for cowardly."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "FAR",
+      "clue": "Distant",
+      "explanation": "Far means a long way away."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "FERAL",
+      "clue": "Wild",
+      "explanation": "Feral means untamed."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "RATE",
+      "clue": "Speed",
+      "explanation": "A rate is a pace, or a price."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ROUSE",
+      "clue": "Wake",
+      "explanation": "To rouse is to stir."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "RESET",
+      "clue": "Restart",
+      "explanation": "To reset is to set again."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "EGOTISM",
+      "clue": "Vanity",
+      "explanation": "Egotism is self-importance."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "TAPS",
+      "clue": "Faucets",
+      "explanation": "Taps release water."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "SLOE",
+      "clue": "Gin flavouring berry",
+      "explanation": "The sloe is the fruit of the blackthorn."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "SUP",
+      "clue": "Sip",
+      "explanation": "To sup is to drink or dine."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "ROMAN",
+      "clue": "Upright typeface",
+      "explanation": "Roman is a type style; also of Rome."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "MODULUS",
+      "clue": "Remainder base",
+      "explanation": "A modulus is a mathematical constant."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "DIE",
+      "clue": "One of a pair of dice",
+      "explanation": "DIE is the singular of 'dice'."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ADAPT",
+      "clue": "Rewrite for the screen, say",
+      "explanation": "To adapt is to adjust for a new use."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ADIPOSE",
+      "clue": "Fatty",
+      "explanation": "Adipose tissue stores fat."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "LASSO",
+      "clue": "Cowboy's rope",
+      "explanation": "A lasso catches cattle."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "WET",
+      "clue": "Damp",
+      "explanation": "Wet means covered in liquid."
+    }
+  ]
+}

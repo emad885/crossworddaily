@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-04-easy",
+  "title": "Easy · Saturday 4 December 2027",
+  "date": "2027-12-04",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALL##",
+    "DOUBT",
+    "DONOR",
+    "SPADE",
+    "##RYE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Everything",
+      "explanation": "All means the whole amount."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ADDS",
+      "clue": "Totals",
+      "explanation": "To add is to sum."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LOOP",
+      "clue": "Circle of rope",
+      "explanation": "A loop is a curved shape that crosses itself."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LUNAR",
+      "clue": "Of the moon",
+      "explanation": "Lunar relates to the moon."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DOUBT",
+      "clue": "Uncertainty",
+      "explanation": "Doubt is not being sure."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "BODY",
+      "clue": "Physique",
+      "explanation": "The body is the physical self."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TREE",
+      "clue": "Oak or elm",
+      "explanation": "A tree is a large woody plant."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DONOR",
+      "clue": "Giver",
+      "explanation": "A donor gives."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SPADE",
+      "clue": "Shovel",
+      "explanation": "A spade digs."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    }
+  ]
+}

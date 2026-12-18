@@ -6,452 +6,466 @@
   "difficulty": "HARD",
   "author": "Crossword Daily",
   "grid": [
-    "ALMOST#WASP##",
-    "LIABLE#AWARD#",
-    "LESSEN#RETOOL",
-    "###EDDY#DICTA",
-    "AMPS#SOP#REED",
-    "TORSO#URGED##",
-    "EMO#ANNOY#UMP",
-    "##BEFOG#MARIA",
-    "FLAX#TEA#CELL",
-    "LATHS#REST###",
-    "UMIAKS#RAISES",
-    "#POLIO#IGNORE",
-    "##NEST#EAGLET"
+    "AID##DUAL#SPY",
+    "UNIT#OMNIVORE",
+    "GNAW#EPITOMES",
+    "HERON##SEWED#",
+    "TRY#OSIER#HAW",
+    "###ITEM##TOTE",
+    "HEAT#APT#OWED",
+    "ARTS##LOOP###",
+    "DOT#BAYOU#SPA",
+    "#SUPER##TIMES",
+    "LINEAGES#LEAK",
+    "OVERTURE#LACE",
+    "BED#SEAT##RED"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ALMOST",
+      "answer": "AID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ALL",
+      "answer": "AUGHT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "LIE",
+      "answer": "INNER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "MAS",
+      "answer": "DIARY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DUAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "OBSESS",
+      "answer": "DOE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "SLED",
+      "answer": "UMP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "TENDS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 7,
-      "direction": "ACROSS",
-      "answer": "WASP",
+      "answer": "ANISE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "WAR",
+      "answer": "LITER",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SPY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "AWED",
+      "answer": "SOMEHOW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "SATIRE",
+      "answer": "PREDATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "DOWN",
-      "answer": "PROCEDURE",
+      "answer": "YES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "LIABLE",
+      "answer": "UNIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
-      "direction": "ACROSS",
-      "answer": "AWARD",
+      "direction": "DOWN",
+      "answer": "TWO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
-      "direction": "DOWN",
-      "answer": "DOTE",
+      "direction": "ACROSS",
+      "answer": "OMNIVORE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
-      "direction": "ACROSS",
-      "answer": "LESSEN",
+      "direction": "DOWN",
+      "answer": "VOW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "RETOOL",
+      "answer": "GNAW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
-      "direction": "DOWN",
-      "answer": "LAD",
+      "direction": "ACROSS",
+      "answer": "EPITOMES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "EDDY",
+      "answer": "HERON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "YOUNGER",
+      "answer": "NOT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "ACROSS",
-      "answer": "DICTA",
+      "answer": "SEWED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "AMPS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 20,
-      "direction": "DOWN",
-      "answer": "ATE",
+      "answer": "TRY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "MOM",
+      "direction": "ACROSS",
+      "answer": "OSIER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "PROBATION",
+      "answer": "SEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
-      "direction": "ACROSS",
-      "answer": "SOP",
+      "direction": "DOWN",
+      "answer": "IMPLY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
-      "direction": "DOWN",
-      "answer": "PRO",
+      "direction": "ACROSS",
+      "answer": "HAW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
-      "direction": "ACROSS",
-      "answer": "REED",
+      "direction": "DOWN",
+      "answer": "WED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "TORSO",
+      "answer": "ITEM",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "TOTE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 27,
       "direction": "DOWN",
-      "answer": "OAF",
+      "answer": "TOP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 28,
       "direction": "ACROSS",
-      "answer": "URGED",
+      "answer": "HEAT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "HAD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 29,
       "direction": "DOWN",
-      "answer": "GYM",
+      "answer": "EROSIVE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 30,
-      "direction": "ACROSS",
-      "answer": "EMO",
+      "direction": "DOWN",
+      "answer": "ATTUNED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 31,
       "direction": "ACROSS",
-      "answer": "ANNOY",
+      "answer": "APT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 32,
       "direction": "DOWN",
-      "answer": "NOT",
+      "answer": "TOO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 33,
       "direction": "ACROSS",
-      "answer": "UMP",
+      "answer": "OWED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 34,
-      "direction": "DOWN",
-      "answer": "MIL",
+      "direction": "ACROSS",
+      "answer": "ARTS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 35,
-      "direction": "DOWN",
-      "answer": "PAL",
+      "direction": "ACROSS",
+      "answer": "LOOP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 36,
-      "direction": "ACROSS",
-      "answer": "BEFOG",
+      "direction": "DOWN",
+      "answer": "OUT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 37,
-      "direction": "DOWN",
-      "answer": "EXHALE",
+      "direction": "ACROSS",
+      "answer": "DOT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 38,
       "direction": "ACROSS",
-      "answer": "MARIA",
+      "answer": "BAYOU",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "BEATS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 39,
       "direction": "DOWN",
-      "answer": "ACTING",
+      "answer": "ARGUE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 40,
       "direction": "ACROSS",
-      "answer": "FLAX",
+      "answer": "SPA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 40,
       "direction": "DOWN",
-      "answer": "FLU",
+      "answer": "SMEAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 41,
       "direction": "DOWN",
-      "answer": "LAMP",
+      "answer": "PEACE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 42,
-      "direction": "ACROSS",
-      "answer": "TEA",
+      "direction": "DOWN",
+      "answer": "ASKED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 43,
-      "direction": "DOWN",
-      "answer": "AERIE",
+      "direction": "ACROSS",
+      "answer": "SUPER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 44,
-      "direction": "ACROSS",
-      "answer": "CELL",
+      "direction": "DOWN",
+      "answer": "PER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 45,
       "direction": "ACROSS",
-      "answer": "LATHS",
+      "answer": "TIMES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 46,
       "direction": "DOWN",
-      "answer": "SKIS",
+      "answer": "ILL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 47,
       "direction": "ACROSS",
-      "answer": "REST",
+      "answer": "LINEAGES",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "LOB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 48,
       "direction": "DOWN",
-      "answer": "SAGA",
+      "answer": "ERA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 49,
-      "direction": "ACROSS",
-      "answer": "UMIAKS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 50,
-      "direction": "DOWN",
-      "answer": "SOT",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 51,
-      "direction": "ACROSS",
-      "answer": "RAISES",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 52,
-      "direction": "DOWN",
-      "answer": "SOL",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 53,
-      "direction": "DOWN",
-      "answer": "ERE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 54,
       "direction": "DOWN",
       "answer": "SET",
       "clue": "",
       "explanation": ""
     },
     {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "LEAK",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "OVERTURE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "LACE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "SEAT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
       "number": 55,
       "direction": "ACROSS",
-      "answer": "POLIO",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 56,
-      "direction": "ACROSS",
-      "answer": "IGNORE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 57,
-      "direction": "ACROSS",
-      "answer": "NEST",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 58,
-      "direction": "ACROSS",
-      "answer": "EAGLET",
+      "answer": "RED",
       "clue": "",
       "explanation": ""
     }

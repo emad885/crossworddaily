@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-18-hard",
+  "title": "Hard · Sunday 18 July 2027",
+  "date": "2027-07-18",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BLOATED#ODES",
+    "FRILLIER#BEST",
+    "RANDOMLY#ESPY",
+    "ONE#HIS#BYTE#",
+    "###SAD#BASIC#",
+    "APSE##FED#NIT",
+    "PUTT#HID#YEAH",
+    "TRY#OUT##IDLE",
+    "#CLAIM#TOP###",
+    "#HULL#MAP#DAY",
+    "BASE#TIRESOME",
+    "USER#ACONITES",
+    "TEST#BATSMEN#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BLOATED",
+      "clue": "Swollen",
+      "explanation": "Bloated means puffed up."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BRAN",
+      "clue": "Cereal husk",
+      "explanation": "Bran is the outer layer of grain, high in fibre."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LINE",
+      "clue": "Queue",
+      "explanation": "A line is a queue, or a row."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ALOHA",
+      "clue": "Hawaiian hello",
+      "explanation": "Aloha means hello and goodbye in Hawaiian."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TIMID",
+      "clue": "Shy and nervous",
+      "explanation": "Timid means lacking courage."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EELS",
+      "clue": "Snakelike swimmers",
+      "explanation": "Eels are long, slippery fish."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ODES",
+      "clue": "Keats works",
+      "explanation": "Odes are lyrical poems."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "OBEYS",
+      "clue": "Follows orders",
+      "explanation": "To obey is to comply."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "DESTINED",
+      "clue": "Fated",
+      "explanation": "Destined means bound to happen."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ESPECIAL",
+      "clue": "Particular",
+      "explanation": "Especial means special."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "FRILLIER",
+      "clue": "More ruffled",
+      "explanation": "Frillier means more frilly."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "FRO",
+      "clue": "To and ___",
+      "explanation": "To and fro means backwards and forwards."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "BEST",
+      "clue": "Finest",
+      "explanation": "Best means better than all others."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "RANDOMLY",
+      "clue": "Haphazardly",
+      "explanation": "Randomly means by chance."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ESPY",
+      "clue": "Catch sight of",
+      "explanation": "To espy is to spot."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His is a possessive."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "BYTE",
+      "clue": "Eight bits",
+      "explanation": "A byte is a unit of computer data."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "BAD",
+      "clue": "Like a rotten apple",
+      "explanation": "Bad means poor or spoiled."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SAD",
+      "clue": "Blue",
+      "explanation": "Sad means unhappy."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "BASIC",
+      "clue": "Elementary",
+      "explanation": "Basic means simple or fundamental."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "APSE",
+      "clue": "Church recess",
+      "explanation": "An apse is a semicircular recess, often behind the altar."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "PURCHASE",
+      "clue": "Buy",
+      "explanation": "A purchase is something bought."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "STYLUSES",
+      "clue": "Record needles",
+      "explanation": "Styluses are pointers."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "FED",
+      "clue": "Gave a meal to",
+      "explanation": "FED is the past tense of 'feed'."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "FIT",
+      "clue": "In good shape",
+      "explanation": "Someone who is fit is healthy and in good physical condition."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "NIT",
+      "clue": "Louse egg",
+      "explanation": "A nit is the egg of a louse."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "PUTT",
+      "clue": "Green shot",
+      "explanation": "A putt is a gentle golf stroke."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "HID",
+      "clue": "Concealed",
+      "explanation": "Hid is the past of hide."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "HUM",
+      "clue": "Sing with closed lips",
+      "explanation": "To hum is to make a low continuous sound."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "YEAH",
+      "clue": "Yes, casually",
+      "explanation": "Yeah means yes."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "YIP",
+      "clue": "Small bark",
+      "explanation": "A yip is a high-pitched bark."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "OUT",
+      "clue": "Not at home",
+      "explanation": "Out means away; in cricket, dismissed."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "IDLE",
+      "clue": "Inactive",
+      "explanation": "Idle means not working or doing nothing."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "CLAIM",
+      "clue": "Assert",
+      "explanation": "To claim is to state."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "ALERT",
+      "clue": "Wide awake",
+      "explanation": "Alert means watchful; an alert is also a warning."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "TOP",
+      "clue": "Best",
+      "explanation": "At the top means the best."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "TAROT",
+      "clue": "Fortune-telling cards",
+      "explanation": "Tarot cards are used for fortune telling."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "OPENS",
+      "clue": "Unlocks",
+      "explanation": "To open is to make something not closed."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "HULL",
+      "clue": "Ship's body",
+      "explanation": "The hull is the frame of a ship."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "MAP",
+      "clue": "Atlas page",
+      "explanation": "A map shows the layout of an area."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "MICA",
+      "clue": "Shiny mineral in flakes",
+      "explanation": "Mica splits into thin, shiny sheets."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "DAY",
+      "clue": "Twenty-four hours",
+      "explanation": "A day is 24 hours."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "DOTE",
+      "clue": "Fuss (over)",
+      "explanation": "To dote is to adore."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "AMEN",
+      "clue": "Final word of a prayer",
+      "explanation": "Amen means \"so be it\"."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "BASE",
+      "clue": "Foundation",
+      "explanation": "A base is the bottom part that something rests on."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "BUT",
+      "clue": "However",
+      "explanation": "But introduces a contrast."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "TIRESOME",
+      "clue": "Wearisome",
+      "explanation": "Tiresome means annoying."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "TAB",
+      "clue": "Bill at a bar",
+      "explanation": "A tab is a bill; also a small flap or a browser page."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "SIM",
+      "clue": "Phone card",
+      "explanation": "A SIM card identifies a mobile phone."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "USER",
+      "clue": "Consumer",
+      "explanation": "A user uses something."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ACONITES",
+      "clue": "Monkshoods",
+      "explanation": "Aconites are poisonous plants."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "TEST",
+      "clue": "Exam",
+      "explanation": "A test, like an exam, checks what you know."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "BATSMEN",
+      "clue": "Cricketers at the crease",
+      "explanation": "Batsmen hit the ball."
+    }
+  ]
+}

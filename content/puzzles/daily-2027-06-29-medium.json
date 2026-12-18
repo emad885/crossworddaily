@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-29-medium",
+  "title": "Medium · Tuesday 29 June 2027",
+  "date": "2027-06-29",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "ANY##MEAL",
+    "HOE#WINCE",
+    "ADS#ANTED",
+    "#STANCES#",
+    "##ELDER##",
+    "#PRIESTS#",
+    "OLDER#AIM",
+    "DEANS#IRE",
+    "DAYS##NET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NODS",
+      "clue": "Signs of agreement",
+      "explanation": "A nod is a head movement meaning yes."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YESTERDAY",
+      "clue": "The day before today",
+      "explanation": "Yesterday was the day before today."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "MEAL",
+      "clue": "Dinner",
+      "explanation": "A meal is food eaten together."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MINCES",
+      "clue": "Chops finely",
+      "explanation": "To mince is to chop small."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ENTERTAIN",
+      "clue": "Amuse",
+      "explanation": "To entertain is to delight."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ACES",
+      "clue": "Top cards in a deck",
+      "explanation": "Aces are the highest-ranking cards in many card games."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "HOE",
+      "clue": "Garden tool",
+      "explanation": "A hoe is used for weeding."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "WINCE",
+      "clue": "Flinch",
+      "explanation": "To wince is to grimace in pain."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "WANDERS",
+      "clue": "Roams",
+      "explanation": "To wander is to stroll."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ANTED",
+      "clue": "Paid in, at poker",
+      "explanation": "Anted means put in a stake."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "STANCES",
+      "clue": "Positions",
+      "explanation": "Stances are attitudes."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "ALIENS",
+      "clue": "Extraterrestrials",
+      "explanation": "Aliens are beings from other worlds."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ELDER",
+      "clue": "Senior",
+      "explanation": "An elder is an older person; elder also means older."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "PRIESTS",
+      "clue": "Clergy",
+      "explanation": "Priests lead worship."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "SIRE",
+      "clue": "Father of a horse",
+      "explanation": "A sire is an animal's male parent; also \"Sire\" to a king."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "OLDER",
+      "clue": "More aged",
+      "explanation": "Older means having lived longer."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "AIM",
+      "clue": "Goal",
+      "explanation": "An aim is a purpose; to aim is to point."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "MET",
+      "clue": "Came across",
+      "explanation": "Met is the past tense of meet."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "DEANS",
+      "clue": "College heads",
+      "explanation": "Deans lead faculties."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "DAYS",
+      "clue": "Era",
+      "explanation": "Days are times."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    }
+  ]
+}

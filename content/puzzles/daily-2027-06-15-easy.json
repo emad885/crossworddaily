@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-15-easy",
+  "title": "Easy · Tuesday 15 June 2027",
+  "date": "2027-06-15",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "BAD##",
+    "ABIDE",
+    "ULTRA",
+    "DETER",
+    "##OWN"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAD",
+      "clue": "Not good",
+      "explanation": "Bad is the opposite of good."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BAUD",
+      "clue": "Modem speed unit",
+      "explanation": "Baud measures data rate."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ABLE",
+      "clue": "Capable",
+      "explanation": "Able means having the skill to do something."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DITTO",
+      "clue": "The same again",
+      "explanation": "Ditto means likewise."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ABIDE",
+      "clue": "Put up with",
+      "explanation": "To abide something is to tolerate it."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DREW",
+      "clue": "Sketched",
+      "explanation": "Drew is the past of draw."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EARN",
+      "clue": "Make money",
+      "explanation": "To earn is to be paid."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ULTRA",
+      "clue": "Extreme",
+      "explanation": "Ultra means extremely; an ultra is also an extreme supporter."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DETER",
+      "clue": "Put off",
+      "explanation": "To deter is to discourage someone from doing something."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "OWN",
+      "clue": "Possess",
+      "explanation": "To own is to have."
+    }
+  ]
+}

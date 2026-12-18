@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-12-medium",
+  "title": "Medium · Sunday 12 December 2027",
+  "date": "2027-12-12",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "AIM#TAB##",
+    "ICE#ARROW",
+    "LONGITUDE",
+    "#NAIL#NET",
+    "##GNOME##",
+    "SEE#RATS#",
+    "PERMITTED",
+    "ALIEN#EAR",
+    "##EGG#SLY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AIM",
+      "clue": "Goal",
+      "explanation": "An aim is a purpose; to aim is to point."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AIL",
+      "clue": "Trouble",
+      "explanation": "To ail is to make unwell."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ICON",
+      "clue": "Symbol on a screen",
+      "explanation": "An icon is an image, or a celebrity."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MENAGERIE",
+      "clue": "Animal collection",
+      "explanation": "A menagerie is a zoo."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "TAB",
+      "clue": "Bill at a bar",
+      "explanation": "A tab is a bill; also a small flap or a browser page."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TAILORING",
+      "clue": "Dressmaking",
+      "explanation": "Tailoring is making clothes."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "BRUNETTES",
+      "clue": "Dark-haired women",
+      "explanation": "Brunettes have brown hair."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ARROW",
+      "clue": "Archer's missile",
+      "explanation": "An arrow is shot from a bow."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "WET",
+      "clue": "Soaked",
+      "explanation": "Wet means covered in water."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "LONGITUDE",
+      "clue": "Meridian measure",
+      "explanation": "Longitude measures east–west position."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "GIN",
+      "clue": "Juniper spirit",
+      "explanation": "Gin is a spirit flavoured with juniper berries."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "NAIL",
+      "clue": "Hammer target",
+      "explanation": "A nail is driven in."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "GNOME",
+      "clue": "Garden figure",
+      "explanation": "A gnome is a small statue."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "MAT",
+      "clue": "Doormat or yoga accessory",
+      "explanation": "A mat is a small rug or pad."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Health resort",
+      "explanation": "A spa offers treatments and relaxation."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "RATS",
+      "clue": "Rodents",
+      "explanation": "Rats are large rodents."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "SEAL",
+      "clue": "Stamp",
+      "explanation": "A seal is a stamp, or a marine mammal."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "PERMITTED",
+      "clue": "Allowed",
+      "explanation": "Permitted means let."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "MEG",
+      "clue": "Through the legs, in football slang",
+      "explanation": "A meg (nutmeg) is kicking the ball between an opponent's legs."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ALIEN",
+      "clue": "Visitor from another planet",
+      "explanation": "In science fiction, an alien is a being from another world."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "EAR",
+      "clue": "Hearing organ",
+      "explanation": "You hear with your ears."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    }
+  ]
+}

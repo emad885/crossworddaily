@@ -6,224 +6,238 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "BET##ITS#",
-    "AMUSEMENT",
-    "DISAPPEAR",
-    "#THIS#SPY",
-    "###DIM###",
-    "MAP#LEVY#",
-    "ORATORIES",
-    "DELINEATE",
-    "#ALE##LIT"
+    "#BUG##GIG",
+    "DATUM#ROE",
+    "ITINERANT",
+    "GEL#TOP##",
+    "#DIE#TEN#",
+    "##ZOO#VIA",
+    "SPINDLIER",
+    "URN#DANCE",
+    "BOG##BEE#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "BET",
+      "answer": "BUG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "BAD",
+      "answer": "BATED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "EMIT",
+      "answer": "UTILIZING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "TUSH",
+      "answer": "GUN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "ITS",
+      "answer": "GIG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "IMP",
+      "answer": "GRAPEVINE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "TEES",
+      "answer": "ION",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "SNAP",
+      "answer": "GET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "AMUSEMENT",
+      "answer": "DATUM",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DIG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "SAID",
+      "answer": "MET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "DOWN",
-      "answer": "EPSILON",
+      "direction": "ACROSS",
+      "answer": "ROE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
-      "direction": "DOWN",
-      "answer": "TRY",
+      "direction": "ACROSS",
+      "answer": "ITINERANT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "ACROSS",
-      "answer": "DISAPPEAR",
+      "direction": "DOWN",
+      "answer": "ROT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "THIS",
+      "answer": "GEL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "SPY",
+      "answer": "TOP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "DIM",
+      "answer": "DIE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "MERE",
+      "answer": "EON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "MAP",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 16,
-      "direction": "DOWN",
-      "answer": "MOD",
+      "answer": "TEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "AREA",
+      "answer": "NIECE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
-      "direction": "DOWN",
-      "answer": "PALL",
+      "direction": "ACROSS",
+      "answer": "ZOO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
-      "direction": "ACROSS",
-      "answer": "LEVY",
+      "direction": "DOWN",
+      "answer": "ODD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "DOWN",
-      "answer": "VIAL",
+      "direction": "ACROSS",
+      "answer": "VIA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "YETI",
+      "answer": "ARE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "ORATORIES",
+      "answer": "SPINDLIER",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SUB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "DOWN",
-      "answer": "TIE",
+      "answer": "PRO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "DOWN",
-      "answer": "SET",
+      "answer": "LAB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "DELINEATE",
+      "answer": "URN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "ALE",
+      "answer": "DANCE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 27,
       "direction": "ACROSS",
-      "answer": "LIT",
+      "answer": "BOG",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "BEE",
       "clue": "",
       "explanation": ""
     }

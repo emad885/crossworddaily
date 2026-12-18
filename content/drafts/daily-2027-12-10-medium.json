@@ -6,236 +6,222 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#ARE##OLD",
-    "ABORT#TEA",
-    "NOURISHED",
-    "DUG#PIE##",
-    "#THE#PRO#",
-    "##NAG#WOW",
-    "STERILIZE",
-    "HIS#NOSED",
-    "YES##BED#"
+    "#ANY##PEA",
+    "BLUE#LEND",
+    "AILS#ANTS",
+    "GEL#EVER#",
+    "#NITRATE#",
+    "#AFAR#RAG",
+    "STIR#BATE",
+    "PEEP#ITEM",
+    "ADD##BED#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ARE",
+      "answer": "ANY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ABOUT",
+      "answer": "ALIENATED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ROUGHNESS",
+      "answer": "NULLIFIED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "ERR",
+      "answer": "YES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "OLD",
+      "answer": "PEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "OTHERWISE",
+      "answer": "PENETRATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "LEE",
+      "answer": "ENTREATED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "DAD",
+      "answer": "ADS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "ABORT",
+      "answer": "BLUE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "AND",
+      "answer": "BAG",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "LEND",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "TIP",
+      "answer": "LAVA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "TEA",
+      "answer": "AILS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "NOURISHED",
+      "answer": "ANTS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "DOWN",
-      "answer": "SIP",
+      "direction": "ACROSS",
+      "answer": "GEL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "DUG",
+      "answer": "EVER",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ERR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "PIE",
+      "answer": "NITRATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
-      "direction": "ACROSS",
-      "answer": "THE",
+      "direction": "DOWN",
+      "answer": "TARP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
-      "direction": "DOWN",
-      "answer": "EAR",
+      "direction": "ACROSS",
+      "answer": "AFAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "PRO",
+      "answer": "RAG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "OOZED",
+      "answer": "GEM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "NAG",
+      "answer": "STIR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "BATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "GIN",
+      "answer": "BIB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "WOW",
+      "answer": "PEEP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "WED",
+      "direction": "ACROSS",
+      "answer": "ITEM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "STERILIZE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 22,
-      "direction": "DOWN",
-      "answer": "SHY",
+      "answer": "ADD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
-      "direction": "DOWN",
-      "answer": "TIE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 24,
-      "direction": "DOWN",
-      "answer": "LOB",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 25,
-      "direction": "ACROSS",
-      "answer": "HIS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "NOSED",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 27,
-      "direction": "ACROSS",
-      "answer": "YES",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 28,
       "direction": "ACROSS",
       "answer": "BED",
       "clue": "",

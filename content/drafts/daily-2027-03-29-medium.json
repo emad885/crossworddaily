@@ -6,238 +6,238 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#DOE#CHI#",
-    "EARN#HALE",
-    "GRADUALLY",
-    "GEL#NOOSE",
-    "###ADS###",
-    "LEDGE#OVA",
-    "OVERRIDES",
-    "GENE#MOTH",
-    "#RYE#PRO#"
+    "##BID#ATE",
+    "VIOLA#DON",
+    "ADULTHOOD",
+    "NET#EAR##",
+    "#AID#DAM#",
+    "##QUA#TEA",
+    "CRUELTIES",
+    "HOE#TOOTH",
+    "ITS#OWN##"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "DOE",
+      "answer": "BID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "DARE",
+      "answer": "BOUTIQUES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ORAL",
+      "answer": "ILL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "END",
+      "answer": "DATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "CHI",
+      "answer": "ATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "CHAOS",
+      "answer": "ADORATION",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "HALO",
+      "answer": "TOO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "ILLS",
+      "answer": "END",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "EARN",
+      "answer": "VIOLA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "EGG",
+      "answer": "VAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
-      "direction": "ACROSS",
-      "answer": "HALE",
+      "direction": "DOWN",
+      "answer": "IDEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "DOWN",
-      "answer": "EYE",
+      "direction": "ACROSS",
+      "answer": "DON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "GRADUALLY",
+      "answer": "ADULTHOOD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "UNDER",
+      "answer": "HAD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "GEL",
+      "answer": "NET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "NOOSE",
+      "answer": "EAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "ADS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 14,
-      "direction": "DOWN",
-      "answer": "AGREE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 15,
-      "direction": "ACROSS",
-      "answer": "LEDGE",
+      "answer": "AID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "LOG",
+      "answer": "DUE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
-      "direction": "DOWN",
-      "answer": "EVER",
+      "direction": "ACROSS",
+      "answer": "DAM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "DENY",
+      "answer": "MEET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "OVA",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 18,
-      "direction": "DOWN",
-      "answer": "ODOR",
+      "answer": "QUA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "VETO",
+      "answer": "ALTO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 21,
       "direction": "DOWN",
       "answer": "ASH",
       "clue": "",
       "explanation": ""
     },
     {
-      "number": 21,
+      "number": 22,
       "direction": "ACROSS",
-      "answer": "OVERRIDES",
+      "answer": "CRUELTIES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "IMP",
+      "answer": "CHI",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
-      "direction": "ACROSS",
-      "answer": "GENE",
+      "direction": "DOWN",
+      "answer": "ROT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
-      "direction": "ACROSS",
-      "answer": "MOTH",
+      "direction": "DOWN",
+      "answer": "TOW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "RYE",
+      "answer": "HOE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "PRO",
+      "answer": "TOOTH",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ITS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "OWN",
       "clue": "",
       "explanation": ""
     }

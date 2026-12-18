@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-17-easy",
+  "title": "Easy · Wednesday 17 November 2027",
+  "date": "2027-11-17",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ADD",
+    "MANIA",
+    "OUTER",
+    "PRIDE",
+    "SAC##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Total up",
+      "explanation": "To add is to sum."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ANTIC",
+      "clue": "Caper",
+      "explanation": "An antic is a playful trick."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DIED",
+      "clue": "Passed away",
+      "explanation": "Died means stopped living."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DARE",
+      "clue": "Challenge",
+      "explanation": "A dare is a challenge to do something brave."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "MANIA",
+      "clue": "Craze",
+      "explanation": "A mania is a wild enthusiasm."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MOPS",
+      "clue": "Cleans the floor",
+      "explanation": "To mop is to wipe."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AURA",
+      "clue": "Glow",
+      "explanation": "An aura is a special feeling around someone."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "OUTER",
+      "clue": "External",
+      "explanation": "Outer means outside."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PRIDE",
+      "clue": "Group of lions",
+      "explanation": "A pride is a lion family; also self-respect."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SAC",
+      "clue": "Pouch in a plant or animal",
+      "explanation": "A sac is a small bag-like part of a living thing."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-19-easy",
+  "title": "Easy · Thursday 19 August 2027",
+  "date": "2027-08-19",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#HARD",
+    "#AREA",
+    "ESSAY",
+    "ATOM#",
+    "TENS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HARD",
+      "clue": "Not soft",
+      "explanation": "Hard means firm, or difficult."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HASTE",
+      "clue": "Hurry",
+      "explanation": "Haste is speed."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ARSON",
+      "clue": "Fire-raising crime",
+      "explanation": "Arson is setting fires on purpose."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "REAMS",
+      "clue": "Lots of paper",
+      "explanation": "A ream is 500 sheets."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DAY",
+      "clue": "24 hours",
+      "explanation": "A day lasts 24 hours."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ESSAY",
+      "clue": "School composition",
+      "explanation": "An essay is a short piece of writing."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EAT",
+      "clue": "Dine",
+      "explanation": "To eat is to have food."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ATOM",
+      "clue": "Tiny particle",
+      "explanation": "An atom is a basic unit of matter."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TENS",
+      "clue": "Ten-pound notes",
+      "explanation": "Tens are groups of ten, or banknotes."
+    }
+  ]
+}

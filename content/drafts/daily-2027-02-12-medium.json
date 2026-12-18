@@ -6,210 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "NOW###DOT",
-    "OVA#GLIDE",
-    "TAR#RISEN",
-    "ELEGANT##",
-    "#SHAVERS#",
-    "##OBESITY",
-    "HAULS#COO",
-    "ASSET#TOG",
-    "THE###SPA"
+    "#BUT#MAMA",
+    "BINOCULAR",
+    "ITINERANT",
+    "GET#MAS##",
+    "###EEL###",
+    "##CAN#BAA",
+    "SHORTHAND",
+    "HILLSIDES",
+    "EDDY#MEW#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "NOW",
+      "answer": "BUT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "NOTE",
+      "answer": "BITE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "OVALS",
+      "answer": "UNIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "WAREHOUSE",
+      "answer": "TON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "DOT",
+      "answer": "MAMA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "DISTRICTS",
+      "answer": "MURAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ODE",
+      "answer": "ALAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "TEN",
+      "answer": "MAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
-      "direction": "ACROSS",
-      "answer": "OVA",
+      "direction": "DOWN",
+      "answer": "ART",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "GLIDE",
+      "answer": "BINOCULAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "GRAVEST",
+      "answer": "BIG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "LINES",
+      "answer": "CEMENTS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "TAR",
+      "answer": "ITINERANT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "RISEN",
+      "answer": "GET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "ELEGANT",
+      "answer": "MAS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "EEL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "DOWN",
-      "answer": "GABLE",
+      "answer": "EARLY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "SHAVERS",
+      "answer": "CAN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "COLD",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "BAA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "STOOP",
+      "answer": "BADE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
-      "direction": "ACROSS",
-      "answer": "OBESITY",
+      "direction": "DOWN",
+      "answer": "ANEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "YOGA",
+      "answer": "ADS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "HAULS",
+      "answer": "SHORTHAND",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "HAT",
+      "answer": "SHE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "ASH",
+      "answer": "HID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "ACROSS",
-      "answer": "COO",
+      "direction": "DOWN",
+      "answer": "HIM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "ACROSS",
-      "answer": "ASSET",
+      "answer": "HILLSIDES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "TOG",
+      "answer": "EDDY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "THE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 24,
-      "direction": "ACROSS",
-      "answer": "SPA",
+      "answer": "MEW",
       "clue": "",
       "explanation": ""
     }

@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-07-hard",
+  "title": "Hard · Saturday 7 August 2027",
+  "date": "2027-08-07",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ESCAPE##TIDAL",
+    "DOLLAR##OMEGA",
+    "GOALIE#EMPLOY",
+    "END#SCAR#SUN#",
+    "###ULTRA##SIM",
+    "DEEPEST##SIZE",
+    "ANNOY###LOVES",
+    "SCAN##AGELESS",
+    "HUM##BINGO###",
+    "#MOM#IDEA#SPA",
+    "ABRUPT#ITALIC",
+    "GEESE##SERENE",
+    "ORDER##SEEDED"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ESCAPE",
+      "clue": "Break out",
+      "explanation": "To escape is to get free."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "SOON",
+      "clue": "Before long",
+      "explanation": "Soon means shortly."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "CLAD",
+      "clue": "Dressed",
+      "explanation": "Clad means clothed."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "PAISLEY",
+      "clue": "Teardrop pattern",
+      "explanation": "Paisley is a swirling design."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ERECTS",
+      "clue": "Puts up",
+      "explanation": "To erect is to build."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TIDAL",
+      "clue": "Of the tides",
+      "explanation": "Tidal relates to tides."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "TOM",
+      "clue": "Male cat",
+      "explanation": "A tom is a male cat."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "IMPS",
+      "clue": "Little devils",
+      "explanation": "Imps are mischievous sprites."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "DELUSIVE",
+      "clue": "Misleading",
+      "explanation": "Delusive means deceptive."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "AGONIZES",
+      "clue": "Frets",
+      "explanation": "To agonize is to worry deeply."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "LAY",
+      "clue": "Put down",
+      "explanation": "To lay is to place."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "DOLLAR",
+      "clue": "Greenback",
+      "explanation": "The dollar is US currency."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "OMEGA",
+      "clue": "The end",
+      "explanation": "Omega is the last Greek letter."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "GOALIE",
+      "clue": "Netminder",
+      "explanation": "A goalie guards the goal."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "EMPLOY",
+      "clue": "Hire",
+      "explanation": "To employ is to give work to."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "SCAR",
+      "clue": "Mark from a healed wound",
+      "explanation": "A scar remains after a cut heals."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SUN",
+      "clue": "Star at the centre of our solar system",
+      "explanation": "The Sun is the star the Earth orbits."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ULTRA",
+      "clue": "Extreme",
+      "explanation": "Ultra means extremely; an ultra is also an extreme supporter."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "UPON",
+      "clue": "On top of",
+      "explanation": "Upon means on."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "SIM",
+      "clue": "Phone card",
+      "explanation": "A SIM card identifies a mobile phone."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "MESS",
+      "clue": "Army dining hall",
+      "explanation": "A mess is an untidy state, or a military canteen."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "DEEPEST",
+      "clue": "Most profound",
+      "explanation": "Deepest means furthest down."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "DASH",
+      "clue": "Hundred-metre race",
+      "explanation": "A dash is a sprint or a punctuation mark."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ENCUMBER",
+      "clue": "Burden",
+      "explanation": "To encumber is to weigh down."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ENAMORED",
+      "clue": "Smitten",
+      "explanation": "Enamored means in love."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "SIZE",
+      "clue": "Dimensions",
+      "explanation": "Size is how big."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "SOLO",
+      "clue": "Done alone",
+      "explanation": "A solo is a performance by one person."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ANNOY",
+      "clue": "Get on someone's nerves",
+      "explanation": "To annoy is to irritate."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "LOVES",
+      "clue": "Adores",
+      "explanation": "To love is to adore."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "LEGATEE",
+      "clue": "Heir",
+      "explanation": "A legatee receives a legacy."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "SCAN",
+      "clue": "Look over quickly",
+      "explanation": "To scan is to glance through, or to make a digital image."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "AGELESS",
+      "clue": "Timeless",
+      "explanation": "Ageless means not ageing."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "AID",
+      "clue": "Relief",
+      "explanation": "Aid is help, especially for people in need."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "GNEISS",
+      "clue": "Banded rock",
+      "explanation": "Gneiss is a metamorphic rock."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "HUM",
+      "clue": "Sing with closed lips",
+      "explanation": "To hum is to make a low continuous sound."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "BINGO",
+      "clue": "Game of numbers called out",
+      "explanation": "In bingo, players mark numbers as they are called."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "BIT",
+      "clue": "Small piece",
+      "explanation": "A bit is a small amount; also part of a horse's bridle."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "MOM",
+      "clue": "Mum, in America",
+      "explanation": "Mom is the American word for mum."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "MUSE",
+      "clue": "Ponder",
+      "explanation": "To muse is to think; a muse inspires."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "SLED",
+      "clue": "Toboggan",
+      "explanation": "A sled slides over snow."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "PINE",
+      "clue": "Evergreen tree",
+      "explanation": "A pine is a tree with needles; to pine is to long for."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ACED",
+      "clue": "Passed with flying colours",
+      "explanation": "To have aced a test is to have scored top marks."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ABRUPT",
+      "clue": "Sudden",
+      "explanation": "Abrupt means unexpected, or curt."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "ITALIC",
+      "clue": "Slanted type",
+      "explanation": "Italic text slopes."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "GEESE",
+      "clue": "Honking birds in a V",
+      "explanation": "Geese are large water birds that often fly in a V shape."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "SERENE",
+      "clue": "Calm",
+      "explanation": "Serene means peaceful."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ORDER",
+      "clue": "Ask for a meal",
+      "explanation": "To order is to request food, or to give a command."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "SEEDED",
+      "clue": "Ranked",
+      "explanation": "Seeded means ranked in a tournament."
+    }
+  ]
+}

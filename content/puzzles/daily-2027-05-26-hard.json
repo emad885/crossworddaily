@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-26-hard",
+  "title": "Hard · Wednesday 26 May 2027",
+  "date": "2027-05-26",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALL##GNU#FARM",
+    "LEA#PLOP#AREA",
+    "GANTRIES#UMPS",
+    "ADDRESS#ILL##",
+    "ESSAYS#OTTERS",
+    "###PSALMS#TAP",
+    "GEL##NUN##STY",
+    "ARE#EDGIER###",
+    "SAFARI#BLOWUP",
+    "##TOR#DUODENA",
+    "OVER#SUSPENDS",
+    "LIST#KNEE#DUH",
+    "DATA#YES##SEA"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALGAE",
+      "clue": "Pond scum",
+      "explanation": "Algae are simple plants that grow in water, like seaweed and pond scum."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LEADS",
+      "clue": "Clues",
+      "explanation": "Leads are tips, or dog leashes."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LANDS",
+      "clue": "Touches down",
+      "explanation": "To land is to come down to the ground."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GNU",
+      "clue": "Wildebeest",
+      "explanation": "A gnu is an African antelope."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GLISSANDI",
+      "clue": "Musical slides",
+      "explanation": "Glissandi are glides between notes."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "NOES",
+      "clue": "Negative votes",
+      "explanation": "Noes are votes against."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "UPS",
+      "clue": "Highs",
+      "explanation": "Ups and downs are good times and bad times."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "FARM",
+      "clue": "Ranch",
+      "explanation": "A farm grows crops or rears animals."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "FAULT",
+      "clue": "Flaw",
+      "explanation": "A fault is a defect."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ARMLETS",
+      "clue": "Upper-arm bands",
+      "explanation": "Armlets are bracelets for the arm."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "REP",
+      "clue": "Sales person, for short",
+      "explanation": "A rep is a representative."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "MAS",
+      "clue": "Mums, informally",
+      "explanation": "Mas is the plural of ma."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "LEA",
+      "clue": "Meadow, poetically",
+      "explanation": "A lea is open grassland."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "PLOP",
+      "clue": "Splash",
+      "explanation": "A plop is a soft drop into water."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "PREYS",
+      "clue": "Feeds (on)",
+      "explanation": "To prey is to hunt."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "GANTRIES",
+      "clue": "Overhead frames",
+      "explanation": "Gantries support cranes or signs."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "TRAP",
+      "clue": "Snare",
+      "explanation": "A trap catches."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "UMPS",
+      "clue": "Referees, briefly",
+      "explanation": "Umps are umpires."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ADDRESS",
+      "clue": "Speech",
+      "explanation": "An address is a speech, or where you live."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ESSAYS",
+      "clue": "Attempts, or school papers",
+      "explanation": "An essay is a short piece of writing; to essay is to try."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "OTTERS",
+      "clue": "River swimmers",
+      "explanation": "Otters are playful mammals."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "OMNIBUSES",
+      "clue": "Anthologies",
+      "explanation": "Omnibuses are collections, or buses."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "RAT",
+      "clue": "Rodent",
+      "explanation": "A rat is a large rodent."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secret information."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "PSALMS",
+      "clue": "Sacred songs",
+      "explanation": "Psalms are hymns."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "LUG",
+      "clue": "Haul",
+      "explanation": "To lug is to carry with effort."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "TAP",
+      "clue": "Faucet",
+      "explanation": "A tap controls water flow; to tap is to knock lightly."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "GEL",
+      "clue": "Hair-styling product",
+      "explanation": "Gel is a jelly-like product used to style hair."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "LEFTEST",
+      "clue": "Farthest to port",
+      "explanation": "Leftest means furthest left."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "NUN",
+      "clue": "Convent resident",
+      "explanation": "A nun is a member of a religious order of women."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "EDGIER",
+      "clue": "More cutting-edge",
+      "explanation": "Edgier means bolder."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ELOPE",
+      "clue": "Run off to marry",
+      "explanation": "To elope is to marry secretly."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "RODE",
+      "clue": "Went by horse",
+      "explanation": "Rode is the past of ride."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "SAFARI",
+      "clue": "Wildlife trip",
+      "explanation": "A safari is an expedition."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "AORTA",
+      "clue": "Main artery from the heart",
+      "explanation": "The aorta is the body's largest artery, carrying blood from the heart."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "BLOWUP",
+      "clue": "Row",
+      "explanation": "A blowup is an argument, or an enlargement."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "WENDS",
+      "clue": "Makes (one's way)",
+      "explanation": "To wend is to go."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "UNDUE",
+      "clue": "Excessive",
+      "explanation": "Undue means more than is needed or right."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "PASHA",
+      "clue": "Ottoman governor",
+      "explanation": "A pasha was a high-ranking official."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "TOR",
+      "clue": "Rocky hilltop",
+      "explanation": "A tor is a rocky peak, especially on Dartmoor."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "DUODENA",
+      "clue": "Gut sections",
+      "explanation": "Duodena is the plural of duodenum."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "DUNE",
+      "clue": "Sand hill",
+      "explanation": "A dune is a heap of sand."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "OVER",
+      "clue": "Finished",
+      "explanation": "Over means ended; in cricket, it's six balls."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "SUSPENDS",
+      "clue": "Hangs",
+      "explanation": "To suspend is to hang, or halt."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "SKY",
+      "clue": "Where clouds float",
+      "explanation": "The sky is the space above the Earth."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "LIST",
+      "clue": "Lean, as a ship",
+      "explanation": "A list is a tilt; also a series of items."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "KNEE",
+      "clue": "Patella's place",
+      "explanation": "The kneecap is the patella."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "DUH",
+      "clue": "\"Obviously!\"",
+      "explanation": "DUH is said when something is completely obvious."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "DATA",
+      "clue": "Figures to analyse",
+      "explanation": "Data are facts and statistics."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    }
+  ]
+}

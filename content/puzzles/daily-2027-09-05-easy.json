@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-05-easy",
+  "title": "Easy · Sunday 5 September 2027",
+  "date": "2027-09-05",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ASK##",
+    "RINGS",
+    "CREAM",
+    "HELLO",
+    "##TAG"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ASK",
+      "clue": "Enquire",
+      "explanation": "To ask is to put a question."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARCH",
+      "clue": "Curved doorway shape",
+      "explanation": "An arch is a curved structure, often over a doorway."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "SIRE",
+      "clue": "Father",
+      "explanation": "To sire is to father."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "KNELT",
+      "clue": "Went down on one knee",
+      "explanation": "Knelt is the past of kneel."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "RINGS",
+      "clue": "Phones",
+      "explanation": "To ring is to call."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GALA",
+      "clue": "Big party",
+      "explanation": "A gala is a celebration."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SMOG",
+      "clue": "Polluted fog",
+      "explanation": "Smog is smoky haze."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "CREAM",
+      "clue": "Dairy topping",
+      "explanation": "Cream is rich milk."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "HELLO",
+      "clue": "Hi",
+      "explanation": "Hello is a greeting."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "TAG",
+      "clue": "Playground chase",
+      "explanation": "Tag is a game; a tag is a label."
+    }
+  ]
+}

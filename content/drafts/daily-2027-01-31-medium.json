@@ -6,224 +6,238 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "CACTI#LOW",
-    "AGAIN#ONE",
-    "RENTS#SUE",
-    "#SELECTS#",
-    "###ERR###",
-    "#COSTUME#",
-    "RUB#IDEAS",
-    "ARE#NERVE",
-    "PLY#GREET"
+    "#ARM##CRY",
+    "GLEAN#HUE",
+    "ITINERANT",
+    "NET#WAR##",
+    "#RED#WAS#",
+    "##RID#COT",
+    "GLADIATOR",
+    "OAT#PIETY",
+    "DYE##DRY#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "CACTI",
+      "answer": "ARM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "CAR",
+      "answer": "ALTER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "AGES",
+      "answer": "REITERATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "CANE",
+      "answer": "MAN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "CRY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "TITLES",
+      "answer": "CHARACTER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "INSERTING",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 6,
-      "direction": "ACROSS",
-      "answer": "LOW",
+      "answer": "RUN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "LOST",
+      "answer": "YET",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "GLEAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "ONUS",
+      "answer": "GIN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "WEE",
+      "answer": "NEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "AGAIN",
+      "answer": "HUE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "ONE",
+      "answer": "ITINERANT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "ACROSS",
-      "answer": "RENTS",
+      "direction": "DOWN",
+      "answer": "RAW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "SUE",
+      "answer": "NET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "SELECTS",
+      "answer": "WAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
-      "direction": "DOWN",
-      "answer": "CRUDER",
+      "direction": "ACROSS",
+      "answer": "RED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
-      "direction": "ACROSS",
-      "answer": "ERR",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 16,
-      "direction": "ACROSS",
-      "answer": "COSTUME",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 16,
       "direction": "DOWN",
-      "answer": "CURL",
+      "answer": "DID",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "WAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "OBEY",
+      "answer": "SOOTY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
-      "direction": "DOWN",
-      "answer": "MERE",
+      "direction": "ACROSS",
+      "answer": "RID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "EAVE",
+      "answer": "DIP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "RUB",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 20,
-      "direction": "DOWN",
-      "answer": "RAP",
+      "answer": "COT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 22,
       "direction": "ACROSS",
-      "answer": "IDEAS",
+      "answer": "GLADIATOR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "SET",
+      "answer": "GOD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
-      "direction": "ACROSS",
-      "answer": "ARE",
+      "direction": "DOWN",
+      "answer": "LAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
-      "direction": "ACROSS",
-      "answer": "NERVE",
+      "direction": "DOWN",
+      "answer": "AID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "PLY",
+      "answer": "OAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "GREET",
+      "answer": "PIETY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "DYE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "DRY",
       "clue": "",
       "explanation": ""
     }

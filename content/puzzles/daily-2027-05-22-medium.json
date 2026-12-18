@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-22-medium",
+  "title": "Medium · Saturday 22 May 2027",
+  "date": "2027-05-22",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BUS##ONE",
+    "BANAL#RUG",
+    "ANSWERING",
+    "AGE#DOE##",
+    "#SAT#END#",
+    "##TOO#TAB",
+    "STIPULATE",
+    "OWN#TOTED",
+    "DOG##WED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BUS",
+      "clue": "Double-decker, for one",
+      "explanation": "A bus is a large road vehicle for passengers."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BANGS",
+      "clue": "Loud noises",
+      "explanation": "Bangs are sudden loud sounds."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "UNSEATING",
+      "clue": "Removing from power",
+      "explanation": "Unseating means removing someone from a position."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "SAW",
+      "clue": "Carpenter's cutter",
+      "explanation": "A saw cuts wood; saw is also the past of see."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ORIENTATE",
+      "clue": "Find one's way",
+      "explanation": "To orientate is to get your bearings."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "NUN",
+      "clue": "Convent resident",
+      "explanation": "A nun is a member of a religious order of women."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BANAL",
+      "clue": "Dull and unoriginal",
+      "explanation": "Banal means boring because it is too ordinary."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "BAA",
+      "clue": "Sheep's call",
+      "explanation": "Baa is the sound a sheep makes."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "RUG",
+      "clue": "Mat",
+      "explanation": "A rug covers a floor."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "ANSWERING",
+      "clue": "Replying",
+      "explanation": "Answering means responding."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "TOP",
+      "clue": "Highest point",
+      "explanation": "The top is the uppermost part."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "DATED",
+      "clue": "Old-fashioned",
+      "explanation": "Dated means no longer modern."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "OUT",
+      "clue": "Not at home",
+      "explanation": "Out means away; in cricket, dismissed."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "TAB",
+      "clue": "Bill at a bar",
+      "explanation": "A tab is a bill; also a small flap or a browser page."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "STIPULATE",
+      "clue": "Specify",
+      "explanation": "To stipulate is to demand as a condition."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SOD",
+      "clue": "Turf",
+      "explanation": "Sod is grass with soil attached."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "TWO",
+      "clue": "Pair",
+      "explanation": "Two is one plus one."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "LOW",
+      "clue": "Not high",
+      "explanation": "Low means near the ground; also sad."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "OWN",
+      "clue": "Possess",
+      "explanation": "To own is to have something as yours."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "TOTED",
+      "clue": "Lugged",
+      "explanation": "Toted means carried."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "DOG",
+      "clue": "Man's best friend",
+      "explanation": "The dog is a loyal pet."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "WED",
+      "clue": "Marry",
+      "explanation": "To wed is to marry."
+    }
+  ]
+}

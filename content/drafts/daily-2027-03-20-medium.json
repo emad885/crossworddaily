@@ -6,238 +6,238 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#AND#OHS#",
-    "SLUR#VAIN",
-    "ISLE#ANTE",
-    "POLAR#DEW",
-    "##IDEAL##",
-    "ELF#DRESS",
-    "WAIF#OBOE",
-    "EVER#SAFE",
-    "#ADO#ERA#"
+    "#ITS##SUB",
+    "SNEER#PRO",
+    "UNSEATING",
+    "MET#NOR##",
+    "#RID#OAR#",
+    "##FIT#LAB",
+    "ANIMOSITY",
+    "HUE#GENIE",
+    "AND##AGO#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "AND",
+      "answer": "ITS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ALSO",
+      "answer": "INNER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "NULLIFIED",
+      "answer": "TESTIFIED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DREAD",
+      "answer": "SEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "OHS",
+      "answer": "SUB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "OVA",
+      "answer": "SPIRALING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "HANDLEBAR",
+      "answer": "URN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "SITE",
+      "answer": "BOG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "SLUR",
+      "answer": "SNEER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "SIP",
+      "answer": "SUM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
-      "direction": "ACROSS",
-      "answer": "VAIN",
+      "direction": "DOWN",
+      "answer": "RAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "DOWN",
-      "answer": "NEW",
+      "direction": "ACROSS",
+      "answer": "PRO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "ISLE",
+      "answer": "UNSEATING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "ACROSS",
-      "answer": "ANTE",
+      "direction": "DOWN",
+      "answer": "TOO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "POLAR",
+      "answer": "MET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
-      "direction": "DOWN",
-      "answer": "RED",
+      "direction": "ACROSS",
+      "answer": "NOR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "DEW",
+      "answer": "RID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
-      "direction": "ACROSS",
-      "answer": "IDEAL",
+      "direction": "DOWN",
+      "answer": "DIM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
-      "direction": "DOWN",
-      "answer": "AROSE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 17,
       "direction": "ACROSS",
-      "answer": "ELF",
+      "answer": "OAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "EWE",
+      "answer": "RATIO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
-      "direction": "DOWN",
-      "answer": "LAVA",
+      "direction": "ACROSS",
+      "answer": "FIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
-      "direction": "ACROSS",
-      "answer": "DRESS",
+      "direction": "DOWN",
+      "answer": "TOG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "DOWN",
-      "answer": "SOFA",
+      "direction": "ACROSS",
+      "answer": "LAB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "SEE",
+      "answer": "BYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "WAIF",
+      "answer": "ANIMOSITY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "AHA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "DOWN",
-      "answer": "FRO",
+      "answer": "NUN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
-      "direction": "ACROSS",
-      "answer": "OBOE",
+      "direction": "DOWN",
+      "answer": "SEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "EVER",
+      "answer": "HUE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "SAFE",
+      "answer": "GENIE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 27,
       "direction": "ACROSS",
-      "answer": "ADO",
+      "answer": "AND",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 28,
       "direction": "ACROSS",
-      "answer": "ERA",
+      "answer": "AGO",
       "clue": "",
       "explanation": ""
     }

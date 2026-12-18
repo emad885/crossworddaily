@@ -3,87 +3,89 @@
 `daily-2027-01-14-hard` · HARD · 13×13
 
 ```
-A G E █ O R E █ █ S A R I
-H A L F W A Y █ B I S O N
-A S K A N C E █ U N P I N
-█ █ █ T E E S █ I C E S █
-█ A W A R D █ A L E R T S
-E V I L S █ F I T █ S E E
-R U N █ █ H I M █ █ I R E
-A N T █ M I X █ B O O E D
-S C E N E S █ G R A N D █
-█ U R E A █ G E E S █ █ █
-A L I E N █ U N A I D E D
-L A N D S █ L I S S O M E
-E R G S █ █ L E T █ N O W
+B U N C H █ S H E █ S A G
+I S O L A T I O N █ I L L
+G E N E R A T E D █ E T A
+█ █ C A D G E D █ A G E S
+A G O N Y █ █ O W N E R S
+H A M █ █ █ A W A Y █ █ █
+A D S █ T U R N S █ C O O
+█ █ █ C O M E █ █ █ U R N
+S C H O O L █ █ S P I C E
+L A I N █ A B A T E S █ █
+I N N █ Q U O T I D I A N
+M O D █ U T T E R A N C E
+Y E S █ A S H █ S L E E T
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | AGE | Bronze or Iron, say | The Bronze Age and the Iron Age are periods of prehistory. |
-| 4 | ORE | Rock containing metal | Ore is mined for the metal it contains. |
-| 7 | SARI | Draped Indian garment | A sari is a long piece of cloth worn draped around the body. |
-| 11 | HALFWAY | At the midpoint | Halfway means in the middle. |
-| 13 | BISON | American buffalo | A bison is a large wild ox of North America and Europe. |
-| 14 | ASKANCE | Sideways, with suspicion | To look askance is to view with distrust. |
-| 15 | UNPIN | Detach | To unpin is to remove pins. |
-| 16 | TEES | Golf pegs | Tees hold golf balls. |
-| 17 | ICES | Frosts, as a cake | To ice is to cover with icing. |
-| 18 | AWARD | Prize | An award is given for achievement. |
-| 20 | ALERTS | Notifications | Alerts are warnings or signals. |
-| 22 | EVILS | Wicked deeds | Evils are very bad or harmful things. |
-| 23 | FIT | In good shape | Someone who is fit is healthy and in good physical condition. |
-| 24 | SEE | Look at | To see is to notice with your eyes. |
-| 25 | RUN | Jog | To run is to move fast on foot. |
-| 26 | HIM | That man | Him refers to a male person. |
-| 27 | IRE | Anger | Ire is wrath. |
-| 28 | ANT | Picnic pest | Ants are small insects that often find picnics. |
-| 29 | MIX | Blend | To mix is to combine. |
-| 30 | BOOED | Jeered | Booed means shouted disapproval. |
-| 32 | SCENES | Tantrums | Scenes are parts of a play, or public displays of emotion. |
-| 34 | GRAND | Magnificent | Grand means splendid; a grand is also a thousand. |
-| 35 | UREA | Fertiliser compound | Urea is a nitrogen compound used in fertilisers. |
-| 36 | GEES | Exclamations of surprise | Gees are mild exclamations. |
-| 37 | ALIEN | Visitor from another planet | In science fiction, an alien is a being from another world. |
-| 38 | UNAIDED | Single-handed | Unaided means without help. |
-| 42 | LANDS | Touches down | To land is to come down to the ground. |
-| 43 | LISSOME | Lithe | Lissome means slim and supple. |
-| 44 | ERGS | Units of work | An erg is a small unit of energy. |
-| 45 | LET | Allow | To let is to permit. |
-| 46 | NOW | At once | Now means at this moment. |
+| 1 | BUNCH | Bouquet | A bunch is a cluster. |
+| 6 | SHE | That woman | She is a pronoun for a female. |
+| 9 | SAG | Droop | To sag is to sink or hang down. |
+| 12 | ISOLATION | Solitude | Isolation is separation. |
+| 14 | ILL | Unwell | Ill means sick. |
+| 15 | GENERATED | Produced | Generated means created. |
+| 16 | ETA | Greek H | Eta is a Greek letter; ETA is also estimated time of arrival. |
+| 17 | CADGED | Scrounged | Cadged means begged. |
+| 18 | AGES | A very long time, informally | "It took ages" means it took a very long time. |
+| 19 | AGONY | Great pain | Agony is severe suffering. |
+| 21 | OWNERS | Proprietors | Owners possess something. |
+| 23 | HAM | Cured pork | Ham is meat from a pig's leg. |
+| 24 | AWAY | Not at home | Away means absent, or at the opponent's ground. |
+| 25 | ADS | Commercials | Ads are advertisements. |
+| 26 | TURNS | Rotates | To turn is to rotate or change direction. |
+| 28 | COO | Pigeon's sound | A coo is the soft call of a dove or pigeon. |
+| 31 | COME | Arrive | To come is to move towards or arrive. |
+| 32 | URN | Tea dispenser | An urn is a large container for hot drinks or ashes. |
+| 33 | SCHOOL | Academy | A school teaches; also fish group. |
+| 36 | SPICE | Seasoning | A spice adds flavour. |
+| 38 | LAIN | Reclined | Lain is the past participle of lie. |
+| 39 | ABATES | Subsides | To abate is to lessen. |
+| 42 | INN | Country pub with rooms | An inn offers food, drink and lodging. |
+| 43 | QUOTIDIAN | Everyday | Quotidian means daily. |
+| 46 | MOD | 1960s style fan | A mod was a stylish follower of 1960s British fashion. |
+| 47 | UTTERANCE | Spoken word | An utterance is something said. |
+| 48 | YES | Opposite of no | Yes means agreement. |
+| 49 | ASH | Grey remains of a fire | Ash is the powder left after something burns. |
+| 50 | SLEET | Icy rain | Sleet is half-frozen rain. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | AHA | "Eureka!" | Aha! is what you say when you suddenly understand something. |
-| 2 | GAS | Oxygen or helium | A gas is a substance that spreads to fill a space. |
-| 3 | ELK | Large deer | The elk is a big deer. |
-| 4 | OWNERS | Proprietors | Owners possess something. |
-| 5 | RACED | Sped | Raced means moved fast. |
-| 6 | EYES | Potato spots | Eyes are the buds on a potato; also organs of sight. |
-| 7 | SINCE | Because | Since means from then until now, or because. |
-| 8 | ASPERSION | Damaging remark ("cast an ___") | To cast aspersions is to make critical or damaging remarks. |
-| 9 | ROISTERED | Revelled noisily | Roistered means celebrated boisterously. |
-| 10 | INN | Country pub with rooms | An inn offers food, drink and lodging. |
-| 12 | FATAL | Deadly | Fatal means causing death or disaster. |
-| 13 | BUILT | Constructed | Built is the past of build. |
-| 18 | AVUNCULAR | Kindly, like an uncle | Avuncular means friendly and helpful, like an uncle. |
-| 19 | WINTERING | Spending the cold months | Wintering means staying somewhere for winter. |
-| 20 | AIM | Target | An aim is a goal; to aim is to point at a target. |
-| 21 | SEED | Ranked player | A seed is a ranked competitor; also what plants grow from. |
-| 22 | ERAS | Historical periods | An era is a period of history. |
-| 23 | FIX | Predicament | A fix is a difficult situation; to fix is to repair. |
-| 26 | HIS | Belonging to him | His is a possessive. |
-| 29 | MEANS | Wherewithal | Means are resources or methods. |
-| 30 | BREAST | Chicken cut | A breast is a cut of poultry from the chest. |
-| 31 | OASIS | Desert haven | An oasis is a fertile spot in a desert. |
-| 33 | NEEDS | Requirements | Needs are things you must have. |
-| 34 | GENIE | Granter of three wishes | A genie is a spirit, often from a lamp, who grants wishes. |
-| 36 | GULL | Seaside scavenger | A gull is a seabird. |
-| 37 | ALE | Pub pint | Ale is a type of beer. |
-| 39 | DON | Put on, as clothes | To don is to put on. |
-| 40 | EMO | Angsty music genre | Emo is an emotional style of rock. |
-| 41 | DEW | Morning moisture | Dew forms on grass overnight. |
+| 1 | BIG | Large | Big means large in size. |
+| 2 | USE | Employ | To use is to put to work. |
+| 3 | NONCOMS | Sergeants | Noncoms are NCOs. |
+| 4 | CLEAN | Spotless | Clean means free of dirt. |
+| 5 | HARDY | Tough and strong | Hardy means able to survive difficult conditions. |
+| 6 | SITE | Location | A site is a place. |
+| 7 | HOEDOWN | Barn dance | A hoedown is a lively dance. |
+| 8 | END | Finish | The end of something is where it finishes. |
+| 9 | SIEGE | Blockade | A siege surrounds a place. |
+| 10 | ALTER | Take in, as a dress | To alter is to change. |
+| 11 | GLASS | Window material | Glass is transparent and brittle. |
+| 13 | TAG | Playground chasing game | Tag is a game where one player chases the others; also a label. |
+| 18 | ANY | Whichever | Any means one or some, no matter which. |
+| 19 | AHA | "Eureka!" | Aha! is what you say when you suddenly understand something. |
+| 20 | GAD | Gallivant | To gad is to roam. |
+| 22 | WAS | Existed | Was is a past form of be. |
+| 24 | ARE | Exist | 'We are' means 'we exist'; ARE is a form of 'to be'. |
+| 26 | TOO | Also | Too means as well, or excessively. |
+| 27 | UMLAUTS | Two dots over vowels | Umlauts are diacritics. |
+| 28 | CUISINE | Style of cooking | Cuisine is a style of cooking. |
+| 29 | ORC | Tolkien brute | An orc is a monster in fantasy. |
+| 30 | ONE | Single unit | One is the first number. |
+| 31 | CON | Swindle | A con is a trick; also a disadvantage. |
+| 33 | SLIMY | Slippery | Slimy means oozy. |
+| 34 | CANOE | Paddled boat | A canoe is a light, narrow boat moved with paddles. |
+| 35 | HINDS | Female deer | Hinds are does. |
+| 36 | STIRS | Mixes with a spoon | To stir is to mix by moving a spoon round. |
+| 37 | PEDAL | Bike lever | A pedal is pushed by the foot. |
+| 40 | BOTH | The two | Both means the pair. |
+| 41 | ATE | Had dinner | ATE is the past tense of 'eat'. |
+| 43 | QUA | In the capacity of | Qua means as. |
+| 44 | ACE | Unreturnable serve | In tennis, an ace is a serve the opponent cannot touch. |
+| 45 | NET | Goal's back, or after-tax pay | A goal has a net behind it; net pay is what's left after deductions. |

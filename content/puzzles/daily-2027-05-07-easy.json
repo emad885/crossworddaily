@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-07-easy",
+  "title": "Easy · Friday 7 May 2027",
+  "date": "2027-05-07",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "DABS#",
+    "IDEA#",
+    "DOLLY",
+    "#RITE",
+    "#NEST"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DABS",
+      "clue": "Light touches",
+      "explanation": "Dabs are pats."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DID",
+      "clue": "Carried out",
+      "explanation": "Did is the past of do."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ADORN",
+      "clue": "Decorate",
+      "explanation": "To adorn is to make something prettier with decorations."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "BELIE",
+      "clue": "Contradict",
+      "explanation": "To belie is to give a false idea of."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SALTS",
+      "clue": "Seasons",
+      "explanation": "To salt is to add salt."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "IDEA",
+      "clue": "Thought or plan",
+      "explanation": "An idea is a thought or suggestion."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "DOLLY",
+      "clue": "Toy figure",
+      "explanation": "A dolly is a doll."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RITE",
+      "clue": "Ritual",
+      "explanation": "A rite is a ceremony."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "NEST",
+      "clue": "Bird's home",
+      "explanation": "A nest is where birds lay eggs."
+    }
+  ]
+}

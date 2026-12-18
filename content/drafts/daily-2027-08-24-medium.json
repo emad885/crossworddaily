@@ -6,238 +6,238 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "AIDE#ARE#",
-    "IRON#CEDE",
-    "MELT#EVIL",
-    "##LET#OFF",
-    "#MORALLY#",
-    "PEP#BIT##",
-    "EDIT#NICE",
-    "WINO#GNAW",
-    "#AGO#OGRE"
+    "#ACT#BAA#",
+    "OBOE#ALGA",
+    "ILLNESSES",
+    "LED#KIOSK",
+    "###SIC###",
+    "GIVEN#SHE",
+    "ORANGUTAN",
+    "TINS#SAID",
+    "#SEE#ERR#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "AIDE",
+      "answer": "ACT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "AIM",
+      "answer": "ABLE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "IRE",
+      "answer": "COLD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DOLLOPING",
+      "answer": "TEN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "BAA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "ENTER",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 5,
-      "direction": "ACROSS",
-      "answer": "ARE",
+      "answer": "BASIC",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ACE",
+      "answer": "ALSO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "REVOLTING",
+      "answer": "AGES",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "OBOE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "EDIFY",
+      "answer": "OIL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "IRON",
+      "answer": "ALGA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "ACROSS",
-      "answer": "CEDE",
+      "direction": "DOWN",
+      "answer": "ASK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
-      "direction": "DOWN",
-      "answer": "ELF",
+      "direction": "ACROSS",
+      "answer": "ILLNESSES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "ACROSS",
-      "answer": "MELT",
+      "direction": "DOWN",
+      "answer": "EKING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "EVIL",
+      "answer": "LED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "LET",
+      "answer": "KIOSK",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "SIC",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "DOWN",
-      "answer": "TAB",
+      "answer": "SENSE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "OFF",
+      "answer": "GIVEN",
       "clue": "",
       "explanation": ""
     },
     {
-      "number": 16,
-      "direction": "ACROSS",
-      "answer": "MORALLY",
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "GOT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "MEDIA",
+      "answer": "IRIS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "LINGO",
+      "answer": "VANE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "PEP",
+      "answer": "SHE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "PEW",
+      "answer": "STAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
-      "direction": "ACROSS",
-      "answer": "BIT",
+      "direction": "DOWN",
+      "answer": "HAIR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "ACROSS",
-      "answer": "EDIT",
+      "direction": "DOWN",
+      "answer": "END",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "TOO",
+      "direction": "ACROSS",
+      "answer": "ORANGUTAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
-      "direction": "ACROSS",
-      "answer": "NICE",
+      "direction": "DOWN",
+      "answer": "USE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
-      "direction": "DOWN",
-      "answer": "CAR",
+      "direction": "ACROSS",
+      "answer": "TINS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
-      "direction": "DOWN",
-      "answer": "EWE",
+      "direction": "ACROSS",
+      "answer": "SAID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "WINO",
+      "answer": "SEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "GNAW",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 27,
-      "direction": "ACROSS",
-      "answer": "AGO",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 28,
-      "direction": "ACROSS",
-      "answer": "OGRE",
+      "answer": "ERR",
       "clue": "",
       "explanation": ""
     }

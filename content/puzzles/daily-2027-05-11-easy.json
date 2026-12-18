@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-11-easy",
+  "title": "Easy · Tuesday 11 May 2027",
+  "date": "2027-05-11",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#GOT#",
+    "ALLAY",
+    "SIDLE",
+    "KNELT",
+    "#TRY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "GOT",
+      "clue": "Received",
+      "explanation": "Got is the past of get."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "GLINT",
+      "clue": "Sparkle",
+      "explanation": "A glint is a flash of light."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "OLDER",
+      "clue": "More aged",
+      "explanation": "Older means having lived longer."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TALLY",
+      "clue": "Count",
+      "explanation": "A tally is a total."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ALLAY",
+      "clue": "Calm",
+      "explanation": "To allay is to ease fears."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ASK",
+      "clue": "Enquire",
+      "explanation": "To ask is to put a question."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "SIDLE",
+      "clue": "Edge along sideways",
+      "explanation": "To sidle is to move sideways, often secretly."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "KNELT",
+      "clue": "Went down on one knee",
+      "explanation": "Knelt is the past of kneel."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To try is to attempt something."
+    }
+  ]
+}

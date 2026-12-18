@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-28-hard",
+  "title": "Hard · Sunday 28 November 2027",
+  "date": "2027-11-28",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALL#DIM#METE#",
+    "RAY#ONE#EARNS",
+    "EYELIDS#TRICE",
+    "###ALES##WALE",
+    "COCCYX#EDITOR",
+    "ALOE##ROUGHS#",
+    "REF#WHINE#LIE",
+    "#AFRAID##BONY",
+    "SNEERS#ORANGE",
+    "IDES##SPUR###",
+    "TEPID#TENSION",
+    "ERODE#ART#TWO",
+    "#STEW#GAS#SEW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LAY",
+      "clue": "Put down",
+      "explanation": "To lay is to place."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LYE",
+      "clue": "Strong alkali for soap",
+      "explanation": "Lye is a caustic solution used in soap making."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DIM",
+      "clue": "Not bright",
+      "explanation": "Dim means faintly lit; also slow-witted."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DOILY",
+      "clue": "Lacy mat",
+      "explanation": "A doily is a decorative paper or lace mat."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "INDEX",
+      "clue": "Back-of-book list",
+      "explanation": "An index lists topics."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "MESS",
+      "clue": "Army dining hall",
+      "explanation": "A mess is an untidy state, or a military canteen."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "METE",
+      "clue": "Dole (out)",
+      "explanation": "To mete out is to allot."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "MET",
+      "clue": "Came across",
+      "explanation": "Met is the past tense of meet."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "EARWIG",
+      "clue": "Pincered insect",
+      "explanation": "An earwig has pincers."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "TRIATHLON",
+      "clue": "Swim-bike-run race",
+      "explanation": "A triathlon has three legs."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ENCLOSING",
+      "clue": "Surrounding",
+      "explanation": "Enclosing means fencing in."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "RAY",
+      "clue": "Beam of light",
+      "explanation": "A ray is a narrow line of light; it is also a flat fish."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "EARNS",
+      "clue": "Gets paid",
+      "explanation": "To earn is to receive money for work."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "SEER",
+      "clue": "Prophet",
+      "explanation": "A seer foresees the future."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "EYELIDS",
+      "clue": "Blinking folds",
+      "explanation": "Eyelids cover the eyes."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "LACE",
+      "clue": "Shoe tie",
+      "explanation": "Lace is delicate fabric, or a shoelace."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "TRICE",
+      "clue": "Instant",
+      "explanation": "In a trice means quickly."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ALES",
+      "clue": "Pub orders",
+      "explanation": "Ales are types of beer."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "WALE",
+      "clue": "Ridge in corduroy",
+      "explanation": "A wale is a raised ridge."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "COCCYX",
+      "clue": "Tailbone",
+      "explanation": "The coccyx is at the spine's base."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a road vehicle."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "OLEANDERS",
+      "clue": "Flowering shrubs",
+      "explanation": "Oleanders are poisonous evergreens."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "COFFEEPOT",
+      "clue": "Cafetière",
+      "explanation": "A coffeepot brews coffee."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "EDITOR",
+      "clue": "Newspaper boss",
+      "explanation": "An editor oversees content."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "EON",
+      "clue": "Very long time",
+      "explanation": "An eon (or aeon) is an immensely long period."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "DUE",
+      "clue": "Owed",
+      "explanation": "Due means payable or expected."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ALOE",
+      "clue": "Soothing plant gel source",
+      "explanation": "Aloe vera gel is used to soothe sunburn and dry skin."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ROUGHS",
+      "clue": "Golf course hazards",
+      "explanation": "Roughs are long grass."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "RID",
+      "clue": "Free (of)",
+      "explanation": "To be rid of something is to be free of it."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "REF",
+      "clue": "Match official, for short",
+      "explanation": "A ref is a referee."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "WHINE",
+      "clue": "Moan",
+      "explanation": "To whine is to complain."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "WAR",
+      "clue": "Conflict",
+      "explanation": "War is armed fighting."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His is a possessive."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "LIE",
+      "clue": "Porky",
+      "explanation": "A lie is an untruth."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "AFRAID",
+      "clue": "Scared",
+      "explanation": "Afraid means fearful."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "RESIDE",
+      "clue": "Live",
+      "explanation": "To reside is to dwell."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "BONY",
+      "clue": "Skinny",
+      "explanation": "Bony means thin."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "BARS",
+      "clue": "Pubs",
+      "explanation": "Bars serve drinks; also metal rods."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "SNEERS",
+      "clue": "Scoffs",
+      "explanation": "Sneers show contempt."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "SITE",
+      "clue": "Location",
+      "explanation": "A site is a place."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ORANGE",
+      "clue": "Citrus fruit",
+      "explanation": "An orange is a citrus fruit and a colour."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "OPERA",
+      "clue": "Sung drama",
+      "explanation": "An opera tells a story through music."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "RUNTS",
+      "clue": "Litter's smallest",
+      "explanation": "Runts are the weakest young."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "IDES",
+      "clue": "March 15, in old Rome",
+      "explanation": "The Ides of March was the day Caesar was killed."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "SPUR",
+      "clue": "Incentive",
+      "explanation": "A spur is a goad."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "STAG",
+      "clue": "Buck",
+      "explanation": "A stag is a male deer."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "TEPID",
+      "clue": "Lukewarm",
+      "explanation": "Tepid means slightly warm."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "DEW",
+      "clue": "Morning moisture",
+      "explanation": "Dew forms on grass overnight."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "TENSION",
+      "clue": "Strain",
+      "explanation": "Tension is tightness."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "OWE",
+      "clue": "Be in debt",
+      "explanation": "To owe is to have to pay."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "NOW",
+      "clue": "At once",
+      "explanation": "Now means at this moment."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ERODE",
+      "clue": "Wear away slowly, like a cliff",
+      "explanation": "To erode is to be gradually worn away by wind or water."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "TWO",
+      "clue": "Pair",
+      "explanation": "Two is one plus one."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "STEW",
+      "clue": "Casserole",
+      "explanation": "A stew is slow-cooked meat and vegetables."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "SEW",
+      "clue": "Stitch",
+      "explanation": "To sew is to join fabric with a needle and thread."
+    }
+  ]
+}

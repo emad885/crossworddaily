@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-20-easy",
+  "title": "Easy · Monday 20 December 2027",
+  "date": "2027-12-20",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AND#",
+    "FLORA",
+    "APTER",
+    "THESE",
+    "#ADS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALPHA",
+      "clue": "Greek A",
+      "explanation": "Alpha is the first Greek letter."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NOTED",
+      "clue": "Famous",
+      "explanation": "Noted means well known."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DRESS",
+      "clue": "Frock",
+      "explanation": "A dress is a garment."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "FLORA",
+      "clue": "Plants",
+      "explanation": "Flora is plant life."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "FAT",
+      "clue": "Plump",
+      "explanation": "Fat means chubby."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "APTER",
+      "clue": "More fitting",
+      "explanation": "Apter means more apt."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "THESE",
+      "clue": "Those here",
+      "explanation": "These refers to nearby things."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials, for short",
+      "explanation": "Ads is short for advertisements."
+    }
+  ]
+}

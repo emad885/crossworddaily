@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-17-hard",
+  "title": "Hard · Wednesday 17 November 2027",
+  "date": "2027-11-17",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "CASTE##LESSER",
+    "ACORNS#ORANGE",
+    "NOBODY#ARMORS",
+    "#NET#SON#POET",
+    "SIR#ITS##APT#",
+    "ATE#DEMEAN###",
+    "WED#EMOJI#SHE",
+    "###TASTED#WAY",
+    "#LAW##ICE#ERE",
+    "WILE#ACT#LED#",
+    "ANGLED#EDITED",
+    "LEAVED#DOMINO",
+    "KNEELS##GEESE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CASTE",
+      "clue": "Social class",
+      "explanation": "A caste is a hereditary social class."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CAN",
+      "clue": "Tin for soup",
+      "explanation": "A can is a sealed metal container."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ACONITE",
+      "clue": "Monkshood",
+      "explanation": "Aconite is a poisonous plant."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "SOBERED",
+      "clue": "Grew serious",
+      "explanation": "Sobered means made serious."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TROT",
+      "clue": "Jog",
+      "explanation": "To trot is to move at a jog."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "LESSER",
+      "clue": "Minor",
+      "explanation": "Lesser means smaller or less important."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "LOAN",
+      "clue": "Advance",
+      "explanation": "A loan is money lent."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SAMPAN",
+      "clue": "Chinese boat",
+      "explanation": "A sampan is a small skiff."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SNOOP",
+      "clue": "Pry",
+      "explanation": "To snoop is to nose around."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "EGRET",
+      "clue": "White wading bird",
+      "explanation": "An egret is a heron with white plumes."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "REST",
+      "clue": "Take a break",
+      "explanation": "To rest is to relax or stop working."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ACORNS",
+      "clue": "Oak nuts",
+      "explanation": "Acorns are oak seeds."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "SYSTEMS",
+      "clue": "Networks",
+      "explanation": "Systems are sets of connected parts."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ORANGE",
+      "clue": "Citrus fruit",
+      "explanation": "An orange is a citrus fruit and a colour."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "NOBODY",
+      "clue": "Nonentity",
+      "explanation": "A nobody is unimportant."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ARMORS",
+      "clue": "Suits of mail",
+      "explanation": "Armors protect."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SON",
+      "clue": "Male child",
+      "explanation": "A son is someone's male child."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "OSMOTIC",
+      "clue": "Of diffusion through membranes",
+      "explanation": "Osmotic relates to osmosis."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "POET",
+      "clue": "Wordsworth, for one",
+      "explanation": "A poet writes poems."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "SIR",
+      "clue": "Knight's title",
+      "explanation": "Sir is the title of a knight."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "SAW",
+      "clue": "Carpenter's cutter",
+      "explanation": "A saw cuts wood; saw is also the past of see."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "DEMEAN",
+      "clue": "Belittle",
+      "explanation": "To demean is to degrade."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "EJECTED",
+      "clue": "Thrown out",
+      "explanation": "Ejected means expelled."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "AIDE",
+      "clue": "Assistant to an official",
+      "explanation": "An aide helps a person in an important job."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "WED",
+      "clue": "Tie the knot",
+      "explanation": "To wed is to marry."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "EMOJI",
+      "clue": "Smiley in a text",
+      "explanation": "An emoji is a small digital icon."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "SWEETIE",
+      "clue": "Darling",
+      "explanation": "Sweetie is a term of endearment."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "HARDENS",
+      "clue": "Toughens",
+      "explanation": "To harden is to set."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "TASTED",
+      "clue": "Sampled",
+      "explanation": "Tasted means tried food."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "TWELVE",
+      "clue": "Dozen",
+      "explanation": "Twelve is 12."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "WAY",
+      "clue": "Route",
+      "explanation": "A way is a path or method."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "LAW",
+      "clue": "Rule of the land",
+      "explanation": "A law is a rule made by a government."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "LINEN",
+      "clue": "Sheets",
+      "explanation": "Linen is cloth, or bedding."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "ALGAE",
+      "clue": "Pond scum",
+      "explanation": "Algae are simple plants that grow in water, like seaweed and pond scum."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "WILE",
+      "clue": "Ruse",
+      "explanation": "A wile is a trick."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "WALK",
+      "clue": "Stroll",
+      "explanation": "A walk is a ramble."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ADDS",
+      "clue": "Tots up",
+      "explanation": "To add is to combine numbers."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "LIME",
+      "clue": "Citrus fruit",
+      "explanation": "A lime is green."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "ANGLED",
+      "clue": "Fished",
+      "explanation": "Angled means fished, or tilted."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "EDITED",
+      "clue": "Revised",
+      "explanation": "Edited means corrected or changed."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "DOG",
+      "clue": "Man's best friend",
+      "explanation": "The dog is a loyal pet."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "LEAVED",
+      "clue": "Leafy",
+      "explanation": "Leaved means having leaves."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "DOMINO",
+      "clue": "Spotted tile",
+      "explanation": "A domino has dots."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "KNEELS",
+      "clue": "Genuflects",
+      "explanation": "To kneel is to go down on one knee."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "GEESE",
+      "clue": "Honking birds in a V",
+      "explanation": "Geese are large water birds that often fly in a V shape."
+    }
+  ]
+}

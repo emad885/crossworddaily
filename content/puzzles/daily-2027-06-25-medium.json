@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-25-medium",
+  "title": "Medium · Friday 25 June 2027",
+  "date": "2027-06-25",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ANY##FAR",
+    "FRIED#RYE",
+    "RECTIFIED",
+    "YAK#GIGS#",
+    "##NORTH##",
+    "#CANE#TWO",
+    "HOMESTEAD",
+    "ALE#SENSE",
+    "GAS##ASH#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NICKNAMES",
+      "clue": "Pet names",
+      "explanation": "Nicknames are informal names."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "FAR",
+      "clue": "Distant",
+      "explanation": "Far means a long way away."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "FRIGHTENS",
+      "clue": "Scares",
+      "explanation": "To frighten is to alarm."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AYES",
+      "clue": "Yes votes",
+      "explanation": "Ayes are votes in favour."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "FRIED",
+      "clue": "Cooked in oil",
+      "explanation": "Fried food is cooked in hot fat or oil."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "FRY",
+      "clue": "Cook in hot oil",
+      "explanation": "To fry is to cook food in hot fat or oil."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "DIGRESS",
+      "clue": "Wander off topic",
+      "explanation": "To digress is to stray from the main subject."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "RECTIFIED",
+      "clue": "Put right",
+      "explanation": "Rectified means corrected."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "FIT",
+      "clue": "In good shape",
+      "explanation": "Someone who is fit is healthy and in good physical condition."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "YAK",
+      "clue": "Shaggy Tibetan ox",
+      "explanation": "A yak is a long-haired ox of the Himalayas."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "GIGS",
+      "clue": "Concerts",
+      "explanation": "Gigs are live performances."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "NORTH",
+      "clue": "Compass point",
+      "explanation": "North is the direction of the North Pole."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "CANE",
+      "clue": "Walking stick",
+      "explanation": "A cane is a stick for walking; also a stem like sugar cane."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "COLA",
+      "clue": "Fizzy drink",
+      "explanation": "Cola is a soft drink."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "TWO",
+      "clue": "Pair",
+      "explanation": "Two is one plus one."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "WASH",
+      "clue": "Clean",
+      "explanation": "To wash is to clean."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "HOMESTEAD",
+      "clue": "Farmhouse",
+      "explanation": "A homestead is a farm and house."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "HAG",
+      "clue": "Witch in a fairy tale",
+      "explanation": "A hag is an ugly old woman in stories."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "SENSE",
+      "clue": "Sight or touch",
+      "explanation": "The senses are sight, hearing, smell, taste and touch."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    }
+  ]
+}

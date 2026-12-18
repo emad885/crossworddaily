@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-09-easy",
+  "title": "Easy · Tuesday 9 November 2027",
+  "date": "2027-11-09",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BID#",
+    "MEDIA",
+    "ALERT",
+    "PLATE",
+    "#SLY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BID",
+      "clue": "Offer at an auction",
+      "explanation": "A bid is an offer of a price."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BELLS",
+      "clue": "Church ringers",
+      "explanation": "Bells ring."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IDEAL",
+      "clue": "Perfect",
+      "explanation": "Ideal means best possible."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DIRTY",
+      "clue": "Grubby",
+      "explanation": "Dirty means unclean."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "MEDIA",
+      "clue": "Press and TV",
+      "explanation": "The media are news outlets."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MAP",
+      "clue": "Atlas page",
+      "explanation": "A map shows the layout of an area."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had a meal",
+      "explanation": "Ate is the past tense of eat."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ALERT",
+      "clue": "Watchful",
+      "explanation": "Alert means wide awake."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PLATE",
+      "clue": "Dish",
+      "explanation": "A plate holds food."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning",
+      "explanation": "Sly means clever in a sneaky way, like a fox."
+    }
+  ]
+}

@@ -6,238 +6,238 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#WAS##COW",
-    "FINAL#HUE",
-    "ERADICATE",
-    "EEL#ERR##",
-    "#DYE#YAM#",
-    "##ZAP#COO",
-    "INITIATOR",
-    "CAN#THESE",
-    "EGG##ARE#"
+    "#AGO#WIN#",
+    "ORAL#ARIA",
+    "RENDERING",
+    "EAGER#SEE",
+    "###RUN###",
+    "AIR#PASTA",
+    "PRACTICED",
+    "TOGA#VANS",
+    "#NET#END#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "WAS",
+      "answer": "AGO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "WIRED",
+      "answer": "AREA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ANALYZING",
+      "answer": "GANG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "SAD",
+      "answer": "OLDER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "COW",
+      "answer": "WIN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "CHARACTER",
+      "answer": "WAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "OUT",
+      "answer": "IRIS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "WEE",
+      "answer": "NINE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "FINAL",
+      "answer": "ORAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
-      "direction": "DOWN",
-      "answer": "FEE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 8,
-      "direction": "DOWN",
-      "answer": "LIE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 9,
-      "direction": "ACROSS",
-      "answer": "HUE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 10,
-      "direction": "ACROSS",
-      "answer": "ERADICATE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 11,
-      "direction": "DOWN",
-      "answer": "CRY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 12,
-      "direction": "ACROSS",
-      "answer": "EEL",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 13,
-      "direction": "ACROSS",
-      "answer": "ERR",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 14,
-      "direction": "ACROSS",
-      "answer": "DYE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 15,
-      "direction": "DOWN",
-      "answer": "EAT",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 16,
-      "direction": "ACROSS",
-      "answer": "YAM",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 17,
-      "direction": "DOWN",
-      "answer": "MOOSE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 18,
-      "direction": "ACROSS",
-      "answer": "ZAP",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 19,
-      "direction": "DOWN",
-      "answer": "PIT",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 20,
-      "direction": "ACROSS",
-      "answer": "COO",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 21,
       "direction": "DOWN",
       "answer": "ORE",
       "clue": "",
       "explanation": ""
     },
     {
-      "number": 22,
+      "number": 8,
       "direction": "ACROSS",
-      "answer": "INITIATOR",
+      "answer": "ARIA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "RENDERING",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ERUPT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "EAGER",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "RUN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "NAIVE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "IRON",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "RAGE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "PASTA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "SCAN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "TEND",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "ICE",
+      "answer": "ADS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
-      "direction": "DOWN",
-      "answer": "NAG",
+      "direction": "ACROSS",
+      "answer": "PRACTICED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "DOWN",
-      "answer": "AHA",
+      "answer": "CAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "CAN",
+      "answer": "TOGA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "THESE",
+      "answer": "VANS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 27,
       "direction": "ACROSS",
-      "answer": "EGG",
+      "answer": "NET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 28,
       "direction": "ACROSS",
-      "answer": "ARE",
+      "answer": "END",
       "clue": "",
       "explanation": ""
     }

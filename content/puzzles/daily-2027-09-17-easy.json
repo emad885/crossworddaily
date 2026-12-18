@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-17-easy",
+  "title": "Easy · Friday 17 September 2027",
+  "date": "2027-09-17",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BUT#",
+    "TENOR",
+    "ELITE",
+    "NOTED",
+    "#WED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BUT",
+      "clue": "However",
+      "explanation": "But joins two contrasting ideas."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BELOW",
+      "clue": "Underneath",
+      "explanation": "Below means lower than or under."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "UNITE",
+      "clue": "Join together",
+      "explanation": "To unite is to come together."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TOTED",
+      "clue": "Carried",
+      "explanation": "Toted means lugged."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "TENOR",
+      "clue": "High male voice",
+      "explanation": "A tenor sings above a baritone."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TEN",
+      "clue": "Number of fingers",
+      "explanation": "Most people have ten fingers."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ELITE",
+      "clue": "The very best group",
+      "explanation": "The elite are the most skilled or powerful members of a group."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "NOTED",
+      "clue": "Famous",
+      "explanation": "Noted means well known."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "WED",
+      "clue": "Marry",
+      "explanation": "To wed is to marry."
+    }
+  ]
+}

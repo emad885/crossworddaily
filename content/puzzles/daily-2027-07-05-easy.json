@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-05-easy",
+  "title": "Easy · Monday 5 July 2027",
+  "date": "2027-07-05",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "CAN##",
+    "LIONS",
+    "ADMIT",
+    "PEACE",
+    "##DEW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CAN",
+      "clue": "Tin",
+      "explanation": "A can is a metal container."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CLAP",
+      "clue": "Applaud",
+      "explanation": "To clap is to strike your hands together."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AIDE",
+      "clue": "Assistant",
+      "explanation": "An aide helps."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NOMAD",
+      "clue": "Wanderer",
+      "explanation": "A nomad has no fixed home."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "LIONS",
+      "clue": "Kings of the jungle",
+      "explanation": "Lions are big cats."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "NICE",
+      "clue": "Pleasant",
+      "explanation": "Nice means kind."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "STEW",
+      "clue": "Slow-cooked dish",
+      "explanation": "A stew simmers for hours."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ADMIT",
+      "clue": "Confess",
+      "explanation": "To admit is to agree something is true, or to let in."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "PEACE",
+      "clue": "Calm",
+      "explanation": "Peace is quiet."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "DEW",
+      "clue": "Morning moisture on grass",
+      "explanation": "Dew is water droplets that form on cool surfaces overnight."
+    }
+  ]
+}

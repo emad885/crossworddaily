@@ -6,238 +6,210 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#BIT##VOW",
-    "#OMIT#IRE",
-    "HOBNOBBED",
-    "USE#OUR##",
-    "ETCH#SAME",
-    "##ION#TAG",
-    "HALTERING",
-    "EYE#TONG#",
-    "YES##EGO#"
+    "OPTS##ALL",
+    "FOOT##BOO",
+    "FRUITIEST",
+    "SERPENTS#",
+    "###END###",
+    "#BANDIEST",
+    "LANDSCAPE",
+    "EKE##EVEN",
+    "DEW##SEWS"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "BIT",
+      "answer": "OPTS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "BOOST",
+      "answer": "OFFS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "IMBECILES",
+      "answer": "PORE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "TIN",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "VOW",
+      "answer": "TOUR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "VIBRATING",
+      "answer": "STIPEND",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ALL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ORE",
+      "answer": "ABET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "WED",
+      "answer": "LOSS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
-      "direction": "ACROSS",
-      "answer": "OMIT",
+      "direction": "DOWN",
+      "answer": "LOT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
-      "direction": "DOWN",
-      "answer": "TOO",
+      "direction": "ACROSS",
+      "answer": "FOOT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "IRE",
+      "answer": "BOO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "HOBNOBBED",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 10,
-      "direction": "DOWN",
-      "answer": "HUE",
+      "answer": "FRUITIEST",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "BUS",
+      "answer": "TENDS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
-      "direction": "ACROSS",
-      "answer": "USE",
+      "direction": "DOWN",
+      "answer": "INDICES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "OUR",
+      "answer": "SERPENTS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "ETCH",
+      "answer": "END",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "BANDIEST",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "HOT",
+      "answer": "BAKE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
-      "direction": "ACROSS",
-      "answer": "SAME",
+      "direction": "DOWN",
+      "answer": "ANEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "MANGO",
+      "answer": "EAVE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "EGG",
+      "answer": "SPEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
+      "direction": "DOWN",
+      "answer": "TENS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 20,
       "direction": "ACROSS",
-      "answer": "ION",
+      "answer": "LANDSCAPE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "NET",
+      "answer": "LED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "ACROSS",
-      "answer": "TAG",
+      "answer": "EKE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "HALTERING",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 22,
-      "direction": "DOWN",
-      "answer": "HEY",
+      "answer": "EVEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
-      "direction": "DOWN",
-      "answer": "AYE",
+      "direction": "ACROSS",
+      "answer": "DEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
-      "direction": "DOWN",
-      "answer": "ROE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 25,
       "direction": "ACROSS",
-      "answer": "EYE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "TONG",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 27,
-      "direction": "ACROSS",
-      "answer": "YES",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 28,
-      "direction": "ACROSS",
-      "answer": "EGO",
+      "answer": "SEWS",
       "clue": "",
       "explanation": ""
     }

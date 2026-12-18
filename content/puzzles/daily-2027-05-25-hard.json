@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-25-hard",
+  "title": "Hard · Tuesday 25 May 2027",
+  "date": "2027-05-25",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BAD#LAWS#FIE",
+    "SEMI#ACRIMONY",
+    "AGED#NUISANCE",
+    "TIN#EDIT#NTH#",
+    "INDEX#THE####",
+    "ANIME#YEA#PAS",
+    "TENOR###GRANT",
+    "ERG#TIE#LARGE",
+    "####SAY#ENTER",
+    "#SIR#MELT#ERE",
+    "SOCIABLE#TRIO",
+    "TROPHIES#URNS",
+    "YEN#ACTS#BEG#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAD",
+      "clue": "Like a rotten apple",
+      "explanation": "Bad means poor or spoiled."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BEGINNER",
+      "clue": "Novice",
+      "explanation": "A beginner is new."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AMENDING",
+      "clue": "Revising",
+      "explanation": "Amending means altering."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DID",
+      "clue": "Performed",
+      "explanation": "Did is the past tense of do."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "LAWS",
+      "clue": "Statutes",
+      "explanation": "Laws are rules."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "LAND",
+      "clue": "Terrain",
+      "explanation": "Land is ground."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ACUITY",
+      "clue": "Sharpness",
+      "explanation": "Acuity is keenness of thought or vision."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "WRITHE",
+      "clue": "Squirm",
+      "explanation": "To writhe is to twist."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SIS",
+      "clue": "Bro's sibling",
+      "explanation": "Sis is short for sister."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "FIE",
+      "clue": "\"For shame!\"",
+      "explanation": "Fie is an old cry of disapproval."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "FONT",
+      "clue": "Typeface",
+      "explanation": "A font is a style of type; also a baptism basin."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "INCH",
+      "clue": "Creep forward",
+      "explanation": "To inch is to move slowly; an inch is about 2.5 cm."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "SEMI",
+      "clue": "Kind of detached house",
+      "explanation": "A semi is a semi-detached house, or a semi-final."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "SATIATE",
+      "clue": "Fill up",
+      "explanation": "To satiate is to satisfy fully."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ACRIMONY",
+      "clue": "Bitterness",
+      "explanation": "Acrimony is ill feeling."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "MAN",
+      "clue": "Crew",
+      "explanation": "To man is to staff."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "AGED",
+      "clue": "Grew older",
+      "explanation": "To have aged is to have become older."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "NUISANCE",
+      "clue": "Pest",
+      "explanation": "A nuisance is an annoyance."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "TIN",
+      "clue": "Can",
+      "explanation": "Tin is a metal and a food container."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "EDIT",
+      "clue": "Cut, perhaps",
+      "explanation": "To edit is to revise."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "EXERTS",
+      "clue": "Applies",
+      "explanation": "To exert is to apply force."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "NTH",
+      "clue": "Utmost degree",
+      "explanation": "To the nth means to the utmost."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "INDEX",
+      "clue": "Back-of-book list",
+      "explanation": "An index lists topics."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "EAGLET",
+      "clue": "Young raptor",
+      "explanation": "An eaglet is a baby eagle."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ANIME",
+      "clue": "Japanese cartoon style",
+      "explanation": "Anime is Japanese animation."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "YEA",
+      "clue": "Yes vote",
+      "explanation": "Yea is an old word for yes."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "PAS",
+      "clue": "Ballet step",
+      "explanation": "A pas is a step in ballet, as in pas de deux."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "PARTERRE",
+      "clue": "Formal garden",
+      "explanation": "A parterre has patterned beds."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ANGERING",
+      "clue": "Infuriating",
+      "explanation": "Angering means making angry."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "STEREOS",
+      "clue": "Hi-fis",
+      "explanation": "Stereos play music."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "TENOR",
+      "clue": "High male voice",
+      "explanation": "A tenor is a high male singing voice."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "GRANT",
+      "clue": "Award",
+      "explanation": "A grant is funding."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "RAN",
+      "clue": "Sprinted",
+      "explanation": "Ran is the past tense of run."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "IAMBIC",
+      "clue": "In short-long metre",
+      "explanation": "Iambic verse alternates stresses."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "EYELET",
+      "clue": "Lace hole",
+      "explanation": "An eyelet is a small hole."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "LARGE",
+      "clue": "Big",
+      "explanation": "Large means sizeable."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "SAY",
+      "clue": "Speak",
+      "explanation": "To say is to utter words."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ENTER",
+      "clue": "Go in",
+      "explanation": "To enter is to come or go into a place."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "SIR",
+      "clue": "Knight's title",
+      "explanation": "Sir is the title of a knight."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "SORE",
+      "clue": "Aching",
+      "explanation": "Sore means painful."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ICON",
+      "clue": "Desktop symbol",
+      "explanation": "An icon is a small image, or a famous figure."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "RIP",
+      "clue": "Tear",
+      "explanation": "To rip is to tear quickly."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "MELT",
+      "clue": "Thaw",
+      "explanation": "To melt is to turn from solid to liquid."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "LESS",
+      "clue": "Fewer",
+      "explanation": "Less means a smaller amount."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "SOCIABLE",
+      "clue": "Friendly",
+      "explanation": "Sociable means outgoing."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "TRIO",
+      "clue": "Three musicians",
+      "explanation": "A trio is a group of three."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "TUB",
+      "clue": "Bath, or ice cream container",
+      "explanation": "A tub is an open container, such as a bathtub."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "TROPHIES",
+      "clue": "Cups",
+      "explanation": "Trophies are prizes."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "URNS",
+      "clue": "Tea dispensers",
+      "explanation": "Urns are large vessels."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "YEN",
+      "clue": "Japanese currency",
+      "explanation": "The yen is Japan's currency; a yen is also a longing."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "BEG",
+      "clue": "Plead, like a dog for treats",
+      "explanation": "To beg is to ask for something earnestly."
+    }
+  ]
+}

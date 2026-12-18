@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-26-easy",
+  "title": "Easy · Monday 26 July 2027",
+  "date": "2027-07-26",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "HAIR#",
+    "EDGE#",
+    "ROLES",
+    "#RODE",
+    "#NOSE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HAIR",
+      "clue": "Locks",
+      "explanation": "Hair grows on your head."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her refers to a woman or girl already mentioned."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ADORN",
+      "clue": "Decorate",
+      "explanation": "To adorn is to make something prettier with decorations."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "IGLOO",
+      "clue": "Snow house",
+      "explanation": "An igloo is built of snow."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "REEDS",
+      "clue": "Water plants",
+      "explanation": "Reeds grow by rivers."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ROLES",
+      "clue": "Parts",
+      "explanation": "Roles are characters."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RODE",
+      "clue": "Travelled by horse",
+      "explanation": "Rode is the past of ride."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "NOSE",
+      "clue": "Smelling organ",
+      "explanation": "Your nose is for smelling and breathing."
+    }
+  ]
+}

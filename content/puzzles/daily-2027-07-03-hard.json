@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-03-hard",
+  "title": "Hard · Saturday 3 July 2027",
+  "date": "2027-07-03",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AIR#APES#SCAD",
+    "IRE#SITU#HUGE",
+    "DAM#HEAP#OPEN",
+    "#SABER#POP###",
+    "ACRID#DOUSING",
+    "LIRA##ERR#DUO",
+    "IBIS#ACT#VETO",
+    "ALE#AGO##EARS",
+    "SEDATER#BELIE",
+    "###MEN#MERIT#",
+    "INTO#DIES#ZIP",
+    "TEEN#ALSO#EVE",
+    "STAG#SLAM#SET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AID",
+      "clue": "Relief",
+      "explanation": "Aid is help, especially for people in need."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IRASCIBLE",
+      "clue": "Short-tempered",
+      "explanation": "Irascible means irritable."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "REMARRIED",
+      "clue": "Wed again",
+      "explanation": "To remarry is to marry again."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "APES",
+      "clue": "Copycats",
+      "explanation": "To ape is to imitate; apes are primates."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ASHED",
+      "clue": "Tapped, as a cigar",
+      "explanation": "Ashed means let ash fall off."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "PIER",
+      "clue": "Seaside jetty",
+      "explanation": "A pier juts out to sea."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SUPPORT",
+      "clue": "Back",
+      "explanation": "To support is to uphold."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SCAD",
+      "clue": "Large amount",
+      "explanation": "A scad is a lot (usually scads)."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SHOPS",
+      "clue": "Stores",
+      "explanation": "Shops sell goods."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "CUP",
+      "clue": "Trophy",
+      "explanation": "A cup is a drinking vessel or a trophy."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "SITU",
+      "clue": "In ___ (in place)",
+      "explanation": "Situ means site."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "HUGE",
+      "clue": "Enormous",
+      "explanation": "Huge means very large."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "DAM",
+      "clue": "Beaver's barrier",
+      "explanation": "A dam holds back water."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "HEAP",
+      "clue": "Pile",
+      "explanation": "A heap is a mound."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "OPEN",
+      "clue": "Candid",
+      "explanation": "Open means not shut, or frank."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SABER",
+      "clue": "Sword, in the US",
+      "explanation": "A saber is a curved sword."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "BIAS",
+      "clue": "Unfair leaning",
+      "explanation": "Bias is a tendency to favour one side."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "POP",
+      "clue": "Fizzy drink, or burst",
+      "explanation": "Pop is a soft drink, a music style, or a burst."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "OUR",
+      "clue": "Belonging to us",
+      "explanation": "OUR means belonging to us."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ACRID",
+      "clue": "Bitter, like smoke",
+      "explanation": "Acrid means sharp and unpleasant."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ALIAS",
+      "clue": "False name",
+      "explanation": "An alias is a name someone uses instead of their own."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "DOUSING",
+      "clue": "Drenching",
+      "explanation": "Dousing means soaking."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "DECOR",
+      "clue": "Furnishings",
+      "explanation": "Decor is interior design."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "IDEALIZES",
+      "clue": "Romanticises",
+      "explanation": "To idealize is to glorify."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "NUTRITIVE",
+      "clue": "Nourishing",
+      "explanation": "Nutritive means providing nutrients."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "GOOSE",
+      "clue": "Honker",
+      "explanation": "A goose is a waterbird."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "LIRA",
+      "clue": "Turkish currency",
+      "explanation": "The lira is the currency of Turkey."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "DUO",
+      "clue": "Pair of performers",
+      "explanation": "A duo is two people together."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "IBIS",
+      "clue": "Sacred bird of Egypt",
+      "explanation": "The ibis was revered in ancient Egypt."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "AGENDAS",
+      "clue": "Hidden motives, sometimes",
+      "explanation": "Agendas are plans, sometimes secret ones."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "VETO",
+      "clue": "Block",
+      "explanation": "A veto rejects a decision."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "VEER",
+      "clue": "Swerve",
+      "explanation": "To veer is to change direction suddenly."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "EARS",
+      "clue": "Corn heads",
+      "explanation": "Ears are for hearing, or cereal spikes."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "SEDATER",
+      "clue": "More staid",
+      "explanation": "Sedater means calmer."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "AMONG",
+      "clue": "Amid",
+      "explanation": "Among means in the middle of or part of a group."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "BELIE",
+      "clue": "Contradict",
+      "explanation": "To belie is to give a false idea of."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "BESOM",
+      "clue": "Twig broom",
+      "explanation": "A besom is a broom made of twigs."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "MERIT",
+      "clue": "Deserve",
+      "explanation": "To merit is to be worthy of."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "MESA",
+      "clue": "Flat-topped hill",
+      "explanation": "A mesa is a hill with a flat top."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "DIES",
+      "clue": "Metal-stamping tools",
+      "explanation": "Dies are tools used to cut or shape metal; to die is also to stop living."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ZIP",
+      "clue": "Fastener",
+      "explanation": "A zip closes clothes."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "PET",
+      "clue": "Hamster or goldfish",
+      "explanation": "A pet is an animal kept for company."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "TEEN",
+      "clue": "Adolescent",
+      "explanation": "A teen is aged 13 to 19."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ALSO",
+      "clue": "In addition",
+      "explanation": "Also means as well."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "EVE",
+      "clue": "Night before a holiday",
+      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "STAG",
+      "clue": "Buck",
+      "explanation": "A stag is a male deer."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "SLAM",
+      "clue": "Bang",
+      "explanation": "To slam is to shut hard."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    }
+  ]
+}

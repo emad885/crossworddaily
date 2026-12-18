@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-01-easy",
+  "title": "Easy · Sunday 1 August 2027",
+  "date": "2027-08-01",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BUS#",
+    "PENAL",
+    "ALIVE",
+    "NOTED",
+    "#WED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BUS",
+      "clue": "Vehicle with a route",
+      "explanation": "A bus carries passengers along a fixed route."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BELOW",
+      "clue": "Underneath",
+      "explanation": "Below means lower than or under."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "UNITE",
+      "clue": "Join together",
+      "explanation": "To unite is to come together."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "SAVED",
+      "clue": "Rescued",
+      "explanation": "Saved means kept safe."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PENAL",
+      "clue": "Of punishment",
+      "explanation": "Penal relates to punishment, as in penal code."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PAN",
+      "clue": "Frying ___",
+      "explanation": "A pan is a cooking vessel."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Guided",
+      "explanation": "Led is the past of lead."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ALIVE",
+      "clue": "Living, not dead",
+      "explanation": "Something alive is living."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "NOTED",
+      "clue": "Famous",
+      "explanation": "Noted means well known."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "WED",
+      "clue": "Marry",
+      "explanation": "To wed is to marry."
+    }
+  ]
+}

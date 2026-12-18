@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-20-easy",
+  "title": "Easy · Wednesday 20 October 2027",
+  "date": "2027-10-20",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ATE#",
+    "ALONG",
+    "CONDO",
+    "TONED",
+    "#FED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had a meal",
+      "explanation": "Ate is the past tense of eat."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALOOF",
+      "clue": "Cool and distant",
+      "explanation": "Aloof means unfriendly and reserved."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TONNE",
+      "clue": "Metric ton",
+      "explanation": "A tonne is 1,000 kg."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ENDED",
+      "clue": "Finished",
+      "explanation": "Ended is the past tense of end."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ALONG",
+      "clue": "Forward",
+      "explanation": "Along means onward, or beside."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GOD",
+      "clue": "Zeus, for one",
+      "explanation": "Zeus was the king of the Greek gods."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "CONDO",
+      "clue": "Apartment, in the US",
+      "explanation": "A condo (condominium) is an apartment that the resident owns."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TONED",
+      "clue": "Fit",
+      "explanation": "Toned means firm."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "FED",
+      "clue": "Gave food to",
+      "explanation": "Fed is the past tense of feed."
+    }
+  ]
+}

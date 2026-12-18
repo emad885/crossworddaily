@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-21-hard",
+  "title": "Hard · Wednesday 21 July 2027",
+  "date": "2027-07-21",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "TRUFFLE#SHAHS",
+    "HONORED#AERIE",
+    "ESSAYED#LATTE",
+    "SEEM##YEAR###",
+    "ESTER##ADDICT",
+    "###DEALS##TAR",
+    "AHA#DWEEB#STY",
+    "RUG##IDLES###",
+    "CHOSEN##TEPID",
+    "###CAGE##CANE",
+    "TIERS#VETERAN",
+    "ALGAE#EVIDENT",
+    "PLOPS#RECEDES"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "TRUFFLE",
+      "clue": "Chocolate or fungus",
+      "explanation": "A truffle is a sweet or a fungus."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "THESE",
+      "clue": "Those, but closer",
+      "explanation": "These refers to things near you."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROSES",
+      "clue": "Thorny flowers",
+      "explanation": "Roses are blooms."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "UNSET",
+      "clue": "Not yet firm, like jelly",
+      "explanation": "Unset means not solidified."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "FOAMED",
+      "clue": "Frothed",
+      "explanation": "Foamed means formed bubbles."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "FRY",
+      "clue": "Cook in hot oil",
+      "explanation": "To fry is to cook food in hot fat or oil."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "EDDY",
+      "clue": "Little whirlpool",
+      "explanation": "An eddy is a circular current of water."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SHAHS",
+      "clue": "Old Persian kings",
+      "explanation": "Shahs ruled Iran."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SALAD",
+      "clue": "Greens",
+      "explanation": "A salad has raw vegetables."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "HEARD",
+      "clue": "Listened",
+      "explanation": "Heard is the past of hear."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "HIT",
+      "clue": "Chart-topper",
+      "explanation": "A hit is a successful song, film or show."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "HONORED",
+      "clue": "Respected, in the US",
+      "explanation": "Honored means shown respect."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "AERIE",
+      "clue": "Eyrie, in the US",
+      "explanation": "An aerie is an eagle's nest high up."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ESSAYED",
+      "clue": "Attempted",
+      "explanation": "Essayed means tried."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "LATTE",
+      "clue": "Milky coffee",
+      "explanation": "A latte is espresso with milk."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "SEEM",
+      "clue": "Appear",
+      "explanation": "To seem is to appear."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "YEAR",
+      "clue": "365 days",
+      "explanation": "A year has 365 days (366 in a leap year)."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "EASEL",
+      "clue": "Painter's stand",
+      "explanation": "An easel holds a canvas while an artist paints."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ESTER",
+      "clue": "Fruity-smelling compound",
+      "explanation": "An ester is a chemical compound, often with a fruity smell."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ADDICT",
+      "clue": "Devotee",
+      "explanation": "An addict is dependent, or a fan."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "CAT",
+      "clue": "Purring pet",
+      "explanation": "A cat is a small furry pet."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "DEALS",
+      "clue": "Hands out cards",
+      "explanation": "Deals are bargains, or distributes cards."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "AWING",
+      "clue": "Impressing",
+      "explanation": "Awing means filling with awe."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "TAR",
+      "clue": "Sticky black road material",
+      "explanation": "Tar is a thick, black, sticky substance used to surface roads."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ARC",
+      "clue": "Curved line",
+      "explanation": "An arc is part of the curve of a circle."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "HUH",
+      "clue": "\"Pardon?\"",
+      "explanation": "Huh expresses confusion or surprise."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "DWEEB",
+      "clue": "Nerd",
+      "explanation": "A dweeb is a dull or awkward person."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "BET",
+      "clue": "Wager",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "RUG",
+      "clue": "Small carpet",
+      "explanation": "A rug covers part of a floor."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "IDLES",
+      "clue": "Ticks over",
+      "explanation": "To idle is to run slowly."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "SECEDE",
+      "clue": "Break away",
+      "explanation": "To secede is to withdraw."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "CHOSEN",
+      "clue": "Selected",
+      "explanation": "Chosen means picked."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "SCRAP",
+      "clue": "Fight",
+      "explanation": "A scrap is a fight, or a fragment."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "EASES",
+      "clue": "Relieves",
+      "explanation": "To ease is to soothe."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "TEPID",
+      "clue": "Lukewarm",
+      "explanation": "Tepid means slightly warm."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "PARED",
+      "clue": "Trimmed",
+      "explanation": "Pared means cut back."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "INANE",
+      "clue": "Silly",
+      "explanation": "Inane means senseless."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "DENTS",
+      "clue": "Hollows in a car",
+      "explanation": "Dents are small hollows from impacts."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "CAGE",
+      "clue": "Lock up",
+      "explanation": "A cage is an enclosure of bars."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "EVER",
+      "clue": "At any time",
+      "explanation": "Ever means at any time."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "CANE",
+      "clue": "Walking stick",
+      "explanation": "A cane is a stick for walking; also a stem like sugar cane."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "TIERS",
+      "clue": "Layers",
+      "explanation": "Tiers are levels."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "TAP",
+      "clue": "Faucet",
+      "explanation": "A tap controls water flow; to tap is to knock lightly."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 51,
+      "direction": "DOWN",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "VETERAN",
+      "clue": "Old hand",
+      "explanation": "A veteran is experienced."
+    },
+    {
+      "number": 53,
+      "direction": "DOWN",
+      "answer": "EVE",
+      "clue": "Night before a holiday",
+      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
+    },
+    {
+      "number": 54,
+      "direction": "DOWN",
+      "answer": "TIC",
+      "clue": "Twitch",
+      "explanation": "A tic is an involuntary movement."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "ALGAE",
+      "clue": "Pond scum",
+      "explanation": "Algae are simple plants that grow in water, like seaweed and pond scum."
+    },
+    {
+      "number": 56,
+      "direction": "ACROSS",
+      "answer": "EVIDENT",
+      "clue": "Obvious",
+      "explanation": "Evident means clear to see."
+    },
+    {
+      "number": 57,
+      "direction": "ACROSS",
+      "answer": "PLOPS",
+      "clue": "Splashes",
+      "explanation": "Plops are soft drops."
+    },
+    {
+      "number": 58,
+      "direction": "ACROSS",
+      "answer": "RECEDES",
+      "clue": "Ebbs",
+      "explanation": "To recede is to move back."
+    }
+  ]
+}

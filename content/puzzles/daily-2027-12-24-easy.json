@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-24-easy",
+  "title": "Easy · Friday 24 December 2027",
+  "date": "2027-12-24",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "BIT##",
+    "EDITS",
+    "GENRE",
+    "SATIN",
+    "##SOD"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BIT",
+      "clue": "Small piece",
+      "explanation": "A bit is a little."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BEGS",
+      "clue": "Pleads",
+      "explanation": "To beg is to plead."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Thought or plan",
+      "explanation": "An idea is a thought or suggestion."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TINTS",
+      "clue": "Shades",
+      "explanation": "Tints are hues."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "EDITS",
+      "clue": "Corrects",
+      "explanation": "To edit is to change and improve writing."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TRIO",
+      "clue": "Group of three",
+      "explanation": "A trio is a group of three people or things."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SEND",
+      "clue": "Post, as a letter",
+      "explanation": "To send is to make something go somewhere."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "GENRE",
+      "clue": "Kind of art",
+      "explanation": "A genre is a category."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SATIN",
+      "clue": "Shiny fabric",
+      "explanation": "Satin is glossy cloth."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SOD",
+      "clue": "Turf",
+      "explanation": "Sod is grassy soil."
+    }
+  ]
+}

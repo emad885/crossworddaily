@@ -22,7 +22,7 @@ S C R E W S █ L E E R E D
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | GAMETE | Sex cell | A gamete is an egg or sperm cell. |
+| 1 | GAMETE | Reproductive cell | A gamete is a reproductive cell. |
 | 7 | DEARTH | Scarcity | A dearth is a lack. |
 | 13 | OPENED | Unlocked | Opened means made open. |
 | 14 | ENSURE | Make certain | To ensure is to guarantee. |

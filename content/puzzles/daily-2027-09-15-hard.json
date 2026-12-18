@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-15-hard",
+  "title": "Hard · Wednesday 15 September 2027",
+  "date": "2027-09-15",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "BET#SAGA#COMA",
+    "ANIMATED#EVIL",
+    "STRUDELS#DELI",
+    "IRIS####AERIE",
+    "CYNIC#RED#DEN",
+    "##GNU#OBVIOUS",
+    "###GRABBED###",
+    "MAESTRO#NIL##",
+    "OWL#SET#TOAST",
+    "CHEWY####TYPE",
+    "HIVE#ATELIERS",
+    "ALES#DEMOCRAT",
+    "SENT#DAUB#STY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BET",
+      "clue": "Wager",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BASIC",
+      "clue": "Elementary",
+      "explanation": "Basic means simple or fundamental."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ENTRY",
+      "clue": "Way in",
+      "explanation": "An entry is a way in, or an item in a list or diary."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TIRING",
+      "clue": "Exhausting",
+      "explanation": "Tiring means making tired."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SAGA",
+      "clue": "Long story",
+      "explanation": "A saga is a long tale of heroic deeds."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SAD",
+      "clue": "Blue",
+      "explanation": "Sad means unhappy."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "GEL",
+      "clue": "Hair-styling product",
+      "explanation": "Gel is a jelly-like product used to style hair."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "COMA",
+      "clue": "Deep unconsciousness",
+      "explanation": "A coma is a prolonged sleep-like state."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "CEDE",
+      "clue": "Surrender, as territory",
+      "explanation": "To cede is to give up."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "OVERDO",
+      "clue": "Exaggerate",
+      "explanation": "To overdo is to do too much."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "MILIEU",
+      "clue": "Environment",
+      "explanation": "A milieu is a setting."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ALIENS",
+      "clue": "Little green men",
+      "explanation": "Aliens are beings from elsewhere."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ANIMATED",
+      "clue": "Lively, or like a cartoon",
+      "explanation": "Animated means full of life, or made with animation."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "MUSINGS",
+      "clue": "Reflections",
+      "explanation": "Musings are thoughts."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "EVIL",
+      "clue": "Wickedness",
+      "explanation": "Evil is profound wrongness."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "STRUDELS",
+      "clue": "Pastry rolls",
+      "explanation": "Strudels are layered pastries."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "DELI",
+      "clue": "Sandwich shop",
+      "explanation": "A deli sells prepared foods."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "IRIS",
+      "clue": "Coloured part of the eye",
+      "explanation": "The iris controls the size of the pupil; also a flower."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "AERIE",
+      "clue": "Eyrie, in the US",
+      "explanation": "An aerie is an eagle's nest high up."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ADVENT",
+      "clue": "Coming, or the season before Christmas",
+      "explanation": "Advent means arrival; it is also the four weeks before Christmas."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "CYNIC",
+      "clue": "Sceptic",
+      "explanation": "A cynic distrusts motives."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "CURTSY",
+      "clue": "Bob to a queen",
+      "explanation": "A curtsy is a bow made by bending the knees."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ROBOT",
+      "clue": "Machine that does tasks",
+      "explanation": "A robot is an automatic machine."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "EBB",
+      "clue": "Recede",
+      "explanation": "The ebb tide flows out."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "GNU",
+      "clue": "Wildebeest",
+      "explanation": "A gnu is an African antelope."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "OBVIOUS",
+      "clue": "Evident",
+      "explanation": "Obvious means clear."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "IDIOTIC",
+      "clue": "Daft",
+      "explanation": "Idiotic means very silly."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "GRABBED",
+      "clue": "Seized",
+      "explanation": "Grabbed means snatched."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "MAESTRO",
+      "clue": "Conductor",
+      "explanation": "A maestro is a master musician."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "MOCHAS",
+      "clue": "Chocolate coffees",
+      "explanation": "Mochas are coffee drinks."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "AWHILE",
+      "clue": "For a time",
+      "explanation": "Awhile means for a short time."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "ELEVEN",
+      "clue": "Football team",
+      "explanation": "A team of eleven plays football or cricket."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "NIL",
+      "clue": "Zero, in a football score",
+      "explanation": "Nil means nothing."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "LAYERS",
+      "clue": "Tiers",
+      "explanation": "Layers are levels; also hens."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "OWL",
+      "clue": "Night hunter that hoots",
+      "explanation": "The owl is a nocturnal bird."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "TOAST",
+      "clue": "Raise a glass to",
+      "explanation": "A toast is a tribute, or grilled bread."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "SPRAT",
+      "clue": "Small fish",
+      "explanation": "A sprat is like a herring."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "TESTY",
+      "clue": "Irritable",
+      "explanation": "Testy means short-tempered."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "CHEWY",
+      "clue": "Tough",
+      "explanation": "Chewy means needing chewing."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "WEST",
+      "clue": "Sunset direction",
+      "explanation": "The west is where the sun sets."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "TYPE",
+      "clue": "Kind or sort",
+      "explanation": "A type is a category; to type is to use a keyboard."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "HIVE",
+      "clue": "Hub of activity",
+      "explanation": "A hive is a bees' home."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ATELIERS",
+      "clue": "Studios",
+      "explanation": "Ateliers are workshops."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "EMU",
+      "clue": "Big flightless bird",
+      "explanation": "The emu is a large Australian bird."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "LOB",
+      "clue": "High, gentle tennis shot",
+      "explanation": "A lob is a ball hit high into the air."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ALES",
+      "clue": "Pub orders",
+      "explanation": "Ales are types of beer."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "DEMOCRAT",
+      "clue": "Republican's rival",
+      "explanation": "A Democrat supports democracy."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "SENT",
+      "clue": "Dispatched",
+      "explanation": "Sent is the past of send."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "DAUB",
+      "clue": "Smear paint crudely",
+      "explanation": "To daub is to apply roughly."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    }
+  ]
+}

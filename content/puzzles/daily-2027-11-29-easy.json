@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-29-easy",
+  "title": "Easy · Monday 29 November 2027",
+  "date": "2027-11-29",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BID#",
+    "HUMID",
+    "USAGE",
+    "BEGIN",
+    "#SET#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BID",
+      "clue": "Offer at an auction",
+      "explanation": "A bid is an offer of a price."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BUSES",
+      "clue": "Double-deckers",
+      "explanation": "Buses carry passengers."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IMAGE",
+      "clue": "Picture",
+      "explanation": "An image is a picture or likeness."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DIGIT",
+      "clue": "Any number from 0 to 9",
+      "explanation": "A digit is a single numeral; it can also mean a finger or toe."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HUMID",
+      "clue": "Muggy",
+      "explanation": "Humid means damp and warm."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HUB",
+      "clue": "Centre of a wheel",
+      "explanation": "A hub is a central point."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "USAGE",
+      "clue": "How something is used",
+      "explanation": "Usage is the way a word or thing is used."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BEGIN",
+      "clue": "Start",
+      "explanation": "To begin is to start something."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    }
+  ]
+}

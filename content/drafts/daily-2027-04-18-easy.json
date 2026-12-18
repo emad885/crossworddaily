@@ -7,10 +7,10 @@
   "author": "Crossword Daily",
   "grid": [
     "#ART#",
-    "FLIRT",
-    "LONER",
-    "UNSAY",
-    "#GET#"
+    "ALOHA",
+    "RIGOR",
+    "CAUSE",
+    "#SEE#"
   ],
   "clues": [
     {
@@ -23,63 +23,63 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ALONG",
+      "answer": "ALIAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "RINSE",
+      "answer": "ROGUE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "TREAT",
+      "answer": "THOSE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "FLIRT",
+      "answer": "ALOHA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "FLU",
+      "answer": "ARC",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "TRY",
+      "answer": "ARE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "ACROSS",
-      "answer": "LONER",
+      "answer": "RIGOR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "UNSAY",
+      "answer": "CAUSE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "GET",
+      "answer": "SEE",
       "clue": "",
       "explanation": ""
     }

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-29-easy",
+  "title": "Easy · Sunday 29 August 2027",
+  "date": "2027-08-29",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BOY#",
+    "HALOS",
+    "UNDUE",
+    "TAINT",
+    "#LEG#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BOY",
+      "clue": "Young lad",
+      "explanation": "A boy is a male child."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BANAL",
+      "clue": "Dull and unoriginal",
+      "explanation": "Banal means boring because it is too ordinary."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "OLDIE",
+      "clue": "Golden ___ (classic song)",
+      "explanation": "An oldie is an old song or film that is still popular."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YOUNG",
+      "clue": "Not old",
+      "explanation": "Young means at an early stage of life."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HALOS",
+      "clue": "Angels' rings",
+      "explanation": "Halos are circles of light."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HUT",
+      "clue": "Shack",
+      "explanation": "A hut is a small shelter."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "UNDUE",
+      "clue": "Excessive",
+      "explanation": "Undue means more than is needed or right."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TAINT",
+      "clue": "Spoil",
+      "explanation": "To taint is to contaminate."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "LEG",
+      "clue": "Limb for walking",
+      "explanation": "Your legs are the limbs you walk on."
+    }
+  ]
+}

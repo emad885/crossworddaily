@@ -6,224 +6,238 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#FIT##IRE",
-    "SINEW#MUG",
-    "KENNELING",
-    "ILK#LIT##",
-    "#DEADPAN#",
-    "##EYE#TOO",
-    "ASPERSION",
-    "LIE#SENSE",
-    "ERR##AGE#"
+    "#AIM#SHE#",
+    "AURA#HERE",
+    "ITINERARY",
+    "DOS#VERSE",
+    "###RED###",
+    "GIVEN#SPA",
+    "IDENTICAL",
+    "GENT#RAIL",
+    "#ADS#END#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "FIT",
+      "answer": "AIM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "FIELD",
+      "answer": "AUTO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "INNKEEPER",
+      "answer": "IRIS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "TEN",
+      "answer": "MAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "IRE",
+      "answer": "SHE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "IMITATING",
+      "answer": "SHRED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "RUN",
+      "answer": "HEAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "EGG",
+      "answer": "ERRS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "SINEW",
+      "answer": "AURA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "SKI",
+      "answer": "AID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
-      "direction": "DOWN",
-      "answer": "WELDERS",
+      "direction": "ACROSS",
+      "answer": "HERE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "ACROSS",
-      "answer": "MUG",
+      "direction": "DOWN",
+      "answer": "EYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "KENNELING",
+      "answer": "ITINERARY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "LIP",
+      "answer": "EVENT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "ILK",
+      "answer": "DOS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "LIT",
+      "answer": "VERSE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "DEADPAN",
+      "answer": "RED",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "RENTS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "GIVEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "AYE",
+      "answer": "GIG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "NOOSE",
+      "answer": "IDEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
-      "direction": "ACROSS",
-      "answer": "EYE",
+      "direction": "DOWN",
+      "answer": "VEND",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "TOO",
+      "answer": "SPA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "SCAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "ONE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 20,
-      "direction": "ACROSS",
-      "answer": "ASPERSION",
+      "answer": "PAID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "ALE",
+      "answer": "ALL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "SIR",
+      "direction": "ACROSS",
+      "answer": "IDENTICAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "SEA",
+      "answer": "IRE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "LIE",
+      "answer": "GENT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "SENSE",
+      "answer": "RAIL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "ERR",
+      "answer": "ADS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "AGE",
+      "answer": "END",
       "clue": "",
       "explanation": ""
     }

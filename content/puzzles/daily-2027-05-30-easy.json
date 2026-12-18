@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-30-easy",
+  "title": "Easy · Sunday 30 May 2027",
+  "date": "2027-05-30",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ARIA#",
+    "IONS#",
+    "RAPID",
+    "#RUDE",
+    "#STEW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARIA",
+      "clue": "Opera solo",
+      "explanation": "An aria is a song for one voice in an opera."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROARS",
+      "clue": "Lion sounds",
+      "explanation": "Roars are loud deep cries."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "INPUT",
+      "clue": "Contribution",
+      "explanation": "Input is information put in."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ASIDE",
+      "clue": "Remark to the audience",
+      "explanation": "An aside is a comment not meant for everyone."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "IONS",
+      "clue": "Charged particles",
+      "explanation": "Ions are charged atoms."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "RAPID",
+      "clue": "Fast",
+      "explanation": "Rapid means very quick."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DEW",
+      "clue": "Morning moisture on grass",
+      "explanation": "Dew is water droplets that form on cool surfaces overnight."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RUDE",
+      "clue": "Impolite",
+      "explanation": "Rude means bad-mannered."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "STEW",
+      "clue": "Slow-cooked dish",
+      "explanation": "A stew simmers for hours."
+    }
+  ]
+}

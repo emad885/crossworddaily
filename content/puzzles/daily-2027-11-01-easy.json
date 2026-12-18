@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-01-easy",
+  "title": "Easy · Monday 1 November 2027",
+  "date": "2027-11-01",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "CAR##",
+    "ARISE",
+    "LEGAL",
+    "LAIRS",
+    "##DIE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a motor vehicle for carrying people."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CALL",
+      "clue": "Ring",
+      "explanation": "To call is to phone."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RIGID",
+      "clue": "Stiff",
+      "explanation": "Rigid means inflexible."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ARISE",
+      "clue": "Get up; come about",
+      "explanation": "To arise is to stand up, or for something to happen."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SARI",
+      "clue": "Indian wrap-around dress",
+      "explanation": "A sari is a long cloth draped as a dress, worn in South Asia."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "LEGAL",
+      "clue": "Lawful",
+      "explanation": "Legal means allowed by law."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "LAIRS",
+      "clue": "Dens",
+      "explanation": "Lairs are hideouts."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "DIE",
+      "clue": "Cube with spots, used in games",
+      "explanation": "A die (plural dice) is rolled in board games."
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-09-hard",
+  "title": "Hard · Sunday 9 May 2027",
+  "date": "2027-05-09",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#HABITS#LEGS#",
+    "REMARRY#ERROR",
+    "ONEROUS#TRIPE",
+    "INN#NET###FRO",
+    "LAD###EYE#FAR",
+    "###STOMACHING",
+    "AERIAL#RHINOS",
+    "CRESCENDOS###",
+    "ART#TOO###ROB",
+    "CAR###RID#AWE",
+    "INAPT#MOORING",
+    "ADIEU#ATLASES",
+    "#SNAG#LATTER#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HABITS",
+      "clue": "Nuns' garments",
+      "explanation": "Habits are routines, or religious clothing."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HENNA",
+      "clue": "Reddish dye",
+      "explanation": "Henna colours hair and skin."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AMEND",
+      "clue": "Correct or improve",
+      "explanation": "To amend is to make changes to improve something, like a law."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "BAR",
+      "clue": "Chocolate unit",
+      "explanation": "A bar is a solid block, like chocolate; it is also a pub counter."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "IRON",
+      "clue": "Metal, or press clothes",
+      "explanation": "Iron is a metal; an iron smooths clothes."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TRUE",
+      "clue": "Correct",
+      "explanation": "True means in line with the facts."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SYSTEM",
+      "clue": "Method",
+      "explanation": "A system is an organised way of doing things."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "LEGS",
+      "clue": "Stages of a journey",
+      "explanation": "Legs are limbs, or sections of a trip."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "GRIFFIN",
+      "clue": "Eagle-lion beast",
+      "explanation": "A griffin is a mythical creature."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SOPRANO",
+      "clue": "Highest female voice",
+      "explanation": "A soprano sings the highest part."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "REMARRY",
+      "clue": "Wed again",
+      "explanation": "To remarry is to marry again."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ROIL",
+      "clue": "Churn up",
+      "explanation": "To roil is to stir."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ERROR",
+      "clue": "Mistake",
+      "explanation": "An error is something done wrongly."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "REORGS",
+      "clue": "Restructurings, informally",
+      "explanation": "Reorgs are reorganisations."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ONEROUS",
+      "clue": "Burdensome",
+      "explanation": "Onerous means heavy."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "TRIPE",
+      "clue": "Rubbish",
+      "explanation": "Tripe is stomach lining, or nonsense."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "INN",
+      "clue": "Country pub with rooms",
+      "explanation": "An inn offers food, drink and lodging."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "FRO",
+      "clue": "To and ___",
+      "explanation": "To and fro means backwards and forwards."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "LAD",
+      "clue": "Young fellow",
+      "explanation": "A lad is a boy."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "YARD",
+      "clue": "Three feet",
+      "explanation": "A yard is 36 inches."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ECHO",
+      "clue": "Repeated sound in a canyon",
+      "explanation": "An echo is a reflected sound."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "FAR",
+      "clue": "Distant",
+      "explanation": "Far means a long way away."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "STOMACHING",
+      "clue": "Putting up with",
+      "explanation": "Stomaching means tolerating."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "SIS",
+      "clue": "Bro's sibling",
+      "explanation": "Sis is short for sister."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "TACT",
+      "clue": "Diplomacy",
+      "explanation": "Tact is sensitivity."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "OLEO",
+      "clue": "Margarine, in old US slang",
+      "explanation": "Oleo is short for oleomargarine."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His is a possessive."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "AERIAL",
+      "clue": "Antenna",
+      "explanation": "An aerial receives signals; aerial also means from the air."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ACACIA",
+      "clue": "Wattle tree",
+      "explanation": "An acacia is a thorny tree."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "ERRANDS",
+      "clue": "Chores",
+      "explanation": "Errands are short trips."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "RETRAIN",
+      "clue": "Learn new skills",
+      "explanation": "To retrain is to train again."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "RHINOS",
+      "clue": "Horned beasts",
+      "explanation": "Rhinos have horns on their noses."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "CRESCENDOS",
+      "clue": "Climaxes",
+      "explanation": "Crescendos are build-ups."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "NORMAL",
+      "clue": "Standard",
+      "explanation": "Normal means usual."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ROB",
+      "clue": "Steal from",
+      "explanation": "To rob is to take property unlawfully."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "RAISE",
+      "clue": "Lift up",
+      "explanation": "To raise is to lift something higher."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "OWNER",
+      "clue": "Proprietor",
+      "explanation": "An owner possesses."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "BEGS",
+      "clue": "Pleads",
+      "explanation": "To beg is to ask for something earnestly."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a road vehicle."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "RID",
+      "clue": "Free (of)",
+      "explanation": "To be rid of something is to be free of it."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "IOTA",
+      "clue": "Smallest amount",
+      "explanation": "An iota is a tiny amount; also a Greek letter."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "DOLT",
+      "clue": "Dunce",
+      "explanation": "A dolt is a stupid person."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "AWE",
+      "clue": "Wonder mixed with respect",
+      "explanation": "Awe is a feeling of amazement."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "INAPT",
+      "clue": "Unsuitable",
+      "explanation": "Inapt means not appropriate."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "TUG",
+      "clue": "Pull",
+      "explanation": "A tug is a pull, or a boat."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "MOORING",
+      "clue": "Berth",
+      "explanation": "A mooring is where a boat ties up."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "RAT",
+      "clue": "Rodent",
+      "explanation": "A rat is a large rodent."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ADIEU",
+      "clue": "Farewell, in French",
+      "explanation": "Adieu means goodbye."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ATLASES",
+      "clue": "Map books",
+      "explanation": "Atlases are collections of maps."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "SNAG",
+      "clue": "Hitch",
+      "explanation": "A snag is a problem."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "LATTER",
+      "clue": "Second of two",
+      "explanation": "The latter is the second."
+    }
+  ]
+}

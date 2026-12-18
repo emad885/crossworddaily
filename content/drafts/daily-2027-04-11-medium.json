@@ -7,14 +7,14 @@
   "author": "Crossword Daily",
   "grid": [
     "#HAD##CHI",
-    "COLON#REF",
+    "BELOW#REF",
     "ANTEATERS",
-    "WEE#YES##",
-    "#DRY#ACT#",
-    "##NEW#ERA",
-    "PLATOONED",
-    "ROT#WADED",
-    "OWE##ROD#"
+    "ACE#YES##",
+    "#ERR#ACT#",
+    "##NOR#ERA",
+    "STATIONED",
+    "EAT#DUDED",
+    "AGE##ROD#"
   ],
   "clues": [
     {
@@ -27,7 +27,7 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "HONED",
+      "answer": "HENCE",
       "clue": "",
       "explanation": ""
     },
@@ -76,21 +76,21 @@
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "COLON",
+      "answer": "BELOW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "CAW",
+      "answer": "BAA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "NAY",
+      "answer": "WAY",
       "clue": "",
       "explanation": ""
     },
@@ -118,7 +118,7 @@
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "WEE",
+      "answer": "ACE",
       "clue": "",
       "explanation": ""
     },
@@ -132,14 +132,14 @@
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "DRY",
+      "answer": "ERR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "YET",
+      "answer": "ROT",
       "clue": "",
       "explanation": ""
     },
@@ -160,14 +160,14 @@
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "NEW",
+      "answer": "NOR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "WOW",
+      "answer": "RID",
       "clue": "",
       "explanation": ""
     },
@@ -188,49 +188,49 @@
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "PLATOONED",
+      "answer": "STATIONED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "PRO",
+      "answer": "SEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "DOWN",
-      "answer": "LOW",
+      "answer": "TAG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "DOWN",
-      "answer": "OAR",
+      "answer": "OUR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "ROT",
+      "answer": "EAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "WADED",
+      "answer": "DUDED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 27,
       "direction": "ACROSS",
-      "answer": "OWE",
+      "answer": "AGE",
       "clue": "",
       "explanation": ""
     },

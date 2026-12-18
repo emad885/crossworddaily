@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-09-easy",
+  "title": "Easy · Friday 9 July 2027",
+  "date": "2027-07-09",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BAD#",
+    "HOLES",
+    "UNTIL",
+    "BEEFY",
+    "#DRY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAD",
+      "clue": "Not good",
+      "explanation": "Bad is the opposite of good."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BONED",
+      "clue": "Like fillets ready to cook",
+      "explanation": "Boned fish has had its bones removed."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALTER",
+      "clue": "Change",
+      "explanation": "To alter is to change something, like the fit of clothes."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DEIFY",
+      "clue": "Worship",
+      "explanation": "To deify is to treat as a god."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HOLES",
+      "clue": "Gaps",
+      "explanation": "Holes are openings."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HUB",
+      "clue": "Centre of a wheel",
+      "explanation": "A hub is a central point."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning",
+      "explanation": "Sly means clever in a sneaky way, like a fox."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "UNTIL",
+      "clue": "Till",
+      "explanation": "Until means up to."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BEEFY",
+      "clue": "Muscular",
+      "explanation": "Beefy means brawny."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    }
+  ]
+}

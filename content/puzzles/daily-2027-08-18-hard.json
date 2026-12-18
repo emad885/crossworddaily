@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-18-hard",
+  "title": "Hard · Wednesday 18 August 2027",
+  "date": "2027-08-18",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ART#ETCH#EAT#",
+    "DAY#VILE#CREW",
+    "DICTATOR#LINE",
+    "#DOODAD#BISON",
+    "YEOMEN##OPENS",
+    "URN##IAMBS###",
+    "PSST#USE#EASY",
+    "###RAMPS##THE",
+    "CLEAN##SASHES",
+    "HUMID#FACILE#",
+    "ANON#FIGHTERS",
+    "RATE#OLEO#TEA",
+    "#RED#PESO#ERG"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RAIDERS",
+      "clue": "Marauders",
+      "explanation": "Raiders carry out raids."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TYCOONS",
+      "clue": "Business magnates",
+      "explanation": "Tycoons are wealthy businesspeople."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ETCH",
+      "clue": "Engrave with acid",
+      "explanation": "To etch is to cut a design into a surface."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "EVADE",
+      "clue": "Dodge",
+      "explanation": "To evade is to escape or avoid."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TITANIUM",
+      "clue": "Light strong metal",
+      "explanation": "Titanium is element 22."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "CLOD",
+      "clue": "Lump of earth",
+      "explanation": "A clod is a lump, or an oaf."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her is a pronoun."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ECLIPSE",
+      "clue": "Overshadow",
+      "explanation": "To eclipse is to outshine; an eclipse hides the sun or moon."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ARISE",
+      "clue": "Get up; come about",
+      "explanation": "To arise is to stand up, or for something to happen."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "TENON",
+      "clue": "Joint tongue",
+      "explanation": "A tenon fits a mortise."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "DAY",
+      "clue": "Twenty-four hours",
+      "explanation": "A day is 24 hours."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "VILE",
+      "clue": "Disgusting",
+      "explanation": "Vile means horrible."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "CREW",
+      "clue": "Ship's staff",
+      "explanation": "A crew works on a ship or plane."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "WENS",
+      "clue": "Cysts",
+      "explanation": "Wens are skin growths."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "DICTATOR",
+      "clue": "Despot",
+      "explanation": "A dictator rules absolutely."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "TOM",
+      "clue": "Male cat",
+      "explanation": "A tom is a male cat."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "LINE",
+      "clue": "Queue",
+      "explanation": "A line is a queue, or a row."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "DOODAD",
+      "clue": "Thingummy",
+      "explanation": "A doodad is a gadget whose name escapes you."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "BISON",
+      "clue": "American buffalo",
+      "explanation": "A bison is a large wild ox of North America and Europe."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "BOB",
+      "clue": "Short haircut",
+      "explanation": "A bob is a hairstyle cut level with the chin; to bob is to move up and down."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "YEOMEN",
+      "clue": "Beefeaters, formally",
+      "explanation": "Yeomen of the Guard are the Tower of London's guards."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "YUP",
+      "clue": "Yes, casually",
+      "explanation": "Yup means yes."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "OPENS",
+      "clue": "Unlocks",
+      "explanation": "To open is to make something not closed."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "URN",
+      "clue": "Tea dispenser",
+      "explanation": "An urn is a large container for hot drinks or ashes."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "IAMBS",
+      "clue": "Feet in poetry",
+      "explanation": "Iambs are unstressed-stressed pairs."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ASP",
+      "clue": "Cleopatra's undoing",
+      "explanation": "An asp is a venomous snake; legend says one killed Cleopatra."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "MESSAGES",
+      "clue": "Notes",
+      "explanation": "Messages are communications."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "PSST",
+      "clue": "\"Over here, quietly!\"",
+      "explanation": "Psst is used to get attention discreetly."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "TRAINED",
+      "clue": "Coached",
+      "explanation": "Trained means taught skills."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "EASY",
+      "clue": "Not difficult",
+      "explanation": "Easy means simple to do, like this puzzle!"
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ATHLETE",
+      "clue": "Sportsperson",
+      "explanation": "An athlete competes."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "SHEERER",
+      "clue": "Steeper",
+      "explanation": "Sheerer means more sheer."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "RAMPS",
+      "clue": "Slopes",
+      "explanation": "Ramps are inclines."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "CLEAN",
+      "clue": "Spotless",
+      "explanation": "Clean means free of dirt."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "CHAR",
+      "clue": "Scorch",
+      "explanation": "To char is to burn."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "LUNAR",
+      "clue": "Of the Moon",
+      "explanation": "Lunar means relating to the Moon."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "EMOTE",
+      "clue": "Overact",
+      "explanation": "To emote is to show emotion theatrically."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "SASHES",
+      "clue": "Window frames",
+      "explanation": "Sashes are frames, or waistbands."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ACHOO",
+      "clue": "Sneeze sound",
+      "explanation": "Achoo is a sneeze."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "SIT",
+      "clue": "Pose",
+      "explanation": "To sit is to be seated, or model."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "HUMID",
+      "clue": "Muggy",
+      "explanation": "Humid means damp and warm."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "FACILE",
+      "clue": "Superficial",
+      "explanation": "Facile means glib."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "FILE",
+      "clue": "Folder",
+      "explanation": "A file holds papers; also a tool."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "ANON",
+      "clue": "Soon, poetically",
+      "explanation": "Anon means shortly; it's also short for anonymous."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "FIGHTERS",
+      "clue": "Combatants",
+      "explanation": "Fighters battle."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "FOP",
+      "clue": "Dandy",
+      "explanation": "A fop is vain about dress."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "SAG",
+      "clue": "Droop",
+      "explanation": "To sag is to sink or hang down."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "RATE",
+      "clue": "Speed",
+      "explanation": "A rate is a pace, or a price."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "OLEO",
+      "clue": "Margarine, in old US slang",
+      "explanation": "Oleo is short for oleomargarine."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "PESO",
+      "clue": "Mexican money",
+      "explanation": "The peso is the currency of Mexico and others."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    }
+  ]
+}

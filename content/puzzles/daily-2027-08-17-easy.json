@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-17-easy",
+  "title": "Easy · Tuesday 17 August 2027",
+  "date": "2027-08-17",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##BID",
+    "PLANE",
+    "AORTA",
+    "SPOOL",
+    "TEN##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BID",
+      "clue": "Offer at an auction",
+      "explanation": "A bid is an offer of a price."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BARON",
+      "clue": "Nobleman",
+      "explanation": "A baron is a lord."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DEAL",
+      "clue": "Bargain",
+      "explanation": "A deal is an agreement."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PLANE",
+      "clue": "Jet, for example",
+      "explanation": "A plane is a flying vehicle with wings."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PAST",
+      "clue": "History",
+      "explanation": "The past is time gone by."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LOPE",
+      "clue": "Run with long, easy strides",
+      "explanation": "To lope is to run steadily with a relaxed stride."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "AORTA",
+      "clue": "Main artery from the heart",
+      "explanation": "The aorta is the body's largest artery, carrying blood from the heart."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SPOOL",
+      "clue": "Reel",
+      "explanation": "A spool holds thread."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TEN",
+      "clue": "Number of fingers",
+      "explanation": "Most people have ten fingers."
+    }
+  ]
+}

@@ -6,224 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#CAT##CHI",
-    "ALPHA#OUT",
-    "TAPEWORMS",
-    "EWE#AIR##",
-    "#SNARLED#",
-    "##DID#LAP",
-    "STALEMATE",
-    "PIG#DETER",
-    "APE##WED#"
+    "ASK##MILD",
+    "CAN#PATIO",
+    "TRAVERSES",
+    "#ICONS###",
+    "#SKY#HAM#",
+    "###AWARE#",
+    "FRAGILITY",
+    "EATEN#ARE",
+    "DYED##SON"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "CAT",
+      "answer": "ASK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "CLAWS",
+      "answer": "ACT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "APPENDAGE",
+      "answer": "SARIS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "THE",
+      "answer": "KNACK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "CHI",
+      "answer": "MILD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "CORRELATE",
+      "answer": "MARSHAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "HUM",
+      "answer": "ITS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "ITS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 7,
-      "direction": "ACROSS",
-      "answer": "ALPHA",
+      "answer": "LIE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "ATE",
+      "answer": "DOS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
-      "direction": "DOWN",
-      "answer": "AWARDED",
+      "direction": "ACROSS",
+      "answer": "CAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "OUT",
+      "answer": "PATIO",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "PEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "TAPEWORMS",
+      "answer": "TRAVERSES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "OIL",
+      "answer": "VOYAGED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "EWE",
+      "answer": "ICONS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "AIR",
+      "answer": "SKY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "SNARLED",
+      "answer": "HAM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "AIL",
+      "answer": "ARIAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "DATED",
+      "answer": "METRO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "DID",
+      "answer": "AWARE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
+      "direction": "DOWN",
+      "answer": "WIN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 19,
       "direction": "ACROSS",
-      "answer": "LAP",
+      "answer": "FRAGILITY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "PER",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 20,
-      "direction": "ACROSS",
-      "answer": "STALEMATE",
+      "answer": "FED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "SPA",
+      "answer": "RAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "TIP",
+      "answer": "ATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "MEW",
+      "answer": "YEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "PIG",
+      "answer": "EATEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "DETER",
+      "answer": "ARE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "APE",
+      "answer": "DYED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "WED",
+      "answer": "SON",
       "clue": "",
       "explanation": ""
     }

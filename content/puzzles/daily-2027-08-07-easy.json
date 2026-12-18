@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-07-easy",
+  "title": "Easy · Saturday 7 August 2027",
+  "date": "2027-08-07",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#FAR#",
+    "AURAL",
+    "DRIVE",
+    "DOSED",
+    "#RED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FAR",
+      "clue": "Distant",
+      "explanation": "Far means a long way away."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FUROR",
+      "clue": "Uproar",
+      "explanation": "A furor is an outcry."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ARISE",
+      "clue": "Get up; come about",
+      "explanation": "To arise is to stand up, or for something to happen."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RAVED",
+      "clue": "Enthused",
+      "explanation": "Raved means praised."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AURAL",
+      "clue": "Of hearing",
+      "explanation": "Aural relates to the ear."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Total up",
+      "explanation": "To add is to sum."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Guided",
+      "explanation": "Led is the past of lead."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "DRIVE",
+      "clue": "Motor",
+      "explanation": "To drive is to steer a car."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DOSED",
+      "clue": "Given medicine",
+      "explanation": "To be dosed is to be given a measured amount of medicine."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    }
+  ]
+}

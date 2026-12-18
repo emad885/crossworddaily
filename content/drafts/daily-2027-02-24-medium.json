@@ -6,238 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "##BAR#BOY",
-    "MARIA#AWE",
-    "OVERRIDES",
-    "MOW#ELM##",
-    "#WET#LIT#",
-    "##RID#NEW",
-    "EPICENTER",
-    "GEE#LOONY",
-    "GAS#INN##"
+    "ACTS#APT#",
+    "GAIT#MOW#",
+    "ONCE#PLEA",
+    "###ROLLED",
+    "SATIRISTS",
+    "AMULET###",
+    "YETI#UNIT",
+    "#NOT#DINE",
+    "#DRY#ELSE"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "BAR",
+      "answer": "ACTS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "BREWERIES",
+      "answer": "AGO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "AIR",
+      "answer": "CAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "RARE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "BOY",
+      "answer": "TIC",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "BADMINTON",
+      "answer": "STERILITY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "APT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "OWE",
+      "answer": "AMPLITUDE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "YES",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 7,
-      "direction": "ACROSS",
-      "answer": "MARIA",
+      "answer": "POLLS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "MOM",
+      "answer": "TWEET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
-      "direction": "DOWN",
-      "answer": "AVOW",
+      "direction": "ACROSS",
+      "answer": "GAIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "AWE",
+      "answer": "MOW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "OVERRIDES",
+      "answer": "ONCE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "DOWN",
-      "answer": "ILL",
+      "direction": "ACROSS",
+      "answer": "PLEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
-      "direction": "ACROSS",
-      "answer": "MOW",
+      "direction": "DOWN",
+      "answer": "ADS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "ELM",
+      "answer": "ROLLED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
+      "direction": "DOWN",
+      "answer": "ORE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 15,
       "direction": "ACROSS",
-      "answer": "WET",
+      "answer": "SATIRISTS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "TIC",
+      "answer": "SAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
-      "direction": "ACROSS",
-      "answer": "LIT",
+      "direction": "DOWN",
+      "answer": "AMEND",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "TEEN",
+      "answer": "TUTOR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "RID",
+      "answer": "AMULET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
-      "direction": "DOWN",
-      "answer": "DELI",
+      "direction": "ACROSS",
+      "answer": "YETI",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "NEW",
+      "answer": "UNIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "WRY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 22,
-      "direction": "ACROSS",
-      "answer": "EPICENTER",
+      "answer": "NIL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "EGG",
+      "answer": "INS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "DOWN",
-      "answer": "PEA",
+      "answer": "TEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
-      "direction": "DOWN",
-      "answer": "NON",
+      "direction": "ACROSS",
+      "answer": "NOT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "GEE",
+      "answer": "DINE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "LOONY",
+      "answer": "DRY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 27,
       "direction": "ACROSS",
-      "answer": "GAS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 28,
-      "direction": "ACROSS",
-      "answer": "INN",
+      "answer": "ELSE",
       "clue": "",
       "explanation": ""
     }

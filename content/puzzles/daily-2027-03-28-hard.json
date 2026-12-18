@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-28-hard",
+  "title": "Hard · Sunday 28 March 2027",
+  "date": "2027-03-28",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#CLIFF###HEM#",
+    "LOADER##LADED",
+    "ARTERY##ELIDE",
+    "SPEAR#TRAFFIC",
+    "SON#YAWED#YAK",
+    "ORCS#NOSES###",
+    "SAYING#UNIONS",
+    "###XYLEM#TRAP",
+    "NAP#MEWED#DIE",
+    "ECLIPSE#REEVE",
+    "WRATH##ROARED",
+    "SIZES##ONSETS",
+    "#DAM###WEEDY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CLIFF",
+      "clue": "Precipice",
+      "explanation": "A cliff is a steep rock face."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CORPORA",
+      "clue": "Bodies of texts",
+      "explanation": "Corpora are collections."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LATENCY",
+      "clue": "Delay",
+      "explanation": "Latency is lag."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "FERRY",
+      "clue": "Car boat",
+      "explanation": "A ferry carries passengers."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "FRY",
+      "clue": "Cook in hot oil",
+      "explanation": "To fry is to cook food in hot fat or oil."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "HEM",
+      "clue": "Skirt's edge",
+      "explanation": "A hem is a folded and sewn edge."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "HALF",
+      "clue": "Fifty per cent",
+      "explanation": "Half is one of two parts."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "EDIFY",
+      "clue": "Enlighten",
+      "explanation": "To edify is to instruct."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "MEDIA",
+      "clue": "Press and TV",
+      "explanation": "The media are news outlets."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "LOADER",
+      "clue": "Digger",
+      "explanation": "A loader lifts material."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "LASSOS",
+      "clue": "Rodeo ropes",
+      "explanation": "A lasso is a rope with a loop for catching animals."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "LADED",
+      "clue": "Loaded",
+      "explanation": "Laded means loaded with cargo."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "LEADEN",
+      "clue": "Heavy",
+      "explanation": "Leaden means dull and heavy."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "DECK",
+      "clue": "Pack of cards",
+      "explanation": "A deck is a set of cards or a ship's floor."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ARTERY",
+      "clue": "Main road",
+      "explanation": "An artery carries blood, or traffic."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ELIDE",
+      "clue": "Slur over, as a syllable",
+      "explanation": "To elide is to leave out a sound when speaking."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "SPEAR",
+      "clue": "Lance",
+      "explanation": "A spear is a pointed weapon."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "TRAFFIC",
+      "clue": "Vehicles",
+      "explanation": "Traffic is road users."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "TWO",
+      "clue": "Pair",
+      "explanation": "Two is one plus one."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "RESUME",
+      "clue": "Carry on",
+      "explanation": "To resume is to start again."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "SON",
+      "clue": "Male child",
+      "explanation": "A son is someone's male child."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "YAWED",
+      "clue": "Swerved",
+      "explanation": "Yawed means veered off course."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "ANGLES",
+      "clue": "Corners",
+      "explanation": "Angles are measured in degrees."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "YAK",
+      "clue": "Shaggy Tibetan ox",
+      "explanation": "A yak is a long-haired ox of the Himalayas."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ORCS",
+      "clue": "Tolkien brutes",
+      "explanation": "Orcs are fantasy creatures."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SIX",
+      "clue": "Half a dozen",
+      "explanation": "Six is 6."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "NOSES",
+      "clue": "Snoops",
+      "explanation": "To nose around is to pry; noses are also for smelling."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "SIT",
+      "clue": "Pose",
+      "explanation": "To sit is to be seated, or model."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "SAYING",
+      "clue": "Proverb",
+      "explanation": "A saying is a maxim."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "NYMPHS",
+      "clue": "Mythical maidens",
+      "explanation": "Nymphs are nature spirits in myth; also young insects."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "UNIONS",
+      "clue": "Labour groups",
+      "explanation": "Unions represent workers."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ORDERED",
+      "clue": "Commanded",
+      "explanation": "Ordered means told to do something, or arranged."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "NAIVETY",
+      "clue": "Innocence",
+      "explanation": "Naivety is lack of experience."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "SPEEDS",
+      "clue": "Races",
+      "explanation": "To speed is to go fast."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "XYLEM",
+      "clue": "Plant tissue",
+      "explanation": "Xylem carries water."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "EWE",
+      "clue": "Female sheep",
+      "explanation": "A ewe is a female sheep."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "TRAP",
+      "clue": "Snare",
+      "explanation": "A trap catches."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "NAP",
+      "clue": "Forty winks",
+      "explanation": "A nap is a short sleep."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "NEWS",
+      "clue": "Headlines",
+      "explanation": "News is new information."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ACRID",
+      "clue": "Bitter, like smoke",
+      "explanation": "Acrid means sharp and unpleasant."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "PLAZA",
+      "clue": "Square",
+      "explanation": "A plaza is an open space."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "MEWED",
+      "clue": "Meowed",
+      "explanation": "Mewed means made a cat's cry."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "DRONE",
+      "clue": "Male bee",
+      "explanation": "A drone is a bee, or a flying gadget."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "DIE",
+      "clue": "One of a pair of dice",
+      "explanation": "DIE is the singular of 'dice'."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ECLIPSE",
+      "clue": "Overshadow",
+      "explanation": "To eclipse is to outshine; an eclipse hides the sun or moon."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ITEM",
+      "clue": "Article",
+      "explanation": "An item is a single thing."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "REEVE",
+      "clue": "Old local official",
+      "explanation": "A reeve was a medieval official."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "EASE",
+      "clue": "Comfort",
+      "explanation": "Ease is freedom from difficulty."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "WRATH",
+      "clue": "Fury",
+      "explanation": "Wrath is anger."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ROARED",
+      "clue": "Bellowed",
+      "explanation": "Roared means made a loud deep sound."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ROW",
+      "clue": "Line of seats, or a quarrel",
+      "explanation": "A row is a line; said differently, it's an argument."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "SIZES",
+      "clue": "Dimensions",
+      "explanation": "Sizes are measurements."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ONSETS",
+      "clue": "Beginnings",
+      "explanation": "Onsets are starts."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "DAM",
+      "clue": "Beaver's barrier",
+      "explanation": "A dam holds back water."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "WEEDY",
+      "clue": "Scrawny",
+      "explanation": "Weedy means weak, or full of weeds."
+    }
+  ]
+}

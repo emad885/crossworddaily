@@ -6,203 +6,203 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#AIM##CHI",
-    "MINOR#EAR",
-    "ERADICATE",
-    "TEN#DOS##",
-    "#DIE#BED#",
-    "##MAY#FEE",
-    "CRATERING",
-    "OAT#TORSO",
-    "DYE##WEE#"
+    "#AGO##TOY",
+    "CRAFT#ALE",
+    "OILFIELDS",
+    "GAL#ELK##",
+    "#SAT#FAR#",
+    "##NOW#TAG",
+    "METEORITE",
+    "OAR#NOVEL",
+    "DRY##WED#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "AIM",
+      "answer": "AGO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "AIRED",
+      "answer": "ARIAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "INANIMATE",
+      "answer": "GALLANTRY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "MOD",
+      "answer": "OFF",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "CHI",
+      "answer": "TOY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "CEASEFIRE",
+      "answer": "TALKATIVE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "HAT",
+      "answer": "OLD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "IRE",
+      "answer": "YES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "MINOR",
+      "answer": "CRAFT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "MET",
+      "answer": "COG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "RID",
+      "answer": "TIE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "EAR",
+      "answer": "ALE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "ERADICATE",
+      "answer": "OILFIELDS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "COB",
+      "answer": "ELF",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "TEN",
+      "answer": "GAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "DOS",
+      "answer": "ELK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "DIE",
+      "answer": "SAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "EAT",
+      "answer": "TOE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "BED",
+      "answer": "FAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "DENSE",
+      "answer": "RATED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "MAY",
+      "answer": "NOW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "YET",
+      "answer": "WON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "FEE",
+      "answer": "TAG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "EGO",
+      "answer": "GEL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "CRATERING",
+      "answer": "METEORITE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "COD",
+      "answer": "MOD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "DOWN",
-      "answer": "RAY",
+      "answer": "EAR",
       "clue": "",
       "explanation": ""
     },
@@ -216,28 +216,28 @@
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "OAT",
+      "answer": "OAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "TORSO",
+      "answer": "NOVEL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 27,
       "direction": "ACROSS",
-      "answer": "DYE",
+      "answer": "DRY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 28,
       "direction": "ACROSS",
-      "answer": "WEE",
+      "answer": "WED",
       "clue": "",
       "explanation": ""
     }

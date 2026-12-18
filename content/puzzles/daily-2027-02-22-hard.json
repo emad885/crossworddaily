@@ -6,454 +6,412 @@
   "difficulty": "HARD",
   "author": "Crossword Daily",
   "grid": [
-    "FED#FLEW#ALSO",
-    "EAR#AIDE#READ",
-    "ERA#BRIEFCASE",
-    "LAG#LET#ASKS#",
-    "#CONE#OWN####",
-    "SHOO##RECIPES",
-    "PENNON#DYNAMO",
-    "ASSERTS##TRIP",
-    "####AHA#LOAN#",
-    "#PUTT#DRY#NET",
-    "SURRENDER#ONE",
-    "AREA#ELSE#ICE",
-    "TEAM#WETS#DEN"
+    "NAPS##ATTRACT",
+    "EMOTE#CHOICER",
+    "ROTOR#TEMPERA",
+    "DRAPES####TIC",
+    "SAT##COMPRISE",
+    "#LOG#AVARICE#",
+    "###AILERON###",
+    "#DESCANT#KID#",
+    "DISPERSE##GAP",
+    "ARC####NATURE",
+    "TEARFUL#ROANS",
+    "ESPOUSE#TENET",
+    "STEERED##DADS"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "FED",
-      "clue": "Gave a meal to",
-      "explanation": "FED is the past tense of 'feed'."
+      "answer": "NAPS",
+      "clue": "Short sleeps",
+      "explanation": "Naps are short sleeps."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "FEEL",
-      "clue": "Touch",
-      "explanation": "To feel is to sense by touch."
+      "answer": "NERDS",
+      "clue": "Brainy types",
+      "explanation": "Nerds are people very interested in academic or technical things."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "EARACHES",
-      "clue": "Ear pains",
-      "explanation": "Earaches are pains in the ear."
+      "answer": "AMORAL",
+      "clue": "Without morals",
+      "explanation": "Amoral means lacking moral sense."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DRAGOONS",
-      "clue": "Coerces",
-      "explanation": "To dragoon is to force; dragoons were mounted soldiers."
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "FLEW",
-      "clue": "Winged it",
-      "explanation": "Flew is the past of fly."
+      "answer": "POTATO",
+      "clue": "Spud",
+      "explanation": "A potato is a tuber."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "FABLE",
-      "clue": "Moral story, often with animals",
-      "explanation": "A fable is a short tale teaching a lesson, like Aesop's."
+      "answer": "STOP",
+      "clue": "Halt",
+      "explanation": "To stop is to come to an end."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ATTRACT",
+      "clue": "Draw",
+      "explanation": "To attract is to pull in."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "LIRE",
-      "clue": "Old Italian money",
-      "explanation": "Lire was Italy's currency before the euro."
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "EDITOR",
-      "clue": "Newspaper boss",
-      "explanation": "An editor oversees content."
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "WEE",
-      "clue": "Tiny, in Scotland",
-      "explanation": "Wee means small."
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "ALSO",
-      "clue": "In addition",
-      "explanation": "Also means as well."
+      "answer": "TOM",
+      "clue": "Male cat",
+      "explanation": "A tom is a male cat."
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "ARCS",
-      "clue": "Rainbow shapes",
-      "explanation": "Arcs are curves, like part of a circle."
+      "answer": "RIP",
+      "clue": "Tear",
+      "explanation": "To rip is to tear quickly."
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "LEAK",
-      "clue": "Drip",
-      "explanation": "A leak is an escape of liquid or information."
+      "answer": "ACETIC",
+      "clue": "Vinegary",
+      "explanation": "Acetic acid is in vinegar."
     },
     {
       "number": 10,
       "direction": "DOWN",
-      "answer": "SASS",
-      "clue": "Lip",
-      "explanation": "Sass is cheek."
+      "answer": "CERISE",
+      "clue": "Cherry red",
+      "explanation": "Cerise is a pinkish red."
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "ODE",
-      "clue": "Poem of praise",
-      "explanation": "An ode is a poem addressed to a person or thing."
+      "answer": "TRACE",
+      "clue": "Hint",
+      "explanation": "A trace is a tiny amount."
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "EAR",
-      "clue": "Hearing organ",
-      "explanation": "You hear with your ears."
+      "answer": "EMOTE",
+      "clue": "Overact",
+      "explanation": "To emote is to show emotion theatrically."
     },
     {
       "number": 13,
-      "direction": "ACROSS",
-      "answer": "AIDE",
-      "clue": "Assistant to an official",
-      "explanation": "An aide helps a person in an important job."
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "READ",
-      "clue": "Interpret",
-      "explanation": "To read is to look at text."
+      "answer": "CHOICER",
+      "clue": "Finer",
+      "explanation": "Choicer means better."
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "ERA",
-      "clue": "Historical period",
-      "explanation": "An era is a long period of history, like the Victorian era."
+      "answer": "ROTOR",
+      "clue": "Helicopter blade",
+      "explanation": "A rotor spins."
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "BRIEFCASE",
-      "clue": "Executive's carrier",
-      "explanation": "A briefcase holds documents."
+      "answer": "TEMPERA",
+      "clue": "Egg-based paint",
+      "explanation": "Tempera is a medium."
     },
     {
       "number": 17,
-      "direction": "DOWN",
-      "answer": "FANCY",
-      "clue": "Ornate",
-      "explanation": "Fancy means elaborate; to fancy is to like."
+      "direction": "ACROSS",
+      "answer": "DRAPES",
+      "clue": "Curtains",
+      "explanation": "Drapes hang."
     },
     {
       "number": 18,
-      "direction": "ACROSS",
-      "answer": "LAG",
-      "clue": "Fall behind",
-      "explanation": "To lag is to fall behind; jet lag is tiredness after a flight."
+      "direction": "DOWN",
+      "answer": "SCALAR",
+      "clue": "Magnitude-only quantity",
+      "explanation": "A scalar has no direction."
     },
     {
       "number": 19,
       "direction": "ACROSS",
-      "answer": "LET",
-      "clue": "Allow",
-      "explanation": "To let is to permit."
+      "answer": "TIC",
+      "clue": "Twitch",
+      "explanation": "A tic is an involuntary movement."
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "ASKS",
-      "clue": "Questions",
-      "explanation": "To ask is to put a question to someone."
-    },
-    {
-      "number": 21,
-      "direction": "ACROSS",
-      "answer": "CONE",
-      "clue": "Ice cream holder",
-      "explanation": "A cone is a shape tapering to a point."
-    },
-    {
-      "number": 22,
-      "direction": "DOWN",
-      "answer": "NONE",
-      "clue": "Not any",
-      "explanation": "None means not one."
-    },
-    {
-      "number": 23,
-      "direction": "ACROSS",
-      "answer": "OWN",
-      "clue": "Possess",
-      "explanation": "To own is to have something as yours."
-    },
-    {
-      "number": 24,
-      "direction": "DOWN",
-      "answer": "WED",
-      "clue": "Tie the knot",
-      "explanation": "To wed is to marry."
-    },
-    {
-      "number": 25,
-      "direction": "ACROSS",
-      "answer": "SHOO",
-      "clue": "Go away!",
-      "explanation": "Shoo! drives off an animal."
-    },
-    {
-      "number": 25,
-      "direction": "DOWN",
-      "answer": "SPA",
-      "clue": "Place to unwind",
-      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
-    },
-    {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "RECIPES",
-      "clue": "Cookbook entries",
-      "explanation": "Recipes are cooking instructions."
-    },
-    {
-      "number": 27,
-      "direction": "DOWN",
-      "answer": "INTO",
-      "clue": "Very keen on, informally",
-      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
-    },
-    {
-      "number": 28,
-      "direction": "DOWN",
-      "answer": "PARANOID",
-      "clue": "Unduly suspicious",
-      "explanation": "Paranoid means irrationally distrustful."
-    },
-    {
-      "number": 29,
-      "direction": "DOWN",
-      "answer": "EMINENCE",
-      "clue": "Fame",
-      "explanation": "Eminence is distinction; also a title for cardinals."
-    },
-    {
-      "number": 30,
-      "direction": "DOWN",
-      "answer": "SOP",
-      "clue": "Bribe to keep someone happy",
-      "explanation": "A sop is a small concession to pacify someone."
-    },
-    {
-      "number": 31,
-      "direction": "ACROSS",
-      "answer": "PENNON",
-      "clue": "Lance flag",
-      "explanation": "A pennon is a long narrow flag."
-    },
-    {
-      "number": 32,
-      "direction": "DOWN",
-      "answer": "ORATE",
-      "clue": "Speechify",
-      "explanation": "To orate is to give a formal speech."
-    },
-    {
-      "number": 33,
-      "direction": "DOWN",
-      "answer": "NTH",
-      "clue": "Utmost degree",
-      "explanation": "To the nth means to the utmost."
-    },
-    {
-      "number": 34,
-      "direction": "ACROSS",
-      "answer": "DYNAMO",
-      "clue": "Energetic go-getter",
-      "explanation": "A dynamo is a generator, or a very energetic person."
-    },
-    {
-      "number": 35,
-      "direction": "ACROSS",
-      "answer": "ASSERTS",
-      "clue": "Maintains",
-      "explanation": "To assert is to state firmly."
-    },
-    {
-      "number": 36,
-      "direction": "DOWN",
-      "answer": "SADDLE",
-      "clue": "Rider's seat",
-      "explanation": "A saddle is a seat on a horse or bike."
-    },
-    {
-      "number": 37,
-      "direction": "ACROSS",
-      "answer": "TRIP",
-      "clue": "Journey",
-      "explanation": "A trip is a journey; to trip is to stumble."
-    },
-    {
-      "number": 38,
-      "direction": "ACROSS",
-      "answer": "AHA",
-      "clue": "\"Eureka!\"",
-      "explanation": "Aha! is what you say when you suddenly understand something."
-    },
-    {
-      "number": 39,
-      "direction": "ACROSS",
-      "answer": "LOAN",
-      "clue": "Advance",
-      "explanation": "A loan is money lent."
-    },
-    {
-      "number": 39,
-      "direction": "DOWN",
-      "answer": "LYRES",
-      "clue": "Ancient harps",
-      "explanation": "Lyres are stringed instruments from ancient Greece."
-    },
-    {
-      "number": 40,
-      "direction": "ACROSS",
-      "answer": "PUTT",
-      "clue": "Green shot",
-      "explanation": "A putt is a gentle golf stroke."
-    },
-    {
-      "number": 40,
-      "direction": "DOWN",
-      "answer": "PURE",
-      "clue": "Unmixed",
-      "explanation": "Pure means not mixed with anything else."
-    },
-    {
-      "number": 41,
-      "direction": "DOWN",
-      "answer": "UREA",
-      "clue": "Fertiliser compound",
-      "explanation": "Urea is a nitrogen compound used in fertilisers."
-    },
-    {
-      "number": 42,
-      "direction": "DOWN",
-      "answer": "TRAM",
-      "clue": "Streetcar",
-      "explanation": "A tram runs on rails in the street."
-    },
-    {
-      "number": 43,
-      "direction": "ACROSS",
-      "answer": "DRY",
-      "clue": "Not wet",
-      "explanation": "Dry means free from moisture."
-    },
-    {
-      "number": 44,
-      "direction": "DOWN",
-      "answer": "REST",
-      "clue": "Take a break",
-      "explanation": "To rest is to relax or stop working."
-    },
-    {
-      "number": 45,
-      "direction": "ACROSS",
-      "answer": "NET",
-      "clue": "Goal's back, or after-tax pay",
-      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
-    },
-    {
-      "number": 46,
-      "direction": "DOWN",
-      "answer": "TEEN",
-      "clue": "Adolescent",
-      "explanation": "A teen is aged 13 to 19."
-    },
-    {
-      "number": 47,
-      "direction": "ACROSS",
-      "answer": "SURRENDER",
-      "clue": "Give in",
-      "explanation": "To surrender is to give up."
-    },
-    {
-      "number": 47,
-      "direction": "DOWN",
       "answer": "SAT",
       "clue": "Took a seat",
       "explanation": "SAT is the past tense of 'sit'."
     },
     {
-      "number": 48,
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "COMPRISE",
+      "clue": "Consist of",
+      "explanation": "To comprise is to include."
+    },
+    {
+      "number": 22,
       "direction": "DOWN",
-      "answer": "NEW",
-      "clue": "Fresh",
-      "explanation": "New means recently made."
+      "answer": "OVENS",
+      "clue": "Kilns",
+      "explanation": "Ovens are enclosed spaces for heating."
     },
     {
-      "number": 49,
-      "direction": "ACROSS",
-      "answer": "ONE",
-      "clue": "Single unit",
-      "explanation": "One is the first number."
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "MARTEN",
+      "clue": "Weasel relative",
+      "explanation": "A marten is a tree-dwelling mammal."
     },
     {
-      "number": 50,
-      "direction": "ACROSS",
-      "answer": "AREA",
-      "clue": "Length times width",
-      "explanation": "Area is the size of a surface, found by multiplying length by width."
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional."
     },
     {
-      "number": 51,
-      "direction": "ACROSS",
-      "answer": "ELSE",
-      "clue": "Otherwise",
-      "explanation": "Else means in addition or instead."
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "RINK",
+      "clue": "Skating arena",
+      "explanation": "A rink is an ice surface."
     },
     {
-      "number": 52,
+      "number": 26,
       "direction": "ACROSS",
+      "answer": "LOG",
+      "clue": "Captain's record",
+      "explanation": "A log is a record; also a piece of a tree."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "GASP",
+      "clue": "Sharp intake of breath",
+      "explanation": "A gasp shows shock."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "AVARICE",
+      "clue": "Greed",
+      "explanation": "Avarice is greed for wealth."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "AILERON",
+      "clue": "Wing flap",
+      "explanation": "An aileron is a hinged flap on an aircraft wing that controls roll."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
       "answer": "ICE",
       "clue": "Frozen water",
       "explanation": "Ice is water that has frozen solid."
     },
     {
-      "number": 53,
+      "number": 31,
       "direction": "ACROSS",
-      "answer": "TEAM",
-      "clue": "Side",
-      "explanation": "A team is a group."
+      "answer": "DESCANT",
+      "clue": "Melody above",
+      "explanation": "A descant is a high harmony."
     },
     {
-      "number": 54,
-      "direction": "ACROSS",
-      "answer": "WETS",
-      "clue": "Moistens",
-      "explanation": "To wet is to make damp."
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "DIREST",
+      "clue": "Most urgent",
+      "explanation": "Direst means most dire."
     },
     {
-      "number": 55,
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ESCAPE",
+      "clue": "Break out",
+      "explanation": "To escape is to get free."
+    },
+    {
+      "number": 33,
       "direction": "ACROSS",
-      "answer": "DEN",
-      "clue": "Lion's home",
-      "explanation": "A den is a wild animal's lair, or a cosy room."
+      "answer": "KID",
+      "clue": "Child",
+      "explanation": "A kid is a child, or young goat."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "IGUANA",
+      "clue": "Large tropical lizard",
+      "explanation": "An iguana is a large lizard from the Americas."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "DARNED",
+      "clue": "Mended, as socks",
+      "explanation": "Darned means repaired with needle and thread."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "DISPERSE",
+      "clue": "Scatter",
+      "explanation": "To disperse is to spread."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "DATES",
+      "clue": "Calendar entries, or sweet fruits",
+      "explanation": "Dates are days on a calendar, and also the fruit of the date palm."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "PESTS",
+      "clue": "Vermin",
+      "explanation": "Pests are nuisances."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ARC",
+      "clue": "Curved line",
+      "explanation": "An arc is part of the curve of a circle."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "NATURE",
+      "clue": "Character",
+      "explanation": "Nature is the natural world, or someone's character."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "TOED",
+      "clue": "___ the line (conformed)",
+      "explanation": "To toe the line is to obey the rules."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "TEARFUL",
+      "clue": "Weepy",
+      "explanation": "Tearful means crying."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "FUR",
+      "clue": "Pelt",
+      "explanation": "Fur is animal hair."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ROANS",
+      "clue": "Speckled horses",
+      "explanation": "Roans have mixed coats."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ESPOUSE",
+      "clue": "Adopt",
+      "explanation": "To espouse is to support."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "TENET",
+      "clue": "Principle",
+      "explanation": "A tenet is a core belief."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "STEERED",
+      "clue": "Guided",
+      "explanation": "Steered means directed."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "DADS",
+      "clue": "Fathers",
+      "explanation": "Dads are fathers."
     }
   ]
 }

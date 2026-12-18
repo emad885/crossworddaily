@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-15-medium",
+  "title": "Medium · Monday 15 November 2027",
+  "date": "2027-11-15",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BID##RUB",
+    "#EGO#WERE",
+    "LINGERING",
+    "AGO#MET##",
+    "PERTINENT",
+    "##AIR#RUE",
+    "HANDSHAKE",
+    "ONCE#ATE#",
+    "EYE##YES#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BID",
+      "clue": "Offer at an auction",
+      "explanation": "A bid is an offer of a price."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BEIGE",
+      "clue": "Light tan",
+      "explanation": "Beige is a pale sandy colour."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IGNORANCE",
+      "clue": "Lack of knowledge",
+      "explanation": "Ignorance is not knowing."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DOG",
+      "clue": "Man's best friend",
+      "explanation": "The dog is a loyal pet."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "RUB",
+      "clue": "Massage",
+      "explanation": "To rub is to move a hand back and forth on something."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "REITERATE",
+      "clue": "Say again",
+      "explanation": "To reiterate is to repeat."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "URN",
+      "clue": "Tea dispenser",
+      "explanation": "An urn is a large container for hot drinks or ashes."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "BEG",
+      "clue": "Plead, like a dog for treats",
+      "explanation": "To beg is to ask for something earnestly."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "WERE",
+      "clue": "\"If I ___ you...\"",
+      "explanation": "Were is a past form of \"to be\"."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "WREN",
+      "clue": "Tiny brown songbird",
+      "explanation": "The wren is a very small bird."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "LINGERING",
+      "clue": "Lasting",
+      "explanation": "Lingering means persisting."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "LAP",
+      "clue": "Once around the track",
+      "explanation": "A lap is one circuit of a course."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "EMIRS",
+      "clue": "Gulf rulers",
+      "explanation": "Emirs are Arab princes."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"long ago\"."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "MET",
+      "clue": "Came across",
+      "explanation": "Met is the past tense of meet."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "PERTINENT",
+      "clue": "Relevant",
+      "explanation": "Pertinent means to the point."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "TIDE",
+      "clue": "Ebb and flow",
+      "explanation": "The tide rises and falls."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "NUKES",
+      "clue": "Microwaves, informally",
+      "explanation": "To nuke is to heat in a microwave."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "RUE",
+      "clue": "Regret",
+      "explanation": "To rue is to be sorry about something."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "HANDSHAKE",
+      "clue": "Greeting",
+      "explanation": "A handshake clasps hands."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "HOE",
+      "clue": "Garden tool",
+      "explanation": "A hoe is used for weeding."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "HAY",
+      "clue": "Dried grass for horses",
+      "explanation": "Hay is cut and dried grass used as animal feed."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ONCE",
+      "clue": "One time",
+      "explanation": "Once means a single time, or formerly."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    }
+  ]
+}

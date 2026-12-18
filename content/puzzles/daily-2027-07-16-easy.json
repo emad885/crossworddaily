@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-16-easy",
+  "title": "Easy · Friday 16 July 2027",
+  "date": "2027-07-16",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#STAB",
+    "#THOU",
+    "PEERS",
+    "EAST#",
+    "PLEA#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "STAB",
+      "clue": "Attempt",
+      "explanation": "A stab is a try."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "STEAL",
+      "clue": "Bargain",
+      "explanation": "A steal is a great deal."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "THESE",
+      "clue": "Those here",
+      "explanation": "These refers to nearby things."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "AORTA",
+      "clue": "Main artery from the heart",
+      "explanation": "The aorta is the body's largest artery, carrying blood from the heart."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BUS",
+      "clue": "Vehicle with a route",
+      "explanation": "A bus carries passengers along a fixed route."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "THOU",
+      "clue": "You, old-style",
+      "explanation": "Thou means you."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "PEERS",
+      "clue": "Equals",
+      "explanation": "Peers are equals, or nobles."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "PEP",
+      "clue": "Zip",
+      "explanation": "Pep is energy."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "EAST",
+      "clue": "Where the sun rises",
+      "explanation": "The sun rises in the east."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    }
+  ]
+}

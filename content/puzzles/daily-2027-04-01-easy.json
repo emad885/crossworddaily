@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-01-easy",
+  "title": "Easy · Thursday 1 April 2027",
+  "date": "2027-04-01",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#HIT#",
+    "TAMER",
+    "INANE",
+    "EGGED",
+    "#SET#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HIT",
+      "clue": "Chart topper",
+      "explanation": "A hit is a success, or a blow."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HANGS",
+      "clue": "Dangles",
+      "explanation": "To hang is to suspend."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IMAGE",
+      "clue": "Picture",
+      "explanation": "An image is a picture or likeness."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TENET",
+      "clue": "Principle",
+      "explanation": "A tenet is a belief."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "TAMER",
+      "clue": "Lion handler",
+      "explanation": "A tamer trains animals."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or neckwear."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "INANE",
+      "clue": "Silly",
+      "explanation": "Inane means pointless."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "EGGED",
+      "clue": "Urged (on)",
+      "explanation": "Egged on means encouraged."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-29-hard",
+  "title": "Hard · Monday 29 November 2027",
+  "date": "2027-11-29",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#CUP###PLAGUE",
+    "TAPES#SEAWARD",
+    "IRONY#LAYERED",
+    "PENANCE###DAY",
+    "###LOOP#SEE##",
+    "DAB#PATTERNED",
+    "UNLESS#ANGINA",
+    "ODOMETERS#ADD",
+    "##BUS#TRIP###",
+    "LAB###HYBRIDS",
+    "ANIMATE#LOCAL",
+    "MONITOR#EMERY",
+    "ANGLER###ODE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CUP",
+      "clue": "Trophy",
+      "explanation": "A cup is a drinking vessel or a trophy."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CARE",
+      "clue": "Mind",
+      "explanation": "Care is attention or concern."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "UPON",
+      "clue": "On top of",
+      "explanation": "Upon means on."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "PENAL",
+      "clue": "Of punishment",
+      "explanation": "Penal relates to punishment, as in penal code."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PLAGUE",
+      "clue": "Pester",
+      "explanation": "To plague is to bother; a plague is a pestilence."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LAY",
+      "clue": "Put down",
+      "explanation": "To lay is to place."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "AWE",
+      "clue": "Wonder mixed with respect",
+      "explanation": "Awe is a feeling of amazement."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "GARDENIA",
+      "clue": "Fragrant white flower",
+      "explanation": "A gardenia is a shrub with scented blooms."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "UREA",
+      "clue": "Fertiliser compound",
+      "explanation": "Urea is a nitrogen compound used in fertilisers."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "EDDY",
+      "clue": "Little whirlpool",
+      "explanation": "An eddy is a circular current of water."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "TAPES",
+      "clue": "Cassettes",
+      "explanation": "Tapes record sound."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "TIP",
+      "clue": "Waiter's reward",
+      "explanation": "A tip is extra money given to say thanks for good service."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "SYNOPSES",
+      "clue": "Summaries",
+      "explanation": "Synopses are outlines."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "SEAWARD",
+      "clue": "Towards the ocean",
+      "explanation": "Seaward means towards the sea."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "SLEPT",
+      "clue": "Snoozed",
+      "explanation": "Slept means was asleep."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "IRONY",
+      "clue": "Opposite of what you'd expect",
+      "explanation": "Irony is when the outcome is the opposite of what was intended."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "LAYERED",
+      "clue": "Tiered",
+      "explanation": "Layered means in layers."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "PENANCE",
+      "clue": "Atonement",
+      "explanation": "Penance is self-punishment."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "COAST",
+      "clue": "Seaside",
+      "explanation": "The coast is where land meets sea."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "DAY",
+      "clue": "Twenty-four hours",
+      "explanation": "A day is 24 hours."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "LOOP",
+      "clue": "Circle of rope",
+      "explanation": "A loop is a curved shape that crosses itself."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "SENSIBLE",
+      "clue": "Practical",
+      "explanation": "Sensible means wise."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "DAB",
+      "clue": "Light touch",
+      "explanation": "A dab is a quick, light touch, like a dab of paint."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "DUO",
+      "clue": "Pair of performers",
+      "explanation": "A duo is two people together."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "BLOBBING",
+      "clue": "Dripping in lumps",
+      "explanation": "Blobbing means forming blobs."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "PATTERNED",
+      "clue": "Decorated",
+      "explanation": "Patterned means with a design."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "TARRY",
+      "clue": "Linger",
+      "explanation": "To tarry is to delay."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "DAD",
+      "clue": "Father, informally",
+      "explanation": "DAD is an everyday word for father."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "UNLESS",
+      "clue": "Except if",
+      "explanation": "Unless means except when."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "EMU",
+      "clue": "Big flightless bird",
+      "explanation": "The emu is a large Australian bird."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ANGINA",
+      "clue": "Chest pain from the heart",
+      "explanation": "Angina is chest pain caused by reduced blood flow to the heart."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ODOMETERS",
+      "clue": "Mileage counters",
+      "explanation": "Odometers measure distance travelled by a vehicle."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ETHER",
+      "clue": "Upper sky, poetically",
+      "explanation": "Ether is the clear sky; also an old anaesthetic."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "BUS",
+      "clue": "Double-decker, for one",
+      "explanation": "A bus is a large road vehicle for passengers."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "TRIP",
+      "clue": "Journey",
+      "explanation": "A trip is a journey; to trip is to stumble."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "PROMO",
+      "clue": "Advert",
+      "explanation": "A promo is a promotion."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "LAB",
+      "clue": "Experiment room",
+      "explanation": "A lab is a laboratory."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "LAMA",
+      "clue": "Tibetan monk",
+      "explanation": "A lama is a Buddhist teacher."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ANON",
+      "clue": "Soon, poetically",
+      "explanation": "Anon means shortly; it's also short for anonymous."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "HYBRIDS",
+      "clue": "Crosses",
+      "explanation": "Hybrids are mixtures."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ICED",
+      "clue": "Frosted, as a cake",
+      "explanation": "Iced means covered with icing, or made cold."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "DARE",
+      "clue": "Challenge",
+      "explanation": "A dare is a challenge to do something brave."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ANIMATE",
+      "clue": "Bring to life",
+      "explanation": "To animate is to enliven."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "MIL",
+      "clue": "Thousandth of an inch",
+      "explanation": "A mil is a small unit."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "TOR",
+      "clue": "Rocky hilltop",
+      "explanation": "A tor is a rocky peak, especially on Dartmoor."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "LOCAL",
+      "clue": "Nearby",
+      "explanation": "Local means from your area."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "MONITOR",
+      "clue": "Screen",
+      "explanation": "A monitor displays; to monitor is to watch."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "EMERY",
+      "clue": "Nail board grit",
+      "explanation": "Emery is an abrasive."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ANGLER",
+      "clue": "Fisher",
+      "explanation": "An angler fishes with a rod."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    }
+  ]
+}

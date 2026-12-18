@@ -6,38 +6,38 @@
   "difficulty": "EASY",
   "author": "Crossword Daily",
   "grid": [
-    "#EYED",
-    "#NEAR",
-    "OVARY",
-    "HOST#",
-    "MYTH#"
+    "#SCAD",
+    "#PAIR",
+    "BELLY",
+    "EAVE#",
+    "EKED#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "EYED",
+      "answer": "SCAD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ENVOY",
+      "answer": "SPEAK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "YEAST",
+      "answer": "CALVE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "EARTH",
+      "answer": "AILED",
       "clue": "",
       "explanation": ""
     },
@@ -51,35 +51,35 @@
     {
       "number": 5,
       "direction": "ACROSS",
-      "answer": "NEAR",
+      "answer": "PAIR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "ACROSS",
-      "answer": "OVARY",
+      "answer": "BELLY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "OHM",
+      "answer": "BEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "HOST",
+      "answer": "EAVE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "MYTH",
+      "answer": "EKED",
       "clue": "",
       "explanation": ""
     }

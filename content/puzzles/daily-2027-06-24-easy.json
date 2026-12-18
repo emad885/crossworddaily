@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-24-easy",
+  "title": "Easy · Thursday 24 June 2027",
+  "date": "2027-06-24",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#CAN#",
+    "COLOR",
+    "ALIVE",
+    "ROBED",
+    "#NIL#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CAN",
+      "clue": "Tin",
+      "explanation": "A can is a metal container."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "COLON",
+      "clue": "Two dots",
+      "explanation": "A colon is the punctuation mark \":\"."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALIBI",
+      "clue": "Proof you were elsewhere",
+      "explanation": "An alibi shows you weren't at the scene of a crime."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NOVEL",
+      "clue": "Book",
+      "explanation": "A novel is a long story."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "COLOR",
+      "clue": "Red or blue, in the US",
+      "explanation": "Color is the American spelling of colour."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a motor vehicle for carrying people."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ALIVE",
+      "clue": "Living, not dead",
+      "explanation": "Something alive is living."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ROBED",
+      "clue": "Gowned",
+      "explanation": "Robed means wearing a robe."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "NIL",
+      "clue": "Zero",
+      "explanation": "Nil means nothing."
+    }
+  ]
+}

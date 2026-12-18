@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-30-hard",
+  "title": "Hard · Saturday 30 October 2027",
+  "date": "2027-10-30",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AIM#APSE##WAY",
+    "GNU#PYLON#HUE",
+    "AND#PRONENESS",
+    "RED#SAG#WART#",
+    "#RYE#MAP#PEEL",
+    "###REINED#IRE",
+    "STORED#RUINED",
+    "ARC#LASSOS###",
+    "YEAR#LOP#MET#",
+    "#ERAS#NIL#LEE",
+    "ITINERARY#INK",
+    "TON#EATER#TOE",
+    "SPA##WADE#END"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AGAR",
+      "clue": "Lab jelly",
+      "explanation": "Agar is a gel used to grow bacteria."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INNER",
+      "clue": "Interior",
+      "explanation": "Inner means inside."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MUDDY",
+      "clue": "Murky",
+      "explanation": "Muddy means mucky."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "APSE",
+      "clue": "Church recess",
+      "explanation": "An apse is a semicircular recess, often behind the altar."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "APPS",
+      "clue": "Phone programs",
+      "explanation": "Apps are applications."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "PYRAMIDAL",
+      "clue": "Tapering to a point",
+      "explanation": "Pyramidal means tapering."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SLOGAN",
+      "clue": "Motto",
+      "explanation": "A slogan is a catchphrase."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "EON",
+      "clue": "Very long time",
+      "explanation": "An eon (or aeon) is an immensely long period."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "WAY",
+      "clue": "Route",
+      "explanation": "A way is a path or method."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "WHEREIN",
+      "clue": "In which",
+      "explanation": "Wherein means in what."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "AUSTERE",
+      "clue": "Severe",
+      "explanation": "Austere means plain and strict."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "GNU",
+      "clue": "Wildebeest",
+      "explanation": "A gnu is an African antelope."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "PYLON",
+      "clue": "Electricity tower",
+      "explanation": "A pylon carries cables."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "HUE",
+      "clue": "Shade of colour",
+      "explanation": "A hue is a colour or tint."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "PRONENESS",
+      "clue": "Tendency",
+      "explanation": "Proneness is inclination."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "NAP",
+      "clue": "Forty winks",
+      "explanation": "A nap is a short sleep."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SAG",
+      "clue": "Droop",
+      "explanation": "To sag is to sink or hang down."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "WART",
+      "clue": "Skin growth",
+      "explanation": "A wart is a lump."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "MAP",
+      "clue": "Atlas page",
+      "explanation": "A map shows the layout of an area."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "PERSPIRED",
+      "clue": "Sweated",
+      "explanation": "Perspired means sweated."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "PEEL",
+      "clue": "Skin",
+      "explanation": "Peel is fruit skin."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "REINED",
+      "clue": "Held back",
+      "explanation": "Reined means controlled."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "DUO",
+      "clue": "Pair of performers",
+      "explanation": "A duo is two people together."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "STORED",
+      "clue": "Kept",
+      "explanation": "Stored means put away."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "SAY",
+      "clue": "Speak",
+      "explanation": "To say is to utter words."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "TREETOP",
+      "clue": "Canopy",
+      "explanation": "A treetop is the top of a tree."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "OCARINA",
+      "clue": "Egg-shaped flute",
+      "explanation": "An ocarina is a wind instrument."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "RUINED",
+      "clue": "Wrecked",
+      "explanation": "Ruined means destroyed."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ISM",
+      "clue": "Doctrine",
+      "explanation": "An ism is a belief system."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ARC",
+      "clue": "Curved line",
+      "explanation": "An arc is part of the curve of a circle."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "LASSOS",
+      "clue": "Rodeo ropes",
+      "explanation": "A lasso is a rope with a loop for catching animals."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "SONATA",
+      "clue": "Piano piece",
+      "explanation": "A sonata is a musical composition."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "YEAR",
+      "clue": "365 days",
+      "explanation": "A year has 365 days (366 in a leap year)."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "RAN",
+      "clue": "Sprinted",
+      "explanation": "Ran is the past tense of run."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "LOP",
+      "clue": "Cut off, as branches",
+      "explanation": "To lop is to cut off."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "MET",
+      "clue": "Came across",
+      "explanation": "Met is the past tense of meet."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ELITE",
+      "clue": "The very best group",
+      "explanation": "The elite are the most skilled or powerful members of a group."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "TENON",
+      "clue": "Joint tongue",
+      "explanation": "A tenon fits a mortise."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ERAS",
+      "clue": "Historical periods",
+      "explanation": "An era is a period of history."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "NIL",
+      "clue": "Zero, in a football score",
+      "explanation": "Nil means nothing."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "LYRE",
+      "clue": "Ancient harp",
+      "explanation": "A lyre is a stringed instrument."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "EKED",
+      "clue": "Scraped (out)",
+      "explanation": "To eke out is to make last."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ITINERARY",
+      "clue": "Travel plan",
+      "explanation": "An itinerary lists a route."
+    },
+    {
+      "number": 51,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 52,
+      "direction": "DOWN",
+      "answer": "RAW",
+      "clue": "Uncooked",
+      "explanation": "Raw means not cooked."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "INK",
+      "clue": "Squid's defence",
+      "explanation": "Ink is used for writing; squids squirt it."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "TON",
+      "clue": "Heavy weight",
+      "explanation": "A ton is a large unit of weight."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "EATER",
+      "clue": "Diner",
+      "explanation": "An eater consumes food."
+    },
+    {
+      "number": 56,
+      "direction": "ACROSS",
+      "answer": "TOE",
+      "clue": "Foot digit",
+      "explanation": "Your toes are at the end of your feet."
+    },
+    {
+      "number": 57,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 58,
+      "direction": "ACROSS",
+      "answer": "WADE",
+      "clue": "Paddle",
+      "explanation": "To wade is to walk in water."
+    },
+    {
+      "number": 59,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    }
+  ]
+}

@@ -6,240 +6,226 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "AREA#EGG#",
-    "RATS#LULL",
-    "EYES#KNEE",
-    "##RED#NAG",
-    "#ANTONYM#",
-    "OVA#GAS##",
-    "POLL#MACE",
-    "TILE#ECHO",
-    "#DYE#SKIN"
+    "##AGO#SHE",
+    "#PLANKTON",
+    "PLASTERED",
+    "EAR#ONE##",
+    "GYM###ALE",
+    "##IMP#MUG",
+    "ASSAILING",
+    "NETTLING#",
+    "YES#LEG##"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "AREA",
-      "clue": "Length times width",
-      "explanation": "Area is the size of a surface, found by multiplying length by width."
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"long ago\"."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ARE",
-      "clue": "\"You ___ here\" (map sign)",
-      "explanation": "Are is a form of the verb \"to be\"."
+      "answer": "ALARMISTS",
+      "clue": "Doom-mongers",
+      "explanation": "Alarmists spread fear."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "RAY",
-      "clue": "Beam of light",
-      "explanation": "A ray is a narrow line of light; it is also a flat fish."
-    },
-    {
-      "number": 3,
-      "direction": "DOWN",
-      "answer": "ETERNALLY",
-      "clue": "Forever",
-      "explanation": "Eternally means without end."
-    },
-    {
-      "number": 4,
-      "direction": "DOWN",
-      "answer": "ASSET",
-      "clue": "Valuable resource",
-      "explanation": "An asset is something useful or valuable."
-    },
-    {
-      "number": 5,
-      "direction": "ACROSS",
-      "answer": "EGG",
-      "clue": "Omelette ingredient",
-      "explanation": "Eggs are beaten to make an omelette."
-    },
-    {
-      "number": 5,
-      "direction": "DOWN",
-      "answer": "ELK",
-      "clue": "Large deer",
-      "explanation": "The elk is a big deer."
-    },
-    {
-      "number": 6,
-      "direction": "DOWN",
-      "answer": "GUNNYSACK",
-      "clue": "Burlap bag",
-      "explanation": "A gunnysack is a sack of coarse fabric."
-    },
-    {
-      "number": 7,
-      "direction": "DOWN",
-      "answer": "GLEAM",
-      "clue": "Shine",
-      "explanation": "A gleam is a soft light."
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "RATS",
-      "clue": "Rodents",
-      "explanation": "Rats are large rodents."
-    },
-    {
-      "number": 9,
-      "direction": "ACROSS",
-      "answer": "LULL",
-      "clue": "Quiet spell",
-      "explanation": "A lull is a pause in activity."
-    },
-    {
-      "number": 10,
-      "direction": "DOWN",
-      "answer": "LEG",
-      "clue": "Limb for walking",
-      "explanation": "Your legs are the limbs you walk on."
-    },
-    {
-      "number": 11,
-      "direction": "ACROSS",
-      "answer": "EYES",
-      "clue": "Looks at",
-      "explanation": "To eye is to look at."
-    },
-    {
-      "number": 12,
-      "direction": "ACROSS",
-      "answer": "KNEE",
-      "clue": "Leg joint",
-      "explanation": "The knee is the joint in the middle of the leg."
-    },
-    {
-      "number": 13,
-      "direction": "ACROSS",
-      "answer": "RED",
-      "clue": "Colour of a strawberry",
-      "explanation": "Red is the colour of ripe strawberries."
-    },
-    {
-      "number": 14,
-      "direction": "DOWN",
-      "answer": "DOG",
-      "clue": "Man's best friend",
-      "explanation": "The dog is a loyal pet."
-    },
-    {
-      "number": 15,
-      "direction": "ACROSS",
-      "answer": "NAG",
-      "clue": "Keep on at someone",
-      "explanation": "To nag is to keep complaining; a nag is also an old horse."
-    },
-    {
-      "number": 16,
-      "direction": "ACROSS",
-      "answer": "ANTONYM",
-      "clue": "Hot, to cold",
-      "explanation": "An antonym is a word with the opposite meaning."
-    },
-    {
-      "number": 16,
-      "direction": "DOWN",
-      "answer": "AVOID",
-      "clue": "Steer clear of",
-      "explanation": "To avoid is to keep away from."
-    },
-    {
-      "number": 17,
-      "direction": "DOWN",
-      "answer": "NAMES",
-      "clue": "Calls",
-      "explanation": "Names are what people are called."
-    },
-    {
-      "number": 18,
-      "direction": "ACROSS",
-      "answer": "OVA",
-      "clue": "Eggs, scientifically",
-      "explanation": "Ova is the plural of ovum, an egg cell."
-    },
-    {
-      "number": 18,
-      "direction": "DOWN",
-      "answer": "OPT",
-      "clue": "Choose",
-      "explanation": "To opt is to make a choice."
-    },
-    {
-      "number": 19,
-      "direction": "ACROSS",
       "answer": "GAS",
       "clue": "Oxygen or helium",
       "explanation": "A gas is a substance that spreads to fill a space."
     },
     {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ONTO",
+      "clue": "Up and on top of",
+      "explanation": "Onto means moving to a position on something."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "STREAMING",
+      "clue": "Flowing",
+      "explanation": "Streaming means pouring."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HOE",
+      "clue": "Garden tool",
+      "explanation": "A hoe is used for weeding."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PLANKTON",
+      "clue": "Whale food",
+      "explanation": "Plankton drift in the sea."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "PLAY",
+      "clue": "Drama",
+      "explanation": "A play is staged; to play is to have fun."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "KEN",
+      "clue": "Range of knowledge",
+      "explanation": "Beyond your ken means outside what you know."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "PLASTERED",
+      "clue": "Coated",
+      "explanation": "Plastered means smeared over."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "PEG",
+      "clue": "Clothes-line clip",
+      "explanation": "A peg holds washing on a line."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "EAR",
+      "clue": "Hearing organ",
+      "explanation": "You hear with your ears."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "GYM",
+      "clue": "Place to work out",
+      "explanation": "A gym is a room with exercise equipment."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "LUNG",
+      "clue": "Breathing organ",
+      "explanation": "A lung inflates."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "IMP",
+      "clue": "Little devil",
+      "explanation": "An imp is a mischievous sprite or child."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "MAT",
+      "clue": "Doormat or yoga accessory",
+      "explanation": "A mat is a small rug or pad."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "PILL",
+      "clue": "Tablet",
+      "explanation": "A pill is medicine."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "MUG",
+      "clue": "Hot drink holder",
+      "explanation": "A mug is a large cup with a handle."
+    },
+    {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "POLL",
-      "clue": "Survey",
-      "explanation": "A poll is a survey of opinion, or a vote."
+      "answer": "ASSAILING",
+      "clue": "Attacking",
+      "explanation": "Assailing means assaulting."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "LEE",
-      "clue": "Sheltered side",
-      "explanation": "The lee is the side away from the wind."
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
     },
     {
       "number": 22,
-      "direction": "ACROSS",
-      "answer": "MACE",
-      "clue": "Ceremonial staff",
-      "explanation": "A mace is a heavy club, or a staff of office."
+      "direction": "DOWN",
+      "answer": "LIE",
+      "clue": "Fib",
+      "explanation": "A lie is something said that isn't true; to lie is also to recline."
     },
     {
       "number": 23,
-      "direction": "DOWN",
-      "answer": "CHI",
-      "clue": "Greek letter that looks like X",
-      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+      "direction": "ACROSS",
+      "answer": "NETTLING",
+      "clue": "Irritating",
+      "explanation": "Nettling means annoying."
     },
     {
       "number": 24,
-      "direction": "DOWN",
-      "answer": "EON",
-      "clue": "Very long time",
-      "explanation": "An eon (or aeon) is an immensely long period."
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "TILE",
-      "clue": "Floor square",
-      "explanation": "A tile covers floors or roofs."
-    },
-    {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "ECHO",
-      "clue": "Repeated sound in a canyon",
-      "explanation": "An echo is a reflected sound."
-    },
-    {
-      "number": 27,
-      "direction": "ACROSS",
-      "answer": "DYE",
-      "clue": "Colour for fabric or hair",
-      "explanation": "Dye is a substance used to change the colour of something."
-    },
-    {
-      "number": 28,
-      "direction": "ACROSS",
-      "answer": "SKIN",
-      "clue": "Peel",
-      "explanation": "Skin covers the body or a fruit."
+      "answer": "LEG",
+      "clue": "Limb for walking",
+      "explanation": "Your legs are the limbs you walk on."
     }
   ]
 }

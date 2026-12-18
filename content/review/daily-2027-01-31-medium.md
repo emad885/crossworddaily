@@ -3,53 +3,55 @@
 `daily-2027-01-31-medium` · MEDIUM · 9×9
 
 ```
-C A C T I █ L O W
-A G A I N █ O N E
-R E N T S █ S U E
-█ S E L E C T S █
-█ █ █ E R R █ █ █
-█ C O S T U M E █
-R U B █ I D E A S
-A R E █ N E R V E
-P L Y █ G R E E T
+█ A R M █ █ C R Y
+G L E A N █ H U E
+I T I N E R A N T
+N E T █ W A R █ █
+█ R E D █ W A S █
+█ █ R I D █ C O T
+G L A D I A T O R
+O A T █ P I E T Y
+D Y E █ █ D R Y █
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | CACTI | Desert plants | Cacti is a plural of cactus. |
-| 6 | LOW | Not high | Low means near the ground; also sad. |
-| 9 | AGAIN | Once more | Again means one more time. |
-| 10 | ONE | Single unit | One is the first number. |
-| 11 | RENTS | Leases | Rents are regular payments for property. |
-| 12 | SUE | Take to court | To sue is to take legal action against someone. |
-| 13 | SELECTS | Chooses | To select is to pick. |
-| 15 | ERR | Make a mistake | "To err is human": to err means to be wrong. |
-| 16 | COSTUME | Fancy dress outfit | A costume is clothing worn to look like someone else. |
-| 20 | RUB | Massage | To rub is to move a hand back and forth on something. |
-| 21 | IDEAS | Brainwaves | Ideas are thoughts or plans. |
-| 23 | ARE | "You ___ here" (map sign) | Are is a form of the verb "to be". |
-| 24 | NERVE | Courage, or cheek | Nerve can mean bravery or impudence. |
-| 25 | PLY | Layer of wood or tissue | A ply is a layer, as in two-ply tissue. |
-| 26 | GREET | Say hello to | To greet is to welcome someone. |
+| 1 | ARM | Limb with an elbow | Your arm runs from shoulder to hand. |
+| 4 | CRY | Shed tears | To cry is to weep. |
+| 7 | GLEAN | Gather | To glean is to collect. |
+| 9 | HUE | Shade of colour | A hue is a colour or tint. |
+| 10 | ITINERANT | Travelling from place to place | Itinerant means wandering, like a travelling worker. |
+| 12 | NET | Goal's back, or after-tax pay | A goal has a net behind it; net pay is what's left after deductions. |
+| 13 | WAR | Conflict | A war is armed conflict. |
+| 14 | RED | Colour of a strawberry | Red is the colour of ripe strawberries. |
+| 16 | WAS | Existed | Was is a past form of be. |
+| 18 | RID | Get ___ of (throw away) | To get rid of something is to remove it. |
+| 20 | COT | Baby's bed | A cot has bars. |
+| 22 | GLADIATOR | Roman arena fighter | A gladiator fought in Rome. |
+| 25 | OAT | Porridge grain | Oats are used for porridge. |
+| 26 | PIETY | Devotion | Piety is religious devotion. |
+| 27 | DYE | Colour for fabric or hair | Dye is a substance used to change the colour of something. |
+| 28 | DRY | Not wet | Dry means free from moisture. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | CAR | Vehicle with four wheels | A car is a road vehicle. |
-| 2 | AGES | A very long time, informally | "It took ages" means it took a very long time. |
-| 3 | CANE | Walking stick | A cane is a stick for walking; also a stem like sugar cane. |
-| 4 | TITLES | Book names | A title is the name of a book, film or song. |
-| 5 | INSERTING | Putting in | Inserting means placing something inside. |
-| 6 | LOST | Can't find the way | Lost means unable to find your way. |
-| 7 | ONUS | Responsibility | The onus is the burden or duty. |
-| 8 | WEE | Tiny, in Scotland | Wee means small. |
-| 14 | CRUDER | More primitive | Cruder means rougher or less refined. |
-| 16 | CURL | Ringlet | A curl is a lock of hair in a spiral. |
-| 17 | OBEY | Follow orders | To obey is to do as you are told. |
-| 18 | MERE | Only | Mere means nothing more than. |
-| 19 | EAVE | Overhanging roof edge | An eave is the edge of a roof that sticks out. |
-| 20 | RAP | Rhythmic spoken music | Rap is a style of music; a rap is also a sharp knock. |
-| 22 | SET | Put down | To set is to place something somewhere. |
+| 1 | ALTER | Change | To alter is to change something, like the fit of clothes. |
+| 2 | REITERATE | Say again | To reiterate is to repeat. |
+| 3 | MAN | Adult male | A man is an adult male. |
+| 4 | CHARACTER | Role in a play | A character is a person in a story; also personality. |
+| 5 | RUN | Jog | To run is to move fast on foot. |
+| 6 | YET | So far | Yet means up until now. |
+| 7 | GIN | Juniper spirit | Gin is a spirit flavoured with juniper berries. |
+| 8 | NEW | Fresh | New means recently made. |
+| 11 | RAW | Uncooked | Raw means not cooked. |
+| 15 | DID | Performed | Did is the past tense of do. |
+| 17 | SOOTY | Grimy | Sooty means covered in soot. |
+| 19 | DIP | Swim | A dip is a quick swim, or a sauce. |
+| 21 | TRY | Have a go | To have a go at something is to try it. |
+| 22 | GOD | Zeus, for one | Zeus was the king of the Greek gods. |
+| 23 | LAY | Put down | To lay is to place. |
+| 24 | AID | Assistance | Aid is help. |

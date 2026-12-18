@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-08-easy",
+  "title": "Easy · Tuesday 8 June 2027",
+  "date": "2027-06-08",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##DRY",
+    "AGREE",
+    "CLEAN",
+    "HEALS",
+    "END##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DREAD",
+      "clue": "Great fear",
+      "explanation": "Dread is great fear about something that might happen."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "REAL",
+      "clue": "Genuine",
+      "explanation": "Real means true."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YENS",
+      "clue": "Longings",
+      "explanation": "Yens are cravings."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AGREE",
+      "clue": "Say yes to",
+      "explanation": "To agree is to share an opinion."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ACHE",
+      "clue": "Dull, steady pain",
+      "explanation": "An ache is a continuous, dull pain, like a toothache."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GLEN",
+      "clue": "Scottish valley",
+      "explanation": "A glen is a narrow valley in Scotland."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "CLEAN",
+      "clue": "Spotless",
+      "explanation": "Clean means not dirty."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "HEALS",
+      "clue": "Mends",
+      "explanation": "To heal is to get better."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end is the final part of something."
+    }
+  ]
+}

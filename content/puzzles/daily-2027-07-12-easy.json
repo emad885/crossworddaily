@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-12-easy",
+  "title": "Easy · Monday 12 July 2027",
+  "date": "2027-07-12",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ARM##",
+    "BEIGE",
+    "LINED",
+    "ENDED",
+    "##SKY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARM",
+      "clue": "Limb with an elbow",
+      "explanation": "Your arm joins your shoulder to your hand."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ABLE",
+      "clue": "Capable",
+      "explanation": "Able means having the skill to do something."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "REIN",
+      "clue": "Horse's strap",
+      "explanation": "A rein steers a horse."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MINDS",
+      "clue": "Looks after",
+      "explanation": "To mind is to care for."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "BEIGE",
+      "clue": "Sandy colour",
+      "explanation": "Beige is pale brown."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GEEK",
+      "clue": "Computer whiz",
+      "explanation": "A geek is a tech enthusiast."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EDDY",
+      "clue": "Little whirlpool",
+      "explanation": "An eddy is a circular current of water."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "LINED",
+      "clue": "Ruled, as paper",
+      "explanation": "Lined means having lines."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ENDED",
+      "clue": "Finished",
+      "explanation": "Ended is the past tense of end."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SKY",
+      "clue": "Blue overhead",
+      "explanation": "The sky is above us."
+    }
+  ]
+}

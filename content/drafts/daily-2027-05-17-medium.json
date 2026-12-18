@@ -6,21 +6,21 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "DASH##HER",
-    "INTO##OVA",
-    "DEALS#MEN",
-    "#WIDOWING",
-    "##RELIC##",
-    "ACCREDIT#",
-    "VIA#SEDAN",
-    "ITS##NAME",
-    "DYE##SLEW"
+    "DARE##CAR",
+    "ITEM##ALE",
+    "DOLED#FAN",
+    "#MERRIEST",
+    "##AGENT##",
+    "ASSESSES#",
+    "CHI#SIREN",
+    "ION##DICE",
+    "DOG##EAST"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "DASH",
+      "answer": "DARE",
       "clue": "",
       "explanation": ""
     },
@@ -34,182 +34,182 @@
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ANEW",
+      "answer": "ATOM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "STAIRCASE",
+      "answer": "RELEASING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "HOLDER",
+      "answer": "EMERGE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "ACROSS",
-      "answer": "HER",
+      "answer": "CAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "HOMICIDAL",
+      "answer": "CAFETERIA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "EVEN",
+      "answer": "ALAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "RANG",
+      "answer": "RENT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "INTO",
+      "answer": "ITEM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "OVA",
+      "answer": "ALE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "DEALS",
+      "answer": "DOLED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "SOLES",
+      "answer": "DRESS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "MEN",
+      "answer": "FAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "WIDOWING",
+      "answer": "MERRIEST",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "DOWN",
-      "answer": "WIDENS",
+      "answer": "INSIDE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "RELIC",
+      "answer": "AGENT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "ACCREDIT",
+      "answer": "ASSESSES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "AVID",
+      "answer": "ACID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "CITY",
+      "answer": "SHOO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "TAME",
+      "answer": "SECS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "ACROSS",
-      "answer": "VIA",
+      "answer": "CHI",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "SEDAN",
+      "answer": "SIREN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "NEW",
+      "answer": "NET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "ITS",
+      "answer": "ION",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "NAME",
+      "answer": "DICE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "DYE",
+      "answer": "DOG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "SLEW",
+      "answer": "EAST",
       "clue": "",
       "explanation": ""
     }

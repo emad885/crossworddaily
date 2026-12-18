@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-27-easy",
+  "title": "Easy · Tuesday 27 July 2027",
+  "date": "2027-07-27",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##LED",
+    "FRIAR",
+    "RINSE",
+    "ASKEW",
+    "YES##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "LED",
+      "clue": "Guided",
+      "explanation": "Led is the past of lead."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "LINKS",
+      "clue": "Golf course",
+      "explanation": "Links connect; also a golf course."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EASE",
+      "clue": "Comfort",
+      "explanation": "Ease is freedom from difficulty."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DREW",
+      "clue": "Sketched",
+      "explanation": "Drew is the past of draw."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "FRIAR",
+      "clue": "Monk",
+      "explanation": "A friar is a religious brother."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "FRAY",
+      "clue": "Unravel",
+      "explanation": "To fray is to wear at the edges."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RISE",
+      "clue": "Go up",
+      "explanation": "To rise is to ascend."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "RINSE",
+      "clue": "Wash lightly",
+      "explanation": "To rinse is to clean with water."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ASKEW",
+      "clue": "Crooked",
+      "explanation": "Askew means not straight."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    }
+  ]
+}

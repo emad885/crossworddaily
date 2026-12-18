@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-26-easy",
+  "title": "Easy · Friday 26 March 2027",
+  "date": "2027-03-26",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##LIE",
+    "SHADY",
+    "TEPEE",
+    "AREAS",
+    "GEL##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "LIE",
+      "clue": "Fib",
+      "explanation": "A lie is a false statement."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "LAPEL",
+      "clue": "Jacket fold",
+      "explanation": "A lapel is the folded front of a jacket."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Thought or plan",
+      "explanation": "An idea is a thought or suggestion."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EYES",
+      "clue": "Organs of sight",
+      "explanation": "Eyes let you see."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SHADY",
+      "clue": "Cool, under trees",
+      "explanation": "Shady means sheltered from sun; also dodgy."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "STAG",
+      "clue": "Male deer",
+      "explanation": "A stag has antlers."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HERE",
+      "clue": "In this place",
+      "explanation": "Here means at this spot."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "TEPEE",
+      "clue": "Cone-shaped tent",
+      "explanation": "A tepee is a cone-shaped tent of the Plains peoples."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AREAS",
+      "clue": "Zones",
+      "explanation": "Areas are regions."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "GEL",
+      "clue": "Hair-styling product",
+      "explanation": "Gel is a jelly-like product used to style hair."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-01-easy",
+  "title": "Easy · Saturday 1 May 2027",
+  "date": "2027-05-01",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ACT#",
+    "ARRAY",
+    "LEASE",
+    "LASTS",
+    "#SHE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AREAS",
+      "clue": "Zones",
+      "explanation": "Areas are regions."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CRASH",
+      "clue": "Smash",
+      "explanation": "A crash is a collision."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TASTE",
+      "clue": "Flavour",
+      "explanation": "Taste is a sense."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ARRAY",
+      "clue": "Impressive range or display",
+      "explanation": "An array is an ordered arrangement or a wide selection."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ALL",
+      "clue": "Everything",
+      "explanation": "All means the whole amount."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "LEASE",
+      "clue": "Rent agreement",
+      "explanation": "A lease is a rental contract."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "LASTS",
+      "clue": "Endures",
+      "explanation": "To last is to continue."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SHE",
+      "clue": "Her",
+      "explanation": "She is a female pronoun."
+    }
+  ]
+}

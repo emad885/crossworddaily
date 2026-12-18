@@ -3,29 +3,29 @@
 `daily-2027-10-15-easy` · EASY · 5×5
 
 ```
-█ E N D █
-P R O O F
-A R I S E
-P O S E D
-█ R E D █
+█ C U P █
+P E N A L
+U L T R A
+P L I E D
+█ O L D █
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | END | Finish | The end is the final part of something. |
-| 4 | PROOF | Evidence | Proof is evidence that shows something is true. |
-| 6 | ARISE | Get up; come about | To arise is to stand up, or for something to happen. |
-| 7 | POSED | Stood for a photo | To pose is to hold a position for a picture. |
-| 8 | RED | Colour of a strawberry | Red is the colour of ripe strawberries. |
+| 1 | CUP | Mug | A cup holds drinks. |
+| 4 | PENAL | Of punishment | Penal relates to punishment, as in penal code. |
+| 6 | ULTRA | Extreme | Ultra means extremely; an ultra is also an extreme supporter. |
+| 7 | PLIED | Worked at, as a trade | Plied means practised. |
+| 8 | OLD | Not new | Old means having lived or existed for a long time. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | ERROR | Mistake | An error is something done wrongly. |
-| 2 | NOISE | Loud sound | Noise is sound, especially an unpleasant one. |
-| 3 | DOSED | Given medicine | To be dosed is to be given a measured amount of medicine. |
-| 4 | PAP | Soft, bland food | Pap is mushy food, or reading matter with little value. |
-| 5 | FED | Gave food to | Fed is the past tense of feed. |
+| 1 | CELLO | Big string instrument | A cello is played seated. |
+| 2 | UNTIL | Till | Until means up to. |
+| 3 | PARED | Peeled | Pared means trimmed. |
+| 4 | PUP | Young dog | A pup is a puppy. |
+| 5 | LAD | Boy | A lad is a young man. |

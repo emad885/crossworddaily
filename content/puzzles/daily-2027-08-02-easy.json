@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-02-easy",
+  "title": "Easy · Monday 2 August 2027",
+  "date": "2027-08-02",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ITS#",
+    "SNOOP",
+    "ANNUL",
+    "PENNY",
+    "#RED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its means of it."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "INNER",
+      "clue": "On the inside",
+      "explanation": "Inner means inside or closer to the centre."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TONNE",
+      "clue": "Metric ton",
+      "explanation": "A tonne is 1,000 kg."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "SOUND",
+      "clue": "Noise",
+      "explanation": "A sound is something you hear."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SNOOP",
+      "clue": "Pry",
+      "explanation": "To snoop is to nose around."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SAP",
+      "clue": "Tree juice",
+      "explanation": "Sap is plant fluid."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "PLY",
+      "clue": "Layer of tissue or wood",
+      "explanation": "Ply is a layer; three-ply tissue has three layers."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ANNUL",
+      "clue": "Cancel",
+      "explanation": "To annul is to make void."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PENNY",
+      "clue": "Small coin",
+      "explanation": "A penny is a coin."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-26-easy",
+  "title": "Easy · Tuesday 26 October 2027",
+  "date": "2027-10-26",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "HALT#",
+    "AWAY#",
+    "DAMPS",
+    "#REEK",
+    "#EDDY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HALT",
+      "clue": "Stop",
+      "explanation": "To halt is to stop."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HAD",
+      "clue": "Owned",
+      "explanation": "Had is the past of have."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AWARE",
+      "clue": "Conscious (of)",
+      "explanation": "Aware means knowing about something."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LAMED",
+      "clue": "Hobbled",
+      "explanation": "Lamed means made lame."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TYPED",
+      "clue": "Keyed in",
+      "explanation": "Typed means wrote on a keyboard."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "AWAY",
+      "clue": "Not at home",
+      "explanation": "Away means absent or at a distance."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "DAMPS",
+      "clue": "Moistens",
+      "explanation": "To damp is to wet slightly."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SKY",
+      "clue": "Blue overhead",
+      "explanation": "The sky is above us."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "REEK",
+      "clue": "Stink",
+      "explanation": "To reek is to smell bad."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "EDDY",
+      "clue": "Little whirlpool",
+      "explanation": "An eddy is a circular current of water."
+    }
+  ]
+}

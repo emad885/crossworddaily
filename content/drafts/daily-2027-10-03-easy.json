@@ -7,10 +7,10 @@
   "author": "Crossword Daily",
   "grid": [
     "DIE##",
-    "ARROW",
-    "BORNE",
-    "SNOTS",
-    "##ROT"
+    "ATLAS",
+    "DEBUT",
+    "SMOTE",
+    "##WOW"
   ],
   "clues": [
     {
@@ -23,63 +23,63 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "DABS",
+      "answer": "DADS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "IRON",
+      "answer": "ITEM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "ERROR",
+      "answer": "ELBOW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "ARROW",
+      "answer": "ATLAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ONTO",
+      "answer": "AUTO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "WEST",
+      "answer": "STEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "BORNE",
+      "answer": "DEBUT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "SNOTS",
+      "answer": "SMOTE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "ROT",
+      "answer": "WOW",
       "clue": "",
       "explanation": ""
     }

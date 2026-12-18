@@ -6,210 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "CRY###BOB",
-    "AYES#FIVE",
-    "NETWORKED",
-    "###ALIENS",
-    "#MURDERS#",
-    "MADMEN###",
-    "UNDERDOGS",
-    "TIED#SANE",
-    "TAR###RUE"
+    "#AIR##THE",
+    "TUNAS#RUG",
+    "ENTWINING",
+    "ATE#NECK#",
+    "##ROUTE##",
+    "#PEPS#PRO",
+    "HOSTESSED",
+    "ART#SPEED",
+    "YES##ASK#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "CRY",
+      "answer": "AIR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "CAN",
+      "answer": "AUNT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "RYE",
+      "answer": "INTERESTS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "YET",
+      "answer": "RAW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "BOB",
+      "answer": "THE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "BIKER",
+      "answer": "TRICEPSES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "OVENS",
+      "answer": "HUNK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "BEDS",
+      "answer": "EGG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "AYES",
+      "answer": "TUNAS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "TEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "SWARMED",
+      "answer": "SINUSES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "FIVE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 9,
-      "direction": "DOWN",
-      "answer": "FRIENDS",
+      "answer": "RUG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "NETWORKED",
+      "answer": "ENTWINING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "OLDER",
+      "answer": "NET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "ALIENS",
+      "answer": "ATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "MURDERS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 13,
-      "direction": "DOWN",
-      "answer": "MANIA",
+      "answer": "NECK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
-      "direction": "DOWN",
-      "answer": "UDDER",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 15,
       "direction": "ACROSS",
-      "answer": "MADMEN",
+      "answer": "ROUTE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "MUTT",
+      "answer": "OPT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "UNDERDOGS",
+      "answer": "PEPS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "PORE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
-      "direction": "DOWN",
-      "answer": "OAR",
+      "direction": "ACROSS",
+      "answer": "PRO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "GNU",
+      "answer": "REEK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "SEE",
+      "answer": "ODD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "TIED",
+      "answer": "HOSTESSED",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "HAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "ACROSS",
-      "answer": "SANE",
+      "direction": "DOWN",
+      "answer": "SPA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "TAR",
+      "answer": "ART",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "RUE",
+      "answer": "SPEED",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ASK",
       "clue": "",
       "explanation": ""
     }

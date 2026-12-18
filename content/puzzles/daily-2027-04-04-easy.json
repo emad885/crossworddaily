@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-04-easy",
+  "title": "Easy · Sunday 4 April 2027",
+  "date": "2027-04-04",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#EAT#",
+    "HALOS",
+    "ARGUE",
+    "GLARE",
+    "#YES#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Dine",
+      "explanation": "To eat is to have food."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "EARLY",
+      "clue": "Before the expected time",
+      "explanation": "Early means ahead of time."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALGAE",
+      "clue": "Green growth in a pond",
+      "explanation": "Algae are simple plants that grow in water."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TOURS",
+      "clue": "Trips",
+      "explanation": "Tours are journeys."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HALOS",
+      "clue": "Angels' rings",
+      "explanation": "Halos are circles of light."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HAG",
+      "clue": "Witch in a fairy tale",
+      "explanation": "A hag is an ugly old woman in stories."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ARGUE",
+      "clue": "Disagree loudly",
+      "explanation": "To argue is to exchange different views, often heatedly."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "GLARE",
+      "clue": "Fierce stare",
+      "explanation": "A glare is an angry look."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    }
+  ]
+}

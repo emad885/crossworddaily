@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-01-hard",
+  "title": "Hard · Saturday 1 May 2027",
+  "date": "2027-05-01",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "IDEA#BED#ECRU",
+    "NERD#EXIGUOUS",
+    "TEED#STEERAGE",
+    "ORC#AIR#TOT##",
+    "##THREAT##IRE",
+    "###EGG#WALNUT",
+    "ACCRUE#ENIGMA",
+    "CAREER#EON###",
+    "TRY##SODDEN##",
+    "##SPA#PIE#ICE",
+    "RETURNEE#ACHE",
+    "AMATEURS#TEAL",
+    "POLS#BAT#ERRS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DEER",
+      "clue": "Doe or stag",
+      "explanation": "Deer have antlers."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ERECT",
+      "clue": "Put up",
+      "explanation": "To erect is to build."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "BESIEGERS",
+      "clue": "Attackers",
+      "explanation": "Besiegers surround a town."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EXTRA",
+      "clue": "Film background player",
+      "explanation": "An extra has a non-speaking part."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DIE",
+      "clue": "One of a pair of dice",
+      "explanation": "DIE is the singular of 'dice'."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ECRU",
+      "clue": "Beige",
+      "explanation": "Ecru is unbleached colour."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "EURO",
+      "clue": "Continental currency",
+      "explanation": "The euro is used across much of Europe."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "COATING",
+      "clue": "Layer",
+      "explanation": "A coating covers."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "RUG",
+      "clue": "Small carpet",
+      "explanation": "A rug covers part of a floor."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "NERD",
+      "clue": "Geek",
+      "explanation": "A nerd is an enthusiast."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "EXIGUOUS",
+      "clue": "Meagre",
+      "explanation": "Exiguous means scanty."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "GET",
+      "clue": "Obtain",
+      "explanation": "To get is to receive or acquire."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "TEED",
+      "clue": "Set (up), as a golf ball",
+      "explanation": "Teed up means placed on a tee."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "STEERAGE",
+      "clue": "Cheapest berths",
+      "explanation": "Steerage is low-class travel."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ORC",
+      "clue": "Tolkien brute",
+      "explanation": "An orc is a monster in fantasy."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ARGUE",
+      "clue": "Disagree loudly",
+      "explanation": "To argue is to exchange different views, often heatedly."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "TOT",
+      "clue": "Small child",
+      "explanation": "A tot is a toddler; also a small drink."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "THREAT",
+      "clue": "Menace",
+      "explanation": "A threat is a danger."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "HERE",
+      "clue": "In this place",
+      "explanation": "Here means at this spot."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "TWEEDIEST",
+      "clue": "Most countrified",
+      "explanation": "Tweediest means most tweedy."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "RUM",
+      "clue": "Pirate's drink",
+      "explanation": "Rum is a spirit made from sugar cane."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "WALNUT",
+      "clue": "Brain-shaped nut",
+      "explanation": "A walnut has a wrinkled kernel."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ANODE",
+      "clue": "Positive electrode",
+      "explanation": "An anode attracts electrons."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "LINE",
+      "clue": "Queue",
+      "explanation": "A line is a queue, or a row."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ACCRUE",
+      "clue": "Pile up gradually, as interest",
+      "explanation": "To accrue is to build up over time."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a road vehicle."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "CRYSTAL",
+      "clue": "Fine glass",
+      "explanation": "Crystal is clear glass."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ENIGMA",
+      "clue": "Puzzle",
+      "explanation": "An enigma is a mystery."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "CAREER",
+      "clue": "Hurtle",
+      "explanation": "To career is to rush wildly; a career is also a job path."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "EON",
+      "clue": "Very long time",
+      "explanation": "An eon (or aeon) is an immensely long period."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "SODDEN",
+      "clue": "Soaked",
+      "explanation": "Sodden means saturated."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "OPERA",
+      "clue": "Sung drama",
+      "explanation": "An opera tells a story through music."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "NICER",
+      "clue": "More pleasant",
+      "explanation": "Nicer means more agreeable."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "PUTS",
+      "clue": "Places",
+      "explanation": "To put is to set down."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "PIE",
+      "clue": "Shepherd's ___",
+      "explanation": "A pie has a pastry crust."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "CHAR",
+      "clue": "Scorch",
+      "explanation": "To char is to burn."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "EELS",
+      "clue": "Snakelike swimmers",
+      "explanation": "Eels are long, slippery fish."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "RETURNEE",
+      "clue": "One coming back",
+      "explanation": "A returnee has come back."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "RAP",
+      "clue": "Rhythmic spoken music",
+      "explanation": "Rap is a style of music; a rap is also a sharp knock."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "NUB",
+      "clue": "Crux",
+      "explanation": "The nub is the core."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ACHE",
+      "clue": "Dull, steady pain",
+      "explanation": "An ache is a continuous, dull pain, like a toothache."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "AMATEURS",
+      "clue": "Non-professionals",
+      "explanation": "Amateurs play for love."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "TEAL",
+      "clue": "Blue-green",
+      "explanation": "Teal is a colour and a duck."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "POLS",
+      "clue": "Politicians",
+      "explanation": "Pols are politicians."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "BAT",
+      "clue": "Cricket club",
+      "explanation": "A bat hits the ball; it's also a flying mammal."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "ERRS",
+      "clue": "Slips up",
+      "explanation": "To err is to make a mistake."
+    }
+  ]
+}

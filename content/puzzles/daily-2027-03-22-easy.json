@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-22-easy",
+  "title": "Easy · Monday 22 March 2027",
+  "date": "2027-03-22",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ACTS#",
+    "RARE#",
+    "EVERY",
+    "#EAVE",
+    "#STEW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CAVES",
+      "clue": "Hollows in rock",
+      "explanation": "Caves are underground chambers."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TREAT",
+      "clue": "Special snack",
+      "explanation": "A treat is a pleasure."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SERVE",
+      "clue": "Start a tennis point",
+      "explanation": "In tennis, the serve begins each point."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "RARE",
+      "clue": "Uncommon",
+      "explanation": "Rare means seldom found."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "EVERY",
+      "clue": "Each and all",
+      "explanation": "Every means each one without exception."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "YEW",
+      "clue": "Evergreen tree",
+      "explanation": "A yew is a dark evergreen."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EAVE",
+      "clue": "Roof edge",
+      "explanation": "The eave overhangs a wall."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "STEW",
+      "clue": "Slow-cooked dish",
+      "explanation": "A stew simmers for hours."
+    }
+  ]
+}

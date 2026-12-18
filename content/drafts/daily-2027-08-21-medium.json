@@ -6,236 +6,236 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#CAT##GYM",
-    "CREW#AREA",
-    "HERO#LEND",
-    "ADO#USE##",
-    "POSTPONED",
-    "##PAS#HAY",
-    "SOAP#DOSE",
-    "ONCE#ORES",
-    "WEE##END#"
+    "ANY#SUP##",
+    "LIE#OGRES",
+    "ELSEWHERE",
+    "##TAN#JAW",
+    "#HER#BUS#",
+    "BAR#LAD##",
+    "ORDAINING",
+    "ADAGE#COO",
+    "##YOU#END"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "CAT",
+      "answer": "ANY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "CREDO",
+      "answer": "ALE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "AEROSPACE",
+      "answer": "NIL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "TWO",
+      "answer": "YESTERDAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "GYM",
+      "answer": "SUP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "GREENHORN",
+      "answer": "SOWN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "YEN",
+      "answer": "UGH",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "MAD",
+      "answer": "PREJUDICE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "CREW",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 7,
-      "direction": "DOWN",
-      "answer": "CHAP",
+      "answer": "LIE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "AREA",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 8,
-      "direction": "DOWN",
-      "answer": "ALSO",
+      "answer": "OGRES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "ACROSS",
-      "answer": "HERO",
+      "direction": "DOWN",
+      "answer": "ERAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
-      "direction": "ACROSS",
-      "answer": "LEND",
+      "direction": "DOWN",
+      "answer": "SEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "ADO",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 12,
-      "direction": "ACROSS",
-      "answer": "USE",
+      "answer": "ELSEWHERE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "DOWN",
-      "answer": "UPS",
+      "answer": "EAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "POSTPONED",
+      "answer": "TAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
-      "direction": "DOWN",
-      "answer": "TAPE",
+      "direction": "ACROSS",
+      "answer": "JAW",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "HER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "EASED",
+      "answer": "HARD",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "BUS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "DYES",
+      "answer": "BAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "PAS",
+      "answer": "BAR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "BOA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "HAY",
+      "answer": "LAD",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "LIEU",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "ACROSS",
-      "answer": "SOAP",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 19,
-      "direction": "DOWN",
-      "answer": "SOW",
+      "answer": "ORDAINING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "ONE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 21,
-      "direction": "ACROSS",
-      "answer": "DOSE",
+      "answer": "AGO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "DOE",
+      "answer": "NON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
-      "direction": "ACROSS",
-      "answer": "ONCE",
+      "direction": "DOWN",
+      "answer": "GOD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "ORES",
+      "answer": "ADAGE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "WEE",
+      "answer": "COO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
+      "direction": "ACROSS",
+      "answer": "YOU",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 26,
       "direction": "ACROSS",
       "answer": "END",
       "clue": "",

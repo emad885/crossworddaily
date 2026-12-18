@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-02-medium",
+  "title": "Medium · Friday 2 April 2027",
+  "date": "2027-04-02",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "GUN##OIL#",
+    "AGO#MANIA",
+    "SHIVERING",
+    "##SET#TEE",
+    "#BIT#GIN#",
+    "MAN#PEA##",
+    "EYEBALLED",
+    "NOSES#LYE",
+    "#USE##YEW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "GUN",
+      "clue": "Starting pistol at a race, say",
+      "explanation": "A starting gun signals the beginning of a race."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "UGH",
+      "clue": "Expression of disgust",
+      "explanation": "Ugh! shows distaste."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NOISINESS",
+      "clue": "Racket",
+      "explanation": "Noisiness is loudness."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "OAR",
+      "clue": "Rowing blade",
+      "explanation": "An oar propels a rowing boat."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "INITIALLY",
+      "clue": "At first",
+      "explanation": "Initially means at the beginning."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "LINEN",
+      "clue": "Sheets",
+      "explanation": "Linen is cloth, or bedding."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"long ago\"."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "MANIA",
+      "clue": "Craze",
+      "explanation": "A mania is a wild enthusiasm."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "MET",
+      "clue": "Came across",
+      "explanation": "Met is the past tense of meet."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "SHIVERING",
+      "clue": "Trembling",
+      "explanation": "Shivering means shaking from cold."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "VET",
+      "clue": "Animal doctor",
+      "explanation": "A vet treats animals."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "BIT",
+      "clue": "Small piece",
+      "explanation": "A bit is a small amount; also part of a horse's bridle."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "BAYOU",
+      "clue": "Louisiana swamp",
+      "explanation": "A bayou is a marshy outlet."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "GIN",
+      "clue": "Juniper spirit",
+      "explanation": "Gin is a spirit flavoured with juniper berries."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "GEL",
+      "clue": "Hair-styling product",
+      "explanation": "Gel is a jelly-like product used to style hair."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "MAN",
+      "clue": "Adult male",
+      "explanation": "A man is an adult male."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "PAS",
+      "clue": "Ballet step",
+      "explanation": "A pas is a step in ballet, as in pas de deux."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "EYEBALLED",
+      "clue": "Looked hard at",
+      "explanation": "Eyeballed means stared at, or estimated by eye."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "BEE",
+      "clue": "Honey maker",
+      "explanation": "Bees make honey."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "DEW",
+      "clue": "Morning moisture on grass",
+      "explanation": "Dew is water droplets that form on cool surfaces overnight."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "NOSES",
+      "clue": "Smellers",
+      "explanation": "Noses are for smelling."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "LYE",
+      "clue": "Strong alkali for soap",
+      "explanation": "Lye is a caustic solution used in soap making."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Utilise",
+      "explanation": "To use is to put to a purpose."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "YEW",
+      "clue": "Evergreen tree",
+      "explanation": "The yew is an evergreen with red berries."
+    }
+  ]
+}

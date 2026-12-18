@@ -6,224 +6,210 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "AID###CRY",
-    "PLIED#HOE",
-    "ELEVATION",
-    "###ABORTS",
-    "#MOD#UPS#",
-    "SAVERS###",
-    "CREDULOUS",
-    "AIR#TEASE",
-    "RAT###FEE"
+    "ACCEPT###",
+    "GOATEES##",
+    "ENTHRALLS",
+    "##HIT#EYE",
+    "BLOC#MEET",
+    "EEL#SIP##",
+    "EDITORIAL",
+    "##CADENCE",
+    "###GADGET"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "AID",
+      "answer": "ACCEPT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "APE",
+      "answer": "AGE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ILL",
+      "answer": "CON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DIE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "CRY",
+      "answer": "CATHOLIC",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "CHIRP",
+      "answer": "ETHIC",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ROOTS",
+      "answer": "PERT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "YENS",
+      "answer": "TEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "PLIED",
+      "answer": "GOATEES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "EVADED",
+      "answer": "SLEEPING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "DOWN",
-      "answer": "DAB",
+      "direction": "ACROSS",
+      "answer": "ENTHRALLS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
-      "direction": "ACROSS",
-      "answer": "HOE",
+      "direction": "DOWN",
+      "answer": "LYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "ACROSS",
-      "answer": "ELEVATION",
+      "direction": "DOWN",
+      "answer": "SET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
-      "direction": "DOWN",
-      "answer": "TOUSLE",
+      "direction": "ACROSS",
+      "answer": "HIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "ABORTS",
+      "answer": "EYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "MOD",
+      "answer": "BLOC",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "DOWN",
-      "answer": "MARIA",
+      "answer": "BEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "OVERT",
+      "answer": "LED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "UPS",
+      "answer": "MEET",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "MIRED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "SAVERS",
+      "answer": "EEL",
       "clue": "",
       "explanation": ""
     },
     {
-      "number": 17,
-      "direction": "DOWN",
-      "answer": "SCAR",
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SIP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "RUT",
+      "answer": "SODA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "ACROSS",
-      "answer": "CREDULOUS",
+      "answer": "EDITORIAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "OAF",
+      "answer": "TAG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "USE",
+      "answer": "ACE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "SEE",
+      "answer": "LET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "AIR",
+      "answer": "CADENCE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "TEASE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 25,
-      "direction": "ACROSS",
-      "answer": "RAT",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "FEE",
+      "answer": "GADGET",
       "clue": "",
       "explanation": ""
     }

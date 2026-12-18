@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-07-easy",
+  "title": "Easy · Thursday 7 October 2027",
+  "date": "2027-10-07",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ACTS#",
+    "REAP#",
+    "MAXES",
+    "#SEEK",
+    "#EDDY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARM",
+      "clue": "Limb with an elbow",
+      "explanation": "Your arm joins your shoulder to your hand."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CEASE",
+      "clue": "Stop",
+      "explanation": "To cease is to end."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TAXED",
+      "clue": "Strained",
+      "explanation": "Taxed means burdened."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SPEED",
+      "clue": "Velocity",
+      "explanation": "Speed is how fast."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "REAP",
+      "clue": "Harvest",
+      "explanation": "To reap is to gather crops."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "MAXES",
+      "clue": "Tops (out)",
+      "explanation": "To max out is to reach the limit."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SKY",
+      "clue": "Blue overhead",
+      "explanation": "The sky is above us."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SEEK",
+      "clue": "Look for",
+      "explanation": "To seek is to search."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "EDDY",
+      "clue": "Little whirlpool",
+      "explanation": "An eddy is a circular current of water."
+    }
+  ]
+}

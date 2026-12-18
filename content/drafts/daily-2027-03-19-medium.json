@@ -6,15 +6,15 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#BAN##RYE",
-    "BELOW#EEL",
-    "OSTRACISM",
-    "WEE#DOT##",
-    "#TRODDEN#",
-    "##NIL#ROW",
-    "STALEMATE",
-    "ART#DATED",
-    "DYE##RED#"
+    "#BAN##RUN",
+    "LASER#ERA",
+    "ANSWERING",
+    "BAA#CAN##",
+    "#LICENSE#",
+    "##LAD#TAB",
+    "REITERATE",
+    "OWN#SITED",
+    "BEG##DEN#"
   ],
   "clues": [
     {
@@ -27,203 +27,203 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "BESET",
+      "answer": "BANAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ALTERNATE",
+      "answer": "ASSAILING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "NOR",
+      "answer": "NEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "RYE",
+      "answer": "RUN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "REITERATE",
+      "answer": "REINSTATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "YES",
+      "answer": "URN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "ELM",
+      "answer": "NAG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "BELOW",
+      "answer": "LASER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "BOW",
+      "answer": "LAB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "WADDLED",
+      "answer": "RECEDES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "EEL",
+      "answer": "ERA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "OSTRACISM",
+      "answer": "ANSWERING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "COD",
+      "answer": "RAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "WEE",
+      "answer": "BAA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "DOT",
+      "answer": "CAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "TRODDEN",
+      "answer": "LICENSE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "OIL",
+      "answer": "CAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "NOTED",
+      "answer": "EATEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "NIL",
+      "answer": "LAD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "ROW",
+      "answer": "TAB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "WED",
+      "answer": "BED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "STALEMATE",
+      "answer": "REITERATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "SAD",
+      "answer": "ROB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "TRY",
+      "answer": "EWE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "MAR",
+      "answer": "RID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "ART",
+      "answer": "OWN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "DATED",
+      "answer": "SITED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "DYE",
+      "answer": "BEG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "RED",
+      "answer": "DEN",
       "clue": "",
       "explanation": ""
     }

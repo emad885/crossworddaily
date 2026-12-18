@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-03-easy",
+  "title": "Easy · Tuesday 3 August 2027",
+  "date": "2027-08-03",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "BAAS#",
+    "UGLY#",
+    "SLING",
+    "#OBOE",
+    "#WIDE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAAS",
+      "clue": "Sheep sounds",
+      "explanation": "A baa is the sound a sheep makes."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BUS",
+      "clue": "Vehicle with a route",
+      "explanation": "A bus carries passengers along a fixed route."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AGLOW",
+      "clue": "Shining warmly",
+      "explanation": "Aglow means glowing."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ALIBI",
+      "clue": "Proof you were elsewhere",
+      "explanation": "An alibi shows you weren't at the scene of a crime."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SYNOD",
+      "clue": "Church council",
+      "explanation": "A synod is a church assembly."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "UGLY",
+      "clue": "Unattractive",
+      "explanation": "Ugly means unpleasant to look at."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "SLING",
+      "clue": "Arm support",
+      "explanation": "A sling holds an injured arm."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "GEE",
+      "clue": "\"Wow!\"",
+      "explanation": "Gee expresses surprise."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "OBOE",
+      "clue": "Woodwind with a double reed",
+      "explanation": "The oboe is a woodwind instrument."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "WIDE",
+      "clue": "Broad",
+      "explanation": "Wide means of great width."
+    }
+  ]
+}

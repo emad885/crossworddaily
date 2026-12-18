@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-16-easy",
+  "title": "Easy · Saturday 16 October 2027",
+  "date": "2027-10-16",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ALL",
+    "SPREE",
+    "ALOFT",
+    "GUSTS",
+    "AGE##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Everything",
+      "explanation": "All means the whole amount."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AROSE",
+      "clue": "Got out of bed",
+      "explanation": "Arose is the past tense of arise."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LEFT",
+      "clue": "Departed",
+      "explanation": "Left means went away."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LETS",
+      "clue": "Allows",
+      "explanation": "To let is to permit."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SPREE",
+      "clue": "Shopping binge",
+      "explanation": "A spree is a burst of activity."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SAGA",
+      "clue": "Long tale",
+      "explanation": "A saga is an epic."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "PLUG",
+      "clue": "Socket fitter",
+      "explanation": "A plug connects power."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ALOFT",
+      "clue": "Up in the air",
+      "explanation": "Aloft means high up, especially in the air."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "GUSTS",
+      "clue": "Blasts of wind",
+      "explanation": "Gusts are sudden winds."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-23-hard",
+  "title": "Hard · Wednesday 23 June 2027",
+  "date": "2027-06-23",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "FIVE#SPA##ION",
+    "ACOUSTIC#EDGE",
+    "RECREANT#DOLT",
+    "##AERIE#MILE#",
+    "WALKER#FIT###",
+    "ARIA#CELL#ORB",
+    "YES#PAYED#VIA",
+    "SAT#USES#FELL",
+    "###ATE#HAIRED",
+    "#EAST#FIRST##",
+    "BACK#PLETHORA",
+    "ISMS#LESSENED",
+    "BYE##YET#REDO"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FIVE",
+      "clue": "Number of fingers on a hand",
+      "explanation": "Five is one more than four."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FAR",
+      "clue": "Distant",
+      "explanation": "Far means a long way away."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "VOCALIST",
+      "clue": "Singer",
+      "explanation": "A vocalist sings."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "EUREKA",
+      "clue": "\"I've found it!\"",
+      "explanation": "Eureka was Archimedes' cry."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "STAIRCASE",
+      "clue": "Set of steps",
+      "explanation": "A staircase is a flight of stairs."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "PINE",
+      "clue": "Evergreen tree",
+      "explanation": "A pine is a tree with needles; to pine is to long for."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ION",
+      "clue": "Charged particle",
+      "explanation": "An ion is an atom with an electric charge."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "IDOL",
+      "clue": "Pop star",
+      "explanation": "An idol is someone greatly admired."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "OGLE",
+      "clue": "Stare at",
+      "explanation": "To ogle is to stare at rudely."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ACOUSTIC",
+      "clue": "Unplugged",
+      "explanation": "Acoustic means not electric."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "SERE",
+      "clue": "Withered",
+      "explanation": "Sere means dry."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "EDIT",
+      "clue": "Cut, perhaps",
+      "explanation": "To edit is to revise."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "RECREANT",
+      "clue": "Cowardly",
+      "explanation": "Recreant means disloyal."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "DOLT",
+      "clue": "Dunce",
+      "explanation": "A dolt is a stupid person."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "AERIE",
+      "clue": "Eyrie, in the US",
+      "explanation": "An aerie is an eagle's nest high up."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "MILE",
+      "clue": "1,760 yards",
+      "explanation": "A mile is a unit of distance."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "MILD",
+      "clue": "Gentle",
+      "explanation": "Mild means not harsh."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "WALKER",
+      "clue": "Hiker",
+      "explanation": "A walker walks."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "WAYS",
+      "clue": "Methods",
+      "explanation": "Ways are means."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "FIT",
+      "clue": "In good shape",
+      "explanation": "Someone who is fit is healthy and in good physical condition."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "FLESHIEST",
+      "clue": "Plumpest",
+      "explanation": "Fleshiest means most fleshy."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "CELL",
+      "clue": "Battery unit",
+      "explanation": "A cell is a battery, or a room."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ORB",
+      "clue": "Sphere",
+      "explanation": "An orb is a globe."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "OVERTONE",
+      "clue": "Implication",
+      "explanation": "An overtone is a hint."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "RILE",
+      "clue": "Irk",
+      "explanation": "To rile is to annoy."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "BALD",
+      "clue": "Without hair",
+      "explanation": "Bald means having little or no hair on the head."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "PAYED",
+      "clue": "Let out, as rope",
+      "explanation": "Payed out means slackened."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "PUTT",
+      "clue": "Green shot",
+      "explanation": "A putt is a gentle golf stroke."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "USES",
+      "clue": "Puts to work",
+      "explanation": "To use is to employ for a purpose."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "FELL",
+      "clue": "Hill in the Lake District",
+      "explanation": "A fell is a hill; fell is also the past of fall."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "FISHER",
+      "clue": "Angler",
+      "explanation": "A fisher fishes."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ASKS",
+      "clue": "Questions",
+      "explanation": "To ask is to put a question to someone."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "HAIRED",
+      "clue": "Furry",
+      "explanation": "Haired means having hair."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ARTS",
+      "clue": "Humanities",
+      "explanation": "The arts include painting, music and literature."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "EAST",
+      "clue": "Where the sun rises",
+      "explanation": "The sun rises in the east."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "EASY",
+      "clue": "Not difficult",
+      "explanation": "Easy means simple to do, like this puzzle!"
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "ACME",
+      "clue": "Peak",
+      "explanation": "The acme is the highest point."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "FIRST",
+      "clue": "Number one",
+      "explanation": "First means before all others."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "FLEE",
+      "clue": "Run away",
+      "explanation": "To flee is to escape from danger."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "BACK",
+      "clue": "Support",
+      "explanation": "To back is to support; the back is the rear."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "BIB",
+      "clue": "Baby's mealtime cover",
+      "explanation": "A bib protects a baby's clothes while eating."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "PLETHORA",
+      "clue": "Abundance",
+      "explanation": "A plethora is an excess."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "PLY",
+      "clue": "Layer of wood or tissue",
+      "explanation": "A ply is a layer, as in two-ply tissue."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ISMS",
+      "clue": "Doctrines",
+      "explanation": "Isms are ideologies."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "LESSENED",
+      "clue": "Reduced",
+      "explanation": "Lessened means decreased."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "BYE",
+      "clue": "Farewell",
+      "explanation": "Bye is short for goodbye."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "REDO",
+      "clue": "Do again",
+      "explanation": "To redo is to repeat."
+    }
+  ]
+}

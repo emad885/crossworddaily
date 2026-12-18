@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-20-easy",
+  "title": "Easy · Saturday 20 November 2027",
+  "date": "2027-11-20",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#DATA",
+    "#EPIC",
+    "SMART",
+    "PORE#",
+    "ANTS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DATA",
+      "clue": "Facts and figures",
+      "explanation": "Data is information."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DEMON",
+      "clue": "Evil spirit",
+      "explanation": "A demon is a devil."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "APART",
+      "clue": "Separated",
+      "explanation": "Apart means away from each other."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TIRES",
+      "clue": "Wheels' rubber rings, in the US",
+      "explanation": "Tires is the American spelling of tyres."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "EPIC",
+      "clue": "Heroic tale",
+      "explanation": "An epic is a grand story."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "SMART",
+      "clue": "Clever",
+      "explanation": "Smart means bright."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Health resort",
+      "explanation": "A spa offers treatments."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PORE",
+      "clue": "Study (over)",
+      "explanation": "To pore over is to read closely."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ANTS",
+      "clue": "Picnic pests",
+      "explanation": "Ants are small insects."
+    }
+  ]
+}

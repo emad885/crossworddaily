@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-08-hard",
+  "title": "Hard · Saturday 8 May 2027",
+  "date": "2027-05-08",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "BEGIN###LEAVE",
+    "EVENED#COOLER",
+    "DEEPER#AWNING",
+    "###ADAPTS#BOO",
+    "BOLT#WIN#HIM#",
+    "AWAIT#EASY###",
+    "ALBEIT#PIGPEN",
+    "###NEAR#TIARA",
+    "#HAT#MUD#EDGY",
+    "SOL#PINION###",
+    "ORIGIN#GRIPES",
+    "ASKING#SESAME",
+    "KEENS###STRUT"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BEGIN",
+      "clue": "Start",
+      "explanation": "To begin is to start something."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EVE",
+      "clue": "Night before a holiday",
+      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "INPATIENT",
+      "clue": "Hospital resident",
+      "explanation": "An inpatient stays overnight."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "NEED",
+      "clue": "Necessity",
+      "explanation": "A need is something required."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "LEAVE",
+      "clue": "Depart",
+      "explanation": "To leave is to go away; leave is also time off work."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "LOWS",
+      "clue": "Moos",
+      "explanation": "Lows are cow sounds; also minimums."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "EON",
+      "clue": "Very long time",
+      "explanation": "An eon (or aeon) is an immensely long period."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ALIBI",
+      "clue": "Proof you were elsewhere",
+      "explanation": "An alibi shows you weren't at the scene of a crime."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "VENOM",
+      "clue": "Snake poison",
+      "explanation": "Venom is toxic."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ERGO",
+      "clue": "Therefore, in Latin",
+      "explanation": "Ergo means \"therefore\", as in \"I think, ergo I am\"."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "EVENED",
+      "clue": "Levelled (out)",
+      "explanation": "Evened means made level or equal."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "DRAW",
+      "clue": "Tie, or sketch",
+      "explanation": "A draw is a tied game; to draw is to sketch."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "COOLER",
+      "clue": "Chiller",
+      "explanation": "A cooler keeps drinks cold."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "CATNAP",
+      "clue": "Snooze",
+      "explanation": "A catnap is a short sleep."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "DEEPER",
+      "clue": "More profound",
+      "explanation": "Deeper means further down."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "AWNING",
+      "clue": "Canopy",
+      "explanation": "An awning shades a window."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ADAPTS",
+      "clue": "Changes to suit",
+      "explanation": "Adapts means adjusts."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "PIE",
+      "clue": "Shepherd's ___",
+      "explanation": "A pie has a pastry crust."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "BOO",
+      "clue": "Jeer",
+      "explanation": "Boo is a sound of disapproval."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "BOLT",
+      "clue": "Dash off",
+      "explanation": "To bolt is to run away suddenly; a bolt is also a lock."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "BAA",
+      "clue": "Sheep's call",
+      "explanation": "Baa is the sound a sheep makes."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "OWL",
+      "clue": "Night hunter that hoots",
+      "explanation": "The owl is a nocturnal bird."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "LAB",
+      "clue": "Experiment room",
+      "explanation": "A lab is a laboratory."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "WIN",
+      "clue": "Come first",
+      "explanation": "To win is to be victorious."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "HIM",
+      "clue": "That man",
+      "explanation": "Him refers to a male person."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "HYGIENIST",
+      "clue": "Dental cleaner",
+      "explanation": "A hygienist cleans teeth."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "AWAIT",
+      "clue": "Wait for",
+      "explanation": "To await is to wait for something."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "EASY",
+      "clue": "Not difficult",
+      "explanation": "Easy means simple to do, like this puzzle!"
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "SIT",
+      "clue": "Pose",
+      "explanation": "To sit is to be seated, or model."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ALBEIT",
+      "clue": "Though",
+      "explanation": "Albeit means even if."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "TAMING",
+      "clue": "Domesticating",
+      "explanation": "Taming means making tame."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "PIGPEN",
+      "clue": "Sty",
+      "explanation": "A pigpen houses pigs."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "PAD",
+      "clue": "Notebook",
+      "explanation": "A pad is a block of paper; also a cushion or a home."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "NAY",
+      "clue": "No, old-style",
+      "explanation": "Nay means no."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "NEAR",
+      "clue": "Close",
+      "explanation": "Near means not far."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "RUN",
+      "clue": "Jog",
+      "explanation": "To run is to move fast on foot."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "TIARA",
+      "clue": "Jewelled headband",
+      "explanation": "A tiara is a small crown."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "HAT",
+      "clue": "Bowler or beret",
+      "explanation": "A hat is a covering for the head."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "HORSE",
+      "clue": "Jockey's mount",
+      "explanation": "A horse is ridden in races."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ALIKE",
+      "clue": "Similar",
+      "explanation": "Alike means much the same."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "MUD",
+      "clue": "Wet earth",
+      "explanation": "Mud is soft, wet soil."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "DIGS",
+      "clue": "Lodgings, or jibes",
+      "explanation": "Digs are rented rooms, or cutting remarks."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "EDGY",
+      "clue": "Nervous",
+      "explanation": "Edgy means tense, or daring."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "SOL",
+      "clue": "Do-re-mi note",
+      "explanation": "Sol is the fifth note of the scale."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "SOAK",
+      "clue": "Drench",
+      "explanation": "To soak is to wet thoroughly."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "PINION",
+      "clue": "Cogwheel",
+      "explanation": "A pinion is a gear; to pinion is to restrain."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "PINS",
+      "clue": "Skittles",
+      "explanation": "Pins are struck in bowling."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "ORES",
+      "clue": "Mined rocks",
+      "explanation": "Ores contain metals."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ORIGIN",
+      "clue": "Source",
+      "explanation": "The origin is where something began."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "GIN",
+      "clue": "Juniper spirit",
+      "explanation": "Gin is a spirit flavoured with juniper berries."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "GRIPES",
+      "clue": "Complaints",
+      "explanation": "Gripes are grumbles."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "PAR",
+      "clue": "Golf standard",
+      "explanation": "Par is the expected number of strokes for a golf hole."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "EMU",
+      "clue": "Big flightless bird",
+      "explanation": "The emu is a large Australian bird."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ASKING",
+      "clue": "Price before haggling?",
+      "explanation": "The 'asking price' is what a seller requests before any bargaining."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "SESAME",
+      "clue": "\"Open ___!\"",
+      "explanation": "Sesame seeds; \"Open sesame\" is a magic password."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "KEENS",
+      "clue": "Wails",
+      "explanation": "To keen is to lament."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "STRUT",
+      "clue": "Swagger",
+      "explanation": "To strut is to walk proudly."
+    }
+  ]
+}

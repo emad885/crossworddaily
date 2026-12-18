@@ -40,7 +40,7 @@ V A T S █ █ S E T
 | 1 | DIM | Not bright | Dim means faintly lit; also slow-witted. |
 | 2 | UNITE | Join together | To unite is to come or bring together. |
 | 3 | ENTER | Go in | To enter is to come or go into a place. |
-| 4 | PLATTER | Large serving plate | A platter is a large flat dish. |
+| 4 | PLATTER | Large serving dish | A platter is a large flat dish. |
 | 5 | OPT | Choose | To opt is to make a choice. |
 | 6 | SHE | That woman | She is a pronoun for a female. |
 | 7 | HAD | Owned | Had is the past of have. |

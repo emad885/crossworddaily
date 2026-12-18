@@ -6,15 +6,15 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "AID###PAW",
+    "AID###TAB",
     "KNIT#MERE",
     "INSURANCE",
     "NECTAR###",
     "#ROOKIES#",
     "###RENAME",
     "DAREDEVIL",
-    "ACID#SETS",
-    "YEP###SEE"
+    "ICED#SETS",
+    "PEP###SEE"
   ],
   "clues": [
     {
@@ -48,14 +48,14 @@
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "PAW",
+      "answer": "TAB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "PEN",
+      "answer": "TEN",
       "clue": "",
       "explanation": ""
     },
@@ -69,7 +69,7 @@
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "WEE",
+      "answer": "BEE",
       "clue": "",
       "explanation": ""
     },
@@ -167,7 +167,7 @@
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "DAY",
+      "answer": "DIP",
       "clue": "",
       "explanation": ""
     },
@@ -181,14 +181,14 @@
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "RIP",
+      "answer": "REP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "ACROSS",
-      "answer": "ACID",
+      "answer": "ICED",
       "clue": "",
       "explanation": ""
     },
@@ -202,7 +202,7 @@
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "YEP",
+      "answer": "PEP",
       "clue": "",
       "explanation": ""
     },

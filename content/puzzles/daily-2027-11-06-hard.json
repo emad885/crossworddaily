@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-06-hard",
+  "title": "Hard · Saturday 6 November 2027",
+  "date": "2027-11-06",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ADD#VAN#SUITE",
+    "SEA#EGO#ANNOY",
+    "KNITTED#SINGE",
+    "#ONION#WHO###",
+    "OUTLET#HANDS#",
+    "KNITS#LAY#END",
+    "ACE##FIT##COO",
+    "YES#IRE#SHOWN",
+    "#STONE#SCARFS",
+    "###USE#TOTAL#",
+    "ADAGE#CAPSTAN",
+    "LIGHT#ATE#EKE",
+    "BEETS#BED#DEW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DENOUNCES",
+      "clue": "Condemns",
+      "explanation": "To denounce is to criticise publicly."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DAINTIEST",
+      "clue": "Most delicate",
+      "explanation": "Daintiest means most dainty."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "VAN",
+      "clue": "Delivery vehicle",
+      "explanation": "A van carries goods."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "VETOES",
+      "clue": "Blocks",
+      "explanation": "Vetoes are rejections."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AGENT",
+      "clue": "Spy, or someone who finds actors work",
+      "explanation": "An agent can be a secret spy or a person who represents an actor or writer."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "NOD",
+      "clue": "Say yes without words",
+      "explanation": "To nod is to move your head up and down to agree."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SUITE",
+      "clue": "Hotel rooms",
+      "explanation": "A suite is a set of rooms."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SASHAY",
+      "clue": "Strut",
+      "explanation": "To sashay is to walk showily."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "UNION",
+      "clue": "Alliance",
+      "explanation": "A union is a joining together."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "INN",
+      "clue": "Country pub with rooms",
+      "explanation": "An inn offers food, drink and lodging."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "TOG",
+      "clue": "Unit of duvet warmth",
+      "explanation": "A tog measures how warm a duvet is; togs are also clothes."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ANNOY",
+      "clue": "Get on someone's nerves",
+      "explanation": "To annoy is to irritate."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "KNITTED",
+      "clue": "Woolly",
+      "explanation": "Knitted means made with needles."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "TILT",
+      "clue": "Lean",
+      "explanation": "To tilt is to slope."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "SINGE",
+      "clue": "Scorch",
+      "explanation": "To singe is to burn slightly."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ONION",
+      "clue": "Shallot's relative",
+      "explanation": "An onion is a pungent bulb."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "WHO",
+      "clue": "Which person?",
+      "explanation": "Who asks about a person."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "WHAT",
+      "clue": "Pardon?",
+      "explanation": "What asks for information."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "OUTLET",
+      "clue": "Plug socket, in the US",
+      "explanation": "An outlet is a socket, or a shop."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "OKAY",
+      "clue": "Fine",
+      "explanation": "Okay means all right."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "HANDS",
+      "clue": "Workers",
+      "explanation": "Hands are labourers."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "DECORATED",
+      "clue": "Adorned",
+      "explanation": "Decorated means embellished."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "SNOWFLAKE",
+      "clue": "Ice crystal",
+      "explanation": "A snowflake is unique."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "KNITS",
+      "clue": "Makes a jumper",
+      "explanation": "To knit is to work wool."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "LAY",
+      "clue": "Put down",
+      "explanation": "To lay is to place."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "LIE",
+      "clue": "Porky",
+      "explanation": "A lie is an untruth."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "DONS",
+      "clue": "Puts on",
+      "explanation": "To don is to wear; dons are tutors."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "FIT",
+      "clue": "In good shape",
+      "explanation": "Someone who is fit is healthy and in good physical condition."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "FREE",
+      "clue": "On the house",
+      "explanation": "Free means without charge."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "COO",
+      "clue": "Pigeon's sound",
+      "explanation": "A coo is the soft call of a dove or pigeon."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "INSETS",
+      "clue": "Set-in pieces",
+      "explanation": "Insets are set-in pieces."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "SHOWN",
+      "clue": "Displayed",
+      "explanation": "Shown means exhibited."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "SCOPED",
+      "clue": "Planned out",
+      "explanation": "Scoped means defined."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "HATS",
+      "clue": "Bowlers and berets",
+      "explanation": "Hats cover heads."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "STONE",
+      "clue": "Fourteen pounds",
+      "explanation": "A stone is a unit of weight, or a rock."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "OUGHT",
+      "clue": "Should",
+      "explanation": "Ought means should."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "SCARFS",
+      "clue": "Neckwear",
+      "explanation": "Scarfs (scarves) are worn round the neck."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "STATE",
+      "clue": "Condition",
+      "explanation": "A state is a condition, or a nation."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "TOTAL",
+      "clue": "Sum",
+      "explanation": "A total is the whole amount."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ADAGE",
+      "clue": "Old saw",
+      "explanation": "An adage is a traditional saying, like \"more haste, less speed\"."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ALB",
+      "clue": "White vestment",
+      "explanation": "An alb is a priest's robe."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "DIE",
+      "clue": "One of a pair of dice",
+      "explanation": "DIE is the singular of 'dice'."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "CAPSTAN",
+      "clue": "Winch",
+      "explanation": "A capstan winds rope."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "CAB",
+      "clue": "Taxi",
+      "explanation": "A cab is a taxi."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "LIGHT",
+      "clue": "Not heavy",
+      "explanation": "Light means not heavy; it also means brightness."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "EKE",
+      "clue": "Make (out) a living, barely",
+      "explanation": "To eke out a living is to just about get by."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "BEETS",
+      "clue": "Red roots",
+      "explanation": "Beets are red roots."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "DEW",
+      "clue": "Morning moisture",
+      "explanation": "Dew forms on grass overnight."
+    }
+  ]
+}

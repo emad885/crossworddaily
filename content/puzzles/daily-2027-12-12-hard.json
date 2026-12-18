@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-12-hard",
+  "title": "Hard · Sunday 12 December 2027",
+  "date": "2027-12-12",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ASK#ROAR#SNIT",
+    "GUN#EDGE#TONE",
+    "ERE#NEOPHYTES",
+    "#VANE###ALERT",
+    "WIDOW#ARRESTS",
+    "EVER##LOSS###",
+    "BED#DEATH#ATE",
+    "###BEAR##GLEN",
+    "FOREARM#WEIRD",
+    "ALIGN###ITEM#",
+    "DIVISIONS#NIP",
+    "EVEN#CLAP#ETA",
+    "SETS#EDGY#DEN"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "SURVIVE",
+      "clue": "Outlast",
+      "explanation": "To survive is to live on."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "KNEADED",
+      "clue": "Worked dough",
+      "explanation": "Kneaded means pressed."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ROAR",
+      "clue": "Lion's sound",
+      "explanation": "A roar is a loud, deep sound, like a lion's."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "RENEW",
+      "clue": "Extend, like a library book",
+      "explanation": "To renew is to extend or make new again."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "REP",
+      "clue": "Sales person, for short",
+      "explanation": "A rep is a representative."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SNIT",
+      "clue": "Huff",
+      "explanation": "A snit is a fit of irritation."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "STYLES",
+      "clue": "Fashions",
+      "explanation": "Styles are ways of doing or dressing."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "NOTES",
+      "clue": "Memos",
+      "explanation": "Notes are short messages, or musical sounds."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "INERT",
+      "clue": "Motionless",
+      "explanation": "Inert means not moving or not reactive."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "TESTS",
+      "clue": "Exams",
+      "explanation": "Tests are assessments."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "GUN",
+      "clue": "Starting pistol at a race, say",
+      "explanation": "A starting gun signals the beginning of a race."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TONE",
+      "clue": "Pitch or mood",
+      "explanation": "Tone is the quality of a sound or attitude."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "NEOPHYTES",
+      "clue": "Beginners",
+      "explanation": "Neophytes are novices."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "HARSH",
+      "clue": "Severe",
+      "explanation": "Harsh means cruel or rough."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "VANE",
+      "clue": "Weathercock",
+      "explanation": "A vane shows the wind."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ALERT",
+      "clue": "Wide awake",
+      "explanation": "Alert means watchful; an alert is also a warning."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "WIDOW",
+      "clue": "Bereaved wife",
+      "explanation": "A widow has lost her husband."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "WEB",
+      "clue": "Spider's trap",
+      "explanation": "A web is spun by a spider; the web is also the internet."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ARRESTS",
+      "clue": "Nabs",
+      "explanation": "Arrests means takes into custody, or stops."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ALARM",
+      "clue": "It might go off before you do in the morning",
+      "explanation": "An alarm clock rings before you leave home."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ROT",
+      "clue": "Decay",
+      "explanation": "To rot is to decompose."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "EVER",
+      "clue": "At any time",
+      "explanation": "Ever means at any time."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "LOSS",
+      "clue": "Defeat",
+      "explanation": "A loss is a deficit."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "DEATH",
+      "clue": "End",
+      "explanation": "Death is the end of life."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "DEANS",
+      "clue": "College heads",
+      "explanation": "Deans lead faculties."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "EAR",
+      "clue": "Hearing organ",
+      "explanation": "You hear with your ears."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "ALIENED",
+      "clue": "Transferred, legally",
+      "explanation": "To alien is an old word for alienate."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "TERMITE",
+      "clue": "Wood-eating insect",
+      "explanation": "A termite eats wood."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "BEAR",
+      "clue": "Grizzly, for one",
+      "explanation": "A bear is a large furry animal; to bear also means to put up with."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "BEGINS",
+      "clue": "Starts",
+      "explanation": "To begin is to commence."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "GLEN",
+      "clue": "Scottish valley",
+      "explanation": "A glen is a narrow valley in Scotland."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "GET",
+      "clue": "Obtain",
+      "explanation": "To get is to receive or acquire."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "FOREARM",
+      "clue": "Lower arm",
+      "explanation": "The forearm is below the elbow."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "FADES",
+      "clue": "Dims",
+      "explanation": "To fade is to lose colour."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "OLIVE",
+      "clue": "Small fruit for oil",
+      "explanation": "Olives are pressed to make olive oil."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "RIVET",
+      "clue": "Metal pin",
+      "explanation": "A rivet fastens; to rivet is to engross."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "WEIRD",
+      "clue": "Odd",
+      "explanation": "Weird means strange."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "WISPY",
+      "clue": "Feathery",
+      "explanation": "Wispy means thin and light."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "ALIGN",
+      "clue": "Line up",
+      "explanation": "To align is to arrange in line."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ITEM",
+      "clue": "Article",
+      "explanation": "An item is a single thing."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "DIVISIONS",
+      "clue": "Sections",
+      "explanation": "Divisions are parts or splits."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "NAG",
+      "clue": "Keep on at someone",
+      "explanation": "To nag is to keep complaining; a nag is also an old horse."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "NIP",
+      "clue": "Pinch",
+      "explanation": "A nip is a small bite or a little sip."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "PAN",
+      "clue": "Frying ___",
+      "explanation": "A pan is a cooking vessel."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "EVEN",
+      "clue": "Like 2, 4 or 6",
+      "explanation": "Even numbers can be divided exactly by two."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "CLAP",
+      "clue": "Applaud",
+      "explanation": "To clap is to strike your hands together."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "SETS",
+      "clue": "Hardens, as concrete",
+      "explanation": "Sets are groups; sets also means solidifies."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "EDGY",
+      "clue": "Nervous",
+      "explanation": "Edgy means tense, or daring."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    }
+  ]
+}

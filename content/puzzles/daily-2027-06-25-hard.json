@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-25-hard",
+  "title": "Hard · Friday 25 June 2027",
+  "date": "2027-06-25",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ARM#PAPA#EMIT",
+    "COO#ALAS#DICE",
+    "TIDINESS#IDEA",
+    "#SEMI##EAT###",
+    "#TRACKING#POP",
+    "SEAM#ONTO#ACE",
+    "ARTS#SKI#ANTE",
+    "GEE#THEN#STAR",
+    "ODD#HEDGEHOG#",
+    "###HER##MEMO#",
+    "OGLE#IMPEDING",
+    "FAIL#NOON#MAY",
+    "FLED#GOLD#ELM"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARM",
+      "clue": "Branch of a company",
+      "explanation": "An arm is a limb or a division of an organisation."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROISTERED",
+      "clue": "Revelled noisily",
+      "explanation": "Roistered means celebrated boisterously."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MODERATED",
+      "clue": "Chaired",
+      "explanation": "Moderated means presided over."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PAPA",
+      "clue": "Dad",
+      "explanation": "Papa is a word for father."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PANIC",
+      "clue": "Alarm",
+      "explanation": "Panic is sudden fear."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "PAS",
+      "clue": "Ballet step",
+      "explanation": "A pas is a step in ballet, as in pas de deux."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ASSENTING",
+      "clue": "Agreeing",
+      "explanation": "Assenting means consenting."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EMIT",
+      "clue": "Give off",
+      "explanation": "To emit is to send out, like light or smoke."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "EDIT",
+      "clue": "Cut, perhaps",
+      "explanation": "To edit is to revise."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "MID",
+      "clue": "Middle",
+      "explanation": "Mid means in the middle."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "COO",
+      "clue": "Pigeon's sound",
+      "explanation": "A coo is the soft call of a dove or pigeon."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ALAS",
+      "clue": "\"Sadly...\"",
+      "explanation": "Alas expresses sorrow."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "DICE",
+      "clue": "Chop finely, or game cubes",
+      "explanation": "To dice is to cut into cubes; dice are rolled in games."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "TIDINESS",
+      "clue": "Neatness",
+      "explanation": "Tidiness is orderliness."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "IMAMS",
+      "clue": "Mosque leaders",
+      "explanation": "Imams lead prayers in a mosque."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SEMI",
+      "clue": "Kind of detached house",
+      "explanation": "A semi is a semi-detached house, or a semi-final."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "TRACKING",
+      "clue": "Following",
+      "explanation": "Tracking means trailing."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "KOSHERING",
+      "clue": "Making ritually fit",
+      "explanation": "Koshering means preparing per Jewish law."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "INKED",
+      "clue": "Signed",
+      "explanation": "Inked means signed in ink."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "POP",
+      "clue": "Fizzy drink, or burst",
+      "explanation": "Pop is a soft drink, a music style, or a burst."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "PANTOMIME",
+      "clue": "Christmas show",
+      "explanation": "A pantomime is a festive play."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "OCTAGONAL",
+      "clue": "Eight-sided",
+      "explanation": "Octagonal means having eight sides."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "PEER",
+      "clue": "Equal",
+      "explanation": "A peer is an equal, or a noble."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "SEAM",
+      "clue": "Stitch line",
+      "explanation": "A seam joins fabric."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "SAGO",
+      "clue": "Pudding starch",
+      "explanation": "Sago comes from palms."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ONTO",
+      "clue": "Up and on top of",
+      "explanation": "Onto means moving to a position on something."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ARTS",
+      "clue": "Humanities",
+      "explanation": "The arts include painting, music and literature."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "SKI",
+      "clue": "Slalom need",
+      "explanation": "A ski glides over snow."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "ANTE",
+      "clue": "Poker stake",
+      "explanation": "An ante is the bet each player puts in before a hand is dealt."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ASHED",
+      "clue": "Tapped, as a cigar",
+      "explanation": "Ashed means let ash fall off."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "THEN",
+      "clue": "Next",
+      "explanation": "Then means after that."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "STAR",
+      "clue": "Headliner",
+      "explanation": "A star is a celebrity or a sun."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "HEDGEHOG",
+      "clue": "Spiny mammal",
+      "explanation": "A hedgehog curls up."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "EMEND",
+      "clue": "Correct, as a text",
+      "explanation": "To emend is to edit."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her is a pronoun."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "HELD",
+      "clue": "Grasped",
+      "explanation": "Held is the past of hold."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "MEMO",
+      "clue": "Office note",
+      "explanation": "A memo is a short written message at work."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "OGLE",
+      "clue": "Stare at",
+      "explanation": "To ogle is to stare at rudely."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "OFF",
+      "clue": "Not on",
+      "explanation": "Off means not switched on."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "GAL",
+      "clue": "Girl, informally",
+      "explanation": "Gal is a casual word for a woman."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "LIE",
+      "clue": "Porky",
+      "explanation": "A lie is an untruth."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "IMPEDING",
+      "clue": "Hindering",
+      "explanation": "Impeding means obstructing."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "MOO",
+      "clue": "Low",
+      "explanation": "A moo is a cow's sound."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "POL",
+      "clue": "Politician, informally",
+      "explanation": "A pol is a politician."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "GYM",
+      "clue": "Place to work out",
+      "explanation": "A gym is a room with exercise equipment."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "FAIL",
+      "clue": "Flunk",
+      "explanation": "To flunk a test is to fail it."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "NOON",
+      "clue": "Midday",
+      "explanation": "Noon is 12 o'clock."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "MAY",
+      "clue": "Month of spring blossom",
+      "explanation": "May is the fifth month."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "FLED",
+      "clue": "Bolted",
+      "explanation": "Fled means ran away."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "GOLD",
+      "clue": "Olympic winner's medal",
+      "explanation": "Gold is a precious metal and the top medal."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "ELM",
+      "clue": "Shade tree",
+      "explanation": "The elm is a tall tree with saw-edged leaves."
+    }
+  ]
+}

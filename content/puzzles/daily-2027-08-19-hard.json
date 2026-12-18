@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-19-hard",
+  "title": "Hard · Thursday 19 August 2027",
+  "date": "2027-08-19",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "DOOR###SCAMPI",
+    "ANIONS#ORDAIN",
+    "YELLOW#LADLES",
+    "###EVER#GEL##",
+    "BOSSILY##NET#",
+    "ICE#CLEF#DAIS",
+    "DEGREE#USABLE",
+    "SAME#DARK#LEA",
+    "#NEW##SNIDEST",
+    "##NOR#KALE###",
+    "ACTUAL#CLUMSY",
+    "WHENCE#ESCAPE",
+    "LIDDED###ERAS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DOOR",
+      "clue": "Entrance",
+      "explanation": "A door opens into a room."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DAY",
+      "clue": "Twenty-four hours",
+      "explanation": "A day is 24 hours."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ROLES",
+      "clue": "Parts",
+      "explanation": "Roles are characters."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "SCAMPI",
+      "clue": "Breaded prawns",
+      "explanation": "Scampi are langoustines."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SOL",
+      "clue": "Do-re-mi note",
+      "explanation": "Sol is the fifth note of the scale."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "CRAG",
+      "clue": "Steep rocky cliff",
+      "explanation": "A crag is a steep, rough mass of rock."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ADDENDA",
+      "clue": "Supplements at the back of a book",
+      "explanation": "Addenda is the plural of addendum, an addition to a document."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "MALLEABLE",
+      "clue": "Pliable",
+      "explanation": "Malleable means shapeable."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "PIE",
+      "clue": "Shepherd's ___",
+      "explanation": "A pie has a pastry crust."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "INS",
+      "clue": "Ways ___ (entrances)",
+      "explanation": "Ins are ways in; the ins and outs are the details."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ANIONS",
+      "clue": "Negative ions",
+      "explanation": "Anions carry negative charge."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "NOVICE",
+      "clue": "Beginner",
+      "explanation": "A novice is new."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "SWELLED",
+      "clue": "Grew",
+      "explanation": "Swelled means expanded."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ORDAIN",
+      "clue": "Decree",
+      "explanation": "To ordain is to order; also to make a priest."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "YELLOW",
+      "clue": "Cowardly, colour-wise",
+      "explanation": "Yellow is a colour; also slang for cowardly."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "LADLES",
+      "clue": "Soup spoons",
+      "explanation": "Ladles serve soup."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "EVER",
+      "clue": "At any time",
+      "explanation": "Ever means at any time."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "GEL",
+      "clue": "Hair-styling product",
+      "explanation": "Gel is a jelly-like product used to style hair."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "BOSSILY",
+      "clue": "Domineeringly",
+      "explanation": "Bossily means imperiously."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "BIDS",
+      "clue": "Offers",
+      "explanation": "Bids are tenders."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "OCEAN",
+      "clue": "Atlantic or Pacific",
+      "explanation": "An ocean is a vast sea."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SEGMENTED",
+      "clue": "Divided",
+      "explanation": "Segmented means split into parts."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "TILES",
+      "clue": "Roof slabs",
+      "explanation": "Tiles cover roofs and floors."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "CLEF",
+      "clue": "Musical symbol",
+      "explanation": "A clef sets the pitch of a stave."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "FURNACE",
+      "clue": "Boiler",
+      "explanation": "A furnace heats."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "DAIS",
+      "clue": "Platform",
+      "explanation": "A dais is a raised stage."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "SEAT",
+      "clue": "Parliamentary constituency",
+      "explanation": "A seat is a chair, or a place in parliament."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "DEGREE",
+      "clue": "BA, e.g.",
+      "explanation": "A degree is a qualification, or a unit."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "REWOUND",
+      "clue": "Wound back",
+      "explanation": "Rewound means rolled back."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "USABLE",
+      "clue": "Functional",
+      "explanation": "Usable means serviceable."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "SKILLS",
+      "clue": "Abilities",
+      "explanation": "Skills are talents."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SAME",
+      "clue": "Identical",
+      "explanation": "Same means alike."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "DARK",
+      "clue": "Unlit",
+      "explanation": "Dark means without light."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "LEA",
+      "clue": "Meadow, poetically",
+      "explanation": "A lea is open grassland."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "SNIDEST",
+      "clue": "Nastiest",
+      "explanation": "Snidest means most sneering."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "DEUCE",
+      "clue": "Forty-all",
+      "explanation": "Deuce is a tied score in tennis."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "RACE",
+      "clue": "Contest of speed",
+      "explanation": "A race is a competition."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "KALE",
+      "clue": "Leafy green",
+      "explanation": "Kale is a cabbage."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "ACTUAL",
+      "clue": "Real",
+      "explanation": "Actual means genuine."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "AWL",
+      "clue": "Leatherworker's piercer",
+      "explanation": "An awl is a pointed tool for making holes."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "CLUMSY",
+      "clue": "Awkward",
+      "explanation": "Clumsy means maladroit."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "MAR",
+      "clue": "Spoil",
+      "explanation": "To mar is to damage."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "WHENCE",
+      "clue": "From where",
+      "explanation": "Whence means from which place."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "ESCAPE",
+      "clue": "Break out",
+      "explanation": "To escape is to get free."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "LIDDED",
+      "clue": "Covered",
+      "explanation": "Lidded means with a lid."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "ERAS",
+      "clue": "Historical periods",
+      "explanation": "An era is a period of history."
+    }
+  ]
+}

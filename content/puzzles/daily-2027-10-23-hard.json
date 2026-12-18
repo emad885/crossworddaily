@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-23-hard",
+  "title": "Hard · Saturday 23 October 2027",
+  "date": "2027-10-23",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ART##DAB#SCAD",
+    "CUE#EWER#EAVE",
+    "TIN#GERIATRIC",
+    "SNUGGLING#TAR",
+    "#ERA#LAIR#ERE",
+    "#DESK#LEE#DYE",
+    "###HOT#REV###",
+    "ALL#WHO#SITS#",
+    "POI#TERM#SEE#",
+    "PUN#ORDINANCE",
+    "ENDOWMENT#PEA",
+    "AGED#OATH#IDS",
+    "LEND#SLY##NET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RUINED",
+      "clue": "Wrecked",
+      "explanation": "Ruined means destroyed."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TENURE",
+      "clue": "Job security",
+      "explanation": "Tenure is holding a post."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DAB",
+      "clue": "Light touch",
+      "explanation": "A dab is a quick, light touch, like a dab of paint."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DWELL",
+      "clue": "Reside",
+      "explanation": "To dwell is to live in a place, or keep thinking about."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AERIAL",
+      "clue": "Antenna",
+      "explanation": "An aerial receives signals; aerial also means from the air."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "BRINIER",
+      "clue": "Saltier",
+      "explanation": "Brinier means more briny."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SCAD",
+      "clue": "Large amount",
+      "explanation": "A scad is a lot (usually scads)."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "CARTED",
+      "clue": "Lugged",
+      "explanation": "Carted means carried with effort."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "AVIARY",
+      "clue": "Bird enclosure",
+      "explanation": "An aviary houses birds."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "DECREE",
+      "clue": "Edict",
+      "explanation": "A decree is an order."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "CUE",
+      "clue": "Snooker stick",
+      "explanation": "A cue is a stick in snooker, or a signal."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "EWER",
+      "clue": "Water jug",
+      "explanation": "A ewer is a large jug."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "EAVE",
+      "clue": "Overhanging roof edge",
+      "explanation": "An eave is the edge of a roof that sticks out."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TIN",
+      "clue": "Can",
+      "explanation": "Tin is a metal and a food container."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "GERIATRIC",
+      "clue": "Of old age",
+      "explanation": "Geriatric relates to the elderly."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "AGREES",
+      "clue": "Sees eye to eye",
+      "explanation": "To agree is to have the same opinion."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "SNUGGLING",
+      "clue": "Cuddling",
+      "explanation": "Snuggling means nestling."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "GASH",
+      "clue": "Cut",
+      "explanation": "A gash is a deep wound."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "TAR",
+      "clue": "Sticky black road material",
+      "explanation": "Tar is a thick, black, sticky substance used to surface roads."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "LAIR",
+      "clue": "Wild animal's den",
+      "explanation": "A lair is a den where a wild animal lives."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "DESK",
+      "clue": "Writing table",
+      "explanation": "A desk is for work."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "KOWTOW",
+      "clue": "Grovel",
+      "explanation": "To kowtow is to bow low."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "HOT",
+      "clue": "Stolen, slangily",
+      "explanation": "Hot means very warm, or stolen."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "THERMOS",
+      "clue": "Vacuum flask",
+      "explanation": "A thermos keeps drinks hot."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "REV",
+      "clue": "Rouse an engine",
+      "explanation": "To rev is to speed up an engine."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "VISA",
+      "clue": "Entry permit",
+      "explanation": "A visa allows travel."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "APPEAL",
+      "clue": "Attraction",
+      "explanation": "Appeal is charm; also a plea."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "LOUNGE",
+      "clue": "Sitting room",
+      "explanation": "A lounge is a living room."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "LINDEN",
+      "clue": "Lime tree",
+      "explanation": "A linden is a shade tree."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "WHO",
+      "clue": "Which person?",
+      "explanation": "Who asks about a person."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ORDEAL",
+      "clue": "Trial",
+      "explanation": "An ordeal is a painful experience."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "SITS",
+      "clue": "Takes a seat",
+      "explanation": "To sit is to be seated."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "TENPIN",
+      "clue": "Bowling",
+      "explanation": "Tenpin is a bowling game."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "SECEDE",
+      "clue": "Break away",
+      "explanation": "To secede is to withdraw."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "POI",
+      "clue": "Hawaiian taro paste",
+      "explanation": "Poi is a Hawaiian food made from taro root."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "TERM",
+      "clue": "School period",
+      "explanation": "A term is a time span, or a word."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "MINTY",
+      "clue": "Like a humbug",
+      "explanation": "Minty means tasting of mint."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "PUN",
+      "clue": "Wordplay joke",
+      "explanation": "A pun plays on different meanings of a word."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "ORDINANCE",
+      "clue": "By-law",
+      "explanation": "An ordinance is a decree."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "NTH",
+      "clue": "Utmost degree",
+      "explanation": "To the nth means to the utmost."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "EAST",
+      "clue": "Where the sun rises",
+      "explanation": "The sun rises in the east."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ENDOWMENT",
+      "clue": "Gift",
+      "explanation": "An endowment is a donation."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "AGED",
+      "clue": "Grew older",
+      "explanation": "To have aged is to have become older."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "OATH",
+      "clue": "Solemn promise",
+      "explanation": "An oath is a formal pledge."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "IDS",
+      "clue": "Passports, e.g.",
+      "explanation": "IDs are identity documents."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "LEND",
+      "clue": "Loan",
+      "explanation": "To lend is to give temporarily."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    }
+  ]
+}

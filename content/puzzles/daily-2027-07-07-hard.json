@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-07-hard",
+  "title": "Hard · Wednesday 7 July 2027",
+  "date": "2027-07-07",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AID#VET##BOP#",
+    "BRR#IRIS#UPON",
+    "ROE#ORCHESTRA",
+    "ANNUL#KEN#ICY",
+    "DICTATE#TECHS",
+    "ECHO#OTHERS##",
+    "###PRY#ERA###",
+    "##SIESTA#SETS",
+    "OCEAN#ARSENIC",
+    "WAR#TOR#ASIDE",
+    "ENVISAGED#GIN",
+    "DOER#REAL#MET",
+    "#ERE##TRY#ADS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AID",
+      "clue": "Relief",
+      "explanation": "Aid is help, especially for people in need."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ABRADE",
+      "clue": "Scrape away",
+      "explanation": "To abrade is to wear down by rubbing."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IRONIC",
+      "clue": "Sarcastic",
+      "explanation": "Ironic means using irony."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DRENCH",
+      "clue": "Soak",
+      "explanation": "To drench is to wet through."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "VET",
+      "clue": "Check out",
+      "explanation": "To vet is to examine; a vet treats animals."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "VIOLA",
+      "clue": "Alto string instrument",
+      "explanation": "A viola is bigger than a violin."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TICKET",
+      "clue": "Pass",
+      "explanation": "A ticket allows entry."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BOP",
+      "clue": "Bebop",
+      "explanation": "Bop is a jazz style; also a light hit."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "BUS",
+      "clue": "Double-decker, for one",
+      "explanation": "A bus is a large road vehicle for passengers."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "OPTICS",
+      "clue": "Science of light",
+      "explanation": "Optics studies light."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "PORCH",
+      "clue": "Veranda",
+      "explanation": "A porch is a covered entrance."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "BRR",
+      "clue": "\"It's freezing!\"",
+      "explanation": "Brr expresses feeling cold."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "IRIS",
+      "clue": "Coloured part of the eye",
+      "explanation": "The iris controls the size of the pupil; also a flower."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "UPON",
+      "clue": "On top of",
+      "explanation": "Upon means on."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "NAYS",
+      "clue": "No votes",
+      "explanation": "Nays are votes against."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ORCHESTRA",
+      "clue": "Symphony group",
+      "explanation": "An orchestra plays music."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ENTER",
+      "clue": "Go in",
+      "explanation": "To enter is to come or go into a place."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ANNUL",
+      "clue": "Declare void",
+      "explanation": "To annul is to cancel officially."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "UTOPIA",
+      "clue": "Ideal place",
+      "explanation": "A utopia is an imagined perfect world."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "KEN",
+      "clue": "Range of knowledge",
+      "explanation": "Beyond your ken means outside what you know."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ICY",
+      "clue": "Frosty",
+      "explanation": "Icy means very cold."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "DICTATE",
+      "clue": "Command",
+      "explanation": "To dictate is to order."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "TOYS",
+      "clue": "Plays (with)",
+      "explanation": "Toys are playthings."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "TECHS",
+      "clue": "Lab workers, informally",
+      "explanation": "Techs are technical staff."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ERASES",
+      "clue": "Wipes",
+      "explanation": "To erase is to rub out."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ECHO",
+      "clue": "Repeated sound in a canyon",
+      "explanation": "An echo is a reflected sound."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "OTHERS",
+      "clue": "The rest",
+      "explanation": "Others means the remaining ones."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "HEAR",
+      "clue": "Catch",
+      "explanation": "To hear is to perceive sound."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "PRY",
+      "clue": "Be nosy",
+      "explanation": "To pry is to look into someone's private business."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "RENTS",
+      "clue": "Leases",
+      "explanation": "Rents are regular payments for property."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "SIESTA",
+      "clue": "Afternoon nap",
+      "explanation": "A siesta is a rest after lunch."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "SERVER",
+      "clue": "Waiter",
+      "explanation": "A server serves, or hosts data."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "TARGET",
+      "clue": "Goal",
+      "explanation": "A target is an aim."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SETS",
+      "clue": "Hardens, as concrete",
+      "explanation": "Sets are groups; sets also means solidifies."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ENIGMA",
+      "clue": "Puzzle",
+      "explanation": "An enigma is a mystery."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "TIDIED",
+      "clue": "Neatened",
+      "explanation": "Tidied means cleaned up."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "SCENTS",
+      "clue": "Perfumes",
+      "explanation": "Scents are smells."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "OCEAN",
+      "clue": "Atlantic or Pacific",
+      "explanation": "An ocean is a vast sea."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "OWED",
+      "clue": "Had a debt",
+      "explanation": "Owed means needed to pay back."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "CANOE",
+      "clue": "Paddled boat",
+      "explanation": "A canoe is a light, narrow boat moved with paddles."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ARSENIC",
+      "clue": "Poison in many a whodunnit",
+      "explanation": "Arsenic is a toxic element popular in crime fiction."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "SADLY",
+      "clue": "Unhappily",
+      "explanation": "Sadly means with sorrow."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "WAR",
+      "clue": "Conflict",
+      "explanation": "War is armed fighting."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "TOR",
+      "clue": "Rocky hilltop",
+      "explanation": "A tor is a rocky peak, especially on Dartmoor."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "OAR",
+      "clue": "Rowing blade",
+      "explanation": "An oar propels a rowing boat."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ASIDE",
+      "clue": "Remark to the audience",
+      "explanation": "An aside is a comment not meant for everyone."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ENVISAGED",
+      "clue": "Pictured",
+      "explanation": "Envisaged means imagined."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "EAR",
+      "clue": "Hearing organ",
+      "explanation": "You hear with your ears."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "GIN",
+      "clue": "Juniper spirit",
+      "explanation": "Gin is a spirit flavoured with juniper berries."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "DOER",
+      "clue": "Activist",
+      "explanation": "A doer gets things done."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "REAL",
+      "clue": "Genuine",
+      "explanation": "Real means true."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "MET",
+      "clue": "Came across",
+      "explanation": "Met is the past tense of meet."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    }
+  ]
+}

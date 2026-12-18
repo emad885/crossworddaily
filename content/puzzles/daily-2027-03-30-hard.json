@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-30-hard",
+  "title": "Hard · Tuesday 30 March 2027",
+  "date": "2027-03-30",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALL#VISA##FED",
+    "POISONER#MILE",
+    "EGOTISTS#EASE",
+    "##NOD##OYSTER",
+    "#PIPELINES###",
+    "WIZ#DEN#SEPTA",
+    "ALES#DEW#SLID",
+    "RESET#PAT#AND",
+    "###CURTSYING#",
+    "CHARGE##POT##",
+    "LOGE#NOMINATE",
+    "ABET#DRESSIER",
+    "DOS##SENT#NAG"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LOG",
+      "clue": "Captain's record",
+      "explanation": "A log is a record; also a piece of a tree."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LIONIZES",
+      "clue": "Celebrates",
+      "explanation": "To lionize is to treat as a celebrity."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "VISA",
+      "clue": "Entry permit",
+      "explanation": "A visa allows travel."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "VOIDED",
+      "clue": "Annulled",
+      "explanation": "Voided means cancelled."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "INS",
+      "clue": "Ways ___ (entrances)",
+      "explanation": "Ins are ways in; the ins and outs are the details."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ARSON",
+      "clue": "Crime involving deliberate fire",
+      "explanation": "Arson is the crime of setting fire to property on purpose."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "FED",
+      "clue": "Gave a meal to",
+      "explanation": "FED is the past tense of 'feed'."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "FIAT",
+      "clue": "Decree",
+      "explanation": "A fiat is an official order; also an Italian car brand."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "DEER",
+      "clue": "Doe or stag",
+      "explanation": "Deer have antlers."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "POISONER",
+      "clue": "Toxic villain",
+      "explanation": "A poisoner uses poison."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "STOP",
+      "clue": "Halt",
+      "explanation": "To stop is to come to an end."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "MILE",
+      "clue": "1,760 yards",
+      "explanation": "A mile is a unit of distance."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "MESSES",
+      "clue": "Muddles",
+      "explanation": "Messes are untidy states."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "EGOTISTS",
+      "clue": "Show-offs",
+      "explanation": "Egotists are self-centred."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "EASE",
+      "clue": "Comfort",
+      "explanation": "Ease is freedom from difficulty."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "NOD",
+      "clue": "Say yes without words",
+      "explanation": "To nod is to move your head up and down to agree."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "OYSTER",
+      "clue": "Pearl maker",
+      "explanation": "An oyster is a shellfish."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "PIPELINES",
+      "clue": "Conduits",
+      "explanation": "Pipelines carry oil."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "PILE",
+      "clue": "Heap",
+      "explanation": "A pile is a stack."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "INEPT",
+      "clue": "Clumsy and unskilled",
+      "explanation": "Inept means lacking skill or ability."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "WIZ",
+      "clue": "Expert, informally",
+      "explanation": "A wiz is a whizz, someone very skilled."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "WAR",
+      "clue": "Conflict",
+      "explanation": "War is armed fighting."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "SEPTA",
+      "clue": "Dividing walls in the body",
+      "explanation": "Septa is the plural of septum, like the nasal septum."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "PLANTAIN",
+      "clue": "Cooking banana",
+      "explanation": "A plantain is a starchy banana-like fruit."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "TING",
+      "clue": "Tinkle",
+      "explanation": "A ting is a ringing sound."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ALES",
+      "clue": "Pub orders",
+      "explanation": "Ales are types of beer."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "SECRET",
+      "clue": "Hush-hush",
+      "explanation": "A secret is kept hidden."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "DEW",
+      "clue": "Morning moisture",
+      "explanation": "Dew forms on grass overnight."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "WAS",
+      "clue": "Existed",
+      "explanation": "Was is a past form of be."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "SLID",
+      "clue": "Glided",
+      "explanation": "Slid is the past of slide."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "RESET",
+      "clue": "Restart",
+      "explanation": "To reset is to set again."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "TUG",
+      "clue": "Pull",
+      "explanation": "A tug is a pull, or a boat."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "PAT",
+      "clue": "Butter portion",
+      "explanation": "A pat is a gentle tap, or a small piece of butter."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "TYPIST",
+      "clue": "Keyboard worker",
+      "explanation": "A typist types."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "CURTSYING",
+      "clue": "Bobbing politely",
+      "explanation": "Curtsying means bending the knee."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "RENDS",
+      "clue": "Tears",
+      "explanation": "To rend is to tear apart."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "IONS",
+      "clue": "Charged atoms",
+      "explanation": "Ions are atoms that have gained or lost electrons."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "CHARGE",
+      "clue": "Fee",
+      "explanation": "A charge is a cost; also an attack."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "CLAD",
+      "clue": "Dressed",
+      "explanation": "Clad means clothed."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "HOBO",
+      "clue": "Wandering worker",
+      "explanation": "A hobo is a homeless traveller."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "AGES",
+      "clue": "A very long time, informally",
+      "explanation": "\"It took ages\" means it took a very long time."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "POT",
+      "clue": "Cooking vessel",
+      "explanation": "A pot is used for cooking."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "LOGE",
+      "clue": "Theatre box",
+      "explanation": "A loge is a private box."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "NOMINATE",
+      "clue": "Propose",
+      "explanation": "To nominate is to put forward."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ABET",
+      "clue": "Help with a crime",
+      "explanation": "To abet is to help or encourage someone to do wrong."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "DRESSIER",
+      "clue": "More formal",
+      "explanation": "Dressier means smarter."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "DOS",
+      "clue": "Parties",
+      "explanation": "Dos are parties or celebrations."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "SENT",
+      "clue": "Dispatched",
+      "explanation": "Sent is the past of send."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "NAG",
+      "clue": "Keep on at someone",
+      "explanation": "To nag is to keep complaining; a nag is also an old horse."
+    }
+  ]
+}

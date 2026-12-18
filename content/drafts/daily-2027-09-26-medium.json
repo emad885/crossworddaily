@@ -6,15 +6,15 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "AGE###TAP",
-    "GURU#TONE",
-    "ONES#URGE",
-    "##CHANNEL",
-    "#ETERNAL#",
-    "SMIRKED##",
-    "OBOE#LOGO",
-    "FEND#SEND",
-    "ADS###SUE"
+    "AGE###WHO",
+    "DENS#CHAR",
+    "STUN#LITE",
+    "##MUTATES",
+    "#REGIMES#",
+    "SURGEON##",
+    "ORAL#RIDE",
+    "DATE#SNOW",
+    "ALE###GEE"
   ],
   "clues": [
     {
@@ -27,189 +27,189 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "AGO",
+      "answer": "ADS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "GUN",
+      "answer": "GET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "ERECTIONS",
+      "answer": "ENUMERATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "TAP",
+      "answer": "WHO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "TORNADOES",
+      "answer": "WHITENING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ANGEL",
+      "answer": "HATES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "PEEL",
+      "answer": "ORES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "GURU",
+      "answer": "DENS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "USHERED",
+      "answer": "SNUGGLE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "TONE",
+      "answer": "CHAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "TUNNELS",
+      "answer": "CLAMORS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "ONES",
+      "answer": "STUN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "URGE",
+      "answer": "LITE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "CHANNEL",
+      "answer": "MUTATES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "DOWN",
-      "answer": "ARK",
+      "answer": "TIE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "ETERNAL",
+      "answer": "REGIMES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "DOWN",
-      "answer": "EMBED",
+      "answer": "RURAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "SMIRKED",
+      "answer": "SURGEON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "SOFA",
+      "answer": "SODA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "OBOE",
+      "answer": "ORAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "LOGO",
+      "answer": "RIDE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "GNU",
+      "answer": "DOE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "ODE",
+      "answer": "EWE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "FEND",
+      "answer": "DATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "ACROSS",
-      "answer": "SEND",
+      "answer": "SNOW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "ADS",
+      "answer": "ALE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "SUE",
+      "answer": "GEE",
       "clue": "",
       "explanation": ""
     }

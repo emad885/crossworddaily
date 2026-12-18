@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-03-easy",
+  "title": "Easy · Wednesday 3 November 2027",
+  "date": "2027-11-03",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##AIR",
+    "SHINE",
+    "POSTS",
+    "ALLOT",
+    "SEE##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AISLE",
+      "clue": "Gap between rows of seats",
+      "explanation": "An aisle is a passage between seats or shelves."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "REST",
+      "clue": "Take a break",
+      "explanation": "To rest is to relax or stop working."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SHINE",
+      "clue": "Gleam",
+      "explanation": "To shine is to glow."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SPAS",
+      "clue": "Health resorts",
+      "explanation": "Spas offer relaxing treatments."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HOLE",
+      "clue": "Gap",
+      "explanation": "A hole is an opening."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "POSTS",
+      "clue": "Mails",
+      "explanation": "To post is to send."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ALLOT",
+      "clue": "Share out",
+      "explanation": "To allot is to give out portions."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-20-easy",
+  "title": "Easy · Friday 20 August 2027",
+  "date": "2027-08-20",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ADD",
+    "LORRY",
+    "AGREE",
+    "BLOWS",
+    "SEW##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Total up",
+      "explanation": "To add is to sum."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARROW",
+      "clue": "Archer's missile",
+      "explanation": "An arrow is shot from a bow."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DREW",
+      "clue": "Sketched",
+      "explanation": "Drew is the past of draw."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DYES",
+      "clue": "Colours fabric",
+      "explanation": "To dye is to change the colour of something by soaking it."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "LORRY",
+      "clue": "Truck",
+      "explanation": "A lorry carries goods."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "LABS",
+      "clue": "Science rooms",
+      "explanation": "Labs are laboratories."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "OGLE",
+      "clue": "Leer at",
+      "explanation": "To ogle is to stare."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "AGREE",
+      "clue": "Say yes to",
+      "explanation": "To agree is to share an opinion."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BLOWS",
+      "clue": "Gusts",
+      "explanation": "Blows are hits, or puffs of wind."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SEW",
+      "clue": "Stitch",
+      "explanation": "To sew is to join fabric with a needle and thread."
+    }
+  ]
+}

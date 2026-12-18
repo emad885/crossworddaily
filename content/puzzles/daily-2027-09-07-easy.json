@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-07-easy",
+  "title": "Easy · Tuesday 7 September 2027",
+  "date": "2027-09-07",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "MAN##",
+    "OVERS",
+    "MOVIE",
+    "SWELL",
+    "##REF"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "MAN",
+      "clue": "Fellow",
+      "explanation": "A man is an adult male."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "MOMS",
+      "clue": "Mothers, in the US",
+      "explanation": "Moms are mums."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AVOW",
+      "clue": "Declare",
+      "explanation": "To avow is to state openly."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NEVER",
+      "clue": "Not ever",
+      "explanation": "Never means at no time."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "OVERS",
+      "clue": "Cricket sets of six",
+      "explanation": "Overs are cricket deliveries."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RILE",
+      "clue": "Irritate",
+      "explanation": "To rile is to anger."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SELF",
+      "clue": "Ego",
+      "explanation": "The self is who you are."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "MOVIE",
+      "clue": "Film",
+      "explanation": "A movie is a film."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SWELL",
+      "clue": "Grow",
+      "explanation": "To swell is to expand."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "REF",
+      "clue": "Referee",
+      "explanation": "Ref is short for referee."
+    }
+  ]
+}

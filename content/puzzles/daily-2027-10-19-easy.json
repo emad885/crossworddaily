@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-19-easy",
+  "title": "Easy · Tuesday 19 October 2027",
+  "date": "2027-10-19",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#SAND",
+    "#PLEA",
+    "ARTSY",
+    "SEAT#",
+    "HERS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "SAND",
+      "clue": "Beach grains",
+      "explanation": "Sand is fine grit."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "SPREE",
+      "clue": "Shopping binge",
+      "explanation": "A spree is a burst of activity."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALTAR",
+      "clue": "Church table",
+      "explanation": "An altar is at the front of a church."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NESTS",
+      "clue": "Bird homes",
+      "explanation": "Nests hold eggs."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DAY",
+      "clue": "24 hours",
+      "explanation": "A day lasts 24 hours."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ARTSY",
+      "clue": "Arty, in the US",
+      "explanation": "Artsy means interested in the arts."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SEAT",
+      "clue": "Chair",
+      "explanation": "A seat is something to sit on."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "HERS",
+      "clue": "Belonging to her",
+      "explanation": "Hers is a possessive."
+    }
+  ]
+}

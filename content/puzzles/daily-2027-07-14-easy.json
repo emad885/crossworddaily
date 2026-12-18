@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-14-easy",
+  "title": "Easy · Wednesday 14 July 2027",
+  "date": "2027-07-14",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "FROM#",
+    "ROLE#",
+    "YODEL",
+    "#SITE",
+    "#TEST"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FROM",
+      "clue": "Out of",
+      "explanation": "From shows a starting point."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FRY",
+      "clue": "Cook in hot oil",
+      "explanation": "To fry is to cook food in hot fat or oil."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROOST",
+      "clue": "Perch",
+      "explanation": "A roost is where birds rest."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "OLDIE",
+      "clue": "Golden ___ (classic song)",
+      "explanation": "An oldie is an old song or film that is still popular."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MEETS",
+      "clue": "Comes together with",
+      "explanation": "Meets means comes together with someone."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ROLE",
+      "clue": "Part",
+      "explanation": "A role is a character."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "YODEL",
+      "clue": "Alpine singing",
+      "explanation": "To yodel is to sing with breaks."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SITE",
+      "clue": "Location",
+      "explanation": "A site is a place."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "TEST",
+      "clue": "Exam",
+      "explanation": "A test, like an exam, checks what you know."
+    }
+  ]
+}

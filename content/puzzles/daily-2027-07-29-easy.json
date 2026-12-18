@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-29-easy",
+  "title": "Easy · Thursday 29 July 2027",
+  "date": "2027-07-29",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ASK",
+    "COLON",
+    "ABODE",
+    "SENSE",
+    "EYE##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ASK",
+      "clue": "Enquire",
+      "explanation": "To ask is to put a question."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALONE",
+      "clue": "On your own",
+      "explanation": "Alone means without anyone else."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "SODS",
+      "clue": "Turfs",
+      "explanation": "Sods are pieces of turf."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "KNEE",
+      "clue": "Leg joint",
+      "explanation": "The knee bends the leg."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "COLON",
+      "clue": "Two dots",
+      "explanation": "A colon is the punctuation mark \":\"."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "CASE",
+      "clue": "Suitcase",
+      "explanation": "A case is a container, or an instance."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "OBEY",
+      "clue": "Follow orders",
+      "explanation": "To obey is to comply."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ABODE",
+      "clue": "Home",
+      "explanation": "An abode is a dwelling."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SENSE",
+      "clue": "Feel",
+      "explanation": "To sense is to perceive."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Window to the soul",
+      "explanation": "You see with your eyes."
+    }
+  ]
+}

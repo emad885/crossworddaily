@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-22-hard",
+  "title": "Hard · Friday 22 October 2027",
+  "date": "2027-10-22",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ELAPSES#JIG",
+    "IMMEDIATE#EMO",
+    "DECADENCE#APT",
+    "EWES##SHRILL#",
+    "SLEEPS##SCOOP",
+    "####EAST#EURO",
+    "ACT#RILED#SET",
+    "LURE#DYER####",
+    "BLURB##MYSELF",
+    "#PSEUDO##AREA",
+    "ART#LIGATURED",
+    "HIE#BELLICOSE",
+    "ATE#STEEPER##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ELAPSES",
+      "clue": "Passes",
+      "explanation": "To elapse is to go by."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "EMCEE",
+      "clue": "Host of a show",
+      "explanation": "An emcee (from MC, master of ceremonies) introduces acts."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LEASE",
+      "clue": "Rental agreement",
+      "explanation": "A lease is a contract to rent property."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PIE",
+      "clue": "Shepherd's ___",
+      "explanation": "A pie has a pastry crust."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SANS",
+      "clue": "Without",
+      "explanation": "Sans means without."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ETCH",
+      "clue": "Engrave with acid",
+      "explanation": "To etch is to cut a design into a surface."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SEERS",
+      "clue": "Clairvoyants",
+      "explanation": "Seers predict the future."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "JIG",
+      "clue": "Lively dance",
+      "explanation": "A jig is a folk dance."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "JEALOUS",
+      "clue": "Envious",
+      "explanation": "Jealous means covetous."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "IMPLORE",
+      "clue": "Beg",
+      "explanation": "To implore is to plead."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "GOT",
+      "clue": "Received",
+      "explanation": "Got is the past tense of get."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "IMMEDIATE",
+      "clue": "Instant",
+      "explanation": "Immediate means at once."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "IDES",
+      "clue": "March 15, in old Rome",
+      "explanation": "The Ides of March was the day Caesar was killed."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "MEWL",
+      "clue": "Whimper",
+      "explanation": "To mewl is to cry feebly."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "DECADENCE",
+      "clue": "Indulgence",
+      "explanation": "Decadence is moral decline."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "EWES",
+      "clue": "Female sheep",
+      "explanation": "Ewes are mother sheep."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "SHRILL",
+      "clue": "Piercing",
+      "explanation": "Shrill means high-pitched."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SLEEPS",
+      "clue": "Dozes",
+      "explanation": "To sleep is to rest."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "SAID",
+      "clue": "Spoke",
+      "explanation": "Said is the past tense of say."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "SCOOP",
+      "clue": "Exclusive",
+      "explanation": "A scoop is a news story first; also a ladle."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "POT",
+      "clue": "Cooking vessel",
+      "explanation": "A pot is used for cooking."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "EAST",
+      "clue": "Where the sun rises",
+      "explanation": "The sun rises in the east."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "TEEM",
+      "clue": "Swarm",
+      "explanation": "To teem is to be full of."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "EURO",
+      "clue": "Continental currency",
+      "explanation": "The euro is used across much of Europe."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ALB",
+      "clue": "White vestment",
+      "explanation": "An alb is a priest's robe."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "CULPRIT",
+      "clue": "Offender",
+      "explanation": "A culprit is to blame."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "TRUSTEE",
+      "clue": "Custodian",
+      "explanation": "A trustee manages assets."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "RILED",
+      "clue": "Annoyed",
+      "explanation": "Riled means irritated."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "LURE",
+      "clue": "Fishing bait",
+      "explanation": "A lure attracts fish; to lure is to tempt."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "DYER",
+      "clue": "Colourist",
+      "explanation": "A dyer dyes cloth."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "BLURB",
+      "clue": "Book jacket description",
+      "explanation": "A blurb is the short promotional text on a book cover."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "BULBS",
+      "clue": "Tulip roots",
+      "explanation": "Bulbs grow flowers; also lamps."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "MYSELF",
+      "clue": "Me, reflexively",
+      "explanation": "Myself refers back to \"I\"."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "SAUCE",
+      "clue": "Ketchup, for one",
+      "explanation": "A sauce is a liquid served with food."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ERROR",
+      "clue": "Mistake",
+      "explanation": "An error is something done wrongly."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "LEES",
+      "clue": "Dregs",
+      "explanation": "Lees are wine sediment."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "FADE",
+      "clue": "Dim",
+      "explanation": "To fade is to lose colour."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "PSEUDO",
+      "clue": "Fake",
+      "explanation": "Pseudo means sham."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "DIET",
+      "clue": "Regime",
+      "explanation": "A diet is what you eat."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "OGLE",
+      "clue": "Stare at",
+      "explanation": "To ogle is to stare at rudely."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "LIGATURED",
+      "clue": "Tied",
+      "explanation": "Ligatured means bound."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 51,
+      "direction": "DOWN",
+      "answer": "TIP",
+      "clue": "Waiter's reward",
+      "explanation": "A tip is extra money given to say thanks for good service."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "HIE",
+      "clue": "Hasten",
+      "explanation": "To hie is to hurry."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "BELLICOSE",
+      "clue": "Warlike",
+      "explanation": "Bellicose means aggressive."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "STEEPER",
+      "clue": "More sheer",
+      "explanation": "Steeper means more steep."
+    }
+  ]
+}

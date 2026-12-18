@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-16-easy",
+  "title": "Easy · Tuesday 16 March 2027",
+  "date": "2027-03-16",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "HIS##",
+    "ANTES",
+    "STALE",
+    "HORSE",
+    "##TEN"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His means of him."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HASH",
+      "clue": "The # symbol",
+      "explanation": "A hash is #; also a mess."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "START",
+      "clue": "Begin",
+      "explanation": "To start is to begin."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ANTES",
+      "clue": "Poker stakes",
+      "explanation": "Antes are bets placed before a hand."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SEEN",
+      "clue": "Spotted",
+      "explanation": "Seen is the past participle of see."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "STALE",
+      "clue": "No longer fresh, like old bread",
+      "explanation": "Bread that is stale has gone dry and hard."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "HORSE",
+      "clue": "Pony's big cousin",
+      "explanation": "A horse is ridden or used for work."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "TEN",
+      "clue": "Number of fingers",
+      "explanation": "Most people have ten fingers."
+    }
+  ]
+}

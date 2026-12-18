@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-07-easy",
+  "title": "Easy · Monday 7 June 2027",
+  "date": "2027-06-07",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "AGO##",
+    "CRUSH",
+    "TITLE",
+    "SMEAR",
+    "##RYE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"two days ago\"."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GRIM",
+      "clue": "Bleak",
+      "explanation": "Grim means stern."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "OUTER",
+      "clue": "External",
+      "explanation": "Outer means outside."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "CRUSH",
+      "clue": "Squash",
+      "explanation": "To crush is to squeeze flat."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SLAY",
+      "clue": "Kill a dragon",
+      "explanation": "To slay is to kill, as knights did dragons."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "HERE",
+      "clue": "In this place",
+      "explanation": "Here means at this spot."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TITLE",
+      "clue": "Name",
+      "explanation": "A title names a work."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SMEAR",
+      "clue": "Smudge",
+      "explanation": "A smear is a mark."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    }
+  ]
+}

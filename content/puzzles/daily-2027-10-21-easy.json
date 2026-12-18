@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-21-easy",
+  "title": "Easy · Thursday 21 October 2027",
+  "date": "2027-10-21",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ANY##",
+    "VOIDS",
+    "IDEAL",
+    "DELTA",
+    "##DAY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AVID",
+      "clue": "Keen",
+      "explanation": "Avid means very eager or enthusiastic, like an avid reader."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NODE",
+      "clue": "Junction",
+      "explanation": "A node is a connecting point."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YIELD",
+      "clue": "Give way",
+      "explanation": "To yield is to give way; also a harvest."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "VOIDS",
+      "clue": "Gaps",
+      "explanation": "Voids are empty spaces."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DATA",
+      "clue": "Facts and figures",
+      "explanation": "Data is information."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SLAY",
+      "clue": "Kill a dragon",
+      "explanation": "To slay is to kill, as knights did dragons."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "IDEAL",
+      "clue": "Perfect",
+      "explanation": "Ideal means best possible."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DELTA",
+      "clue": "River mouth",
+      "explanation": "A delta forms where a river spreads into the sea."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "DAY",
+      "clue": "24 hours",
+      "explanation": "A day lasts 24 hours."
+    }
+  ]
+}

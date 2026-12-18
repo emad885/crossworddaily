@@ -6,80 +6,80 @@
   "difficulty": "EASY",
   "author": "Crossword Daily",
   "grid": [
-    "#ALL#",
-    "GLOAT",
-    "ATONE",
-    "PENCE",
-    "#RYE#"
+    "#AID#",
+    "OWNER",
+    "DANCE",
+    "DREAD",
+    "#DRY#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ALL",
+      "answer": "AID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ALTER",
+      "answer": "AWARD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "LOONY",
+      "answer": "INNER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "LANCE",
+      "answer": "DECAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "GLOAT",
+      "answer": "OWNER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "GAP",
+      "answer": "ODD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "TEE",
+      "answer": "RED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "ACROSS",
-      "answer": "ATONE",
+      "answer": "DANCE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "PENCE",
+      "answer": "DREAD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "RYE",
+      "answer": "DRY",
       "clue": "",
       "explanation": ""
     }

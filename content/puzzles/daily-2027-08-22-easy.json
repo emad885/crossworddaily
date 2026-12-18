@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-22-easy",
+  "title": "Easy · Sunday 22 August 2027",
+  "date": "2027-08-22",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#PLEA",
+    "#HANG",
+    "CONDO",
+    "ONCE#",
+    "WEED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "PHONE",
+      "clue": "Call",
+      "explanation": "To phone is to ring."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LANCE",
+      "clue": "Knight's long spear",
+      "explanation": "A lance is a long spear used by knights on horseback."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ENDED",
+      "clue": "Finished",
+      "explanation": "Ended is the past tense of end."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"two days ago\"."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "HANG",
+      "clue": "Dangle",
+      "explanation": "To hang is to suspend."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "CONDO",
+      "clue": "Apartment, in the US",
+      "explanation": "A condo (condominium) is an apartment that the resident owns."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "COW",
+      "clue": "Milk giver",
+      "explanation": "A cow is a farm animal."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ONCE",
+      "clue": "One time",
+      "explanation": "Once means a single time."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "WEED",
+      "clue": "Unwanted plant",
+      "explanation": "A weed grows where not wanted."
+    }
+  ]
+}

@@ -22,7 +22,7 @@ A G E █ █ A T E █ N E T S
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | FLAW | Chink in the armour | A flaw is a defect. |
+| 1 | FLAW | Weak spot | A flaw is a defect. |
 | 5 | MET | Came across | Met is the past tense of meet. |
 | 8 | SPA | Place to unwind | A spa is a place for relaxing treatments like massages and saunas. |
 | 11 | LATH | Plaster strip | A lath is a thin strip of wood. |

@@ -6,224 +6,210 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "AND##STAR",
-    "GUY#LEERY",
-    "ORIGINATE",
-    "#SNOTS###",
-    "#EGO#OAR#",
-    "###DIRGE#",
-    "NOTIFYING",
-    "IVIES#LEE",
-    "LAPS##EWE"
+    "ATE###FAT",
+    "CON##LASH",
+    "TOE#SENSE",
+    "##ROTATES",
+    "AGGRAVATE",
+    "BRIDGES##",
+    "HAZES#TEN",
+    "OVER##IRE",
+    "RED###CAW"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "AND",
+      "answer": "ATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "AGO",
+      "answer": "ACT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "NURSE",
+      "answer": "TOO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DYING",
+      "answer": "ENERGIZED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "STAR",
+      "answer": "FAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "SENSORY",
+      "answer": "FANTASTIC",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "TEA",
+      "answer": "ASSET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "ART",
+      "answer": "THESE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
-      "direction": "DOWN",
-      "answer": "RYE",
+      "direction": "ACROSS",
+      "answer": "CON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "GUY",
+      "answer": "LASH",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "LEAVE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "LEERY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 9,
-      "direction": "DOWN",
-      "answer": "LIT",
+      "answer": "TOE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "ORIGINATE",
+      "answer": "SENSE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "STAGS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "DOWN",
-      "answer": "GOODIES",
+      "direction": "ACROSS",
+      "answer": "ROTATES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
-      "direction": "ACROSS",
-      "answer": "SNOTS",
+      "direction": "DOWN",
+      "answer": "ORDER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "EGO",
+      "answer": "AGGRAVATE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "ABHOR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
-      "direction": "ACROSS",
-      "answer": "OAR",
+      "direction": "DOWN",
+      "answer": "GRAVE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
-      "direction": "DOWN",
-      "answer": "AGILE",
+      "direction": "ACROSS",
+      "answer": "BRIDGES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
-      "direction": "DOWN",
-      "answer": "RENEW",
+      "direction": "ACROSS",
+      "answer": "HAZES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "DIRGE",
+      "answer": "TEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "IFS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 19,
-      "direction": "ACROSS",
-      "answer": "NOTIFYING",
+      "answer": "ERA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "NIL",
+      "answer": "NEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "DOWN",
-      "answer": "OVA",
+      "direction": "ACROSS",
+      "answer": "OVER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "TIP",
+      "direction": "ACROSS",
+      "answer": "IRE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
-      "direction": "DOWN",
-      "answer": "GEE",
+      "direction": "ACROSS",
+      "answer": "RED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "IVIES",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 24,
-      "direction": "ACROSS",
-      "answer": "LEE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 25,
-      "direction": "ACROSS",
-      "answer": "LAPS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "EWE",
+      "answer": "CAW",
       "clue": "",
       "explanation": ""
     }

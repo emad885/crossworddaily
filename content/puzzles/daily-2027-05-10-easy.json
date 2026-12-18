@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-10-easy",
+  "title": "Easy · Monday 10 May 2027",
+  "date": "2027-05-10",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "AGO##",
+    "MOLAR",
+    "PADRE",
+    "STEEL",
+    "##RAY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"two days ago\"."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AMPS",
+      "clue": "Guitar speakers, for short",
+      "explanation": "Amps is short for amplifiers, which make instruments louder."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GOAT",
+      "clue": "Kid's parent",
+      "explanation": "A goat is a horned farm animal."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "OLDER",
+      "clue": "More aged",
+      "explanation": "Older means having lived longer."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "MOLAR",
+      "clue": "Back tooth",
+      "explanation": "A molar is a grinding tooth."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "RELY",
+      "clue": "Count (on)",
+      "explanation": "To rely is to depend."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PADRE",
+      "clue": "Army chaplain",
+      "explanation": "A padre is a priest."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "STEEL",
+      "clue": "Strong metal",
+      "explanation": "Steel is iron alloy."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "RAY",
+      "clue": "Sunbeam",
+      "explanation": "A ray is a beam; also a flat fish."
+    }
+  ]
+}

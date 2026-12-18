@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-05-hard",
+  "title": "Hard · Sunday 5 September 2027",
+  "date": "2027-09-05",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AGO##ISLE#ALL",
+    "DULL#AMOK#BOO",
+    "AIDE#MODELING",
+    "GLEE#BOG#ODES",
+    "IDS#SITE#GEL#",
+    "OSTRICH#ROSY#",
+    "###ITS#RUN###",
+    "#BAGS#SEESAWS",
+    "#UGH#SIMS#LIT",
+    "FORT#EGO#ABLY",
+    "EYESIGHT#SILL",
+    "TEE#LUTE#KNEE",
+    "ADS#LESS##ODD"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ADAGIO",
+      "clue": "Slow movement, musically",
+      "explanation": "Adagio is a musical direction meaning slowly."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GUILDS",
+      "clue": "Trade unions",
+      "explanation": "Guilds were craft associations."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "OLDEST",
+      "clue": "Most senior",
+      "explanation": "Oldest means of the greatest age."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ISLE",
+      "clue": "Small island",
+      "explanation": "An isle is an island, usually a small one."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "IAMBICS",
+      "clue": "Verse metre",
+      "explanation": "Iambics are poetic feet."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SMOOTH",
+      "clue": "Unruffled",
+      "explanation": "Smooth means even."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "LODGE",
+      "clue": "Ski cabin",
+      "explanation": "A lodge is a small house."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "EKE",
+      "clue": "Make (out) a living, barely",
+      "explanation": "To eke out a living is to just about get by."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ABIDES",
+      "clue": "Puts up with",
+      "explanation": "To abide is to tolerate, or to stay."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "LONELY",
+      "clue": "Isolated",
+      "explanation": "Lonely means alone."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "LOGS",
+      "clue": "Records, as a captain does",
+      "explanation": "Logs are records, or wood."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "DULL",
+      "clue": "Boring",
+      "explanation": "Dull means uninteresting."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "AMOK",
+      "clue": "Run ___ (go wild)",
+      "explanation": "To run amok is to behave wildly and out of control."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "BOO",
+      "clue": "Jeer",
+      "explanation": "Boo is a sound of disapproval."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "AIDE",
+      "clue": "Assistant to an official",
+      "explanation": "An aide helps a person in an important job."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "MODELING",
+      "clue": "Posing",
+      "explanation": "Modeling means posing or shaping."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "LOGONS",
+      "clue": "Sign-ins",
+      "explanation": "Logons are log-ins."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "GLEE",
+      "clue": "Joy",
+      "explanation": "Glee is great delight."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "BOG",
+      "clue": "Marsh",
+      "explanation": "A bog is wet, spongy ground."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ODES",
+      "clue": "Keats works",
+      "explanation": "Odes are lyrical poems."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "IDS",
+      "clue": "Passports, e.g.",
+      "explanation": "IDs are identity documents."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "SITE",
+      "clue": "Location",
+      "explanation": "A site is a place."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SITS",
+      "clue": "Takes a seat",
+      "explanation": "To sit is to be seated."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "GEL",
+      "clue": "Hair-styling product",
+      "explanation": "Gel is a jelly-like product used to style hair."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "OSTRICH",
+      "clue": "Head-in-sand bird",
+      "explanation": "An ostrich is flightless."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "RIGHTS",
+      "clue": "Entitlements",
+      "explanation": "Rights are freedoms."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ROSY",
+      "clue": "Promising",
+      "explanation": "Rosy means pink, or hopeful."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "RUES",
+      "clue": "Regrets",
+      "explanation": "To rue is to regret."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "RUN",
+      "clue": "Jog",
+      "explanation": "To run is to move fast on foot."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "REMOTES",
+      "clue": "TV controllers",
+      "explanation": "Remotes change channels."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "BAGS",
+      "clue": "Sacks",
+      "explanation": "Bags carry things."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "BUOYED",
+      "clue": "Cheered",
+      "explanation": "Buoyed means lifted."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "AGREES",
+      "clue": "Sees eye to eye",
+      "explanation": "To agree is to have the same opinion."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "SEESAWS",
+      "clue": "Teeter-totters",
+      "explanation": "Seesaws go up and down."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "SIGHTS",
+      "clue": "Landmarks",
+      "explanation": "Sights are attractions."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ALBINO",
+      "clue": "One lacking pigment",
+      "explanation": "An albino person or animal has no natural colouring in skin, hair or eyes."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "WILLED",
+      "clue": "Bequeathed",
+      "explanation": "Willed means left in a will."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "STYLED",
+      "clue": "Designed",
+      "explanation": "Styled means shaped."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "UGH",
+      "clue": "Expression of disgust",
+      "explanation": "Ugh! shows distaste."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "SIMS",
+      "clue": "Phone cards",
+      "explanation": "SIMs are subscriber cards."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "SEGUE",
+      "clue": "Transition",
+      "explanation": "A segue is a smooth change."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "LIT",
+      "clue": "Set alight",
+      "explanation": "Lit is the past tense of light."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "FORT",
+      "clue": "Stronghold",
+      "explanation": "A fort is a fortified place."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "FETA",
+      "clue": "Greek cheese",
+      "explanation": "Feta is crumbly."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ABLY",
+      "clue": "Competently",
+      "explanation": "Ably means skilfully."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "EYESIGHT",
+      "clue": "Vision",
+      "explanation": "Eyesight is the ability to see."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "SILL",
+      "clue": "Window ledge",
+      "explanation": "A sill is a ledge."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "LUTE",
+      "clue": "Old stringed instrument",
+      "explanation": "A lute is a pear-shaped stringed instrument."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "KNEE",
+      "clue": "Patella's place",
+      "explanation": "The kneecap is the patella."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "LESS",
+      "clue": "Fewer",
+      "explanation": "Less means a smaller amount."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-18-easy",
+  "title": "Easy · Sunday 18 July 2027",
+  "date": "2027-07-18",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ART##",
+    "RAISE",
+    "EGGED",
+    "ASHED",
+    "##TRY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Painting or sculpture",
+      "explanation": "Art is creative work like painting, drawing or sculpture."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RAGS",
+      "clue": "Old clothes",
+      "explanation": "Rags are torn cloth."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TIGHT",
+      "clue": "Snug",
+      "explanation": "Tight means close-fitting."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "RAISE",
+      "clue": "Lift up",
+      "explanation": "To raise is to lift something higher."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SEER",
+      "clue": "Fortune teller",
+      "explanation": "A seer sees the future."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EDDY",
+      "clue": "Little whirlpool",
+      "explanation": "An eddy is a circular current of water."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "EGGED",
+      "clue": "Urged (on)",
+      "explanation": "Egged on means encouraged."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ASHED",
+      "clue": "Tapped, as a cigar",
+      "explanation": "Ashed means knocked off ash."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To try is to attempt something."
+    }
+  ]
+}

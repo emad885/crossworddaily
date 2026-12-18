@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-18-medium",
+  "title": "Medium · Saturday 18 September 2027",
+  "date": "2027-09-18",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "AGE##SPA#",
+    "DELICIOUS",
+    "DESTITUTE",
+    "#SEEN#ROE",
+    "###MEN###",
+    "GOT#MULL#",
+    "ANOMALOUS",
+    "LEGISLATE",
+    "#SAX##NET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GEES",
+      "clue": "Exclamations of surprise",
+      "explanation": "Gees are mild exclamations."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Health resort",
+      "explanation": "A spa offers treatments and relaxation."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SIT",
+      "clue": "Pose",
+      "explanation": "To sit is to be seated."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "POUR",
+      "clue": "Rain hard",
+      "explanation": "To pour is to flow."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "AUTO",
+      "clue": "Car",
+      "explanation": "Auto is short for automobile."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DELICIOUS",
+      "clue": "Tasty",
+      "explanation": "Delicious means scrumptious."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ITEM",
+      "clue": "Article",
+      "explanation": "An item is a single thing."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "CINEMAS",
+      "clue": "Picture houses",
+      "explanation": "Cinemas show films."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "DESTITUTE",
+      "clue": "Penniless",
+      "explanation": "Destitute means very poor."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "SEEN",
+      "clue": "Spotted",
+      "explanation": "Seen is the past participle of see."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "NULL",
+      "clue": "Void",
+      "explanation": "Null means invalid."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "GOT",
+      "clue": "Received",
+      "explanation": "Got is the past tense of get."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "GAL",
+      "clue": "Girl, informally",
+      "explanation": "Gal is a casual word for a woman."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ONES",
+      "clue": "Singles",
+      "explanation": "Ones are units."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "TOGA",
+      "clue": "Roman robe",
+      "explanation": "A toga was worn in ancient Rome."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "MULL",
+      "clue": "Ponder",
+      "explanation": "To mull is to think over."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "LOAN",
+      "clue": "Money lent",
+      "explanation": "A loan must be repaid."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "LUTE",
+      "clue": "Old stringed instrument",
+      "explanation": "A lute is a pear-shaped stringed instrument."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ANOMALOUS",
+      "clue": "Irregular",
+      "explanation": "Anomalous means abnormal."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "MIX",
+      "clue": "Blend",
+      "explanation": "To mix is to combine."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "LEGISLATE",
+      "clue": "Make laws",
+      "explanation": "To legislate is to pass laws."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "SAX",
+      "clue": "Jazz instrument",
+      "explanation": "Sax is short for saxophone."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    }
+  ]
+}

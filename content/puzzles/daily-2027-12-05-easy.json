@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-05-easy",
+  "title": "Easy · Sunday 5 December 2027",
+  "date": "2027-12-05",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#CAR#",
+    "URGES",
+    "PARSE",
+    "SWEET",
+    "#LET#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a motor vehicle for carrying people."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CRAWL",
+      "clue": "Creep",
+      "explanation": "To crawl is to move on hands and knees."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AGREE",
+      "clue": "Say yes to",
+      "explanation": "To agree is to share an opinion."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RESET",
+      "clue": "Restart a device",
+      "explanation": "To reset is to set again, often to the starting state."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "URGES",
+      "clue": "Impulses",
+      "explanation": "Urges are desires."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "UPS",
+      "clue": "Highs",
+      "explanation": "Ups and downs."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "PARSE",
+      "clue": "Analyse a sentence",
+      "explanation": "To parse is to break down."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SWEET",
+      "clue": "Sugary",
+      "explanation": "Sweet means sugary."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    }
+  ]
+}

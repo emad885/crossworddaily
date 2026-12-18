@@ -15,7 +15,7 @@ O D E █ █
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
 | 1 | AGE | How old you are | Your age is the number of years you have lived. |
-| 4 | SOLED | Like resoled shoes | Soled means fitted with soles. |
+| 4 | SOLED | Given new bottoms, as boots | Soled means fitted with soles. |
 | 6 | OWING | Still to be paid | Money owing has not been paid yet. |
 | 7 | LEVEE | Riverbank wall against floods | A levee is an embankment that stops a river overflowing. |
 | 8 | ODE | Poem of praise | An ode is a poem addressed to a person or thing. |

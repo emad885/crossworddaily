@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-02-hard",
+  "title": "Hard · Thursday 2 December 2027",
+  "date": "2027-12-02",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "EAT#DOS#AERIE",
+    "RHIZOME#CRONY",
+    "RAPIDER#CRONE",
+    "###NONE#OAK##",
+    "DISC###TUNES#",
+    "AMISS#CENTRAL",
+    "TAB#KARAT#ICE",
+    "AGILITY#SEEKS",
+    "#ELITE###PSST",
+    "##ANT#ALSO###",
+    "TONNE#REACHED",
+    "ENTER#INSHORE",
+    "NESTS#ASH#WAN"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TIP",
+      "clue": "Waiter's reward",
+      "explanation": "A tip is extra money given to say thanks for good service."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DOS",
+      "clue": "Parties",
+      "explanation": "Dos are parties or celebrations."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DODO",
+      "clue": "Extinct bird",
+      "explanation": "The dodo died out."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "OMEN",
+      "clue": "Sign of things to come",
+      "explanation": "An omen is a sign of good or bad luck to come."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SERE",
+      "clue": "Withered",
+      "explanation": "Sere means dry."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AERIE",
+      "clue": "Eyrie, in the US",
+      "explanation": "An aerie is an eagle's nest high up."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ACCOUNTS",
+      "clue": "Ledgers",
+      "explanation": "Accounts are financial records."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ERRANT",
+      "clue": "Wayward",
+      "explanation": "Errant means straying."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ROOKERIES",
+      "clue": "Colonies of crows",
+      "explanation": "Rookeries are breeding colonies."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "INN",
+      "clue": "Country pub with rooms",
+      "explanation": "An inn offers food, drink and lodging."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "RHIZOME",
+      "clue": "Root stem",
+      "explanation": "A rhizome grows underground."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "ZINCS",
+      "clue": "Metal sheets",
+      "explanation": "Zincs are zinc pieces."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "CRONY",
+      "clue": "Pal",
+      "explanation": "A crony is a close friend."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "RAPIDER",
+      "clue": "Faster",
+      "explanation": "Rapider means more rapid."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "CRONE",
+      "clue": "Old witch",
+      "explanation": "A crone is an old woman in tales."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "NONE",
+      "clue": "Not any",
+      "explanation": "None means not one."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "OAK",
+      "clue": "Acorn tree",
+      "explanation": "An oak grows from an acorn."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "DISC",
+      "clue": "Record",
+      "explanation": "A disc is a flat circle."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "DATA",
+      "clue": "Figures to analyse",
+      "explanation": "Data are facts and statistics."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "IMAGE",
+      "clue": "Picture",
+      "explanation": "An image is a picture or likeness."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "SIBILANTS",
+      "clue": "Hissing sounds",
+      "explanation": "Sibilants are S sounds."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "TUNES",
+      "clue": "Songs",
+      "explanation": "Tunes are melodies."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "SACKS",
+      "clue": "Fires",
+      "explanation": "To sack is to dismiss."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "AMISS",
+      "clue": "Wrong",
+      "explanation": "Amiss means not right."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "SKITTERS",
+      "clue": "Scampers",
+      "explanation": "To skitter is to scurry."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "CENTRAL",
+      "clue": "Middle",
+      "explanation": "Central means in the centre."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "CRY",
+      "clue": "Shed tears",
+      "explanation": "To cry is to weep."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "LEST",
+      "clue": "In case",
+      "explanation": "Lest means for fear that."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "TAB",
+      "clue": "Bill at a bar",
+      "explanation": "A tab is a bill; also a small flap or a browser page."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "KARAT",
+      "clue": "Gold purity unit",
+      "explanation": "A karat (carat) measures gold."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "AGILITY",
+      "clue": "Nimbleness",
+      "explanation": "Agility is quickness of movement."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "LINNET",
+      "clue": "Finch",
+      "explanation": "A linnet is a songbird."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SEEKS",
+      "clue": "Looks for",
+      "explanation": "To seek is to search."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "EPOCH",
+      "clue": "Era",
+      "explanation": "An epoch is a period of time."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ELITE",
+      "clue": "The very best group",
+      "explanation": "The elite are the most skilled or powerful members of a group."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "PSST",
+      "clue": "\"Over here, quietly!\"",
+      "explanation": "Psst is used to get attention discreetly."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "ANT",
+      "clue": "Picnic pest",
+      "explanation": "Ants are small insects that often find picnics."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ALSO",
+      "clue": "In addition",
+      "explanation": "Also means as well."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "LENS",
+      "clue": "Camera glass",
+      "explanation": "A lens focuses light."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "SASH",
+      "clue": "Waistband",
+      "explanation": "A sash is a band of cloth."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "TONNE",
+      "clue": "Metric ton",
+      "explanation": "A tonne is 1,000 kg."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "REACHED",
+      "clue": "Arrived at",
+      "explanation": "Reached means got to."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "HOW",
+      "clue": "In what way?",
+      "explanation": "How asks about the method."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ENTER",
+      "clue": "Go in",
+      "explanation": "To enter is to come or go into a place."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "INSHORE",
+      "clue": "Near the coast",
+      "explanation": "Inshore means towards land."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "NESTS",
+      "clue": "Fits one inside another",
+      "explanation": "To nest is to fit inside; nests are birds' homes."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "WAN",
+      "clue": "Pale",
+      "explanation": "Wan means looking ill."
+    }
+  ]
+}

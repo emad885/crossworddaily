@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-02-easy",
+  "title": "Easy · Tuesday 2 March 2027",
+  "date": "2027-03-02",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ARE#",
+    "SLANG",
+    "AORTA",
+    "DOERS",
+    "#FRY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALOOF",
+      "clue": "Cool and distant",
+      "explanation": "Aloof means unfriendly and reserved."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RARER",
+      "clue": "Less common",
+      "explanation": "Rarer means more unusual."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ENTRY",
+      "clue": "Way in",
+      "explanation": "An entry is a way in, or an item in a list or diary."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SLANG",
+      "clue": "Informal talk",
+      "explanation": "Slang is casual language."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SAD",
+      "clue": "Unhappy",
+      "explanation": "Sad means sorrowful."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GAS",
+      "clue": "Air is one",
+      "explanation": "Gas is a state of matter, like air or steam."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "AORTA",
+      "clue": "Main artery from the heart",
+      "explanation": "The aorta is the body's largest artery, carrying blood from the heart."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DOERS",
+      "clue": "Active people",
+      "explanation": "Doers get things done."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "FRY",
+      "clue": "Cook in hot oil",
+      "explanation": "To fry is to cook food in hot fat or oil."
+    }
+  ]
+}

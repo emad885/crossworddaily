@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-15-easy",
+  "title": "Easy · Wednesday 15 September 2027",
+  "date": "2027-09-15",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "CAN##",
+    "ABODE",
+    "PEDAL",
+    "STEMS",
+    "##SEE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CAN",
+      "clue": "Tin",
+      "explanation": "A can is a metal container."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CAPS",
+      "clue": "Hats",
+      "explanation": "Caps are peaked hats."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ABET",
+      "clue": "Help with a crime",
+      "explanation": "To abet is to help or encourage someone to do wrong."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NODES",
+      "clue": "Connection points",
+      "explanation": "Nodes are points where lines meet."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ABODE",
+      "clue": "Home",
+      "explanation": "An abode is a dwelling."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DAME",
+      "clue": "Lady",
+      "explanation": "A dame is a titled woman."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PEDAL",
+      "clue": "Bike part",
+      "explanation": "A pedal is pushed by feet."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "STEMS",
+      "clue": "Stalks",
+      "explanation": "Stems hold leaves."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-14-hard",
+  "title": "Hard · Tuesday 14 September 2027",
+  "date": "2027-09-14",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#CLUB#SIC#HEM",
+    "SHAPE#ASH#AYE",
+    "ERUPT#GLISTEN",
+    "TORE##SECT###",
+    "#NERDS#SKATER",
+    "VIA#EAT#AROSE",
+    "ACT#STOOD#ICE",
+    "SLEEP#OWE#LAD",
+    "TESTED#NEVER#",
+    "###CROP##ATOP",
+    "METHANE#SPILL",
+    "ONE#TOE#HONEY",
+    "ODE#ERR#ERGS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CLUB",
+      "clue": "Golfer's stick",
+      "explanation": "A club is a golf stick, or a society."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CHRONICLE",
+      "clue": "Record",
+      "explanation": "A chronicle is a history."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LAUREATES",
+      "clue": "Nobel Prize winners",
+      "explanation": "A laureate is someone honoured with an award."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "UPPER",
+      "clue": "Higher",
+      "explanation": "Upper means above."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BET",
+      "clue": "Wager",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "SIC",
+      "clue": "Thus, in a quote",
+      "explanation": "Sic marks an error copied exactly."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SAGS",
+      "clue": "Droops",
+      "explanation": "To sag is to sink downwards."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ISLES",
+      "clue": "Small islands",
+      "explanation": "Isles are islands."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "CHICKADEE",
+      "clue": "Small American songbird",
+      "explanation": "A chickadee is a tit."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "HEM",
+      "clue": "Skirt's edge",
+      "explanation": "A hem is a folded and sewn edge."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "HAT",
+      "clue": "Bowler or beret",
+      "explanation": "A hat is a covering for the head."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "SHAPE",
+      "clue": "Form",
+      "explanation": "A shape is an outline."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "AYE",
+      "clue": "Yes, in a vote",
+      "explanation": "Aye is an old word for yes, used in parliaments."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ERUPT",
+      "clue": "Blow up",
+      "explanation": "To erupt is to burst out."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "GLISTEN",
+      "clue": "Sparkle",
+      "explanation": "To glisten is to shine."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "STAR",
+      "clue": "Headliner",
+      "explanation": "A star is a celebrity or a sun."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "TORE",
+      "clue": "Ripped",
+      "explanation": "Tore is the past of tear."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SECT",
+      "clue": "Splinter group",
+      "explanation": "A sect is a religious subgroup."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "NERDS",
+      "clue": "Brainy types",
+      "explanation": "Nerds are people very interested in academic or technical things."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "DESPERATE",
+      "clue": "Hopeless",
+      "explanation": "Desperate means in great need."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "SKATER",
+      "clue": "Rink user",
+      "explanation": "A skater glides on skates."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "TOILETING",
+      "clue": "Bathroom routine",
+      "explanation": "Toileting is using the toilet, especially with help."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ESCAROLES",
+      "clue": "Salad greens",
+      "explanation": "Escaroles are endives."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "REED",
+      "clue": "Clarinet part",
+      "explanation": "A reed vibrates to make sound in a woodwind instrument."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "VAST",
+      "clue": "Huge",
+      "explanation": "Vast means immense."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "AROSE",
+      "clue": "Got out of bed",
+      "explanation": "Arose is the past tense of arise."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "STOOD",
+      "clue": "Rose",
+      "explanation": "Stood is the past of stand."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "OWN",
+      "clue": "Possess",
+      "explanation": "To own is to have something as yours."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SLEEP",
+      "clue": "Kip",
+      "explanation": "Sleep is rest when the body is unconscious."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ETCH",
+      "clue": "Engrave with acid",
+      "explanation": "To etch is to cut a design into a surface."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "OWE",
+      "clue": "Be in debt",
+      "explanation": "To owe is to have to pay."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "LAD",
+      "clue": "Young fellow",
+      "explanation": "A lad is a boy."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "TESTED",
+      "clue": "Tried",
+      "explanation": "Tested means examined."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "DONOR",
+      "clue": "Giver",
+      "explanation": "A donor gives something, like blood."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "NEVER",
+      "clue": "Not ever",
+      "explanation": "Never means at no time."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "VAPOR",
+      "clue": "Steam, in the US",
+      "explanation": "Vapor is mist."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "CROP",
+      "clue": "Harvested plants",
+      "explanation": "A crop is plants grown for food, like wheat."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "PEER",
+      "clue": "Equal",
+      "explanation": "A peer is an equal, or a noble."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "ATOP",
+      "clue": "Perched on",
+      "explanation": "Atop means on top of."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "PLY",
+      "clue": "Layer of wood or tissue",
+      "explanation": "A ply is a layer, as in two-ply tissue."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "METHANE",
+      "clue": "Natural gas",
+      "explanation": "Methane is CH4."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "MOO",
+      "clue": "Low",
+      "explanation": "A moo is a cow's sound."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "SPILL",
+      "clue": "Knock over",
+      "explanation": "To spill is to let liquid run out."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "TOE",
+      "clue": "Foot digit",
+      "explanation": "Your toes are at the end of your feet."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "HONEY",
+      "clue": "Bee product",
+      "explanation": "Honey is sweet."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "ERGS",
+      "clue": "Units of work",
+      "explanation": "An erg is a small unit of energy."
+    }
+  ]
+}

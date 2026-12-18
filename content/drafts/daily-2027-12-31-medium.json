@@ -6,28 +6,28 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "BIG###SAT",
-    "ACE#STORE",
-    "DEN#HIVES",
-    "##ELEMENT",
-    "#CRY#ERA#",
-    "CHARADE##",
-    "OUTED#ILL",
-    "DRESS#GEE",
-    "END###NET"
+    "HIM#SPURS",
+    "ACE#CANOE",
+    "TENTATIVE",
+    "###UNITE#",
+    "##CITES##",
+    "#SATIN###",
+    "SOCIETIES",
+    "ALTOS#TWO",
+    "POINT#SEW"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "BIG",
+      "answer": "HIM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "BAD",
+      "answer": "HAT",
       "clue": "",
       "explanation": ""
     },
@@ -41,189 +41,175 @@
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "GENERATED",
+      "answer": "MEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "SAT",
+      "answer": "SPURS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "SOVEREIGN",
+      "answer": "SCANTIEST",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ARENA",
+      "answer": "PATIENT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "TEST",
+      "answer": "UNITS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
+      "direction": "DOWN",
+      "answer": "ROVE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 9,
       "direction": "ACROSS",
       "answer": "ACE",
       "clue": "",
       "explanation": ""
     },
     {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "STORE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 8,
-      "direction": "DOWN",
-      "answer": "SHE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 9,
-      "direction": "DOWN",
-      "answer": "TIMED",
-      "clue": "",
-      "explanation": ""
-    },
-    {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "DEN",
+      "answer": "CANOE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "HIVES",
+      "answer": "TENTATIVE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
-      "direction": "ACROSS",
-      "answer": "ELEMENT",
+      "direction": "DOWN",
+      "answer": "TUITION",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
-      "direction": "DOWN",
-      "answer": "LYRES",
+      "direction": "ACROSS",
+      "answer": "UNITE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "CRY",
+      "answer": "CITES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "DOWN",
-      "answer": "CHURN",
+      "answer": "CACTI",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "ERA",
+      "answer": "SATIN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "SOLO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "CHARADE",
+      "answer": "SOCIETIES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "CODE",
+      "answer": "SAP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "ADS",
+      "answer": "ITS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
-      "direction": "ACROSS",
-      "answer": "OUTED",
+      "direction": "DOWN",
+      "answer": "EWE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
-      "direction": "ACROSS",
-      "answer": "ILL",
+      "direction": "DOWN",
+      "answer": "SOW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "DOWN",
-      "answer": "LEE",
+      "direction": "ACROSS",
+      "answer": "ALTOS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "LET",
+      "direction": "ACROSS",
+      "answer": "TWO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "DRESS",
+      "answer": "POINT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "GEE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 24,
-      "direction": "ACROSS",
-      "answer": "END",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 25,
-      "direction": "ACROSS",
-      "answer": "NET",
+      "answer": "SEW",
       "clue": "",
       "explanation": ""
     }

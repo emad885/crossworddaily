@@ -6,238 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#BED##RUN",
-    "PLAIN#ERA",
-    "REREADING",
-    "YEN#YET##",
-    "#DEW#NET#",
-    "##SEA#ROE",
-    "WATERMARK",
-    "OIL#MATTE",
-    "WRY##YES#"
+    "AIR#CHOW#",
+    "GLAMOURED",
+    "ELSEWHERE",
+    "##PEA#SEW",
+    "###TRY###",
+    "UGH#DEN##",
+    "PLATITUDE",
+    "SOLICITOR",
+    "#BONE#SEA"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "BED",
+      "answer": "AIR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "BLEED",
+      "answer": "AGE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "EARNESTLY",
+      "answer": "ILL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DIE",
+      "answer": "RASP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "RUN",
+      "answer": "CHOW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "REITERATE",
+      "answer": "COWARDICE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "URN",
+      "answer": "HUH",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "NAG",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 7,
-      "direction": "ACROSS",
-      "answer": "PLAIN",
+      "answer": "ORES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "PRY",
+      "answer": "WERE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
-      "direction": "DOWN",
-      "answer": "NAY",
+      "direction": "ACROSS",
+      "answer": "GLAMOURED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "ACROSS",
-      "answer": "ERA",
+      "direction": "DOWN",
+      "answer": "MEET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
-      "direction": "ACROSS",
-      "answer": "REREADING",
+      "direction": "DOWN",
+      "answer": "DEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "DOWN",
-      "answer": "DEN",
+      "direction": "ACROSS",
+      "answer": "ELSEWHERE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "YEN",
+      "answer": "PEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "YET",
+      "answer": "SEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "DEW",
+      "answer": "TRY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "WEE",
+      "answer": "YETI",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "NET",
+      "answer": "UGH",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "UPS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "TORTS",
+      "answer": "GLOB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
-      "direction": "ACROSS",
-      "answer": "SEA",
+      "direction": "DOWN",
+      "answer": "HALO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
-      "direction": "DOWN",
-      "answer": "ARM",
+      "direction": "ACROSS",
+      "answer": "DEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "ACROSS",
-      "answer": "ROE",
+      "direction": "DOWN",
+      "answer": "NUTS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "EKE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 22,
       "direction": "ACROSS",
-      "answer": "WATERMARK",
+      "answer": "PLATITUDE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "WOW",
+      "answer": "TIN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "DOWN",
-      "answer": "AIR",
+      "answer": "DOE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "DOWN",
-      "answer": "MAY",
+      "answer": "ERA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "OIL",
+      "answer": "SOLICITOR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "MATTE",
+      "answer": "BONE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 27,
       "direction": "ACROSS",
-      "answer": "WRY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 28,
-      "direction": "ACROSS",
-      "answer": "YES",
+      "answer": "SEA",
       "clue": "",
       "explanation": ""
     }

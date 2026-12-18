@@ -3,55 +3,53 @@
 `daily-2027-02-26-medium` · MEDIUM · 9×9
 
 ```
-A R E A █ E G G █
-R A T S █ L U L L
-E Y E S █ K N E E
-█ █ R E D █ N A G
-█ A N T O N Y M █
-O V A █ G A S █ █
-P O L L █ M A C E
-T I L E █ E C H O
-█ D Y E █ S K I N
+█ █ A G O █ S H E
+█ P L A N K T O N
+P L A S T E R E D
+E A R █ O N E █ █
+G Y M █ █ █ A L E
+█ █ I M P █ M U G
+A S S A I L I N G
+N E T T L I N G █
+Y E S █ L E G █ █
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | AREA | Length times width | Area is the size of a surface, found by multiplying length by width. |
-| 5 | EGG | Omelette ingredient | Eggs are beaten to make an omelette. |
-| 8 | RATS | Rodents | Rats are large rodents. |
-| 9 | LULL | Quiet spell | A lull is a pause in activity. |
-| 11 | EYES | Looks at | To eye is to look at. |
-| 12 | KNEE | Leg joint | The knee is the joint in the middle of the leg. |
-| 13 | RED | Colour of a strawberry | Red is the colour of ripe strawberries. |
-| 15 | NAG | Keep on at someone | To nag is to keep complaining; a nag is also an old horse. |
-| 16 | ANTONYM | Hot, to cold | An antonym is a word with the opposite meaning. |
-| 18 | OVA | Eggs, scientifically | Ova is the plural of ovum, an egg cell. |
-| 19 | GAS | Oxygen or helium | A gas is a substance that spreads to fill a space. |
-| 20 | POLL | Survey | A poll is a survey of opinion, or a vote. |
-| 22 | MACE | Ceremonial staff | A mace is a heavy club, or a staff of office. |
-| 25 | TILE | Floor square | A tile covers floors or roofs. |
-| 26 | ECHO | Repeated sound in a canyon | An echo is a reflected sound. |
-| 27 | DYE | Colour for fabric or hair | Dye is a substance used to change the colour of something. |
-| 28 | SKIN | Peel | Skin covers the body or a fruit. |
+| 1 | AGO | In the past | Ago means before now, as in "long ago". |
+| 4 | SHE | That woman | She is a pronoun for a female. |
+| 7 | PLANKTON | Whale food | Plankton drift in the sea. |
+| 9 | PLASTERED | Coated | Plastered means smeared over. |
+| 10 | EAR | Hearing organ | You hear with your ears. |
+| 11 | ONE | Single unit | One is the first number. |
+| 12 | GYM | Place to work out | A gym is a room with exercise equipment. |
+| 13 | ALE | Pub pint | Ale is a type of beer. |
+| 16 | IMP | Little devil | An imp is a mischievous sprite or child. |
+| 19 | MUG | Hot drink holder | A mug is a large cup with a handle. |
+| 20 | ASSAILING | Attacking | Assailing means assaulting. |
+| 23 | NETTLING | Irritating | Nettling means annoying. |
+| 24 | YES | Opposite of no | Yes means agreement. |
+| 25 | LEG | Limb for walking | Your legs are the limbs you walk on. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | ARE | "You ___ here" (map sign) | Are is a form of the verb "to be". |
-| 2 | RAY | Beam of light | A ray is a narrow line of light; it is also a flat fish. |
-| 3 | ETERNALLY | Forever | Eternally means without end. |
-| 4 | ASSET | Valuable resource | An asset is something useful or valuable. |
-| 5 | ELK | Large deer | The elk is a big deer. |
-| 6 | GUNNYSACK | Burlap bag | A gunnysack is a sack of coarse fabric. |
-| 7 | GLEAM | Shine | A gleam is a soft light. |
-| 10 | LEG | Limb for walking | Your legs are the limbs you walk on. |
-| 14 | DOG | Man's best friend | The dog is a loyal pet. |
-| 16 | AVOID | Steer clear of | To avoid is to keep away from. |
-| 17 | NAMES | Calls | Names are what people are called. |
-| 18 | OPT | Choose | To opt is to make a choice. |
-| 21 | LEE | Sheltered side | The lee is the side away from the wind. |
-| 23 | CHI | Greek letter that looks like X | Chi is the 22nd letter of the Greek alphabet. |
-| 24 | EON | Very long time | An eon (or aeon) is an immensely long period. |
+| 1 | ALARMISTS | Doom-mongers | Alarmists spread fear. |
+| 2 | GAS | Oxygen or helium | A gas is a substance that spreads to fill a space. |
+| 3 | ONTO | Up and on top of | Onto means moving to a position on something. |
+| 4 | STREAMING | Flowing | Streaming means pouring. |
+| 5 | HOE | Garden tool | A hoe is used for weeding. |
+| 6 | END | Finish | The end of something is where it finishes. |
+| 7 | PLAY | Drama | A play is staged; to play is to have fun. |
+| 8 | KEN | Range of knowledge | Beyond your ken means outside what you know. |
+| 9 | PEG | Clothes-line clip | A peg holds washing on a line. |
+| 14 | LUNG | Breathing organ | A lung inflates. |
+| 15 | EGG | Omelette ingredient | Eggs are beaten to make an omelette. |
+| 17 | MAT | Doormat or yoga accessory | A mat is a small rug or pad. |
+| 18 | PILL | Tablet | A pill is medicine. |
+| 20 | ANY | Whichever | Any means one or some, no matter which. |
+| 21 | SEE | Look at | To see is to notice with your eyes. |
+| 22 | LIE | Fib | A lie is something said that isn't true; to lie is also to recline. |

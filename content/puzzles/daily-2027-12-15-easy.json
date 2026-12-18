@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-15-easy",
+  "title": "Easy · Wednesday 15 December 2027",
+  "date": "2027-12-15",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#DATA",
+    "#EMIR",
+    "ALARM",
+    "DAZE#",
+    "DYED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DATA",
+      "clue": "Facts and figures",
+      "explanation": "Data is information."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DELAY",
+      "clue": "Hold-up",
+      "explanation": "A delay is a wait longer than expected."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AMAZE",
+      "clue": "Astonish",
+      "explanation": "To amaze is to surprise greatly."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TIRED",
+      "clue": "Sleepy",
+      "explanation": "Tired means needing rest or sleep."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ARM",
+      "clue": "Limb with an elbow",
+      "explanation": "Your arm joins your shoulder to your hand."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "EMIR",
+      "clue": "Gulf ruler",
+      "explanation": "An emir is a Muslim ruler."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ALARM",
+      "clue": "Wake-up bell",
+      "explanation": "An alarm is a warning sound."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Total up",
+      "explanation": "To add is to sum."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DAZE",
+      "clue": "Stupor",
+      "explanation": "A daze is confusion."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DYED",
+      "clue": "Coloured",
+      "explanation": "Dyed means changed colour."
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-22-hard",
+  "title": "Hard · Saturday 22 May 2027",
+  "date": "2027-05-22",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "EPIC#ROAM#IFS",
+    "SODA#ERGO#NOT",
+    "PRETENDED#CRY",
+    "YEA#LEE#EQUAL",
+    "###SAGA##URGE",
+    "#CHAPEL#TIRES",
+    "#LOTS###OVER#",
+    "GENIE#SPEEDS#",
+    "AVER##WHIR###",
+    "RESET#EON#MAP",
+    "ART#ORANGEADE",
+    "GEE#LUTE#RIDS",
+    "ERR#LESS#ALSO"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "EPIC",
+      "clue": "Heroic poem",
+      "explanation": "An epic is a long story of heroic deeds."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ESPY",
+      "clue": "Catch sight of",
+      "explanation": "To espy is to spot."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "PORE",
+      "clue": "Study closely (over)",
+      "explanation": "To pore over is to read intently."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "CAT",
+      "clue": "Purring pet",
+      "explanation": "A cat is a small furry pet."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ROAM",
+      "clue": "Range",
+      "explanation": "To roam is to wander."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RENEGE",
+      "clue": "Go back on one's word",
+      "explanation": "To renege is to break a promise."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ORDEAL",
+      "clue": "Trial",
+      "explanation": "An ordeal is a painful experience."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "MODE",
+      "clue": "Fashion",
+      "explanation": "A mode is a way of doing something."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "IFS",
+      "clue": "Conditions",
+      "explanation": "Ifs are uncertainties."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "INCURRED",
+      "clue": "Suffered",
+      "explanation": "Incurred means brought upon oneself."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "FORAGERS",
+      "clue": "Gatherers",
+      "explanation": "Foragers search for food."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "STYLES",
+      "clue": "Fashions",
+      "explanation": "Styles are ways of doing or dressing."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "SODA",
+      "clue": "Fizzy drink",
+      "explanation": "Soda is a carbonated drink."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ERGO",
+      "clue": "Therefore, in Latin",
+      "explanation": "Ergo means \"therefore\", as in \"I think, ergo I am\"."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "NOT",
+      "clue": "Negative word",
+      "explanation": "Not makes a statement negative."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "PRETENDED",
+      "clue": "Feigned",
+      "explanation": "Pretended means faked."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "ELAPSE",
+      "clue": "Pass, as time",
+      "explanation": "To elapse is to go by."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "CRY",
+      "clue": "Shed tears",
+      "explanation": "To cry is to weep."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "YEA",
+      "clue": "Yes vote",
+      "explanation": "Yea is an old word for yes."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "EQUAL",
+      "clue": "Match",
+      "explanation": "Equal means the same."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "QUIVER",
+      "clue": "Arrow case",
+      "explanation": "A quiver holds arrows; to quiver is to tremble."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "SAGA",
+      "clue": "Long story",
+      "explanation": "A saga is a long tale of heroic deeds."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SATIRE",
+      "clue": "Spoof",
+      "explanation": "Satire mocks through humour."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "URGE",
+      "clue": "Impulse",
+      "explanation": "An urge is a strong desire."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "CHAPEL",
+      "clue": "Small church",
+      "explanation": "A chapel is a small place of worship."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "CLEVERER",
+      "clue": "Smarter",
+      "explanation": "Cleverer means brighter."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "HONESTER",
+      "clue": "More truthful",
+      "explanation": "Honester means more honest."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "TIRES",
+      "clue": "Wheels' rubber rings, in the US",
+      "explanation": "Tires is the American spelling of tyres."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "TOEING",
+      "clue": "___ the line",
+      "explanation": "Toeing the line means conforming."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "LOTS",
+      "clue": "Heaps",
+      "explanation": "Lots means a large amount."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "OVER",
+      "clue": "Finished",
+      "explanation": "Over means ended; in cricket, it's six balls."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "GENIE",
+      "clue": "Granter of three wishes",
+      "explanation": "A genie is a spirit, often from a lamp, who grants wishes."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "GARAGE",
+      "clue": "Car shelter",
+      "explanation": "A garage houses cars."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "SPEEDS",
+      "clue": "Races",
+      "explanation": "To speed is to go fast."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "SWEATS",
+      "clue": "Perspires",
+      "explanation": "To sweat is to produce moisture through the skin."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "PHONES",
+      "clue": "Rings",
+      "explanation": "To phone is to call."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "AVER",
+      "clue": "Assert",
+      "explanation": "To aver is to state firmly."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "WHIR",
+      "clue": "Hum",
+      "explanation": "A whir is a buzzing sound."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "RESET",
+      "clue": "Restart",
+      "explanation": "To reset is to set again."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "TOLL",
+      "clue": "Road fee",
+      "explanation": "A toll is a charge to use a road or bridge."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "EON",
+      "clue": "Very long time",
+      "explanation": "An eon (or aeon) is an immensely long period."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "MAP",
+      "clue": "Atlas page",
+      "explanation": "A map shows the layout of an area."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "MAIL",
+      "clue": "Post",
+      "explanation": "Mail is letters and parcels."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ADDS",
+      "clue": "Tots up",
+      "explanation": "To add is to combine numbers."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "PESO",
+      "clue": "Mexican money",
+      "explanation": "The peso is the currency of Mexico and others."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "ORANGEADE",
+      "clue": "Citrus drink",
+      "explanation": "Orangeade is fizzy orange."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "RUE",
+      "clue": "Regret",
+      "explanation": "To rue is to be sorry about something."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "LUTE",
+      "clue": "Old stringed instrument",
+      "explanation": "A lute is a pear-shaped stringed instrument."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "RIDS",
+      "clue": "Clears",
+      "explanation": "To rid is to free."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "LESS",
+      "clue": "Fewer",
+      "explanation": "Less means a smaller amount."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ALSO",
+      "clue": "In addition",
+      "explanation": "Also means as well."
+    }
+  ]
+}

@@ -6,412 +6,440 @@
   "difficulty": "HARD",
   "author": "Crossword Daily",
   "grid": [
-    "#BANANA##ASPS",
-    "LABORER#CLERK",
-    "ATAVISM#HOMEY",
-    "DETEST#TONIC#",
-    "#DELI##OPENED",
-    "###SNEER##ADO",
-    "PEP#GLASS#LEG",
-    "ERE##IRONS###",
-    "ARTIST##AIMS#",
-    "#AISLE#SPRITE",
-    "STOLE#RAPIDER",
-    "PILED#AVENGER",
-    "ACES##WEDGED#"
+    "#DEBT###SPATS",
+    "#HAIR#SKILLET",
+    "HARDY#ANNULAR",
+    "ORB##ARE#MOPE",
+    "EMUS#LIES#WOW",
+    "SADNESS#TESTS",
+    "###AGO#FIX###",
+    "LINGO#GIRAFFE",
+    "ONE#STUN#MEAD",
+    "STAG#RED##SKI",
+    "SERAPES#OCTET",
+    "ENEMIES#ROAR#",
+    "STREP###COLS#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "BANANA",
-      "clue": "Fruit in a bunch",
-      "explanation": "A banana is a curved yellow fruit."
+      "answer": "DEBT",
+      "clue": "Arrears",
+      "explanation": "A debt is money owed."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "BATED",
-      "clue": "Held, as breath",
-      "explanation": "Bated breath means holding your breath in suspense."
+      "answer": "DHARMA",
+      "clue": "Cosmic law",
+      "explanation": "Dharma is duty in Hinduism."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ABATE",
-      "clue": "Die down",
-      "explanation": "To abate is to become less intense."
+      "answer": "EARBUD",
+      "clue": "Tiny headphone",
+      "explanation": "An earbud fits in the ear."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "NOVELS",
-      "clue": "Long fiction",
-      "explanation": "Novels are book-length stories."
+      "answer": "BID",
+      "clue": "Offer at an auction",
+      "explanation": "A bid is an offer of a price."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "ARISING",
-      "clue": "Coming up",
-      "explanation": "Arising means emerging."
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "SPATS",
+      "clue": "Squabbles",
+      "explanation": "Spats are quarrels; also shoe covers."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "NEST",
-      "clue": "Bird's home",
-      "explanation": "Birds build nests to lay eggs in."
+      "answer": "SIN",
+      "clue": "Wrongdoing",
+      "explanation": "A sin is a moral wrong."
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "ARM",
-      "clue": "Branch of a company",
-      "explanation": "An arm is a limb or a division of an organisation."
-    },
-    {
-      "number": 7,
-      "direction": "ACROSS",
-      "answer": "ASPS",
-      "clue": "Nile serpents",
-      "explanation": "Asps are small venomous snakes."
+      "answer": "PLUM",
+      "clue": "Choice",
+      "explanation": "Plum means desirable; also a fruit."
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "ALONE",
-      "clue": "On your own",
-      "explanation": "Alone means without anyone else."
+      "answer": "ALLOWS",
+      "clue": "Permits",
+      "explanation": "To allow is to let."
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "SEMINAL",
-      "clue": "Groundbreaking",
-      "explanation": "Seminal means highly influential."
+      "answer": "TEAPOT",
+      "clue": "Brewing vessel",
+      "explanation": "A teapot is for making tea."
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "PRECEDE",
-      "clue": "Come before",
-      "explanation": "To precede is to go before."
+      "answer": "STREWS",
+      "clue": "Scatters",
+      "explanation": "To strew is to spread."
     },
     {
       "number": 10,
-      "direction": "DOWN",
-      "answer": "SKY",
-      "clue": "Where clouds float",
-      "explanation": "The sky is the space above the Earth."
+      "direction": "ACROSS",
+      "answer": "HAIR",
+      "clue": "Locks",
+      "explanation": "Hair grows on the head."
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "LABORER",
-      "clue": "Manual worker, in the US",
-      "explanation": "A laborer does physical work."
+      "answer": "SKILLET",
+      "clue": "Frying pan",
+      "explanation": "A skillet is a pan."
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "LAD",
-      "clue": "Young fellow",
-      "explanation": "A lad is a boy."
-    },
-    {
-      "number": 12,
-      "direction": "ACROSS",
-      "answer": "CLERK",
-      "clue": "Office worker",
-      "explanation": "A clerk keeps records."
+      "answer": "SARIS",
+      "clue": "Indian wraps",
+      "explanation": "Saris are long cloth garments worn in South Asia."
     },
     {
       "number": 12,
       "direction": "DOWN",
-      "answer": "CHOP",
-      "clue": "Cut of lamb",
-      "explanation": "A chop is a cut of meat; to chop is to cut."
+      "answer": "KNEE",
+      "clue": "Patella's place",
+      "explanation": "The kneecap is the patella."
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "ATAVISM",
-      "clue": "Throwback trait",
-      "explanation": "Atavism is a return to ancestral traits."
+      "answer": "HARDY",
+      "clue": "Tough and strong",
+      "explanation": "Hardy means able to survive difficult conditions."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "HOES",
+      "clue": "Weeds",
+      "explanation": "To hoe is to weed with a hoe."
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "HOMEY",
-      "clue": "Cosy, in the US",
-      "explanation": "Homey means homely and comfortable."
+      "answer": "ANNULAR",
+      "clue": "Ring-shaped",
+      "explanation": "Annular means like a ring."
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "DETEST",
-      "clue": "Loathe",
-      "explanation": "To detest is to hate."
+      "answer": "ORB",
+      "clue": "Sphere",
+      "explanation": "An orb is a globe."
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "TONIC",
-      "clue": "Gin's partner",
-      "explanation": "Tonic is a mixer, or a restorative."
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "TORSO",
-      "clue": "Upper body",
-      "explanation": "The torso is the trunk of the body."
+      "answer": "ALSO",
+      "clue": "In addition",
+      "explanation": "Also means as well."
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "DELI",
-      "clue": "Sandwich shop",
-      "explanation": "A deli sells prepared foods."
+      "answer": "MOPE",
+      "clue": "Sulk",
+      "explanation": "To mope is to be listless and sad."
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "OPENED",
-      "clue": "Unlocked",
-      "explanation": "Opened means made open."
+      "answer": "EMUS",
+      "clue": "Outback runners",
+      "explanation": "Emus are large flightless birds."
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "DOG",
-      "clue": "Man's best friend",
-      "explanation": "The dog is a loyal pet."
+      "answer": "SNAG",
+      "clue": "Hitch",
+      "explanation": "A snag is a problem."
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "SNEER",
-      "clue": "Scornful smile",
-      "explanation": "A sneer is a mocking expression."
+      "answer": "LIES",
+      "clue": "Fibs",
+      "explanation": "Lies are untruths; it also means rests flat."
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "ELITE",
-      "clue": "The very best group",
-      "explanation": "The elite are the most skilled or powerful members of a group."
+      "answer": "STIR",
+      "clue": "Mix",
+      "explanation": "To stir is to mix with a spoon."
     },
     {
       "number": 22,
-      "direction": "DOWN",
-      "answer": "EAR",
-      "clue": "Hearing organ",
-      "explanation": "You hear with your ears."
+      "direction": "ACROSS",
+      "answer": "WOW",
+      "clue": "\"Amazing!\"",
+      "explanation": "Wow expresses surprise or admiration."
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "ADO",
-      "clue": "Fuss, as in \"Much ___ About Nothing\"",
-      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
-    },
-    {
-      "number": 24,
-      "direction": "ACROSS",
-      "answer": "PEP",
-      "clue": "Vim",
-      "explanation": "Pep is energy."
+      "answer": "SADNESS",
+      "clue": "Sorrow",
+      "explanation": "Sadness is unhappiness."
     },
     {
       "number": 24,
       "direction": "DOWN",
-      "answer": "PEA",
-      "clue": "Pod resident",
-      "explanation": "Peas grow in pods."
+      "answer": "EGOS",
+      "clue": "Self-images",
+      "explanation": "Egos are senses of self."
     },
     {
       "number": 25,
-      "direction": "DOWN",
-      "answer": "ERRATIC",
-      "clue": "Unpredictable",
-      "explanation": "Erratic means irregular."
+      "direction": "ACROSS",
+      "answer": "TESTS",
+      "clue": "Exams",
+      "explanation": "Tests are assessments."
     },
     {
       "number": 26,
       "direction": "DOWN",
-      "answer": "PETIOLE",
-      "clue": "Leaf stalk",
-      "explanation": "A petiole attaches a leaf to a stem."
+      "answer": "EXAM",
+      "clue": "Test",
+      "explanation": "An exam is a formal test of knowledge."
     },
     {
       "number": 27,
       "direction": "ACROSS",
-      "answer": "GLASS",
-      "clue": "Window material",
-      "explanation": "Glass is transparent and brittle."
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "FIX",
+      "clue": "Predicament",
+      "explanation": "A fix is a difficult situation; to fix is to repair."
     },
     {
       "number": 28,
       "direction": "DOWN",
-      "answer": "SNAPPED",
-      "clue": "Photographed",
-      "explanation": "Snapped means took a photo, or broke."
+      "answer": "FIND",
+      "clue": "Discovery",
+      "explanation": "A find is something discovered."
     },
     {
       "number": 29,
       "direction": "ACROSS",
-      "answer": "LEG",
-      "clue": "Limb for walking",
-      "explanation": "Your legs are the limbs you walk on."
+      "answer": "LINGO",
+      "clue": "Jargon",
+      "explanation": "Lingo is informal for a language or special vocabulary."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "LOSSES",
+      "clue": "Deficits",
+      "explanation": "Losses are defeats."
     },
     {
       "number": 30,
-      "direction": "ACROSS",
-      "answer": "ERE",
-      "clue": "Before, poetically",
-      "explanation": "Ere means before."
+      "direction": "DOWN",
+      "answer": "INTENT",
+      "clue": "Purpose",
+      "explanation": "Intent is aim."
     },
     {
       "number": 31,
+      "direction": "DOWN",
+      "answer": "NEARER",
+      "clue": "Closer",
+      "explanation": "Nearer means less far."
+    },
+    {
+      "number": 32,
       "direction": "ACROSS",
-      "answer": "IRONS",
-      "clue": "Golf clubs",
-      "explanation": "Irons are clubs; also pressing devices."
+      "answer": "GIRAFFE",
+      "clue": "Tallest animal",
+      "explanation": "The giraffe is the tallest land animal."
     },
     {
       "number": 32,
       "direction": "DOWN",
-      "answer": "SIRING",
-      "clue": "Fathering",
-      "explanation": "Siring means fathering offspring."
+      "answer": "GUESS",
+      "clue": "Estimate",
+      "explanation": "A guess is a conjecture."
     },
     {
       "number": 33,
-      "direction": "ACROSS",
-      "answer": "ARTIST",
-      "clue": "Painter, perhaps",
-      "explanation": "An artist creates art."
+      "direction": "DOWN",
+      "answer": "FESTAL",
+      "clue": "Celebratory",
+      "explanation": "Festal means celebratory."
     },
     {
       "number": 34,
       "direction": "DOWN",
-      "answer": "ISLES",
-      "clue": "Small islands",
-      "explanation": "Isles are islands."
+      "answer": "FAKERS",
+      "clue": "Pretenders",
+      "explanation": "Fakers are frauds."
     },
     {
       "number": 35,
       "direction": "DOWN",
-      "answer": "SLED",
-      "clue": "Toboggan",
-      "explanation": "A sled slides over snow."
+      "answer": "EDIT",
+      "clue": "Cut, perhaps",
+      "explanation": "To edit is to revise."
     },
     {
       "number": 36,
       "direction": "ACROSS",
-      "answer": "AIMS",
-      "clue": "Points, as a camera",
-      "explanation": "To aim is to direct at a target."
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
     },
     {
       "number": 37,
-      "direction": "DOWN",
-      "answer": "MIDGE",
-      "clue": "Biting Scottish pest",
-      "explanation": "A midge is a tiny biting fly."
+      "direction": "ACROSS",
+      "answer": "STUN",
+      "clue": "Daze",
+      "explanation": "To stun is to shock."
     },
     {
       "number": 38,
       "direction": "DOWN",
-      "answer": "STEED",
-      "clue": "Horse",
-      "explanation": "A steed is a horse."
+      "answer": "TREE",
+      "clue": "Family diagram",
+      "explanation": "A tree is a woody plant; also a family tree."
     },
     {
       "number": 39,
       "direction": "ACROSS",
-      "answer": "AISLE",
-      "clue": "Gap between rows of seats",
-      "explanation": "An aisle is a passage between seats or shelves."
+      "answer": "MEAD",
+      "clue": "Honey wine",
+      "explanation": "Mead is fermented honey."
     },
     {
       "number": 40,
       "direction": "ACROSS",
-      "answer": "SPRITE",
-      "clue": "Elf",
-      "explanation": "A sprite is a fairy."
-    },
-    {
-      "number": 40,
-      "direction": "DOWN",
-      "answer": "SAVE",
-      "clue": "Rescue",
-      "explanation": "To save is to rescue, or keep money."
+      "answer": "STAG",
+      "clue": "Buck",
+      "explanation": "A stag is a male deer."
     },
     {
       "number": 41,
       "direction": "DOWN",
-      "answer": "ERR",
-      "clue": "Make a mistake",
-      "explanation": "\"To err is human\": to err means to be wrong."
+      "answer": "GAME",
+      "clue": "Match",
+      "explanation": "A game is a contest."
     },
     {
       "number": 42,
       "direction": "ACROSS",
-      "answer": "STOLE",
-      "clue": "Fur wrap",
-      "explanation": "A stole is a shawl; stole is also the past of steal."
-    },
-    {
-      "number": 42,
-      "direction": "DOWN",
-      "answer": "SPA",
-      "clue": "Place to unwind",
-      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
     },
     {
       "number": 43,
       "direction": "ACROSS",
-      "answer": "RAPIDER",
-      "clue": "Faster",
-      "explanation": "Rapider means more rapid."
-    },
-    {
-      "number": 43,
-      "direction": "DOWN",
-      "answer": "RAW",
-      "clue": "Uncooked",
-      "explanation": "Raw means not cooked."
+      "answer": "SKI",
+      "clue": "Slalom need",
+      "explanation": "A ski glides over snow."
     },
     {
       "number": 44,
       "direction": "ACROSS",
-      "answer": "PILED",
-      "clue": "Stacked",
-      "explanation": "Piled means heaped up."
+      "answer": "SERAPES",
+      "clue": "Mexican shawls",
+      "explanation": "Serapes are blankets."
     },
     {
       "number": 45,
-      "direction": "ACROSS",
-      "answer": "AVENGER",
-      "clue": "One getting even",
-      "explanation": "An avenger punishes a wrong."
+      "direction": "DOWN",
+      "answer": "PIP",
+      "clue": "Seed",
+      "explanation": "A pip is a small seed."
     },
     {
       "number": 46,
       "direction": "ACROSS",
-      "answer": "ACES",
-      "clue": "Top cards in a deck",
-      "explanation": "Aces are the highest-ranking cards in many card games."
+      "answer": "OCTET",
+      "clue": "Group of eight",
+      "explanation": "An octet is eight musicians or eight bits."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "ORC",
+      "clue": "Tolkien brute",
+      "explanation": "An orc is a monster in fantasy."
     },
     {
       "number": 47,
+      "direction": "DOWN",
+      "answer": "COO",
+      "clue": "Pigeon's sound",
+      "explanation": "A coo is the soft call of a dove or pigeon."
+    },
+    {
+      "number": 48,
       "direction": "ACROSS",
-      "answer": "WEDGED",
-      "clue": "Jammed",
-      "explanation": "Wedged means stuck firmly."
+      "answer": "ENEMIES",
+      "clue": "Foes",
+      "explanation": "Enemies oppose."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ROAR",
+      "clue": "Lion's sound",
+      "explanation": "A roar is a loud, deep sound, like a lion's."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "STREP",
+      "clue": "Throat infection",
+      "explanation": "Strep is a bacterial infection."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "COLS",
+      "clue": "Mountain passes",
+      "explanation": "Cols are gaps between peaks."
     }
   ]
 }

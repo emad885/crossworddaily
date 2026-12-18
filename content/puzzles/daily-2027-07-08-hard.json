@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-08-hard",
+  "title": "Hard · Thursday 8 July 2027",
+  "date": "2027-07-08",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#FANG###SURGE",
+    "LINEUP#LINEAR",
+    "ANNOYS#ICICLE",
+    "MIEN#SAT#TALC",
+    "ETA##TUCK#LET",
+    "DELAY#SHIELD#",
+    "###NESTING###",
+    "#UPDATE#DOUBT",
+    "BRR#RARE##NEW",
+    "AGES#BED#GALE",
+    "RETAIL#GARBLE",
+    "ENTIRE#EYELET",
+    "STYLE###EWES#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FANG",
+      "clue": "Snake's tooth",
+      "explanation": "A fang is a long tooth."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FINITE",
+      "clue": "Limited",
+      "explanation": "Finite means bounded."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ANNEAL",
+      "clue": "Toughen",
+      "explanation": "To anneal is to heat-treat metal or glass."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NEON",
+      "clue": "Glowing sign gas",
+      "explanation": "Neon gas glows red in signs."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GUY",
+      "clue": "Fellow",
+      "explanation": "A guy is a man; also a tent rope."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "SURGE",
+      "clue": "Rush",
+      "explanation": "A surge is a sudden rise."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SIC",
+      "clue": "Thus, in a quote",
+      "explanation": "Sic marks an error copied exactly."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "UNIT",
+      "clue": "Module",
+      "explanation": "A unit is a single thing or measure."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "RECALL",
+      "clue": "Remember",
+      "explanation": "To recall is to remember, or call back."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "GALLED",
+      "clue": "Irked",
+      "explanation": "Galled means annoyed."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ERECT",
+      "clue": "Put up",
+      "explanation": "To erect is to build."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "LINEUP",
+      "clue": "Team list",
+      "explanation": "A lineup is the players chosen."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "LAMED",
+      "clue": "Hobbled",
+      "explanation": "Lamed means made lame."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "PSST",
+      "clue": "\"Over here, quietly!\"",
+      "explanation": "Psst is used to get attention discreetly."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "LINEAR",
+      "clue": "Straight, like a ruler",
+      "explanation": "Linear means arranged in a line."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "LITCHI",
+      "clue": "Lychee",
+      "explanation": "A litchi is a lychee fruit."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ANNOYS",
+      "clue": "Bugs",
+      "explanation": "To annoy is to irritate."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ICICLE",
+      "clue": "Hanging ice",
+      "explanation": "An icicle is a spike of ice."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "MIEN",
+      "clue": "Bearing",
+      "explanation": "Mien is appearance or manner."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "AUSTERE",
+      "clue": "Severe",
+      "explanation": "Austere means plain and strict."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "TALC",
+      "clue": "Baby powder mineral",
+      "explanation": "Talc is a soft mineral used in talcum powder."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "TUCK",
+      "clue": "School food",
+      "explanation": "Tuck is snacks."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "KIND",
+      "clue": "Caring",
+      "explanation": "Kind means considerate."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "DELAY",
+      "clue": "Hold-up",
+      "explanation": "A delay is a period of waiting longer than expected."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "YEAR",
+      "clue": "365 days",
+      "explanation": "A year has 365 days (366 in a leap year)."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "SHIELD",
+      "clue": "Protect",
+      "explanation": "A shield guards."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "NESTING",
+      "clue": "Like Russian dolls",
+      "explanation": "Nesting means fitting inside one another."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "STABLE",
+      "clue": "Steady",
+      "explanation": "Stable means secure; a stable houses horses."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "UPDATE",
+      "clue": "Bring current",
+      "explanation": "To update is to make up to date."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "URGENT",
+      "clue": "Pressing",
+      "explanation": "Urgent means needing quick action."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "PRETTY",
+      "clue": "Fairly",
+      "explanation": "Pretty means attractive, or quite."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "DOUBT",
+      "clue": "Uncertainty",
+      "explanation": "Doubt is lack of conviction."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "UNABLE",
+      "clue": "Incapable",
+      "explanation": "Unable means not able."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "BELLES",
+      "clue": "Beauties",
+      "explanation": "Belles are attractive women."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "TWEET",
+      "clue": "Chirp",
+      "explanation": "A tweet is a bird sound, or a post."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "BRR",
+      "clue": "\"It's freezing!\"",
+      "explanation": "Brr expresses feeling cold."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "BARES",
+      "clue": "Exposes",
+      "explanation": "To bare is to uncover."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "RARE",
+      "clue": "Uncommon",
+      "explanation": "Rare means unusual; rare steak is lightly cooked."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "AGES",
+      "clue": "A very long time, informally",
+      "explanation": "\"It took ages\" means it took a very long time."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "SAIL",
+      "clue": "Boat's canvas",
+      "explanation": "A sail catches the wind to move a boat."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "GALE",
+      "clue": "Strong wind",
+      "explanation": "A gale is a very strong wind."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "GREW",
+      "clue": "Increased",
+      "explanation": "Grew is the past of grow."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "RETAIL",
+      "clue": "Shopkeeping",
+      "explanation": "Retail is selling to the public."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "GARBLE",
+      "clue": "Muddle",
+      "explanation": "To garble is to distort."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "AYE",
+      "clue": "Yes, in a vote",
+      "explanation": "Aye is an old word for yes, used in parliaments."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ENTIRE",
+      "clue": "Whole",
+      "explanation": "Entire means complete."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "EYELET",
+      "clue": "Lace hole",
+      "explanation": "An eyelet is a small hole."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "STYLE",
+      "clue": "Flair",
+      "explanation": "Style is elegance."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "EWES",
+      "clue": "Female sheep",
+      "explanation": "Ewes are mother sheep."
+    }
+  ]
+}

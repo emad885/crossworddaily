@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-22-hard",
+  "title": "Hard · Sunday 22 August 2027",
+  "date": "2027-08-22",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#FAR#LEG#GAS#",
+    "SAGA#EMULATED",
+    "PIER#ABRUPTER",
+    "INNER#RUN#EMO",
+    "RED#ANY#GENES",
+    "ERA#TOO##ADDS",
+    "###NEW#ACT###",
+    "SOME##ERR#USE",
+    "WRITS#SEE#TEA",
+    "INS#OUT#WRONG",
+    "NATIONAL#APSE",
+    "ETERNITY#TIER",
+    "#ERE#TEE#SAD#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FAR",
+      "clue": "Distant",
+      "explanation": "Far means a long way away."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FAINER",
+      "clue": "More willing",
+      "explanation": "Fainer means gladder."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AGENDA",
+      "clue": "Meeting order",
+      "explanation": "An agenda lists items to discuss."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RARE",
+      "clue": "Uncommon",
+      "explanation": "Rare means unusual; rare steak is lightly cooked."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "LEG",
+      "clue": "Limb for walking",
+      "explanation": "Your legs are the limbs you walk on."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "LEA",
+      "clue": "Meadow, poetically",
+      "explanation": "A lea is open grassland."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "EMBRYO",
+      "clue": "Early stage of development",
+      "explanation": "An embryo is an organism in its earliest stage."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "GURU",
+      "clue": "Wise teacher",
+      "explanation": "A guru is a spiritual teacher, or any respected expert."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ATTEND",
+      "clue": "Be present at",
+      "explanation": "To attend is to go to an event."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SEEMED",
+      "clue": "Appeared",
+      "explanation": "Seemed means looked like."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "SAGA",
+      "clue": "Long story",
+      "explanation": "A saga is a long tale of heroic deeds."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SPIRE",
+      "clue": "Steeple",
+      "explanation": "A spire is a pointed tower."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "EMULATED",
+      "clue": "Copied",
+      "explanation": "Emulated means imitated."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "LUNG",
+      "clue": "Breathing organ",
+      "explanation": "A lung takes in air."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "DROSS",
+      "clue": "Rubbish",
+      "explanation": "Dross is worthless matter."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "PIER",
+      "clue": "Seaside jetty",
+      "explanation": "A pier juts out to sea."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ABRUPTER",
+      "clue": "More curt",
+      "explanation": "Abrupter means more sudden or brusque."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "INNER",
+      "clue": "Interior",
+      "explanation": "Inner means inside."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "RATE",
+      "clue": "Speed",
+      "explanation": "A rate is a pace, or a price."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "RUN",
+      "clue": "Jog",
+      "explanation": "To run is to move fast on foot."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "NOW",
+      "clue": "At once",
+      "explanation": "Now means at this moment."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "GENES",
+      "clue": "Units of heredity",
+      "explanation": "Genes are passed from parents to children and shape how we look."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ADDS",
+      "clue": "Tots up",
+      "explanation": "To add is to combine numbers."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "CREW",
+      "clue": "Ship's staff",
+      "explanation": "A crew works on a ship or plane."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "SOME",
+      "clue": "A few",
+      "explanation": "Some means a number of."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "SWINE",
+      "clue": "Hogs",
+      "explanation": "Swine are pigs."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ORNATE",
+      "clue": "Fancy",
+      "explanation": "Ornate means highly decorated."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "MISTER",
+      "clue": "Sir",
+      "explanation": "Mister is a title for a man."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "ESTATE",
+      "clue": "Inheritance",
+      "explanation": "An estate is property left after death, or a large property."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "UTOPIA",
+      "clue": "Ideal place",
+      "explanation": "A utopia is an imagined perfect world."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "SENSED",
+      "clue": "Felt",
+      "explanation": "Sensed means perceived."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "EAGER",
+      "clue": "Keen",
+      "explanation": "Eager means enthusiastic."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "WRITS",
+      "clue": "Court orders",
+      "explanation": "Writs are legal documents."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "SOON",
+      "clue": "Before long",
+      "explanation": "Soon means shortly."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "INS",
+      "clue": "Ways ___ (entrances)",
+      "explanation": "Ins are ways in; the ins and outs are the details."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "OUT",
+      "clue": "Not at home",
+      "explanation": "Out means away; in cricket, dismissed."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "UNIT",
+      "clue": "Module",
+      "explanation": "A unit is a single thing or measure."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "WRONG",
+      "clue": "Incorrect",
+      "explanation": "Wrong means mistaken."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "RATS",
+      "clue": "Rodents",
+      "explanation": "Rats are large rodents."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "NATIONAL",
+      "clue": "Countrywide",
+      "explanation": "National means of the nation."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "LYE",
+      "clue": "Strong alkali for soap",
+      "explanation": "Lye is a caustic solution used in soap making."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "APSE",
+      "clue": "Church recess",
+      "explanation": "An apse is a semicircular recess, often behind the altar."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ETERNITY",
+      "clue": "Forever",
+      "explanation": "Eternity is endless time."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "TIER",
+      "clue": "Level",
+      "explanation": "A tier is a row or layer."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "SAD",
+      "clue": "Blue",
+      "explanation": "Sad means unhappy."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-06-easy",
+  "title": "Easy · Friday 6 August 2027",
+  "date": "2027-08-06",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ARE#",
+    "OWING",
+    "PASTA",
+    "TIERS",
+    "#TRY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AWAIT",
+      "clue": "Wait for",
+      "explanation": "To await is to wait for something."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RISER",
+      "clue": "Early bird",
+      "explanation": "A riser gets up."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ENTRY",
+      "clue": "Way in",
+      "explanation": "An entry is a way in, or an item in a list or diary."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "OWING",
+      "clue": "Still to be paid",
+      "explanation": "Money owing has not been paid yet."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "OPT",
+      "clue": "Choose",
+      "explanation": "To opt is to pick."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GAS",
+      "clue": "Air is one",
+      "explanation": "Gas is a state of matter, like air or steam."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "PASTA",
+      "clue": "Spaghetti, e.g.",
+      "explanation": "Pasta is Italian noodles."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TIERS",
+      "clue": "Layers",
+      "explanation": "Tiers are levels."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To try is to attempt something."
+    }
+  ]
+}

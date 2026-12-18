@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-10-hard",
+  "title": "Hard · Wednesday 10 March 2027",
+  "date": "2027-03-10",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ASKS#HEP##BAH",
+    "GANTRIES#PAPA",
+    "ODIOUSLY#EYES",
+    "##GOD##CAT###",
+    "SCHLEP#HIRING",
+    "POT#RID#MORAL",
+    "ACID#EAT#LAVA",
+    "SONIC#YET#TAD",
+    "MAGNUM#NAVELS",
+    "###GEE##NON##",
+    "INCH#CHIGGERS",
+    "NARY#CAROUSAL",
+    "SPY##ATE#ESPY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ASKS",
+      "clue": "Questions",
+      "explanation": "To ask is to put a question to someone."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "SAD",
+      "clue": "Blue",
+      "explanation": "Sad means unhappy."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "KNIGHTING",
+      "clue": "Dubbing",
+      "explanation": "Knighting means making a knight."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "STOOL",
+      "clue": "Seat with no back",
+      "explanation": "A stool is a seat without a back or arms."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "HEP",
+      "clue": "Hip, old-style",
+      "explanation": "Hep is old slang for fashionable."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His is a possessive."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "PSYCH",
+      "clue": "Get mentally ready (up)",
+      "explanation": "To psych up is to prepare yourself."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "BAH",
+      "clue": "\"Humbug!\"",
+      "explanation": "Bah expresses scorn."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "BAY",
+      "clue": "Coastal inlet",
+      "explanation": "A bay is a curve of coast; also a horse colour."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "HAS",
+      "clue": "Owns",
+      "explanation": "Has is a form of have."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "GANTRIES",
+      "clue": "Overhead frames",
+      "explanation": "Gantries support cranes or signs."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "RUDER",
+      "clue": "Less polite",
+      "explanation": "Ruder means more rude."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "PAPA",
+      "clue": "Dad",
+      "explanation": "Papa is a word for father."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "PETROL",
+      "clue": "Fuel",
+      "explanation": "Petrol runs cars."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ODIOUSLY",
+      "clue": "Hatefully",
+      "explanation": "Odiously means repulsively."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "EYES",
+      "clue": "Potato spots",
+      "explanation": "Eyes are the buds on a potato; also organs of sight."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "GOD",
+      "clue": "Zeus, for one",
+      "explanation": "Zeus was the king of the Greek gods."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "CAT",
+      "clue": "Purring pet",
+      "explanation": "A cat is a small furry pet."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SCHLEP",
+      "clue": "Lug",
+      "explanation": "To schlep is to haul."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "SPASM",
+      "clue": "Muscle twitch",
+      "explanation": "A spasm is a sudden contraction."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "COCOA",
+      "clue": "Hot chocolate",
+      "explanation": "Cocoa is made from cacao beans."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "PIE",
+      "clue": "Shepherd's ___",
+      "explanation": "A pie has a pastry crust."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "HIRING",
+      "clue": "Taking on staff",
+      "explanation": "Hiring means employing."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "IRATENESS",
+      "clue": "Fury",
+      "explanation": "Irateness is the state of being angry."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "NAVAL",
+      "clue": "Of the fleet",
+      "explanation": "Naval relates to the navy."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "GLADS",
+      "clue": "Tall sword-leaved flowers",
+      "explanation": "Glads are flowers."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "POT",
+      "clue": "Cooking vessel",
+      "explanation": "A pot is used for cooking."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "RID",
+      "clue": "Free (of)",
+      "explanation": "To be rid of something is to be free of it."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "DAY",
+      "clue": "Twenty-four hours",
+      "explanation": "A day is 24 hours."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "MORAL",
+      "clue": "Lesson",
+      "explanation": "A moral is the point of a story."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ACID",
+      "clue": "Lemon juice, chemically speaking",
+      "explanation": "Lemon juice contains citric acid, which gives it its sour taste."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "DINGHY",
+      "clue": "Small boat",
+      "explanation": "A dinghy is a rowing boat."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "LAVA",
+      "clue": "Volcano's flow",
+      "explanation": "Lava is molten rock."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "SONIC",
+      "clue": "Of sound",
+      "explanation": "Sonic relates to sound."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "CUE",
+      "clue": "Snooker stick",
+      "explanation": "A cue is a stick in snooker, or a signal."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "TANGO",
+      "clue": "Argentine dance",
+      "explanation": "The tango is a dance."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "TAD",
+      "clue": "Small amount",
+      "explanation": "A tad means a little bit."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "MAGNUM",
+      "clue": "Big champagne bottle",
+      "explanation": "A magnum holds two bottles."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "MECCA",
+      "clue": "Magnet",
+      "explanation": "A mecca is a centre of attraction."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "NAVELS",
+      "clue": "Belly buttons",
+      "explanation": "Navels are on tummies; also oranges."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "VOGUE",
+      "clue": "Fashion",
+      "explanation": "Vogue is a trend."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "NON",
+      "clue": "Not, as a prefix",
+      "explanation": "Non- means not, as in nonsense."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "INCH",
+      "clue": "Creep forward",
+      "explanation": "To inch is to move slowly; an inch is about 2.5 cm."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "INS",
+      "clue": "Ways ___ (entrances)",
+      "explanation": "Ins are ways in; the ins and outs are the details."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "NAP",
+      "clue": "Forty winks",
+      "explanation": "A nap is a short sleep."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "CRY",
+      "clue": "Shed tears",
+      "explanation": "To cry is to weep."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "CHIGGERS",
+      "clue": "Mites",
+      "explanation": "Chiggers are biting larvae."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "HAT",
+      "clue": "Bowler or beret",
+      "explanation": "A hat is a covering for the head."
+    },
+    {
+      "number": 51,
+      "direction": "DOWN",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 52,
+      "direction": "DOWN",
+      "answer": "RAP",
+      "clue": "Rhythmic spoken music",
+      "explanation": "Rap is a style of music; a rap is also a sharp knock."
+    },
+    {
+      "number": 53,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "NARY",
+      "clue": "Not one",
+      "explanation": "Nary means never a."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "CAROUSAL",
+      "clue": "Drinking party",
+      "explanation": "A carousal is a binge."
+    },
+    {
+      "number": 56,
+      "direction": "ACROSS",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secret information."
+    },
+    {
+      "number": 57,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 58,
+      "direction": "ACROSS",
+      "answer": "ESPY",
+      "clue": "Catch sight of",
+      "explanation": "To espy is to spot."
+    }
+  ]
+}

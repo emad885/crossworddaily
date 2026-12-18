@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-11-hard",
+  "title": "Hard · Friday 11 June 2027",
+  "date": "2027-06-11",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ATE##SAVIOR#",
+    "PLEA#PENANCE#",
+    "RAPT#ATTUNED#",
+    "ORE#UNTIL#LOP",
+    "SMELLIEST#ONE",
+    "ESSENCE##STEP",
+    "###GAS#ARE###",
+    "SUDS##ISOLATE",
+    "USE#SASSAFRAS",
+    "BUS#OILED#RUT",
+    "#RESUMES#MITE",
+    "#PRESETS#EVER",
+    "#STEEDS##HER#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALARMS",
+      "clue": "Sirens",
+      "explanation": "Alarms warn of danger."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TEPEES",
+      "clue": "Wigwams",
+      "explanation": "Tepees are cone-shaped tents."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SAVIOR",
+      "clue": "Rescuer, in the US",
+      "explanation": "Savior is the American spelling of saviour."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SETTEE",
+      "clue": "Sofa",
+      "explanation": "A settee is a couch."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ANTIS",
+      "clue": "Opponents",
+      "explanation": "Antis are people against something."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "VAULT",
+      "clue": "Strongroom",
+      "explanation": "A vault stores valuables."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "INN",
+      "clue": "Country pub with rooms",
+      "explanation": "An inn offers food, drink and lodging."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "OCELOT",
+      "clue": "Spotted wildcat",
+      "explanation": "An ocelot is a small leopard-like cat."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "REDONE",
+      "clue": "Remodelled",
+      "explanation": "Redone means done again, or redecorated."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "PROSE",
+      "clue": "Non-verse writing",
+      "explanation": "Prose is ordinary writing."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "PENANCE",
+      "clue": "Atonement",
+      "explanation": "Penance is self-punishment."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "PANICS",
+      "clue": "Alarms",
+      "explanation": "Panics are sudden fears."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "RAPT",
+      "clue": "Absorbed",
+      "explanation": "Rapt means engrossed."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ATTUNED",
+      "clue": "In tune",
+      "explanation": "Attuned means receptive."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "UNTIL",
+      "clue": "Up to",
+      "explanation": "Until means up to the time of."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "ULNA",
+      "clue": "Forearm bone",
+      "explanation": "The ulna is one of two forearm bones."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "LOP",
+      "clue": "Cut off, as branches",
+      "explanation": "To lop is to cut off."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "PEP",
+      "clue": "Vim",
+      "explanation": "Pep is energy."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SMELLIEST",
+      "clue": "Most pungent",
+      "explanation": "Smelliest means stinkiest."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "LEGS",
+      "clue": "Stages of a journey",
+      "explanation": "Legs are limbs, or sections of a trip."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ESSENCE",
+      "clue": "Core nature",
+      "explanation": "The essence is the fundamental quality."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "STEP",
+      "clue": "Stair",
+      "explanation": "A step is a single stair, or a pace."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SELF",
+      "clue": "Ego",
+      "explanation": "The self is a person's identity."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ASSESS",
+      "clue": "Evaluate",
+      "explanation": "To assess is to judge."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ROAD",
+      "clue": "Street",
+      "explanation": "A road is a route for vehicles."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "SUDS",
+      "clue": "Lather",
+      "explanation": "Suds are soapy bubbles."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "SUB",
+      "clue": "Substitute",
+      "explanation": "A sub is a replacement player."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "USURPS",
+      "clue": "Supplants",
+      "explanation": "To usurp is to seize."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "DESERT",
+      "clue": "Abandon, or the Sahara",
+      "explanation": "To desert is to leave; a desert is arid land."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ISOLATE",
+      "clue": "Quarantine",
+      "explanation": "To isolate is to separate."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "ISLETS",
+      "clue": "Little islands",
+      "explanation": "Islets are small islands."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ARRIVE",
+      "clue": "Turn up",
+      "explanation": "To arrive is to reach a destination."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "TAUTER",
+      "clue": "Tighter",
+      "explanation": "Tauter means more taut."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ESTER",
+      "clue": "Fruity-smelling compound",
+      "explanation": "An ester is a chemical compound, often with a fruity smell."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SASSAFRAS",
+      "clue": "Aromatic tree",
+      "explanation": "Sassafras has fragrant bark."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "SOUSE",
+      "clue": "Pickle",
+      "explanation": "To souse is to soak."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "AIMED",
+      "clue": "Pointed",
+      "explanation": "Aimed means directed at a target."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "BUS",
+      "clue": "Double-decker, for one",
+      "explanation": "A bus is a large road vehicle for passengers."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "OILED",
+      "clue": "Lubricated",
+      "explanation": "Oiled means greased."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "RUT",
+      "clue": "Routine",
+      "explanation": "A rut is a groove, or a dull routine."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "RESUMES",
+      "clue": "Continues",
+      "explanation": "To resume is to restart."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "MITE",
+      "clue": "Tiny creature",
+      "explanation": "A mite is a tiny arachnid, or a small child."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "MEH",
+      "clue": "Unenthusiastic grunt",
+      "explanation": "Meh expresses indifference."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "PRESETS",
+      "clue": "Stored settings",
+      "explanation": "Presets are saved options."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "EVER",
+      "clue": "At any time",
+      "explanation": "Ever means at any time."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "STEEDS",
+      "clue": "Chargers",
+      "explanation": "Steeds are horses."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her is a pronoun."
+    }
+  ]
+}

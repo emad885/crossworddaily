@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-09-easy",
+  "title": "Easy · Saturday 9 October 2027",
+  "date": "2027-10-09",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ARM#",
+    "SWEAT",
+    "PAUSE",
+    "ARSON",
+    "#DEN#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARM",
+      "clue": "Limb with an elbow",
+      "explanation": "Your arm joins your shoulder to your hand."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AWARD",
+      "clue": "Prize",
+      "explanation": "An award is a prize for achievement."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "REUSE",
+      "clue": "Use again",
+      "explanation": "To reuse is to recycle."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MASON",
+      "clue": "Stoneworker",
+      "explanation": "A mason builds with stone."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SWEAT",
+      "clue": "Perspire",
+      "explanation": "To sweat is to perspire."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Health resort",
+      "explanation": "A spa offers treatments."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TEN",
+      "clue": "Number of fingers",
+      "explanation": "Most people have ten fingers."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "PAUSE",
+      "clue": "Break",
+      "explanation": "A pause is a short stop."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ARSON",
+      "clue": "Fire-raising crime",
+      "explanation": "Arson is setting fires on purpose."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    }
+  ]
+}

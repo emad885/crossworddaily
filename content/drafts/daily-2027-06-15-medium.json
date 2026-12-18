@@ -6,210 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#ACT##TAB",
-    "SCRIPTURE",
-    "PIONEERED",
-    "ADS#TAN##",
-    "##SCUMS##",
-    "##WAN#TAR",
-    "ABORIGINE",
-    "CURTAILED",
-    "END##NEW#"
+    "#ADD##PEA",
+    "#BIOPSIED",
+    "COVERALLS",
+    "HUE#OWL##",
+    "ITS###ALE",
+    "##TAP#GIG",
+    "AGITATING",
+    "RENEWING#",
+    "MEG##EGO#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ACT",
+      "answer": "ADD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ACID",
+      "answer": "ABOUT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "CROSSWORD",
+      "answer": "DIVESTING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "TIN",
+      "answer": "DOE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "TAB",
+      "answer": "PEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "TURNSTILE",
+      "answer": "PILLAGING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ARE",
+      "answer": "EEL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "BED",
+      "answer": "ADS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "SCRIPTURE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 7,
-      "direction": "DOWN",
-      "answer": "SPA",
+      "answer": "BIOPSIED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "PETUNIA",
+      "answer": "PRO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "TEAM",
+      "answer": "SAW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "PIONEERED",
+      "answer": "COVERALLS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "CHI",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "ADS",
+      "answer": "HUE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "TAN",
+      "answer": "OWL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "SCUMS",
+      "answer": "ITS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
-      "direction": "DOWN",
-      "answer": "CART",
+      "direction": "ACROSS",
+      "answer": "ALE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
-      "direction": "ACROSS",
-      "answer": "WAN",
+      "direction": "DOWN",
+      "answer": "LINGO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
-      "direction": "ACROSS",
-      "answer": "TAR",
+      "direction": "DOWN",
+      "answer": "EGG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
-      "direction": "DOWN",
-      "answer": "ANEW",
+      "direction": "ACROSS",
+      "answer": "TAP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "RED",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 19,
-      "direction": "ACROSS",
-      "answer": "ABORIGINE",
+      "answer": "ATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "ACE",
+      "answer": "PAW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "DOWN",
-      "answer": "BUN",
+      "direction": "ACROSS",
+      "answer": "GIG",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "AGITATING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "GIN",
+      "answer": "ARM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
-      "direction": "ACROSS",
-      "answer": "CURTAILED",
+      "direction": "DOWN",
+      "answer": "GEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
-      "direction": "ACROSS",
-      "answer": "END",
+      "direction": "DOWN",
+      "answer": "TIE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "NEW",
+      "answer": "RENEWING",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "MEG",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "EGO",
       "clue": "",
       "explanation": ""
     }

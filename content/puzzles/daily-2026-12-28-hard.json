@@ -6,440 +6,440 @@
   "difficulty": "HARD",
   "author": "Crossword Daily",
   "grid": [
-    "CAR##TROD#WEE",
-    "HUE#PHONE#ELK",
-    "ADS#LOWERCASE",
-    "PITEOUS#IRKED",
-    "LEAKY##OVA###",
-    "ANTE##PIEBALD",
-    "ICE##EEL##PIE",
-    "NESTING##BOSS",
-    "###ODD##HASTE",
-    "FRAME#POINTER",
-    "RELEASING#ANT",
-    "EAT#LEECH#TEE",
-    "EMO#SERE##ERR"
+    "SCRAP##SPEAR#",
+    "ELATES#HEAVES",
+    "PESETA#ERRATA",
+    "TAP##ITEM#TIN",
+    "ANY#UNIT##ARE",
+    "###ANTE#FARES",
+    "AWAIT###ASSET",
+    "METRO#EACH###",
+    "OAT##RARE#SAT",
+    "ERR#GETS##IRE",
+    "BEATEN#OTHERS",
+    "ARCANE#NOUGAT",
+    "#STREW##OBEYS"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "CAR",
-      "clue": "Vehicle with four wheels",
-      "explanation": "A car is a road vehicle."
+      "answer": "SCRAP",
+      "clue": "Fight",
+      "explanation": "A scrap is a fight, or a fragment."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "CHAPLAIN",
-      "clue": "Clergy in the army",
-      "explanation": "A chaplain serves an institution."
+      "answer": "SEPTA",
+      "clue": "Dividing walls in the body",
+      "explanation": "Septa is the plural of septum, like the nasal septum."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "AUDIENCE",
-      "clue": "House, in theatre terms",
-      "explanation": "The audience is the people watching."
+      "answer": "CLEAN",
+      "clue": "Spotless",
+      "explanation": "Clean means free of dirt."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "RESTATES",
-      "clue": "Puts another way",
-      "explanation": "Restates means says again."
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "TROD",
-      "clue": "Stepped",
-      "explanation": "Trod is the past of tread."
+      "answer": "RASPY",
+      "clue": "Hoarse",
+      "explanation": "Raspy means grating."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "THOU",
-      "clue": "You, archaically",
-      "explanation": "Thou is old-fashioned for you."
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ROWS",
-      "clue": "Spats",
-      "explanation": "Rows are arguments, or lines."
+      "answer": "PET",
+      "clue": "Hamster or goldfish",
+      "explanation": "A pet is an animal kept for company."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "SPEAR",
+      "clue": "Lance",
+      "explanation": "A spear is a pointed weapon."
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "ONE",
-      "clue": "Single unit",
-      "explanation": "One is the first number."
+      "answer": "SHEET",
+      "clue": "Bed linen",
+      "explanation": "A sheet covers a bed."
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "DERIVE",
-      "clue": "Get from a source",
-      "explanation": "To derive is to obtain from something else."
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "WEE",
-      "clue": "Tiny, in Scotland",
-      "explanation": "Wee means small."
+      "answer": "PERM",
+      "clue": "Curly hairdo",
+      "explanation": "A perm is a permanent wave."
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "WEAK",
-      "clue": "Feeble",
-      "explanation": "Weak means lacking strength."
+      "answer": "EAR",
+      "clue": "Hearing organ",
+      "explanation": "You hear with your ears."
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "ELSE",
-      "clue": "Otherwise",
-      "explanation": "Else means in addition or instead."
+      "answer": "AVATARS",
+      "clue": "Online personas",
+      "explanation": "Avatars represent users."
     },
     {
       "number": 10,
       "direction": "DOWN",
-      "answer": "EKED",
-      "clue": "Scraped (out)",
-      "explanation": "To eke out is to make last."
+      "answer": "RETIREE",
+      "clue": "Pensioner",
+      "explanation": "A retiree has stopped work."
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "HUE",
-      "clue": "Shade of colour",
-      "explanation": "A hue is a colour or tint."
-    },
-    {
-      "number": 12,
-      "direction": "ACROSS",
-      "answer": "PHONE",
-      "clue": "Ring",
-      "explanation": "To phone is to call."
+      "answer": "ELATES",
+      "clue": "Delights",
+      "explanation": "To elate is to make very happy."
     },
     {
       "number": 12,
       "direction": "DOWN",
-      "answer": "PLOY",
-      "clue": "Gambit",
-      "explanation": "A ploy is a tactic."
+      "answer": "SAINT",
+      "clue": "Holy person",
+      "explanation": "A saint is a very good or holy person."
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "ELK",
-      "clue": "Large deer",
-      "explanation": "The elk is a big deer."
+      "answer": "HEAVES",
+      "clue": "Hauls",
+      "explanation": "To heave is to lift with effort."
     },
     {
       "number": 14,
-      "direction": "ACROSS",
-      "answer": "ADS",
-      "clue": "Commercials",
-      "explanation": "Ads are advertisements."
+      "direction": "DOWN",
+      "answer": "SANEST",
+      "clue": "Most rational",
+      "explanation": "Sanest means most sensible."
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "LOWERCASE",
-      "clue": "Not capitals",
-      "explanation": "Lowercase letters are small letters."
+      "answer": "PESETA",
+      "clue": "Old Spanish currency",
+      "explanation": "The peseta was Spain's money."
     },
     {
       "number": 16,
-      "direction": "DOWN",
-      "answer": "CRAB",
-      "clue": "Sidestepping crustacean",
-      "explanation": "Crabs walk sideways."
+      "direction": "ACROSS",
+      "answer": "ERRATA",
+      "clue": "List of corrections",
+      "explanation": "Errata is a list of errors in a printed book."
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "PITEOUS",
-      "clue": "Pitiful",
-      "explanation": "Piteous means deserving pity."
+      "answer": "TAP",
+      "clue": "Faucet",
+      "explanation": "A tap controls water flow; to tap is to knock lightly."
     },
     {
       "number": 18,
-      "direction": "DOWN",
-      "answer": "EKE",
-      "clue": "Make (out) a living, barely",
-      "explanation": "To eke out a living is to just about get by."
+      "direction": "ACROSS",
+      "answer": "ITEM",
+      "clue": "Article",
+      "explanation": "An item is a single thing."
     },
     {
       "number": 19,
-      "direction": "ACROSS",
-      "answer": "IRKED",
-      "clue": "Peeved",
-      "explanation": "Irked means annoyed."
+      "direction": "DOWN",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "LEAKY",
-      "clue": "Like a dripping tap",
-      "explanation": "Leaky means letting liquid escape."
+      "answer": "TIN",
+      "clue": "Can",
+      "explanation": "Tin is a metal and a food container."
     },
     {
       "number": 21,
       "direction": "ACROSS",
-      "answer": "OVA",
-      "clue": "Eggs, scientifically",
-      "explanation": "Ova is the plural of ovum, an egg cell."
-    },
-    {
-      "number": 21,
-      "direction": "DOWN",
-      "answer": "OIL",
-      "clue": "Olive product",
-      "explanation": "Oil is pressed from olives and seeds."
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
     },
     {
       "number": 22,
+      "direction": "ACROSS",
+      "answer": "UNIT",
+      "clue": "Module",
+      "explanation": "A unit is a single thing or measure."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "UNTO",
+      "clue": "\"Do ___ others...\"",
+      "explanation": "Unto is an old word for \"to\"."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 24,
       "direction": "ACROSS",
       "answer": "ANTE",
       "clue": "Poker stake",
       "explanation": "An ante is the bet each player puts in before a hand is dealt."
     },
     {
-      "number": 23,
-      "direction": "ACROSS",
-      "answer": "PIEBALD",
-      "clue": "Patchy-coated, as a horse",
-      "explanation": "Piebald means black and white patches."
-    },
-    {
-      "number": 23,
-      "direction": "DOWN",
-      "answer": "PEG",
-      "clue": "Clothes-line clip",
-      "explanation": "A peg holds washing on a line."
-    },
-    {
       "number": 24,
       "direction": "DOWN",
-      "answer": "APOSTATE",
-      "clue": "One who abandons a faith",
-      "explanation": "An apostate renounces their beliefs."
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "FARES",
+      "clue": "Gets on",
+      "explanation": "To fare is to manage; fares are ticket prices."
     },
     {
       "number": 25,
       "direction": "DOWN",
-      "answer": "LISTENER",
-      "clue": "Radio audience member",
-      "explanation": "A listener hears."
+      "answer": "FACE",
+      "clue": "Confront",
+      "explanation": "To face is to meet head-on."
     },
     {
       "number": 26,
       "direction": "DOWN",
-      "answer": "DESERTER",
-      "clue": "AWOL soldier",
-      "explanation": "A deserter abandons their post."
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
     },
     {
       "number": 27,
       "direction": "ACROSS",
-      "answer": "ICE",
-      "clue": "Frozen water",
-      "explanation": "Ice is water that has frozen solid."
+      "answer": "AWAIT",
+      "clue": "Wait for",
+      "explanation": "To await is to wait for something."
     },
     {
-      "number": 28,
-      "direction": "ACROSS",
-      "answer": "EEL",
-      "clue": "Slippery fish",
-      "explanation": "An eel is a long, snake-like fish."
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "AMOEBA",
+      "clue": "Shape-shifting single cell",
+      "explanation": "An amoeba is a single-celled organism that changes shape as it moves."
     },
     {
       "number": 28,
       "direction": "DOWN",
-      "answer": "END",
-      "clue": "Finish",
-      "explanation": "The end of something is where it finishes."
+      "answer": "WEARERS",
+      "clue": "Users of clothes",
+      "explanation": "Wearers wear things."
     },
     {
       "number": 29,
-      "direction": "ACROSS",
-      "answer": "PIE",
-      "clue": "Shepherd's ___",
-      "explanation": "A pie has a pastry crust."
+      "direction": "DOWN",
+      "answer": "ATTRACT",
+      "clue": "Draw",
+      "explanation": "To attract is to pull in."
     },
     {
       "number": 30,
       "direction": "ACROSS",
-      "answer": "NESTING",
-      "clue": "Like Russian dolls",
-      "explanation": "Nesting means fitting inside one another."
+      "answer": "ASSET",
+      "clue": "Valuable resource",
+      "explanation": "An asset is something useful or valuable."
     },
     {
       "number": 31,
-      "direction": "DOWN",
-      "answer": "TOME",
-      "clue": "Big book",
-      "explanation": "A tome is a large, heavy book."
+      "direction": "ACROSS",
+      "answer": "METRO",
+      "clue": "Underground railway",
+      "explanation": "A metro is a city rail system."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "EACH",
+      "clue": "Every",
+      "explanation": "Each means every one."
     },
     {
       "number": 32,
       "direction": "DOWN",
-      "answer": "IDEALS",
-      "clue": "Lofty principles",
-      "explanation": "Ideals are standards of perfection."
-    },
-    {
-      "number": 33,
-      "direction": "ACROSS",
-      "answer": "BOSS",
-      "clue": "Gaffer",
-      "explanation": "A boss is in charge."
-    },
-    {
-      "number": 33,
-      "direction": "DOWN",
-      "answer": "BAN",
-      "clue": "Forbid",
-      "explanation": "To ban is to officially prohibit."
-    },
-    {
-      "number": 34,
-      "direction": "ACROSS",
-      "answer": "ODD",
-      "clue": "Strange, or like 3 or 5",
-      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
-    },
-    {
-      "number": 35,
-      "direction": "ACROSS",
-      "answer": "HASTE",
-      "clue": "Speed that makes waste?",
-      "explanation": "Haste is hurry."
-    },
-    {
-      "number": 35,
-      "direction": "DOWN",
-      "answer": "HIGH",
-      "clue": "Lofty",
-      "explanation": "High means tall or elevated."
-    },
-    {
-      "number": 36,
-      "direction": "ACROSS",
-      "answer": "FRAME",
-      "clue": "Set up, in a crime story",
-      "explanation": "To frame is to make someone look guilty; a frame surrounds a picture."
-    },
-    {
-      "number": 36,
-      "direction": "DOWN",
-      "answer": "FREE",
-      "clue": "On the house",
-      "explanation": "Free means without charge."
-    },
-    {
-      "number": 37,
-      "direction": "DOWN",
-      "answer": "REAM",
-      "clue": "Paper quantity",
-      "explanation": "A ream is 500 sheets."
-    },
-    {
-      "number": 38,
-      "direction": "DOWN",
-      "answer": "ALTO",
-      "clue": "Low female singing voice",
-      "explanation": "An alto sings the lower part for women's voices."
-    },
-    {
-      "number": 39,
-      "direction": "ACROSS",
-      "answer": "POINTER",
-      "clue": "Hint",
-      "explanation": "A pointer is a tip, or a dog breed."
-    },
-    {
-      "number": 39,
-      "direction": "DOWN",
-      "answer": "PIER",
-      "clue": "Seaside jetty",
-      "explanation": "A pier juts out to sea."
-    },
-    {
-      "number": 40,
-      "direction": "DOWN",
-      "answer": "ONCE",
-      "clue": "Formerly",
-      "explanation": "Once means at one time."
-    },
-    {
-      "number": 41,
-      "direction": "ACROSS",
-      "answer": "RELEASING",
-      "clue": "Letting go",
-      "explanation": "Releasing means freeing."
-    },
-    {
-      "number": 42,
-      "direction": "DOWN",
-      "answer": "SEE",
-      "clue": "Look at",
-      "explanation": "To see is to notice with your eyes."
-    },
-    {
-      "number": 43,
-      "direction": "ACROSS",
-      "answer": "ANT",
-      "clue": "Picnic pest",
-      "explanation": "Ants are small insects that often find picnics."
-    },
-    {
-      "number": 44,
-      "direction": "ACROSS",
       "answer": "EAT",
       "clue": "Have a meal",
       "explanation": "To eat is to consume food."
     },
     {
-      "number": 45,
-      "direction": "ACROSS",
-      "answer": "LEECH",
-      "clue": "Bloodsucker",
-      "explanation": "A leech is a parasitic worm."
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ARSON",
+      "clue": "Crime involving deliberate fire",
+      "explanation": "Arson is the crime of setting fire to property on purpose."
     },
     {
-      "number": 46,
+      "number": 34,
       "direction": "ACROSS",
-      "answer": "TEE",
-      "clue": "Golf ball holder",
-      "explanation": "A tee holds a golf ball for the first shot."
+      "answer": "OAT",
+      "clue": "Porridge grain",
+      "explanation": "Oats are used for porridge."
     },
     {
-      "number": 47,
+      "number": 35,
       "direction": "ACROSS",
-      "answer": "EMO",
-      "clue": "Angsty music genre",
-      "explanation": "Emo is an emotional style of rock."
+      "answer": "RARE",
+      "clue": "Uncommon",
+      "explanation": "Rare means unusual; rare steak is lightly cooked."
     },
     {
-      "number": 48,
-      "direction": "ACROSS",
-      "answer": "SERE",
-      "clue": "Withered",
-      "explanation": "Sere means dry."
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "RENEW",
+      "clue": "Extend, like a library book",
+      "explanation": "To renew is to extend or make new again."
     },
     {
-      "number": 49,
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "SIEGE",
+      "clue": "Blockade",
+      "explanation": "A siege surrounds a place."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "ARRAY",
+      "clue": "Impressive range or display",
+      "explanation": "An array is an ordered arrangement or a wide selection."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "TESTS",
+      "clue": "Exams",
+      "explanation": "Tests are assessments."
+    },
+    {
+      "number": 39,
       "direction": "ACROSS",
       "answer": "ERR",
       "clue": "Make a mistake",
       "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "GETS",
+      "clue": "Understands",
+      "explanation": "To get is to obtain or understand."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "GENE",
+      "clue": "Unit of heredity",
+      "explanation": "Genes are passed from parents to children and shape traits."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "BEATEN",
+      "clue": "Defeated",
+      "explanation": "Beaten means lost, or whisked."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "TAR",
+      "clue": "Sticky black road material",
+      "explanation": "Tar is a thick, black, sticky substance used to surface roads."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "OTHERS",
+      "clue": "The rest",
+      "explanation": "Others means the remaining ones."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "HUB",
+      "clue": "Centre of a wheel",
+      "explanation": "A hub is a central point."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ARCANE",
+      "clue": "Obscure",
+      "explanation": "Arcane means mysterious."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "NOUGAT",
+      "clue": "Chewy sweet",
+      "explanation": "Nougat has nuts and honey."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "STREW",
+      "clue": "Scatter",
+      "explanation": "To strew is to scatter things untidily."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "OBEYS",
+      "clue": "Follows orders",
+      "explanation": "To obey is to comply."
     }
   ]
 }

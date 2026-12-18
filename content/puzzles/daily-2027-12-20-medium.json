@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-20-medium",
+  "title": "Medium · Monday 20 December 2027",
+  "date": "2027-12-20",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AGE##BAG",
+    "AREA#GALA",
+    "DISTRACTS",
+    "SAT#ONTO#",
+    "##ADAGE##",
+    "#STAR#RED",
+    "THIRSTILY",
+    "ROOK#EASE",
+    "YEN##ALE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GESTATION",
+      "clue": "Pregnancy period",
+      "explanation": "Gestation is development before birth."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "BAG",
+      "clue": "Sack",
+      "explanation": "A bag holds things; to bag is to catch."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BACTERIAL",
+      "clue": "Germ-caused",
+      "explanation": "Bacterial relates to bacteria."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ALTO",
+      "clue": "Low female singing voice",
+      "explanation": "An alto sings the lower part for women's voices."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "GALA",
+      "clue": "Big party",
+      "explanation": "A gala is a celebration."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "GANG",
+      "clue": "Group of friends",
+      "explanation": "A gang is a group of people."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "DISTRACTS",
+      "clue": "Diverts",
+      "explanation": "To distract is to draw attention away."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ROARS",
+      "clue": "Lion sounds",
+      "explanation": "Roars are loud deep cries."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ONTO",
+      "clue": "Up and on top of",
+      "explanation": "Onto means moving to a position on something."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ADAGE",
+      "clue": "Proverb",
+      "explanation": "An adage is a traditional saying."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "DARK",
+      "clue": "Unlit",
+      "explanation": "Dark means without light."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "STAR",
+      "clue": "Celebrity",
+      "explanation": "A star is a famous person or a sun."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "SHOE",
+      "clue": "Footwear",
+      "explanation": "A shoe covers the foot."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "THIRSTILY",
+      "clue": "Eagerly, as a drink",
+      "explanation": "Thirstily means with thirst."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ROOK",
+      "clue": "Chess castle",
+      "explanation": "A rook is a chess piece; also a crow."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "EASE",
+      "clue": "Comfort",
+      "explanation": "Ease is freedom from difficulty."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "YEN",
+      "clue": "Japanese currency",
+      "explanation": "The yen is Japan's currency; a yen is also a longing."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    }
+  ]
+}

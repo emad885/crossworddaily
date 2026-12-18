@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-20-hard",
+  "title": "Hard · Monday 20 September 2027",
+  "date": "2027-09-20",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AIM#SPA#AWAY",
+    "ARRESTED#CONE",
+    "PIONEERS#COTS",
+    "TAN#RAT#RODE#",
+    "###EEL#TEMP##",
+    "CHAIR#HAPPILY",
+    "HANG#MIX#ALOE",
+    "ISTHMUS#INEPT",
+    "##ITEM#SAY###",
+    "#CHEW#DAM#BAD",
+    "FREE#MULBERRY",
+    "EARN#APOSTATE",
+    "EGOS#YEN#ANY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IRON",
+      "clue": "Metal, or press clothes",
+      "explanation": "Iron is a metal; an iron smooths clothes."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "STEAL",
+      "clue": "Bargain",
+      "explanation": "A steal is a bargain; to steal is to take."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "PERT",
+      "clue": "Saucy",
+      "explanation": "Pert means lively and cheeky."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AWAY",
+      "clue": "Not at home",
+      "explanation": "Away means absent, or at the opponent's ground."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ACCOMPANY",
+      "clue": "Escort",
+      "explanation": "To accompany is to go with."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "WOODPILE",
+      "clue": "Log stack",
+      "explanation": "A woodpile is firewood."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ANTE",
+      "clue": "Poker stake",
+      "explanation": "An ante is the bet each player puts in before a hand is dealt."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ARRESTED",
+      "clue": "Nicked",
+      "explanation": "Arrested means taken into custody."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "SERER",
+      "clue": "Drier",
+      "explanation": "Serer means more withered."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "CONE",
+      "clue": "Ice cream holder",
+      "explanation": "A cone is a shape tapering to a point."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "PIONEERS",
+      "clue": "Trailblazers",
+      "explanation": "Pioneers lead the way."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "COTS",
+      "clue": "Babies' beds",
+      "explanation": "Cots are small beds with sides."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "TAN",
+      "clue": "Brown from the sun",
+      "explanation": "A tan is skin darkened by the sun."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "RAT",
+      "clue": "Rodent",
+      "explanation": "A rat is a large rodent."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "RODE",
+      "clue": "Went by horse",
+      "explanation": "Rode is the past of ride."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "REP",
+      "clue": "Sales person, for short",
+      "explanation": "A rep is a representative."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "EIGHTEENS",
+      "clue": "Age ratings",
+      "explanation": "Eighteens are the number 18."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "TEMP",
+      "clue": "Stand-in worker",
+      "explanation": "A temp is temporary staff."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TAX",
+      "clue": "Levy",
+      "explanation": "A tax is money paid to the government."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "CHAIR",
+      "clue": "Seat with a back",
+      "explanation": "A chair is a seat for one person, usually with four legs and a back."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "HAS",
+      "clue": "Owns",
+      "explanation": "Has is a form of have."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ANTIHERO",
+      "clue": "Flawed protagonist",
+      "explanation": "An antihero lacks heroic qualities."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "HAPPILY",
+      "clue": "Gladly",
+      "explanation": "Happily means cheerfully."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His is a possessive."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "LOP",
+      "clue": "Cut off, as branches",
+      "explanation": "To lop is to cut off."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "HANG",
+      "clue": "Suspend",
+      "explanation": "To hang is to attach from above."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "MIX",
+      "clue": "Blend",
+      "explanation": "To mix is to combine."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "MUM",
+      "clue": "Mother, in Britain",
+      "explanation": "Mum is a British word for mother."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ALOE",
+      "clue": "Soothing plant gel source",
+      "explanation": "Aloe vera gel is used to soothe sunburn and dry skin."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ISTHMUS",
+      "clue": "Land bridge",
+      "explanation": "An isthmus joins two land masses."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "MEW",
+      "clue": "Kitten's cry",
+      "explanation": "A mew is a soft cat's cry."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "INEPT",
+      "clue": "Clumsy and unskilled",
+      "explanation": "Inept means lacking skill or ability."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "IAMBS",
+      "clue": "Feet in poetry",
+      "explanation": "Iambs are unstressed-stressed pairs."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ITEM",
+      "clue": "Article",
+      "explanation": "An item is a single thing."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SAY",
+      "clue": "Speak",
+      "explanation": "To say is to utter words."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "SALON",
+      "clue": "Hairdresser's shop",
+      "explanation": "A salon is a place for hair or beauty treatments."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "CHEW",
+      "clue": "Use one's molars",
+      "explanation": "To chew is to grind food with your teeth."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "CRAG",
+      "clue": "Steep rocky cliff",
+      "explanation": "A crag is a steep, rough mass of rock."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "DAM",
+      "clue": "Beaver's barrier",
+      "explanation": "A dam holds back water."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "DUPE",
+      "clue": "Hoodwink",
+      "explanation": "To dupe is to deceive."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "BAD",
+      "clue": "Like a rotten apple",
+      "explanation": "Bad means poor or spoiled."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "BRAN",
+      "clue": "Cereal husk",
+      "explanation": "Bran is the outer layer of grain, high in fibre."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ARTY",
+      "clue": "Pretentiously creative",
+      "explanation": "Arty means showing off an interest in the arts."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "FREE",
+      "clue": "On the house",
+      "explanation": "Free means without charge."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "FEE",
+      "clue": "Charge for a service",
+      "explanation": "A fee is a payment for work or entry."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "MULBERRY",
+      "clue": "Silkworm's tree",
+      "explanation": "A mulberry has dark berries."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "MAY",
+      "clue": "Month of spring blossom",
+      "explanation": "May is the fifth month."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "EARN",
+      "clue": "Make money",
+      "explanation": "To earn is to be paid for work."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "APOSTATE",
+      "clue": "One who abandons a faith",
+      "explanation": "An apostate renounces their beliefs."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "EGOS",
+      "clue": "Self-images",
+      "explanation": "Egos are senses of self."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "YEN",
+      "clue": "Japanese currency",
+      "explanation": "The yen is Japan's currency; a yen is also a longing."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    }
+  ]
+}

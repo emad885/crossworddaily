@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-09-easy",
+  "title": "Easy · Wednesday 9 June 2027",
+  "date": "2027-06-09",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#SLAB",
+    "#LORE",
+    "DIVED",
+    "IDEA#",
+    "MESS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "SLAB",
+      "clue": "Thick, flat piece",
+      "explanation": "A slab is a thick, flat piece of stone, cake or concrete."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "SLIDE",
+      "clue": "Playground chute",
+      "explanation": "A slide is a smooth slope."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LOVES",
+      "clue": "Adores",
+      "explanation": "To love is to adore."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "AREAS",
+      "clue": "Zones",
+      "explanation": "Areas are regions."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BED",
+      "clue": "Place to sleep",
+      "explanation": "A bed is furniture for sleeping on."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "LORE",
+      "clue": "Traditions",
+      "explanation": "Lore is traditional knowledge."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "DIVED",
+      "clue": "Plunged",
+      "explanation": "Dived means jumped head first."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "DIM",
+      "clue": "Not bright",
+      "explanation": "Dim means faint, or slow."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "IDEA",
+      "clue": "Thought or plan",
+      "explanation": "An idea is a thought or suggestion."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "MESS",
+      "clue": "Untidiness",
+      "explanation": "A mess is clutter."
+    }
+  ]
+}

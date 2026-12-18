@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-12-easy",
+  "title": "Easy · Thursday 12 August 2027",
+  "date": "2027-08-12",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#DAUB",
+    "#RISE",
+    "CODED",
+    "OVER#",
+    "WEDS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DAUB",
+      "clue": "Smear",
+      "explanation": "To daub is to paint roughly."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DROVE",
+      "clue": "Was behind the wheel",
+      "explanation": "Drove is the past of drive."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AIDED",
+      "clue": "Helped",
+      "explanation": "Aided means gave help to."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "USERS",
+      "clue": "People using an app",
+      "explanation": "Users are people who use something."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BED",
+      "clue": "Place to sleep",
+      "explanation": "A bed is furniture for sleeping on."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "RISE",
+      "clue": "Go up",
+      "explanation": "To rise is to ascend."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "CODED",
+      "clue": "Written in secret symbols",
+      "explanation": "Coded means put into code."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "COW",
+      "clue": "Milk giver",
+      "explanation": "A cow is a farm animal."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "OVER",
+      "clue": "Finished",
+      "explanation": "Over means ended, or above."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "WEDS",
+      "clue": "Marries",
+      "explanation": "To wed is to marry."
+    }
+  ]
+}

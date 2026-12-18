@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-05-easy",
+  "title": "Easy · Friday 5 March 2027",
+  "date": "2027-03-05",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "FATE#",
+    "IDEA#",
+    "TANGS",
+    "#POLE",
+    "#TREE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FATE",
+      "clue": "Destiny",
+      "explanation": "Fate is what will happen."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FIT",
+      "clue": "In good shape",
+      "explanation": "Someone who is fit is healthy and in good physical condition."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ADAPT",
+      "clue": "Adjust to fit",
+      "explanation": "To adapt is to change to suit new conditions."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TENOR",
+      "clue": "High male voice",
+      "explanation": "A tenor sings above a baritone."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "EAGLE",
+      "clue": "Bird of prey",
+      "explanation": "The eagle is a large hunting bird."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "IDEA",
+      "clue": "Thought or plan",
+      "explanation": "An idea is a thought or suggestion."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "TANGS",
+      "clue": "Sharp tastes",
+      "explanation": "Tangs are strong flavours."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "POLE",
+      "clue": "Long rod",
+      "explanation": "A pole is a long stick; also a point on a globe."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "TREE",
+      "clue": "Oak or elm",
+      "explanation": "A tree is a large woody plant."
+    }
+  ]
+}

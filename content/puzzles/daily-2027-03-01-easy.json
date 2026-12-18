@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-01-easy",
+  "title": "Easy · Monday 1 March 2027",
+  "date": "2027-03-01",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#CAN#",
+    "PURER",
+    "ABOVE",
+    "TIMED",
+    "#CAR#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CAN",
+      "clue": "Tin",
+      "explanation": "A can is a metal container."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CUBIC",
+      "clue": "Like a dice",
+      "explanation": "Cubic means shaped like a cube."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AROMA",
+      "clue": "Pleasant smell",
+      "explanation": "An aroma is a nice scent."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NEVER",
+      "clue": "Not ever",
+      "explanation": "Never means at no time."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PURER",
+      "clue": "Cleaner",
+      "explanation": "Purer means more pure."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PAT",
+      "clue": "Gentle tap",
+      "explanation": "A pat is a light touch."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ABOVE",
+      "clue": "Overhead",
+      "explanation": "Above means higher than or over something."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TIMED",
+      "clue": "Clocked",
+      "explanation": "Timed means measured in time."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a motor vehicle for carrying people."
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-07-hard",
+  "title": "Hard · Wednesday 7 April 2027",
+  "date": "2027-04-07",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ANIMAL##SWORE",
+    "MANURE#EERIER",
+    "ASTUTE#TWELVE",
+    "STEM##TEEN###",
+    "SYRUP#ERR#CHI",
+    "###URBAN##OAT",
+    "CENSOR#AGENTS",
+    "AYE##AILED###",
+    "DEW#AND#TIMER",
+    "###ODDS##TOTE",
+    "DECODE#BLITHE",
+    "AMAZED#RENTED",
+    "DOMED##RIGORS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ANIMAL",
+      "clue": "Beast",
+      "explanation": "An animal is a living creature that can move and eat."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AMASS",
+      "clue": "Pile up",
+      "explanation": "To amass is to gather a large quantity."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NASTY",
+      "clue": "Unpleasant",
+      "explanation": "Nasty means horrible."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "INTER",
+      "clue": "Bury",
+      "explanation": "To inter is to place in a grave."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MUUMUUS",
+      "clue": "Loose Hawaiian dresses",
+      "explanation": "Muumuus are flowing gowns."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SWORE",
+      "clue": "Took an oath",
+      "explanation": "Swore is the past of swear."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SEWER",
+      "clue": "Underground drain",
+      "explanation": "A sewer carries waste water."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "WREN",
+      "clue": "Tiny brown songbird",
+      "explanation": "The wren is a very small bird."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "REV",
+      "clue": "Rouse an engine",
+      "explanation": "To rev is to speed up an engine."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "MANURE",
+      "clue": "Fertiliser",
+      "explanation": "Manure is dung used on fields."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "EERIER",
+      "clue": "More uncanny",
+      "explanation": "Eerier means stranger and spookier."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "ETERNAL",
+      "clue": "Never-ending",
+      "explanation": "Eternal means everlasting."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ASTUTE",
+      "clue": "Shrewd",
+      "explanation": "Astute means clever at judging situations."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "TWELVE",
+      "clue": "Dozen",
+      "explanation": "Twelve is 12."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "STEM",
+      "clue": "Stalk",
+      "explanation": "A stem supports a plant."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "TEEN",
+      "clue": "Adolescent",
+      "explanation": "A teen is aged 13 to 19."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SYRUP",
+      "clue": "Thick sweet liquid",
+      "explanation": "Syrup is sugary liquid."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "CON",
+      "clue": "Swindle",
+      "explanation": "A con is a trick; also a disadvantage."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "HAT",
+      "clue": "Bowler or beret",
+      "explanation": "A hat is a covering for the head."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "URBAN",
+      "clue": "Of the city",
+      "explanation": "Urban means city-related."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "BRANDED",
+      "clue": "Labelled",
+      "explanation": "Branded means marked."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "OAT",
+      "clue": "Porridge grain",
+      "explanation": "Oats are used for porridge."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "CENSOR",
+      "clue": "Bleep out",
+      "explanation": "To censor is to suppress."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "CAD",
+      "clue": "Ungentlemanly man",
+      "explanation": "A cad is a man who behaves dishonourably."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "AGENTS",
+      "clue": "Spies",
+      "explanation": "Agents act for others; secret agents are spies."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "GET",
+      "clue": "Obtain",
+      "explanation": "To get is to receive or acquire."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "EDITING",
+      "clue": "Blue-pencilling",
+      "explanation": "Editing is preparing text for publication."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "AYE",
+      "clue": "Yes, in a vote",
+      "explanation": "Aye is an old word for yes, used in parliaments."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "AILED",
+      "clue": "Was poorly",
+      "explanation": "Ailed means was ill."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "IDS",
+      "clue": "Passports, e.g.",
+      "explanation": "IDs are identity documents."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "DEW",
+      "clue": "Morning moisture",
+      "explanation": "Dew forms on grass overnight."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "ADDED",
+      "clue": "Tacked on",
+      "explanation": "Added means put in as well."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "TIMER",
+      "clue": "Egg ___",
+      "explanation": "A timer counts down time."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "MOTTO",
+      "clue": "Slogan",
+      "explanation": "A motto is a guiding phrase."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ETHER",
+      "clue": "Upper sky, poetically",
+      "explanation": "Ether is the clear sky; also an old anaesthetic."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "REEDS",
+      "clue": "Bulrushes",
+      "explanation": "Reeds grow by water."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "ODDS",
+      "clue": "Chances of winning",
+      "explanation": "Odds are the likelihood of something happening."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "OOZE",
+      "clue": "Seep slowly",
+      "explanation": "To ooze is to flow out slowly."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "TOTE",
+      "clue": "Carry",
+      "explanation": "To tote is to carry; a tote is a bag."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "DECODE",
+      "clue": "Decipher",
+      "explanation": "To decode is to translate a code."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "DAD",
+      "clue": "Father, informally",
+      "explanation": "DAD is an everyday word for father."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "CAM",
+      "clue": "Webcam, for short",
+      "explanation": "Cam is short for camera."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "BLITHE",
+      "clue": "Carefree",
+      "explanation": "Blithe means cheerfully casual."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "BRR",
+      "clue": "\"It's freezing!\"",
+      "explanation": "Brr expresses feeling cold."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "LEI",
+      "clue": "Hawaiian garland",
+      "explanation": "A lei is a flower necklace."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "AMAZED",
+      "clue": "Astonished",
+      "explanation": "Amazed means greatly surprised."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "RENTED",
+      "clue": "Hired",
+      "explanation": "Rented means leased."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "DOMED",
+      "clue": "Vaulted",
+      "explanation": "Domed means rounded."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "RIGORS",
+      "clue": "Hardships, in the US",
+      "explanation": "Rigors are severities."
+    }
+  ]
+}

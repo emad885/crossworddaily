@@ -76,7 +76,7 @@ D E T E R █ █ D R E D G E
 | 25 | IRRITATE | Rub up the wrong way | To irritate is to annoy. |
 | 26 | PENT | Cooped (up) | Pent up means confined. |
 | 27 | LED | Was in front | Led is the past tense of lead. |
-| 29 | POOHED | Dismissed (with "pooh") | Poohed means scoffed. |
+| 29 | POOHED | Scoffed at | Poohed means scoffed. |
 | 31 | DOG | Man's best friend | The dog is a loyal pet. |
 | 33 | RID | Free (of) | To be rid of something is to be free of it. |
 | 34 | FED | Gave a meal to | FED is the past tense of 'feed'. |

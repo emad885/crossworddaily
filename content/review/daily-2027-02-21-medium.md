@@ -3,53 +3,55 @@
 `daily-2027-02-21-medium` · MEDIUM · 9×9
 
 ```
-█ H A D █ █ W E E
-B E L O W █ H O G
-A L I G H T I N G
-A L E █ A I M S █
-█ █ N A M E S █ █
-█ F A R M █ I F S
-B U T T E R C U P
-O N E █ D I A R Y
-A D D █ █ P L Y █
+█ B E T █ P E R █
+T E A R █ I D E A
+E A S Y G O I N G
+A R E █ O U T D O
+█ █ █ H A S █ █ █
+A S S E T █ C H I
+M A E L S T R O M
+P R E P █ H E M P
+█ I N S █ E W E █
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | HAD | Owned | Had is the past of have. |
-| 4 | WEE | Tiny, in Scotland | Wee means small. |
-| 7 | BELOW | Underneath | Below means lower than or under. |
-| 9 | HOG | Keep for oneself | To hog is to take more than your share; a hog is a pig. |
-| 10 | ALIGHTING | Getting off, as a bus | Alighting means stepping down from a vehicle. |
-| 12 | ALE | Pub pint | Ale is a type of beer. |
-| 13 | AIMS | Targets | Aims are goals. |
-| 14 | NAMES | Calls | Names are what people are called. |
-| 16 | FARM | Ranch | A farm grows crops or rears animals. |
-| 17 | IFS | Conditions | "No ifs or buts" means no excuses. |
-| 20 | BUTTERCUP | Yellow meadow flower | A buttercup is a small yellow wildflower. |
-| 22 | ONE | Single unit | One is the first number. |
-| 23 | DIARY | Daily journal | A diary records daily events. |
-| 24 | ADD | Tot up | To add is to put numbers together to find a total. |
-| 25 | PLY | Layer of wood or tissue | A ply is a layer, as in two-ply tissue. |
+| 1 | BET | Wager | A bet is money risked on an outcome. |
+| 4 | PER | For each | Per means for every, as in per hour. |
+| 7 | TEAR | Rip, or a drop from the eye | A tear can be a rip or a drop of crying. |
+| 8 | IDEA | Bright thought | An idea is a plan or thought. |
+| 10 | EASYGOING | Laid-back | Easygoing means relaxed and tolerant. |
+| 12 | ARE | "You ___ here" (map sign) | Are is a form of the verb "to be". |
+| 13 | OUTDO | Do better than | To outdo is to be better than someone else. |
+| 14 | HAS | Owns | Has is a form of have. |
+| 15 | ASSET | Valuable resource | An asset is something useful or valuable. |
+| 18 | CHI | Greek letter that looks like X | Chi is the 22nd letter of the Greek alphabet. |
+| 21 | MAELSTROM | Whirlpool | A maelstrom is a powerful whirlpool, or turmoil. |
+| 23 | PREP | Homework, at school | Prep is preparation. |
+| 24 | HEMP | Rope fibre | Hemp is a plant used to make rope. |
+| 25 | INS | Ways ___ (entrances) | Ins are ways in; the ins and outs are the details. |
+| 26 | EWE | Female sheep | A ewe is a female sheep. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | HELL | Fiery underworld | Hell is a place of punishment in some religions. |
-| 2 | ALIENATED | Isolated or estranged | Alienated means made to feel apart. |
-| 3 | DOG | Man's best friend | The dog is a loyal pet. |
-| 4 | WHIMSICAL | Playfully quaint | Whimsical means fanciful. |
-| 5 | EONS | Ages and ages | An eon is an extremely long period of time. |
-| 6 | EGG | Omelette ingredient | Eggs are beaten to make an omelette. |
-| 7 | BAA | Sheep's call | Baa is the sound a sheep makes. |
-| 8 | WHAMMED | Hit hard | Whammed means struck forcefully. |
-| 11 | TIE | Draw | A tie is a draw; also a neckwear item. |
-| 15 | ART | Gallery display | Art is painting, sculpture and other creative work. |
-| 16 | FUND | Pool of money | A fund is money set aside. |
-| 18 | FURY | Rage | Fury is wild anger. |
-| 19 | SPY | Secret agent | A spy gathers secret information. |
-| 20 | BOA | Feathery scarf, or a big snake | A boa is a large constricting snake, or a fluffy scarf. |
-| 21 | RIP | Tear | To rip is to tear quickly. |
+| 1 | BEAR | Grizzly, for one | A bear is a large furry animal; to bear also means to put up with. |
+| 2 | EASE | Comfort | Ease is freedom from difficulty. |
+| 3 | TRY | Have a go | To have a go at something is to try it. |
+| 4 | PIOUS | Devout | Pious means deeply religious. |
+| 5 | EDIT | Revise a text | To edit is to correct and improve writing. |
+| 6 | REND | Tear apart | To rend is to tear violently. |
+| 7 | TEA | Afternoon brew | Tea is a drink made from leaves. |
+| 9 | AGO | In the past | Ago means before now, as in "long ago". |
+| 11 | GOATS | Kids' parents | Young goats are called kids. |
+| 14 | HELPS | Assists | To help is to make things easier for someone. |
+| 15 | AMP | Electric current unit | The amp (ampere) measures current. |
+| 16 | SARI | Indian wrap-around dress | A sari is a long cloth draped as a dress, worn in South Asia. |
+| 17 | SEEN | Spotted | Seen is the past participle of see. |
+| 18 | CREW | Rowing team | A crew rows a boat or staffs a ship. |
+| 19 | HOME | Where the heart is | Home is where you live. |
+| 20 | IMP | Little devil | An imp is a mischievous sprite or child. |
+| 22 | THE | Most common English word | The is the most frequently used word in English. |

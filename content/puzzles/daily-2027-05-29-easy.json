@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-29-easy",
+  "title": "Easy · Saturday 29 May 2027",
+  "date": "2027-05-29",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BUT#",
+    "LASER",
+    "INANE",
+    "EGGED",
+    "#SET#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BUT",
+      "clue": "However",
+      "explanation": "But joins two contrasting ideas."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BANGS",
+      "clue": "Loud noises",
+      "explanation": "Bangs are sudden loud sounds."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "USAGE",
+      "clue": "How something is used",
+      "explanation": "Usage is the way a word or thing is used."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TENET",
+      "clue": "Principle",
+      "explanation": "A tenet is a belief."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "LASER",
+      "clue": "Light beam",
+      "explanation": "A laser is a focused beam."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "LIE",
+      "clue": "Fib",
+      "explanation": "A lie is a false statement."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "INANE",
+      "clue": "Silly",
+      "explanation": "Inane means pointless."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "EGGED",
+      "clue": "Urged (on)",
+      "explanation": "Egged on means encouraged."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-05-hard",
+  "title": "Hard · Friday 5 November 2027",
+  "date": "2027-11-05",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AGO#STAY#PRO",
+    "#DEDICATE#ROW",
+    "MANDRAKES#EON",
+    "AGE#ERE#HASTE",
+    "SIR###ROISTER",
+    "#OATH#SAVIORS",
+    "###AIM#FAD###",
+    "NIMBLER#SEEN#",
+    "EMULATE###SET",
+    "BASER#POT#TAR",
+    "UGH#IMAGINARY",
+    "LEE#TOILETTE#",
+    "ADS#YORE#HER#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ADAGIO",
+      "clue": "Slow movement, musically",
+      "explanation": "Adagio is a musical direction meaning slowly."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GENERA",
+      "clue": "Groups of species",
+      "explanation": "Genera is the plural of genus."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "STAY",
+      "clue": "Remain",
+      "explanation": "To stay is to not leave."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SCAR",
+      "clue": "Mark from a healed wound",
+      "explanation": "A scar remains after a cut heals."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TAKERS",
+      "clue": "Interested parties",
+      "explanation": "Takers accept offers."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "YESHIVAS",
+      "clue": "Jewish schools",
+      "explanation": "Yeshivas teach Torah."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "PRESTO",
+      "clue": "\"Hey ___!\"",
+      "explanation": "Presto means quickly; magicians say it."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ROOTER",
+      "clue": "Fan",
+      "explanation": "A rooter cheers."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "OWNERS",
+      "clue": "Proprietors",
+      "explanation": "Owners possess something."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "DEDICATE",
+      "clue": "Devote",
+      "explanation": "To dedicate is to commit fully."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ROW",
+      "clue": "Line of seats, or a quarrel",
+      "explanation": "A row is a line; said differently, it's an argument."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "MANDRAKES",
+      "clue": "Forked-root plants",
+      "explanation": "Mandrakes feature in folklore."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "MAS",
+      "clue": "Mums, informally",
+      "explanation": "Mas is the plural of ma."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "EON",
+      "clue": "Very long time",
+      "explanation": "An eon (or aeon) is an immensely long period."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "HASTE",
+      "clue": "Speed that makes waste?",
+      "explanation": "Haste is hurry."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "ASIDE",
+      "clue": "Remark to the audience",
+      "explanation": "An aside is a comment not meant for everyone."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "SIR",
+      "clue": "Knight's title",
+      "explanation": "Sir is the title of a knight."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ROISTER",
+      "clue": "Revel",
+      "explanation": "To roister is to make merry."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "OAF",
+      "clue": "Clumsy lout",
+      "explanation": "An oaf is a clumsy person."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "OATH",
+      "clue": "Solemn promise",
+      "explanation": "An oath is a formal pledge."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "TABLE",
+      "clue": "Chart",
+      "explanation": "A table is furniture, or data grid."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "HILARITY",
+      "clue": "Mirth",
+      "explanation": "Hilarity is great amusement."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "SAVIORS",
+      "clue": "Rescuers, in the US",
+      "explanation": "Saviors save."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "MET",
+      "clue": "Came across",
+      "explanation": "Met is the past tense of meet."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "FAD",
+      "clue": "Passing craze",
+      "explanation": "A fad is a short-lived trend."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "NIMBLER",
+      "clue": "Quicker",
+      "explanation": "Nimbler means more agile."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "NEBULA",
+      "clue": "Cloud in space",
+      "explanation": "A nebula is a cloud of gas and dust."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "IMAGED",
+      "clue": "Scanned",
+      "explanation": "Imaged means pictured."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "MUSHES",
+      "clue": "Drives a dog sled",
+      "explanation": "To mush is to sled; mushes are pulps."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "REPAIR",
+      "clue": "Fix",
+      "explanation": "To repair is to mend."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SEEN",
+      "clue": "Observed",
+      "explanation": "Seen is the past participle of see."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ESTATE",
+      "clue": "Inheritance",
+      "explanation": "An estate is property left after death, or a large property."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "NEARER",
+      "clue": "Closer",
+      "explanation": "Nearer means less far."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "EMULATE",
+      "clue": "Copy in admiration",
+      "explanation": "To emulate is to imitate to equal."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "BASER",
+      "clue": "Lower",
+      "explanation": "Baser means more vulgar."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "POT",
+      "clue": "Cooking vessel",
+      "explanation": "A pot is used for cooking."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "OGLE",
+      "clue": "Stare at",
+      "explanation": "To ogle is to stare at rudely."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "TAR",
+      "clue": "Sticky black road material",
+      "explanation": "Tar is a thick, black, sticky substance used to surface roads."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "UGH",
+      "clue": "Expression of disgust",
+      "explanation": "Ugh! shows distaste."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "IMAGINARY",
+      "clue": "Made-up",
+      "explanation": "Imaginary means existing only in the mind."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "MOO",
+      "clue": "Low",
+      "explanation": "A moo is a cow's sound."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "NTH",
+      "clue": "Utmost degree",
+      "explanation": "To the nth means to the utmost."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "TOILETTE",
+      "clue": "Grooming",
+      "explanation": "Toilette is getting ready."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "YORE",
+      "clue": "Days of old",
+      "explanation": "Yore means long ago."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her is a pronoun."
+    }
+  ]
+}

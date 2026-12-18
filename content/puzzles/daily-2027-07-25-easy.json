@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-25-easy",
+  "title": "Easy · Sunday 25 July 2027",
+  "date": "2027-07-25",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#HAD#",
+    "SOLID",
+    "PROMO",
+    "ASHES",
+    "#EAR#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HAD",
+      "clue": "Owned",
+      "explanation": "Had is the past of have."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HORSE",
+      "clue": "Pony's big cousin",
+      "explanation": "A horse is ridden or used for work."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALOHA",
+      "clue": "Hawaiian hello",
+      "explanation": "Aloha means hello and goodbye."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DIMER",
+      "clue": "Molecule pair, in chemistry",
+      "explanation": "A dimer is two molecules joined."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SOLID",
+      "clue": "Firm",
+      "explanation": "Solid means hard."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Health resort",
+      "explanation": "A spa offers treatments."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DOS",
+      "clue": "Parties",
+      "explanation": "Dos are social events."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "PROMO",
+      "clue": "Advert",
+      "explanation": "A promo is a promotion."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ASHES",
+      "clue": "Fire remains",
+      "explanation": "Ashes are left after burning."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EAR",
+      "clue": "Organ of hearing",
+      "explanation": "You hear with your ears."
+    }
+  ]
+}

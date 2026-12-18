@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-30-easy",
+  "title": "Easy · Thursday 30 December 2027",
+  "date": "2027-12-30",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#CAN#",
+    "HALER",
+    "OLIVE",
+    "EMBED",
+    "#SIR#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CAN",
+      "clue": "Tin",
+      "explanation": "A can is a metal container."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CALMS",
+      "clue": "Soothes",
+      "explanation": "To calm is to settle."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALIBI",
+      "clue": "Proof you were elsewhere",
+      "explanation": "An alibi shows you weren't at the scene of a crime."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NEVER",
+      "clue": "Not ever",
+      "explanation": "Never means at no time."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HALER",
+      "clue": "Old Czech coin",
+      "explanation": "A haler was a small coin."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HOE",
+      "clue": "Garden tool",
+      "explanation": "A hoe weeds."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "OLIVE",
+      "clue": "Small fruit for oil",
+      "explanation": "Olives are pressed to make olive oil."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "EMBED",
+      "clue": "Set firmly",
+      "explanation": "To embed is to fix in."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SIR",
+      "clue": "Knight's title",
+      "explanation": "Sir is a polite address."
+    }
+  ]
+}

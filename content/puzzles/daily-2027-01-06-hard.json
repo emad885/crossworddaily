@@ -6,426 +6,426 @@
   "difficulty": "HARD",
   "author": "Crossword Daily",
   "grid": [
-    "BEAGLE##DAY##",
-    "IMPROVE#INEPT",
-    "DILATED#STALE",
-    "#RED##GET#ROE",
-    "CAN#OBEDIENT#",
-    "ATTIRE#ILK###",
-    "BEYOND#BLEARY",
-    "###TAD#LESSEE",
-    "#DIAMETER#SAT",
-    "AIR#ERR##MUG#",
-    "CROWN#ASPIRES",
-    "TENET#PERCENT",
-    "##YES##TOASTY"
+    "COPTER#CEDE##",
+    "UNLIKE#OPENS#",
+    "TEARED#MINDED",
+    "#TIES#APT#ERA",
+    "WIN###CLOUDED",
+    "OMEN#DEEMS###",
+    "EERIER#TEETHE",
+    "###NAIVE#ROAR",
+    "OBSERVE###OUR",
+    "LEI#LET#TALL#",
+    "DERAIL#BARBED",
+    "#TEPEE#APIARY",
+    "##NERD#HEARSE"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "BEAGLE",
-      "clue": "Snoopy, for one",
-      "explanation": "A beagle is a hound; Snoopy is a beagle."
+      "answer": "COPTER",
+      "clue": "Chopper",
+      "explanation": "Copter is short for helicopter."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "BID",
-      "clue": "Offer at an auction",
-      "explanation": "A bid is an offer of a price."
+      "answer": "CUT",
+      "clue": "Snip",
+      "explanation": "To cut is to divide with a blade."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "EMIRATE",
-      "clue": "Dubai, for one",
-      "explanation": "An emirate is a state ruled by an emir."
+      "answer": "ONETIME",
+      "clue": "Former",
+      "explanation": "Onetime means previous."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "APLENTY",
-      "clue": "In abundance",
-      "explanation": "Aplenty means in large amounts."
+      "answer": "PLAINER",
+      "clue": "Simpler",
+      "explanation": "Plainer means more plain."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "GRAD",
-      "clue": "Recent alumnus",
-      "explanation": "A grad is a graduate."
+      "answer": "TIRE",
+      "clue": "Grow weary",
+      "explanation": "To tire is to become tired; also US spelling of tyre."
     },
     {
       "number": 5,
-      "direction": "DOWN",
-      "answer": "LOT",
-      "clue": "Auction item",
-      "explanation": "A lot is an item at auction; it also means a large amount."
-    },
-    {
-      "number": 6,
-      "direction": "DOWN",
-      "answer": "EVE",
-      "clue": "Night before a holiday",
-      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
-    },
-    {
-      "number": 7,
-      "direction": "ACROSS",
-      "answer": "DAY",
-      "clue": "Twenty-four hours",
-      "explanation": "A day is 24 hours."
-    },
-    {
-      "number": 7,
-      "direction": "DOWN",
-      "answer": "DISTILLER",
-      "clue": "Whisky maker",
-      "explanation": "A distiller makes spirits."
-    },
-    {
-      "number": 8,
-      "direction": "DOWN",
-      "answer": "ANT",
-      "clue": "Picnic pest",
-      "explanation": "Ants are small insects that often find picnics."
-    },
-    {
-      "number": 9,
-      "direction": "DOWN",
-      "answer": "YEARN",
-      "clue": "Long",
-      "explanation": "To yearn is to crave."
-    },
-    {
-      "number": 10,
-      "direction": "ACROSS",
-      "answer": "IMPROVE",
-      "clue": "Get better",
-      "explanation": "To improve is to make better."
-    },
-    {
-      "number": 11,
-      "direction": "DOWN",
-      "answer": "EDGE",
-      "clue": "Rim or border",
-      "explanation": "An edge is the outside limit of something."
-    },
-    {
-      "number": 12,
-      "direction": "ACROSS",
-      "answer": "INEPT",
-      "clue": "Clumsy and unskilled",
-      "explanation": "Inept means lacking skill or ability."
-    },
-    {
-      "number": 13,
-      "direction": "DOWN",
-      "answer": "PLOT",
-      "clue": "Storyline",
-      "explanation": "A plot is a story, a scheme, or a patch of land."
-    },
-    {
-      "number": 14,
-      "direction": "DOWN",
-      "answer": "TEE",
-      "clue": "Golf ball holder",
-      "explanation": "A tee holds a golf ball for the first shot."
-    },
-    {
-      "number": 15,
-      "direction": "ACROSS",
-      "answer": "DILATED",
-      "clue": "Widened, as pupils",
-      "explanation": "Dilated means made wider."
-    },
-    {
-      "number": 16,
-      "direction": "ACROSS",
-      "answer": "STALE",
-      "clue": "No longer fresh, like old bread",
-      "explanation": "Bread that is stale has gone dry and hard."
-    },
-    {
-      "number": 17,
-      "direction": "ACROSS",
-      "answer": "RED",
-      "clue": "Colour of a strawberry",
-      "explanation": "Red is the colour of ripe strawberries."
-    },
-    {
-      "number": 18,
-      "direction": "ACROSS",
-      "answer": "GET",
-      "clue": "Obtain",
-      "explanation": "To get is to receive or acquire."
-    },
-    {
-      "number": 19,
-      "direction": "DOWN",
-      "answer": "EDIBLE",
-      "clue": "Safe to eat",
-      "explanation": "Edible means fit to eat."
-    },
-    {
-      "number": 20,
-      "direction": "ACROSS",
-      "answer": "ROE",
-      "clue": "Fish eggs",
-      "explanation": "Roe is the mass of eggs in a fish."
-    },
-    {
-      "number": 21,
-      "direction": "ACROSS",
-      "answer": "CAN",
-      "clue": "Tin for soup",
-      "explanation": "A can is a sealed metal container."
-    },
-    {
-      "number": 21,
-      "direction": "DOWN",
-      "answer": "CAB",
-      "clue": "Taxi",
-      "explanation": "A cab is a taxi."
-    },
-    {
-      "number": 22,
-      "direction": "ACROSS",
-      "answer": "OBEDIENT",
-      "clue": "Compliant",
-      "explanation": "Obedient means following orders."
-    },
-    {
-      "number": 22,
-      "direction": "DOWN",
-      "answer": "ORNAMENTS",
-      "clue": "Baubles",
-      "explanation": "Ornaments are decorations."
-    },
-    {
-      "number": 23,
-      "direction": "DOWN",
-      "answer": "BEDDER",
-      "clue": "Plant for a flower bed",
-      "explanation": "A bedder is a plant grown in garden beds."
-    },
-    {
-      "number": 24,
       "direction": "DOWN",
       "answer": "EKES",
       "clue": "Scrapes (out)",
       "explanation": "To eke out is to make something last."
     },
     {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "CEDE",
+      "clue": "Surrender, as territory",
+      "explanation": "To cede is to give up."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "COMPLETE",
+      "clue": "Finish",
+      "explanation": "To complete is to end."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "EPITOME",
+      "clue": "Perfect example",
+      "explanation": "The epitome is the embodiment."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ENDED",
+      "clue": "Finished",
+      "explanation": "Ended is the past tense of end."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "UNLIKE",
+      "clue": "Different from",
+      "explanation": "Unlike means not similar."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "OPENS",
+      "clue": "Unlocks",
+      "explanation": "To open is to make something not closed."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "SERE",
+      "clue": "Withered",
+      "explanation": "Sere means dry."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TEARED",
+      "clue": "Welled up",
+      "explanation": "Teared means filled with tears."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "MINDED",
+      "clue": "Inclined",
+      "explanation": "Minded means disposed."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "DAD",
+      "clue": "Father, informally",
+      "explanation": "DAD is an everyday word for father."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "TIES",
+      "clue": "Bonds",
+      "explanation": "Ties are links; also neckwear."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "WIN",
+      "clue": "Come first",
+      "explanation": "To win is to be victorious."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "WOE",
+      "clue": "Sorrow",
+      "explanation": "Woe is great sadness."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "CLOUDED",
+      "clue": "Murky",
+      "explanation": "Clouded means obscured."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "USER",
+      "clue": "Consumer",
+      "explanation": "A user uses something."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "OMEN",
+      "clue": "Sign of things to come",
+      "explanation": "An omen is a sign of good or bad luck to come."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "NINE",
+      "clue": "Square of three",
+      "explanation": "Nine is 9."
+    },
+    {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "ATTIRE",
-      "clue": "Garb",
-      "explanation": "Attire means clothing."
+      "answer": "DEEMS",
+      "clue": "Considers",
+      "explanation": "To deem is to judge."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "DRIVELED",
+      "clue": "Babbled",
+      "explanation": "Driveled means talked nonsense."
     },
     {
       "number": 26,
-      "direction": "DOWN",
-      "answer": "IOTA",
-      "clue": "Smallest amount",
-      "explanation": "An iota is a tiny amount; also a Greek letter."
+      "direction": "ACROSS",
+      "answer": "EERIER",
+      "clue": "More uncanny",
+      "explanation": "Eerier means stranger and spookier."
     },
     {
       "number": 27,
-      "direction": "ACROSS",
-      "answer": "ILK",
-      "clue": "Kind or type",
-      "explanation": "Ilk means sort, as in \"people of that ilk\"."
+      "direction": "DOWN",
+      "answer": "EARLIER",
+      "clue": "Before",
+      "explanation": "Earlier means sooner."
     },
     {
       "number": 28,
       "direction": "ACROSS",
-      "answer": "BEYOND",
-      "clue": "Further than",
-      "explanation": "Beyond means on the far side of."
+      "answer": "TEETHE",
+      "clue": "Get first molars",
+      "explanation": "To teethe is to grow first teeth."
     },
     {
       "number": 29,
-      "direction": "ACROSS",
-      "answer": "BLEARY",
-      "clue": "Unfocused, as eyes after waking",
-      "explanation": "Bleary eyes are blurry and tired."
+      "direction": "DOWN",
+      "answer": "TOOLBAR",
+      "clue": "Row of icons",
+      "explanation": "A toolbar holds buttons."
     },
     {
       "number": 30,
       "direction": "DOWN",
-      "answer": "ASSURES",
-      "clue": "Promises",
-      "explanation": "To assure is to tell someone confidently."
+      "answer": "HAULERS",
+      "clue": "Truckers",
+      "explanation": "Haulers move goods."
     },
     {
       "number": 31,
       "direction": "DOWN",
-      "answer": "REAGENT",
-      "clue": "Lab test substance",
-      "explanation": "A reagent is used to cause a chemical reaction."
-    },
-    {
-      "number": 32,
-      "direction": "DOWN",
-      "answer": "YET",
-      "clue": "So far",
-      "explanation": "Yet means up until now."
-    },
-    {
-      "number": 33,
-      "direction": "ACROSS",
-      "answer": "TAD",
-      "clue": "Small amount",
-      "explanation": "A tad means a little bit."
-    },
-    {
-      "number": 34,
-      "direction": "ACROSS",
-      "answer": "LESSEE",
-      "clue": "Tenant",
-      "explanation": "A lessee is someone who holds a lease."
-    },
-    {
-      "number": 35,
-      "direction": "ACROSS",
-      "answer": "DIAMETER",
-      "clue": "Line through a circle's centre",
-      "explanation": "The diameter is twice the radius."
-    },
-    {
-      "number": 35,
-      "direction": "DOWN",
-      "answer": "DIRE",
-      "clue": "Dreadful",
-      "explanation": "Dire means extremely serious."
-    },
-    {
-      "number": 36,
-      "direction": "DOWN",
-      "answer": "IRONY",
-      "clue": "Opposite of what you'd expect",
-      "explanation": "Irony is when the outcome is the opposite of what was intended."
-    },
-    {
-      "number": 37,
-      "direction": "DOWN",
-      "answer": "TRAP",
-      "clue": "Snare",
-      "explanation": "A trap catches."
-    },
-    {
-      "number": 38,
-      "direction": "ACROSS",
-      "answer": "SAT",
-      "clue": "Took a seat",
-      "explanation": "SAT is the past tense of 'sit'."
-    },
-    {
-      "number": 39,
-      "direction": "ACROSS",
-      "answer": "AIR",
-      "clue": "What we breathe",
-      "explanation": "Air is the mixture of gases around the Earth."
-    },
-    {
-      "number": 39,
-      "direction": "DOWN",
-      "answer": "ACT",
-      "clue": "Part of a play",
-      "explanation": "A play is divided into acts; to act is also to perform."
-    },
-    {
-      "number": 40,
-      "direction": "ACROSS",
       "answer": "ERR",
       "clue": "Make a mistake",
       "explanation": "\"To err is human\": to err means to be wrong."
     },
     {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "NAIVE",
+      "clue": "Innocent and trusting",
+      "explanation": "Naive means lacking experience."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "VET",
+      "clue": "Check out",
+      "explanation": "To vet is to examine; a vet treats animals."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "ROAR",
+      "clue": "Lion's sound",
+      "explanation": "A roar is a loud, deep sound, like a lion's."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "OBSERVE",
+      "clue": "Watch",
+      "explanation": "To observe is to notice."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "BEET",
+      "clue": "Red root",
+      "explanation": "A beet is beetroot."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "SIREN",
+      "clue": "Alarm",
+      "explanation": "A siren is a warning sound; also a temptress."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "OUR",
+      "clue": "Belonging to us",
+      "explanation": "OUR means belonging to us."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "LEI",
+      "clue": "Hawaiian garland",
+      "explanation": "A lei is a flower necklace."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    },
+    {
       "number": 41,
       "direction": "ACROSS",
-      "answer": "MUG",
-      "clue": "Hot drink holder",
-      "explanation": "A mug is a large cup with a handle."
+      "answer": "TALL",
+      "clue": "Lofty",
+      "explanation": "Tall means high."
     },
     {
       "number": 41,
       "direction": "DOWN",
-      "answer": "MICA",
-      "clue": "Shiny mineral in flakes",
-      "explanation": "Mica splits into thin, shiny sheets."
+      "answer": "TAPE",
+      "clue": "Sticky strip",
+      "explanation": "Tape sticks things together."
     },
     {
       "number": 42,
-      "direction": "ACROSS",
-      "answer": "CROWN",
-      "clue": "King's headwear",
-      "explanation": "A crown is worn by a monarch."
+      "direction": "DOWN",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
     },
     {
       "number": 43,
-      "direction": "DOWN",
-      "answer": "WEE",
-      "clue": "Tiny, in Scotland",
-      "explanation": "Wee means small."
+      "direction": "ACROSS",
+      "answer": "DERAIL",
+      "clue": "Disrupt",
+      "explanation": "To derail is to throw off track."
     },
     {
       "number": 44,
+      "direction": "DOWN",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 45,
       "direction": "ACROSS",
-      "answer": "ASPIRES",
-      "clue": "Has ambitions",
-      "explanation": "To aspire is to aim to achieve something."
+      "answer": "BARBED",
+      "clue": "Cutting",
+      "explanation": "Barbed means spiky, or hurtful."
     },
     {
       "number": 45,
       "direction": "DOWN",
-      "answer": "SET",
-      "clue": "Put down",
-      "explanation": "To set is to place something somewhere."
+      "answer": "BAH",
+      "clue": "\"Humbug!\"",
+      "explanation": "Bah expresses scorn."
     },
     {
       "number": 46,
       "direction": "DOWN",
-      "answer": "PRO",
-      "clue": "Expert",
-      "explanation": "A pro is a professional."
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
     },
     {
       "number": 47,
-      "direction": "DOWN",
-      "answer": "STY",
-      "clue": "Pig pen",
-      "explanation": "A sty houses pigs."
+      "direction": "ACROSS",
+      "answer": "TEPEE",
+      "clue": "Conical tent",
+      "explanation": "A tepee is a Native American tent."
     },
     {
       "number": 48,
       "direction": "ACROSS",
-      "answer": "TENET",
-      "clue": "Principle",
-      "explanation": "A tenet is a core belief."
+      "answer": "APIARY",
+      "clue": "Beehive collection",
+      "explanation": "An apiary keeps bees."
     },
     {
       "number": 49,
       "direction": "ACROSS",
-      "answer": "PERCENT",
-      "clue": "Per hundred",
-      "explanation": "Percent means out of a hundred."
+      "answer": "NERD",
+      "clue": "Geek",
+      "explanation": "A nerd is an enthusiast."
     },
     {
       "number": 50,
       "direction": "ACROSS",
-      "answer": "YES",
-      "clue": "Opposite of no",
-      "explanation": "Yes means agreement."
-    },
-    {
-      "number": 51,
-      "direction": "ACROSS",
-      "answer": "TOASTY",
-      "clue": "Cosy and warm",
-      "explanation": "Toasty means pleasantly warm."
+      "answer": "HEARSE",
+      "clue": "Funeral vehicle",
+      "explanation": "A hearse carries a coffin."
     }
   ]
 }

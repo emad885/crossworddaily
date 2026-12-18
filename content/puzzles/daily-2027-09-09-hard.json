@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-09-hard",
+  "title": "Hard · Thursday 9 September 2027",
+  "date": "2027-09-09",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ACTS##GUIDE",
+    "IMPART#LONGER",
+    "DEARER#OBTUSE",
+    "EAR#AIMS#OAT#",
+    "ANT#SPAS##NIP",
+    "###SUES#PLANE",
+    "REGARD#ERASER",
+    "EVADE#APEX###",
+    "DAM##EDIT#AHA",
+    "#SET#LOST#SEW",
+    "PITONS#OILIER",
+    "AVENUE#DEADLY",
+    "RESET##EDGE##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "APART",
+      "clue": "Separated",
+      "explanation": "Apart means separated by distance or time."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a road vehicle."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TREASURE",
+      "clue": "Riches",
+      "explanation": "Treasure is valuables."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "STRIPED",
+      "clue": "Banded",
+      "explanation": "Striped means having stripes."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "GUIDE",
+      "clue": "Lead",
+      "explanation": "To guide is to show the way."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GOB",
+      "clue": "Lump, or mouth (slang)",
+      "explanation": "A gob is a lump of something; it is also slang for mouth."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "UNTO",
+      "clue": "\"Do ___ others...\"",
+      "explanation": "Unto is an old word for \"to\"."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "IGUANAS",
+      "clue": "Big lizards",
+      "explanation": "Iguanas are tropical reptiles."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "DESTINE",
+      "clue": "Fate",
+      "explanation": "To destine is to preordain."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "IMPART",
+      "clue": "Convey",
+      "explanation": "To impart is to pass on."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "MEAN",
+      "clue": "Stingy",
+      "explanation": "Mean means miserly, or average."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "LONGER",
+      "clue": "Lengthier",
+      "explanation": "Longer means more long."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "LOSS",
+      "clue": "Defeat",
+      "explanation": "A loss is a deficit."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "DEARER",
+      "clue": "Pricier",
+      "explanation": "Dearer means more expensive."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "OBTUSE",
+      "clue": "Slow-witted",
+      "explanation": "Obtuse means dense; also an angle over 90."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "EAR",
+      "clue": "Hearing organ",
+      "explanation": "You hear with your ears."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "AIMS",
+      "clue": "Points, as a camera",
+      "explanation": "To aim is to direct at a target."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "MAS",
+      "clue": "Mums, informally",
+      "explanation": "Mas is the plural of ma."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "OAT",
+      "clue": "Porridge grain",
+      "explanation": "Oats are used for porridge."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ANT",
+      "clue": "Picnic pest",
+      "explanation": "Ants are small insects that often find picnics."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "SPAS",
+      "clue": "Health resorts",
+      "explanation": "Spas offer relaxing treatments."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "NIP",
+      "clue": "Pinch",
+      "explanation": "A nip is a small bite or a little sip."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "SUES",
+      "clue": "Takes to court",
+      "explanation": "To sue is to take legal action."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "SAD",
+      "clue": "Blue",
+      "explanation": "Sad means unhappy."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "PLANE",
+      "clue": "Jet, for example",
+      "explanation": "A plane is a flying vehicle with wings."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "PRETTIED",
+      "clue": "Spruced (up)",
+      "explanation": "Prettied up means decorated."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "LAX",
+      "clue": "Slack",
+      "explanation": "Lax means careless."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "REGARD",
+      "clue": "Look upon",
+      "explanation": "To regard is to consider."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "EVASIVE",
+      "clue": "Shifty",
+      "explanation": "Evasive means avoiding directness."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "GAMETES",
+      "clue": "Reproductive cells",
+      "explanation": "Gametes are reproductive cells."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ERASER",
+      "clue": "Pencil's partner",
+      "explanation": "An eraser rubs out pencil marks."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "EPISODE",
+      "clue": "Instalment",
+      "explanation": "An episode is part of a series."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "EVADE",
+      "clue": "Dodge",
+      "explanation": "To evade is to escape or avoid."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "APEX",
+      "clue": "Pinnacle",
+      "explanation": "The apex is the very top."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "DAM",
+      "clue": "Beaver's barrier",
+      "explanation": "A dam holds back water."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "EDIT",
+      "clue": "Cut, perhaps",
+      "explanation": "To edit is to revise."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "ASIDE",
+      "clue": "Remark to the audience",
+      "explanation": "An aside is a comment not meant for everyone."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "HEEL",
+      "clue": "Back of the foot",
+      "explanation": "The heel is the back of the foot."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "AWRY",
+      "clue": "Amiss",
+      "explanation": "Awry means wrong or off course."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "TONE",
+      "clue": "Pitch or mood",
+      "explanation": "Tone is the quality of a sound or attitude."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "LOST",
+      "clue": "Can't find the way",
+      "explanation": "Lost means unable to find your way."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "SEW",
+      "clue": "Stitch",
+      "explanation": "To sew is to join fabric with a needle and thread."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "PITONS",
+      "clue": "Climbing spikes",
+      "explanation": "Pitons anchor ropes."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "PAR",
+      "clue": "Golf standard",
+      "explanation": "Par is the expected number of strokes for a golf hole."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "NUT",
+      "clue": "Squirrel's snack",
+      "explanation": "A nut is a hard-shelled seed; also a bolt's partner."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "OILIER",
+      "clue": "Greasier",
+      "explanation": "Oilier means more oily."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "LAG",
+      "clue": "Fall behind",
+      "explanation": "To lag is to fall behind; jet lag is tiredness after a flight."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "AVENUE",
+      "clue": "Boulevard",
+      "explanation": "An avenue is a wide street."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "DEADLY",
+      "clue": "Lethal",
+      "explanation": "Deadly means fatal."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "RESET",
+      "clue": "Restart",
+      "explanation": "To reset is to set again."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    }
+  ]
+}

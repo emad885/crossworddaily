@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-21-easy",
+  "title": "Easy · Sunday 21 November 2027",
+  "date": "2027-11-21",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BIT#",
+    "TAMER",
+    "INANE",
+    "PAGED",
+    "#LET#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BIT",
+      "clue": "Small piece",
+      "explanation": "A bit is a little."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BANAL",
+      "clue": "Dull and unoriginal",
+      "explanation": "Banal means boring because it is too ordinary."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IMAGE",
+      "clue": "Picture",
+      "explanation": "An image is a picture or likeness."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TENET",
+      "clue": "Principle",
+      "explanation": "A tenet is a belief."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "TAMER",
+      "clue": "Lion handler",
+      "explanation": "A tamer trains animals."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TIP",
+      "clue": "Hint",
+      "explanation": "A tip is advice, or a gratuity."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "INANE",
+      "clue": "Silly",
+      "explanation": "Inane means pointless."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PAGED",
+      "clue": "Called",
+      "explanation": "Paged means summoned."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    }
+  ]
+}

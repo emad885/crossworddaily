@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-30-easy",
+  "title": "Easy · Thursday 30 September 2027",
+  "date": "2027-09-30",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##BID",
+    "SHINE",
+    "PASTA",
+    "ALOOF",
+    "NON##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BID",
+      "clue": "Offer at an auction",
+      "explanation": "A bid is an offer of a price."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BISON",
+      "clue": "Buffalo",
+      "explanation": "A bison is a large wild ox."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DEAF",
+      "clue": "Unable to hear",
+      "explanation": "Deaf means without hearing."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SHINE",
+      "clue": "Gleam",
+      "explanation": "To shine is to glow."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SPAN",
+      "clue": "Length from end to end",
+      "explanation": "A span is the full extent of something, like a bridge."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HALO",
+      "clue": "Angel's ring",
+      "explanation": "A halo is a ring of light."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "PASTA",
+      "clue": "Spaghetti, e.g.",
+      "explanation": "Pasta is Italian noodles."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ALOOF",
+      "clue": "Cool and distant",
+      "explanation": "Aloof means unfriendly and reserved."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "NON",
+      "clue": "Not, as a prefix",
+      "explanation": "Non means not."
+    }
+  ]
+}

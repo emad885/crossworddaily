@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-30-hard",
+  "title": "Hard · Thursday 30 September 2027",
+  "date": "2027-09-30",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "BED#AMUSE#AID",
+    "UNREFINED#GNU",
+    "STARTLING#ASK",
+    "BIKE##ODE#TIE",
+    "ORE#SON#SHEDS",
+    "YES#HIS##USE#",
+    "###EEL#ASH###",
+    "#TEA##ACE#OHS",
+    "TINTS#ETA#PET",
+    "AND#ERR##HERO",
+    "SKI#ROISTERER",
+    "TEN#EVAPORATE",
+    "ERG#RELAY#SOD"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BUSBOY",
+      "clue": "Table clearer",
+      "explanation": "A busboy clears dishes."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ENTIRE",
+      "clue": "Whole",
+      "explanation": "Entire means complete."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DRAKES",
+      "clue": "Male ducks",
+      "explanation": "Drakes are ducks."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AMUSE",
+      "clue": "Make laugh",
+      "explanation": "To amuse is to entertain."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "AFT",
+      "clue": "Towards the back of a boat",
+      "explanation": "Aft means at the stern."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "MIL",
+      "clue": "Thousandth of an inch",
+      "explanation": "A mil is a small unit."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "UNIONS",
+      "clue": "Labour groups",
+      "explanation": "Unions represent workers."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SEND",
+      "clue": "Dispatch",
+      "explanation": "To send is to cause to go."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "EDGES",
+      "clue": "Borders",
+      "explanation": "Edges are outer limits."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "AID",
+      "clue": "Relief",
+      "explanation": "Aid is help, especially for people in need."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "AGATES",
+      "clue": "Banded gemstones",
+      "explanation": "Agates are stones with coloured bands."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "INSIDE",
+      "clue": "Interior",
+      "explanation": "Inside means within."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "DUKES",
+      "clue": "Noblemen",
+      "explanation": "Dukes are top peers; also fists."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "UNREFINED",
+      "clue": "Crude",
+      "explanation": "Unrefined means raw."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "GNU",
+      "clue": "Wildebeest",
+      "explanation": "A gnu is an African antelope."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "STARTLING",
+      "clue": "Surprising",
+      "explanation": "Startling means shocking."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "BIKE",
+      "clue": "Cycle",
+      "explanation": "A bike has two wheels."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "SON",
+      "clue": "Male child",
+      "explanation": "A son is someone's male child."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "SHEDS",
+      "clue": "Huts",
+      "explanation": "Sheds store tools."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "HUH",
+      "clue": "\"Pardon?\"",
+      "explanation": "Huh expresses confusion or surprise."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His is a possessive."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "TINKER",
+      "clue": "Fiddle",
+      "explanation": "To tinker is to adjust."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ENDING",
+      "clue": "Finale",
+      "explanation": "The ending is the final part."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "AERIAL",
+      "clue": "Antenna",
+      "explanation": "An aerial receives signals; aerial also means from the air."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "OHS",
+      "clue": "Sounds of surprise",
+      "explanation": "Ohs are exclamations."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "OPERAS",
+      "clue": "Puccini works",
+      "explanation": "Operas are sung dramas."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "HERETO",
+      "clue": "To this",
+      "explanation": "Hereto means to this document."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "STORED",
+      "clue": "Kept",
+      "explanation": "Stored means put away."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "TINTS",
+      "clue": "Shades",
+      "explanation": "Tints are hues."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "TASTE",
+      "clue": "Flavour",
+      "explanation": "Taste is the sense of flavour; also style."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "SERER",
+      "clue": "Drier",
+      "explanation": "Serer means more withered."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "PET",
+      "clue": "Hamster or goldfish",
+      "explanation": "A pet is an animal kept for company."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ROVE",
+      "clue": "Wander",
+      "explanation": "To rove is to roam."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "HERO",
+      "clue": "Champion",
+      "explanation": "A hero is admired for bravery."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her is a pronoun."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "SKI",
+      "clue": "Slalom need",
+      "explanation": "A ski glides over snow."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ROISTERER",
+      "clue": "Rowdy reveller",
+      "explanation": "A roisterer is a merrymaker."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "TOY",
+      "clue": "Plaything",
+      "explanation": "A toy is something children play with."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "EVAPORATE",
+      "clue": "Vanish",
+      "explanation": "To evaporate is to turn to vapour."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "RELAY",
+      "clue": "Baton race",
+      "explanation": "In a relay, team members run in turn."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "SOD",
+      "clue": "Turf",
+      "explanation": "Sod is grass with soil attached."
+    }
+  ]
+}

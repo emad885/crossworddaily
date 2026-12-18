@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-19-easy",
+  "title": "Easy · Monday 19 July 2027",
+  "date": "2027-07-19",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ABLE#",
+    "LAIR#",
+    "LIMOS",
+    "#TIDE",
+    "#STEW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ABLE",
+      "clue": "Capable",
+      "explanation": "Able means having the skill to do something."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALL",
+      "clue": "Everything",
+      "explanation": "All means the whole amount."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "BAITS",
+      "clue": "Lures",
+      "explanation": "Baits attract fish."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LIMIT",
+      "clue": "Cap",
+      "explanation": "A limit is a maximum."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ERODE",
+      "clue": "Wear away slowly, like a cliff",
+      "explanation": "To erode is to be gradually worn away by wind or water."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "LAIR",
+      "clue": "Den",
+      "explanation": "A lair is an animal's home."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "LIMOS",
+      "clue": "Stretch cars",
+      "explanation": "Limos are limousines."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SEW",
+      "clue": "Stitch",
+      "explanation": "To sew is to join fabric with a needle and thread."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TIDE",
+      "clue": "Ebb and flow",
+      "explanation": "The tide rises and falls."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "STEW",
+      "clue": "Slow-cooked dish",
+      "explanation": "A stew simmers for hours."
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-11-hard",
+  "title": "Hard · Sunday 11 April 2027",
+  "date": "2027-04-11",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "BEACHES##ADS#",
+    "UMBRELLA#LOCI",
+    "GORILLAS#EGOS",
+    "##IMP#YTTRIUM",
+    "OLDEST#EATER#",
+    "FIGS#WARN####",
+    "FEE#BEFOG#WAR",
+    "####YETI#TILE",
+    "#BLITZ#DARNED",
+    "PIONEER#BIG##",
+    "OKRA#RADIATED",
+    "TERN#STODGIER",
+    "#RYE##STEEPLY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BEACHES",
+      "clue": "Shores",
+      "explanation": "Beaches are sandy coasts."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BUG",
+      "clue": "Annoy",
+      "explanation": "To bug is to irritate."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ABRIDGE",
+      "clue": "Shorten",
+      "explanation": "To abridge is to condense."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "CRIMES",
+      "clue": "Offences",
+      "explanation": "Crimes break laws."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HELPS",
+      "clue": "Assists",
+      "explanation": "To help is to make things easier for someone."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ELL",
+      "clue": "Building wing at a right angle",
+      "explanation": "An ell is an extension at right angles; also an old length."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SLAY",
+      "clue": "Kill a dragon",
+      "explanation": "To slay is to kill, as knights did dragons."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ALERT",
+      "clue": "Wide awake",
+      "explanation": "Alert means watchful; an alert is also a warning."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "DOGIE",
+      "clue": "Stray calf",
+      "explanation": "A dogie is a motherless calf."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SCOUR",
+      "clue": "Scrub",
+      "explanation": "To scour is to clean hard, or search."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "UMBRELLA",
+      "clue": "Brolly",
+      "explanation": "An umbrella keeps rain off."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ASTEROID",
+      "clue": "Space rock",
+      "explanation": "An asteroid orbits the sun."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "LOCI",
+      "clue": "Locations",
+      "explanation": "Loci are places."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "ISM",
+      "clue": "Doctrine",
+      "explanation": "An ism is a belief system."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "GORILLAS",
+      "clue": "Great apes",
+      "explanation": "Gorillas are the largest apes."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "EGOS",
+      "clue": "Self-images",
+      "explanation": "Egos are senses of self."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "IMP",
+      "clue": "Little devil",
+      "explanation": "An imp is a mischievous sprite or child."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "YTTRIUM",
+      "clue": "Element 39",
+      "explanation": "Yttrium is a rare metal."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "TANG",
+      "clue": "Zing",
+      "explanation": "A tang is a sharp taste."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "OLDEST",
+      "clue": "Most senior",
+      "explanation": "Oldest means of the greatest age."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "OFF",
+      "clue": "Not on",
+      "explanation": "Off means not switched on."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "LIE",
+      "clue": "Porky",
+      "explanation": "A lie is an untruth."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "TWEEZERS",
+      "clue": "Pluckers",
+      "explanation": "Tweezers pull hairs."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "EATER",
+      "clue": "Diner",
+      "explanation": "An eater consumes food."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "FIGS",
+      "clue": "Sweet fruits",
+      "explanation": "Figs are soft fruits."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "WARN",
+      "clue": "Caution",
+      "explanation": "To warn is to alert."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "AFT",
+      "clue": "Towards the back of a boat",
+      "explanation": "Aft means at the stern."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "FEE",
+      "clue": "Charge for a service",
+      "explanation": "A fee is a payment for work or entry."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "BEFOG",
+      "clue": "Confuse",
+      "explanation": "To befog is to obscure."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "BYTE",
+      "clue": "Eight bits",
+      "explanation": "A byte is a unit of computer data."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "WAR",
+      "clue": "Conflict",
+      "explanation": "War is armed fighting."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "WINGTIP",
+      "clue": "Brogue-style shoe",
+      "explanation": "A wingtip is a wing's end."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "YETI",
+      "clue": "Abominable Snowman",
+      "explanation": "The yeti is a legendary creature of the Himalayas."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "TILE",
+      "clue": "Roof slate",
+      "explanation": "A tile is a thin covering piece."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "TRIAGE",
+      "clue": "Sorting of patients",
+      "explanation": "Triage decides which patients are treated first."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "BLITZ",
+      "clue": "Onslaught",
+      "explanation": "A blitz is an intense attack."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "BIKER",
+      "clue": "Motorcyclist",
+      "explanation": "A biker rides a bike."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "LORRY",
+      "clue": "Truck",
+      "explanation": "A lorry carries goods."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "INANE",
+      "clue": "Silly",
+      "explanation": "Inane means senseless."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "DARNED",
+      "clue": "Mended, as socks",
+      "explanation": "Darned means repaired with needle and thread."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ABIDE",
+      "clue": "Put up with",
+      "explanation": "To abide something is to tolerate it."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "PIONEER",
+      "clue": "Trailblazer",
+      "explanation": "A pioneer leads the way."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "POT",
+      "clue": "Cooking vessel",
+      "explanation": "A pot is used for cooking."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "RATS",
+      "clue": "Rodents",
+      "explanation": "Rats are large rodents."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "BIG",
+      "clue": "Large",
+      "explanation": "Big means large in size."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "OKRA",
+      "clue": "Gumbo vegetable",
+      "explanation": "Okra is a green pod vegetable."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "RADIATED",
+      "clue": "Gave off",
+      "explanation": "Radiated means spread out from a centre."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "DOT",
+      "clue": "Full stop",
+      "explanation": "A dot is a small round mark."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "TERN",
+      "clue": "Fork-tailed seabird",
+      "explanation": "A tern is a seabird like a gull."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "STODGIER",
+      "clue": "Heavier",
+      "explanation": "Stodgier means more stodgy."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "STEEPLY",
+      "clue": "At a sharp incline",
+      "explanation": "Steeply means rising or falling sharply."
+    }
+  ]
+}

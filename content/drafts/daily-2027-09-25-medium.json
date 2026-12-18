@@ -6,238 +6,238 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#ASK##SIT",
-    "ARCED#TOO",
-    "CRAYONING",
-    "TAP#TOP##",
-    "#YES#RUG#",
-    "##GUY#LEE",
-    "BOOMERANG",
-    "ERA#PATIO",
-    "GET##WEE#"
+    "#ATE#RAM#",
+    "VIED#AREA",
+    "IMAGINING",
+    "ASSET#DUE",
+    "###SEE###",
+    "ERR#MARCH",
+    "BOOKSTORE",
+    "BASE#EVEN",
+    "#DEN#NEW#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ASK",
+      "answer": "ATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ARRAY",
+      "answer": "AIMS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "SCAPEGOAT",
+      "answer": "TEAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "KEY",
+      "answer": "EDGES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "SIT",
+      "answer": "RAM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "STIPULATE",
+      "answer": "RAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ION",
+      "answer": "ARID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "TOG",
+      "answer": "MENU",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "ARCED",
+      "answer": "VIED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "ACT",
+      "answer": "VIA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
-      "direction": "DOWN",
-      "answer": "DOT",
+      "direction": "ACROSS",
+      "answer": "AREA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "ACROSS",
-      "answer": "TOO",
+      "direction": "DOWN",
+      "answer": "AGE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "CRAYONING",
+      "answer": "IMAGINING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "NOR",
+      "answer": "ITEMS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "TAP",
+      "answer": "ASSET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "TOP",
+      "answer": "DUE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "YES",
+      "answer": "SEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "SUM",
+      "answer": "EATEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "RUG",
+      "answer": "ERR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "EBB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "GENIE",
+      "answer": "ROAD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
-      "direction": "ACROSS",
-      "answer": "GUY",
+      "direction": "DOWN",
+      "answer": "ROSE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
-      "direction": "DOWN",
-      "answer": "YEP",
+      "direction": "ACROSS",
+      "answer": "MARCH",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "ACROSS",
-      "answer": "LEE",
+      "direction": "DOWN",
+      "answer": "ROVE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "EGO",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 22,
-      "direction": "ACROSS",
-      "answer": "BOOMERANG",
+      "answer": "CREW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "BEG",
+      "answer": "HEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
-      "direction": "DOWN",
-      "answer": "ORE",
+      "direction": "ACROSS",
+      "answer": "BOOKSTORE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "DOWN",
-      "answer": "RAW",
+      "answer": "KEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "ERA",
+      "answer": "BASE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "PATIO",
+      "answer": "EVEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 27,
       "direction": "ACROSS",
-      "answer": "GET",
+      "answer": "DEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 28,
       "direction": "ACROSS",
-      "answer": "WEE",
+      "answer": "NEW",
       "clue": "",
       "explanation": ""
     }

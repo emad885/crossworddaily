@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-11-medium",
+  "title": "Medium · Monday 11 October 2027",
+  "date": "2027-10-11",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BAD#EGG#",
+    "AURA#PLEA",
+    "GREYHOUND",
+    "ERA#ACTED",
+    "###ASH###",
+    "ROAST#GNU",
+    "ANXIETIES",
+    "MELD#OBOE",
+    "#SEE#PEN#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAD",
+      "clue": "Not good",
+      "explanation": "Bad is the opposite of good."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BURR",
+      "clue": "Prickly seed case",
+      "explanation": "A burr sticks to clothing; also a rolled r sound."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DAY",
+      "clue": "Twenty-four hours",
+      "explanation": "A day is 24 hours."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "EPOCH",
+      "clue": "Era",
+      "explanation": "An epoch is a period."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GLUT",
+      "clue": "Surplus",
+      "explanation": "A glut is too much."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "GENE",
+      "clue": "Unit of heredity",
+      "explanation": "Genes are passed from parents to children and shape traits."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AURA",
+      "clue": "Air about someone",
+      "explanation": "An aura is a distinctive atmosphere."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "GREYHOUND",
+      "clue": "Racing dog",
+      "explanation": "A greyhound is a fast, slender dog."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "HASTE",
+      "clue": "Hurry",
+      "explanation": "Haste is speed."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ACTED",
+      "clue": "Played a role",
+      "explanation": "Acted means performed in a play or film, or took action."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "ASIDE",
+      "clue": "Remark to the audience",
+      "explanation": "An aside is a comment not meant for everyone."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ROAST",
+      "clue": "Sunday dinner",
+      "explanation": "A roast is cooked meat."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "RAM",
+      "clue": "Male sheep",
+      "explanation": "A ram is a male sheep; a female is a ewe."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "ONES",
+      "clue": "Singles",
+      "explanation": "Ones are units."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "AXLE",
+      "clue": "Wheel rod",
+      "explanation": "An axle joins wheels."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "GNU",
+      "clue": "Wildebeest",
+      "explanation": "A gnu is a large African antelope."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "GIBE",
+      "clue": "Taunt",
+      "explanation": "A gibe is a mocking remark."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "NEON",
+      "clue": "Glowing sign gas",
+      "explanation": "Neon gas glows red in signs."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "USE",
+      "clue": "Utilise",
+      "explanation": "To use is to put to a purpose."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ANXIETIES",
+      "clue": "Worries",
+      "explanation": "Anxieties are concerns."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "TOP",
+      "clue": "Highest point",
+      "explanation": "The top is the uppermost part."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "MELD",
+      "clue": "Blend",
+      "explanation": "To meld is to merge."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "OBOE",
+      "clue": "Woodwind with a double reed",
+      "explanation": "The oboe is a woodwind instrument."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "PEN",
+      "clue": "Writing tool",
+      "explanation": "A pen writes in ink."
+    }
+  ]
+}

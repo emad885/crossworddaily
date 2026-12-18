@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-23-easy",
+  "title": "Easy · Tuesday 23 March 2027",
+  "date": "2027-03-23",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##GAP",
+    "SPILL",
+    "TORSO",
+    "ALLOY",
+    "YES##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "GIRLS",
+      "clue": "Young ladies",
+      "explanation": "Girls are female children."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALSO",
+      "clue": "As well",
+      "explanation": "Also means too."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "PLOY",
+      "clue": "Tactic",
+      "explanation": "A ploy is a cunning plan."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SPILL",
+      "clue": "Knock over",
+      "explanation": "To spill is to let liquid run out."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "STAY",
+      "clue": "Remain",
+      "explanation": "To stay is to not leave."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "POLE",
+      "clue": "Long rod",
+      "explanation": "A pole is a long stick; also a point on a globe."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "TORSO",
+      "clue": "Trunk of the body",
+      "explanation": "The torso is the body without limbs."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ALLOY",
+      "clue": "Metal mix like bronze",
+      "explanation": "An alloy is a mixture of metals."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    }
+  ]
+}

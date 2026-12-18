@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-04-hard",
+  "title": "Hard · Thursday 4 March 2027",
+  "date": "2027-03-04",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALIVE###YEAHS",
+    "GAMINE#LAYOUT",
+    "EXPAND#EMERGE",
+    "####OGRES#TEE",
+    "EAR#BEAR#HARD",
+    "TRIAL#WERE###",
+    "AMBLES#DOLLAR",
+    "###ASKS#OPERA",
+    "ISMS#AHEM#DEN",
+    "AHA#STYLI####",
+    "MENACE#SEAWAY",
+    "BEGGAR#ESCAPE",
+    "SPOON###TESTS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALIVE",
+      "clue": "Living, not dead",
+      "explanation": "Something alive is living."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LAX",
+      "clue": "Slack",
+      "explanation": "Lax means careless."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "IMP",
+      "clue": "Little devil",
+      "explanation": "An imp is a mischievous sprite or child."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ENNOBLES",
+      "clue": "Raises to the peerage",
+      "explanation": "To ennoble is to dignify."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "YEAHS",
+      "clue": "Casual agreements",
+      "explanation": "Yeahs are informal yeses."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "YAMS",
+      "clue": "Sweet potatoes",
+      "explanation": "Yams are starchy tubers."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "AORTA",
+      "clue": "Main artery from the heart",
+      "explanation": "The aorta is the body's largest artery, carrying blood from the heart."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "HUGER",
+      "clue": "More enormous",
+      "explanation": "Huger means bigger."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "STEED",
+      "clue": "Horse",
+      "explanation": "A steed is a horse."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "GAMINE",
+      "clue": "Elfin girl",
+      "explanation": "A gamine is a slim mischievous girl."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "LAYOUT",
+      "clue": "Arrangement",
+      "explanation": "A layout is a design."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "LEERED",
+      "clue": "Ogled nastily",
+      "explanation": "Leered means looked suggestively."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "EXPAND",
+      "clue": "Grow",
+      "explanation": "To expand is to increase."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "EMERGE",
+      "clue": "Come into view",
+      "explanation": "To emerge is to come out."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "OGRES",
+      "clue": "Fairy-tale brutes",
+      "explanation": "Ogres are giants that eat people in stories."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "RAW",
+      "clue": "Uncooked",
+      "explanation": "Raw means not cooked."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "EAR",
+      "clue": "Hearing organ",
+      "explanation": "You hear with your ears."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "ARM",
+      "clue": "Branch of a company",
+      "explanation": "An arm is a limb or a division of an organisation."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "RIB",
+      "clue": "Tease",
+      "explanation": "To rib is to tease."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "BEAR",
+      "clue": "Grizzly, for one",
+      "explanation": "A bear is a large furry animal; to bear also means to put up with."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "HARD",
+      "clue": "Like this puzzle!",
+      "explanation": "Hard means difficult."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "HELP",
+      "clue": "Assist",
+      "explanation": "To help is to aid."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "TRIAL",
+      "clue": "Court case",
+      "explanation": "A trial is a court hearing, or a test."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ALAS",
+      "clue": "\"Sadly...\"",
+      "explanation": "Alas expresses sorrow."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "WERE",
+      "clue": "\"If I ___ you...\"",
+      "explanation": "Were is a past form of \"to be\"."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "ROOMIEST",
+      "clue": "Most spacious",
+      "explanation": "Roomiest means having most space."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "AMBLES",
+      "clue": "Strolls",
+      "explanation": "To amble is to walk slowly."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "SKATER",
+      "clue": "Rink user",
+      "explanation": "A skater glides on skates."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "DOLLAR",
+      "clue": "Greenback",
+      "explanation": "The dollar is US currency."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "RAN",
+      "clue": "Sprinted",
+      "explanation": "Ran is the past tense of run."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "ASKS",
+      "clue": "Questions",
+      "explanation": "To ask is to put a question to someone."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "SHY",
+      "clue": "Bashful",
+      "explanation": "Shy means nervous around others."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "OPERA",
+      "clue": "Sung drama",
+      "explanation": "An opera tells a story through music."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ISMS",
+      "clue": "Doctrines",
+      "explanation": "Isms are ideologies."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "IAMBS",
+      "clue": "Feet in poetry",
+      "explanation": "Iambs are unstressed-stressed pairs."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "SHEEP",
+      "clue": "Flock",
+      "explanation": "Sheep give wool."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "MANGO",
+      "clue": "Tropical fruit",
+      "explanation": "A mango is a sweet fruit."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "AHEM",
+      "clue": "Polite throat-clearing",
+      "explanation": "Ahem attracts attention."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "STYLI",
+      "clue": "Pens for tablets",
+      "explanation": "Styli is the plural of stylus."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "SCAN",
+      "clue": "Look over quickly",
+      "explanation": "To scan is to glance through, or to make a digital image."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "MENACE",
+      "clue": "Threat",
+      "explanation": "A menace is a danger."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "SEAWAY",
+      "clue": "Inland shipping route",
+      "explanation": "A seaway is a ship channel."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "WAS",
+      "clue": "Existed",
+      "explanation": "Was is a past form of be."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 51,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "BEGGAR",
+      "clue": "Pauper",
+      "explanation": "A beggar asks for money."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "ESCAPE",
+      "clue": "Break out",
+      "explanation": "To escape is to get free."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "SPOON",
+      "clue": "Ladle's little cousin",
+      "explanation": "A spoon is for eating."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "TESTS",
+      "clue": "Exams",
+      "explanation": "Tests are assessments."
+    }
+  ]
+}

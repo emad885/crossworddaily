@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-22-easy",
+  "title": "Easy · Tuesday 22 June 2027",
+  "date": "2027-06-22",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##CAN",
+    "HELLO",
+    "OCEAN",
+    "PHASE",
+    "EON##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CAN",
+      "clue": "Tin",
+      "explanation": "A can is a metal container."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CLEAN",
+      "clue": "Spotless",
+      "explanation": "Clean means not dirty."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALAS",
+      "clue": "Sadly",
+      "explanation": "Alas expresses sorrow."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NONE",
+      "clue": "Not any",
+      "explanation": "None means not one."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HELLO",
+      "clue": "Hi",
+      "explanation": "Hello is a greeting."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HOPE",
+      "clue": "Wish",
+      "explanation": "Hope is expectation."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ECHO",
+      "clue": "Repeated sound",
+      "explanation": "An echo bounces back."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "OCEAN",
+      "clue": "Atlantic, e.g.",
+      "explanation": "An ocean is a huge sea."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PHASE",
+      "clue": "Stage",
+      "explanation": "A phase is a period."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EON",
+      "clue": "Ages and ages",
+      "explanation": "An eon is a very long time."
+    }
+  ]
+}

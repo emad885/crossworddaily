@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-25-easy",
+  "title": "Easy · Saturday 25 December 2027",
+  "date": "2027-12-25",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BET#",
+    "MIXES",
+    "OCTAL",
+    "BERRY",
+    "#PAS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BET",
+      "clue": "Wager",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BICEP",
+      "clue": "Upper-arm muscle",
+      "explanation": "The bicep (biceps) is the muscle at the front of the upper arm."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EXTRA",
+      "clue": "Additional",
+      "explanation": "Extra means more than usual."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TEARS",
+      "clue": "Drops from eyes",
+      "explanation": "Tears are shed when crying."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "MIXES",
+      "clue": "Blends",
+      "explanation": "To mix is to combine."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MOB",
+      "clue": "Crowd",
+      "explanation": "A mob is a throng."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning",
+      "explanation": "Sly means clever in a sneaky way, like a fox."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "OCTAL",
+      "clue": "Base eight",
+      "explanation": "Octal counts in eights."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BERRY",
+      "clue": "Small fruit",
+      "explanation": "A berry is a soft fruit."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "PAS",
+      "clue": "Ballet step",
+      "explanation": "A pas is a step in ballet, as in pas de deux."
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-28-hard",
+  "title": "Hard · Saturday 28 August 2027",
+  "date": "2027-08-28",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "SESAME#EMAIL#",
+    "METROS#ROLLED",
+    "ORIENT#AMPLER",
+    "GIN#OAT##HERE",
+    "#EGG#BOA#AGES",
+    "###EULOGY#ADS",
+    "##SEMI#REAL##",
+    "ART#PSHAWS###",
+    "MEAL#HER#KEY#",
+    "ALGA##YIP#LIP",
+    "SIGNET#ARTIER",
+    "SEEKER#NEEDLE",
+    "#DRYLY#SPEEDY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "SESAME",
+      "clue": "\"Open ___!\"",
+      "explanation": "Sesame seeds; \"Open sesame\" is a magic password."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "SMOG",
+      "clue": "Polluted haze",
+      "explanation": "Smog is smoky fog."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EERIE",
+      "clue": "Spooky",
+      "explanation": "Eerie means strange and frightening."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "STING",
+      "clue": "Bee's weapon",
+      "explanation": "A sting is a sharp pain, or a con."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "MONO",
+      "clue": "Not stereo",
+      "explanation": "Mono is single-channel sound."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ESTABLISH",
+      "clue": "Found",
+      "explanation": "To establish is to set up."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "EMAIL",
+      "clue": "Inbox message",
+      "explanation": "An email is an electronic message."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "MOM",
+      "clue": "Mum, in America",
+      "explanation": "Mom is the American word for mum."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ALPHA",
+      "clue": "First Greek letter",
+      "explanation": "Alpha is the first letter of the Greek alphabet."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ILLEGAL",
+      "clue": "Unlawful",
+      "explanation": "Illegal means against the law."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "LEERED",
+      "clue": "Ogled nastily",
+      "explanation": "Leered means looked suggestively."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "METROS",
+      "clue": "Subways",
+      "explanation": "Metros are underground railways."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ROLLED",
+      "clue": "Rotated",
+      "explanation": "Rolled means turned over."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "DRESS",
+      "clue": "Frock",
+      "explanation": "A dress is a one-piece garment."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ORIENT",
+      "clue": "Get one's bearings",
+      "explanation": "To orient is to align; the Orient is the East."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "AMPLER",
+      "clue": "More plentiful",
+      "explanation": "Ampler means larger."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "GIN",
+      "clue": "Juniper spirit",
+      "explanation": "Gin is a spirit flavoured with juniper berries."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "OAT",
+      "clue": "Porridge grain",
+      "explanation": "Oats are used for porridge."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "HERE",
+      "clue": "In this place",
+      "explanation": "Here means at this spot."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "BOA",
+      "clue": "Feathery scarf, or a big snake",
+      "explanation": "A boa is a large constricting snake, or a fluffy scarf."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "AGRARIANS",
+      "clue": "Farming advocates",
+      "explanation": "Agrarians support farmers."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "AGES",
+      "clue": "A very long time, informally",
+      "explanation": "\"It took ages\" means it took a very long time."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "EULOGY",
+      "clue": "Tribute",
+      "explanation": "A eulogy praises the dead."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "UMP",
+      "clue": "Referee, informally",
+      "explanation": "Ump is short for umpire."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "YEW",
+      "clue": "Evergreen tree",
+      "explanation": "The yew is an evergreen with red berries."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "SEMI",
+      "clue": "Kind of detached house",
+      "explanation": "A semi is a semi-detached house, or a semi-final."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "STAGGER",
+      "clue": "Lurch",
+      "explanation": "To stagger is to totter; also to spread out."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "REAL",
+      "clue": "Genuine",
+      "explanation": "Real means true."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "AMASS",
+      "clue": "Pile up",
+      "explanation": "To amass is to gather a large quantity."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "RELIED",
+      "clue": "Depended",
+      "explanation": "Relied means trusted."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "PSHAWS",
+      "clue": "Scoffs",
+      "explanation": "Pshaws are expressions of contempt."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "HEY",
+      "clue": "\"Over here!\"",
+      "explanation": "Hey is used to get attention."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "MEAL",
+      "clue": "Repast",
+      "explanation": "A meal is food eaten at one time."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "LANKY",
+      "clue": "Gangly",
+      "explanation": "Lanky means tall and thin."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her is a pronoun."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "KEY",
+      "clue": "Piano part, or lock opener",
+      "explanation": "A key opens locks; pianos have keys."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ELIDE",
+      "clue": "Slur over, as a syllable",
+      "explanation": "To elide is to leave out a sound when speaking."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "YIELD",
+      "clue": "Give way",
+      "explanation": "To yield is to surrender, or the amount produced."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ALGA",
+      "clue": "Pond scum unit",
+      "explanation": "Alga is the singular of algae."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "YIP",
+      "clue": "Small bark",
+      "explanation": "A yip is a high-pitched bark."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "PREP",
+      "clue": "Get ready",
+      "explanation": "To prep is to prepare."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "LIP",
+      "clue": "Cheek",
+      "explanation": "Lip means insolence; also part of the mouth."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "PREY",
+      "clue": "Quarry",
+      "explanation": "Prey is hunted."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "SIGNET",
+      "clue": "Seal ring",
+      "explanation": "A signet ring bears a crest."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ARTIER",
+      "clue": "More pretentious",
+      "explanation": "Artier means more arty."
+    },
+    {
+      "number": 52,
+      "direction": "DOWN",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "SEEKER",
+      "clue": "Searcher",
+      "explanation": "A seeker looks for something."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "NEEDLE",
+      "clue": "Provoke",
+      "explanation": "To needle is to annoy; a needle sews."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "DRYLY",
+      "clue": "Wryly",
+      "explanation": "Dryly means with dry humour."
+    },
+    {
+      "number": 56,
+      "direction": "ACROSS",
+      "answer": "SPEEDY",
+      "clue": "Quick",
+      "explanation": "Speedy means fast."
+    }
+  ]
+}

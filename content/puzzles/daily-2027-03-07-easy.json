@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-07-easy",
+  "title": "Easy · Sunday 7 March 2027",
+  "date": "2027-03-07",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ACTS#",
+    "LOOK#",
+    "LUNAR",
+    "#PATE",
+    "#SLED"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALL",
+      "clue": "Everything",
+      "explanation": "All means the whole amount."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "COUPS",
+      "clue": "Clever successes",
+      "explanation": "Coups are triumphs, or takeovers."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TONAL",
+      "clue": "Of musical tone",
+      "explanation": "Tonal relates to tone."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SKATE",
+      "clue": "Glide on ice",
+      "explanation": "To skate is to glide on blades."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "LOOK",
+      "clue": "Glance",
+      "explanation": "To look is to use your eyes."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "LUNAR",
+      "clue": "Of the moon",
+      "explanation": "Lunar relates to the moon."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "PATE",
+      "clue": "Top of the head",
+      "explanation": "Your pate is the crown of your head."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SLED",
+      "clue": "Snow rider",
+      "explanation": "A sled slides on snow."
+    }
+  ]
+}

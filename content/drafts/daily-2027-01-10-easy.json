@@ -7,10 +7,10 @@
   "author": "Crossword Daily",
   "grid": [
     "#GUN#",
-    "BELOW",
-    "UNTIE",
-    "TERSE",
-    "#SAY#"
+    "PENAL",
+    "ARTSY",
+    "SMITE",
+    "#SLY#"
   ],
   "clues": [
     {
@@ -23,63 +23,63 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "GENES",
+      "answer": "GERMS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ULTRA",
+      "answer": "UNTIL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "NOISY",
+      "answer": "NASTY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "BELOW",
+      "answer": "PENAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "BUT",
+      "answer": "PAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "WEE",
+      "answer": "LYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "ACROSS",
-      "answer": "UNTIE",
+      "answer": "ARTSY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "TERSE",
+      "answer": "SMITE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "SAY",
+      "answer": "SLY",
       "clue": "",
       "explanation": ""
     }

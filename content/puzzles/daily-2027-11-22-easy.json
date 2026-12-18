@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-22-easy",
+  "title": "Easy · Monday 22 November 2027",
+  "date": "2027-11-22",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ANY#",
+    "AVOID",
+    "SABER",
+    "HILLY",
+    "#LED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AVAIL",
+      "clue": "To no ___ (without success)",
+      "explanation": "\"To no avail\" means without any useful result."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NOBLE",
+      "clue": "Aristocratic",
+      "explanation": "Noble means honourable."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YIELD",
+      "clue": "Give way",
+      "explanation": "To yield is to give way; also a harvest."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AVOID",
+      "clue": "Steer clear of",
+      "explanation": "To avoid is to keep away from."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "SABER",
+      "clue": "Sword, in the US",
+      "explanation": "A saber is a curved sword."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "HILLY",
+      "clue": "Undulating",
+      "explanation": "Hilly means with many hills."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "LED",
+      "clue": "Guided",
+      "explanation": "Led is the past of lead."
+    }
+  ]
+}

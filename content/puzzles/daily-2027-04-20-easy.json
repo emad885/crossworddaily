@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-20-easy",
+  "title": "Easy · Tuesday 20 April 2027",
+  "date": "2027-04-20",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "DID##",
+    "ADORN",
+    "BELIE",
+    "SALSA",
+    "##YET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DID",
+      "clue": "Carried out",
+      "explanation": "Did is the past of do."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DABS",
+      "clue": "Light touches",
+      "explanation": "Dabs are pats."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Thought or plan",
+      "explanation": "An idea is a thought or suggestion."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DOLLY",
+      "clue": "Toy figure",
+      "explanation": "A dolly is a doll."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ADORN",
+      "clue": "Decorate",
+      "explanation": "To adorn is to make something prettier with decorations."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RISE",
+      "clue": "Go up",
+      "explanation": "To rise is to ascend."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "NEAT",
+      "clue": "Tidy",
+      "explanation": "Neat means orderly."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BELIE",
+      "clue": "Contradict",
+      "explanation": "To belie is to give a false idea of."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SALSA",
+      "clue": "Spicy dip",
+      "explanation": "Salsa is a sauce of tomatoes and chillies; also a dance."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    }
+  ]
+}

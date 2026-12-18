@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-06-easy",
+  "title": "Easy · Monday 6 December 2027",
+  "date": "2027-12-06",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##BIT",
+    "ASIDE",
+    "CAKES",
+    "TREAT",
+    "SIR##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BIT",
+      "clue": "Small piece",
+      "explanation": "A bit is a little."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BIKER",
+      "clue": "Cyclist",
+      "explanation": "A biker rides a bike."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Thought or plan",
+      "explanation": "An idea is a thought or suggestion."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TEST",
+      "clue": "Exam",
+      "explanation": "A test, like an exam, checks what you know."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ASIDE",
+      "clue": "Remark to the audience",
+      "explanation": "An aside is a comment not meant for everyone."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SARI",
+      "clue": "Indian wrap-around dress",
+      "explanation": "A sari is a long cloth draped as a dress, worn in South Asia."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "CAKES",
+      "clue": "Bakes",
+      "explanation": "Cakes are sweet treats."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TREAT",
+      "clue": "Special snack",
+      "explanation": "A treat is a pleasure."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SIR",
+      "clue": "Knight's title",
+      "explanation": "Sir is a polite address."
+    }
+  ]
+}

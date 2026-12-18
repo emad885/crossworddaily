@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-28-easy",
+  "title": "Easy · Sunday 28 March 2027",
+  "date": "2027-03-28",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "AIR##",
+    "CREPE",
+    "TODAY",
+    "SNIPE",
+    "##DAD"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IRON",
+      "clue": "Metal, or press clothes",
+      "explanation": "Iron is a metal; an iron smooths clothes."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "REDID",
+      "clue": "Did again",
+      "explanation": "Redid is the past of redo."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "CREPE",
+      "clue": "Thin pancake",
+      "explanation": "A crêpe is a thin French pancake."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "PAPA",
+      "clue": "Dad",
+      "explanation": "Papa is a word for father."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EYED",
+      "clue": "Looked at",
+      "explanation": "Eyed means watched."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TODAY",
+      "clue": "This day",
+      "explanation": "Today is the present day."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SNIPE",
+      "clue": "Wading bird",
+      "explanation": "A snipe is a long-billed bird; to snipe is to criticise."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "DAD",
+      "clue": "Father",
+      "explanation": "Dad is an informal word for father."
+    }
+  ]
+}

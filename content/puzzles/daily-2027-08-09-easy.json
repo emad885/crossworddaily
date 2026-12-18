@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-09-easy",
+  "title": "Easy · Monday 9 August 2027",
+  "date": "2027-08-09",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ARM##",
+    "CEASE",
+    "TAXED",
+    "SPEED",
+    "##SPY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARM",
+      "clue": "Limb with an elbow",
+      "explanation": "Your arm joins your shoulder to your hand."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "REAP",
+      "clue": "Harvest",
+      "explanation": "To reap is to gather crops."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MAXES",
+      "clue": "Tops (out)",
+      "explanation": "To max out is to reach the limit."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "CEASE",
+      "clue": "Stop",
+      "explanation": "To cease is to end."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SEEP",
+      "clue": "Leak",
+      "explanation": "To seep is to ooze."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EDDY",
+      "clue": "Little whirlpool",
+      "explanation": "An eddy is a circular current of water."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TAXED",
+      "clue": "Strained",
+      "explanation": "Taxed means burdened."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SPEED",
+      "clue": "Velocity",
+      "explanation": "Speed is how fast."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secrets."
+    }
+  ]
+}

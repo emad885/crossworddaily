@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-27-easy",
+  "title": "Easy · Tuesday 27 April 2027",
+  "date": "2027-04-27",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ATE",
+    "MARIA",
+    "EJECT",
+    "RANKS",
+    "ERA##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had a meal",
+      "explanation": "Ate is the past tense of eat."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARENA",
+      "clue": "Stadium for sports or concerts",
+      "explanation": "An arena is a large enclosed space for events."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TICK",
+      "clue": "Clock sound",
+      "explanation": "A tick is the sound of a clock."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EATS",
+      "clue": "Has a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "MARIA",
+      "clue": "\"West Side Story\" heroine",
+      "explanation": "Maria is the heroine of West Side Story."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MERE",
+      "clue": "Only",
+      "explanation": "Mere means nothing more than."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AJAR",
+      "clue": "Slightly open, like a door",
+      "explanation": "Ajar means a little open."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "EJECT",
+      "clue": "Throw out",
+      "explanation": "To eject is to force out."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "RANKS",
+      "clue": "Levels",
+      "explanation": "Ranks are positions in order."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Age",
+      "explanation": "An era is a period of history."
+    }
+  ]
+}

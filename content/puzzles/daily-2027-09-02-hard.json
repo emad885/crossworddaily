@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-02-hard",
+  "title": "Hard · Thursday 2 September 2027",
+  "date": "2027-09-02",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ANY##ATOP#BRR",
+    "ROENTGENS#ROE",
+    "INTERESTS#OAF",
+    "DEICE#TOTEMS#",
+    "###EBBS##MITT",
+    "###SLY#SPIDER",
+    "OFFSET#ORNERY",
+    "PARADE#LIE###",
+    "TIER##SEEN###",
+    "#LAYOUT#SCALE",
+    "AUK#UNALTERED",
+    "IRE#STRESSING",
+    "RED#TOED##ATE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARID",
+      "clue": "Very dry",
+      "explanation": "Arid means having little or no rain."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NONE",
+      "clue": "Not any",
+      "explanation": "None means not one."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YETI",
+      "clue": "Abominable Snowman",
+      "explanation": "The yeti is a legendary creature of the Himalayas."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ATOP",
+      "clue": "Perched on",
+      "explanation": "Atop means on top of."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TESTS",
+      "clue": "Exams",
+      "explanation": "Tests are assessments."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ONTO",
+      "clue": "Up and on top of",
+      "explanation": "Onto means moving to a position on something."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "PSST",
+      "clue": "\"Over here, quietly!\"",
+      "explanation": "Psst is used to get attention discreetly."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "BRR",
+      "clue": "\"It's freezing!\"",
+      "explanation": "Brr expresses feeling cold."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "BROMIDE",
+      "clue": "Cliché",
+      "explanation": "A bromide is a platitude, or a sedative."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ROASTER",
+      "clue": "Oven tin",
+      "explanation": "A roaster cooks meat; also a chicken."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "REF",
+      "clue": "Match official, for short",
+      "explanation": "A ref is a referee."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ROENTGENS",
+      "clue": "Radiation units",
+      "explanation": "Roentgens measure X-rays."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "NECESSARY",
+      "clue": "Essential",
+      "explanation": "Necessary means needed."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "TREBLED",
+      "clue": "Tripled",
+      "explanation": "Trebled means multiplied by three."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "INTERESTS",
+      "clue": "Hobbies",
+      "explanation": "Interests are things you enjoy; interest is also money earned on savings."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "OAF",
+      "clue": "Clumsy lout",
+      "explanation": "An oaf is a clumsy person."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "DEICE",
+      "clue": "Clear of frost",
+      "explanation": "To deice is to remove ice."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "TOTEMS",
+      "clue": "Emblems",
+      "explanation": "Totems are symbols."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "EMINENCES",
+      "clue": "Cardinals' titles",
+      "explanation": "Eminences are high-ranking people."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "EBBS",
+      "clue": "Recedes",
+      "explanation": "To ebb is to flow back."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "BYTE",
+      "clue": "Eight bits",
+      "explanation": "A byte is a unit of computer data."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "MITT",
+      "clue": "Glove",
+      "explanation": "A mitt is a mitten."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "SPIDER",
+      "clue": "Web spinner",
+      "explanation": "A spider has eight legs."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "SOLE",
+      "clue": "Only",
+      "explanation": "Sole means single; also a fish."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "PRIESTS",
+      "clue": "Clerics",
+      "explanation": "Priests perform rites."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "OFFSET",
+      "clue": "Counterbalance",
+      "explanation": "To offset is to compensate."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "OPT",
+      "clue": "Choose",
+      "explanation": "To opt is to make a choice."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "FAILURE",
+      "clue": "Flop",
+      "explanation": "A failure is an unsuccessful attempt."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "FREAKED",
+      "clue": "Panicked",
+      "explanation": "Freaked means got scared."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ORNERY",
+      "clue": "Cantankerous",
+      "explanation": "Ornery means bad-tempered."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "PARADE",
+      "clue": "Procession",
+      "explanation": "A parade is a march."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "LIE",
+      "clue": "Porky",
+      "explanation": "A lie is an untruth."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "TIER",
+      "clue": "Level",
+      "explanation": "A tier is a row or layer."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SEEN",
+      "clue": "Observed",
+      "explanation": "Seen is the past participle of see."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "STARE",
+      "clue": "Gaze",
+      "explanation": "To stare is to look fixedly."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "LAYOUT",
+      "clue": "Arrangement",
+      "explanation": "A layout is a design."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "OUST",
+      "clue": "Expel",
+      "explanation": "To oust is to drive out."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "UNTO",
+      "clue": "\"Do ___ others...\"",
+      "explanation": "Unto is an old word for \"to\"."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "SCALE",
+      "clue": "Climb",
+      "explanation": "To scale is to ascend; a scale weighs."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "LENT",
+      "clue": "Period before Easter",
+      "explanation": "Lent is forty days of fasting before Easter."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "AUK",
+      "clue": "Diving seabird",
+      "explanation": "The auk is a northern seabird."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "UNALTERED",
+      "clue": "Unchanged",
+      "explanation": "Unaltered means the same."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "STRESSING",
+      "clue": "Emphasising",
+      "explanation": "Stressing means highlighting."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "TOED",
+      "clue": "___ the line (conformed)",
+      "explanation": "To toe the line is to obey the rules."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    }
+  ]
+}

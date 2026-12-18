@@ -6,224 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "ARIA##CAW",
-    "YETI##ORE",
-    "EMERGENCE",
-    "SIR#OAF##",
-    "#TANTRUM#",
-    "##TOT#SOB",
-    "IMITATIVE",
-    "REV##HOED",
-    "EWE##ENDS"
+    "ACT##ADD#",
+    "GARDENIAS",
+    "ORIENTATE",
+    "#EONS#LEE",
+    "###YUM###",
+    "PER#RASH#",
+    "EVIDENCED",
+    "NECESSARY",
+    "#NEW##BEE"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ARIA",
+      "answer": "ACT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "AYES",
+      "answer": "AGO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "REMIT",
+      "answer": "CARE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "ITERATIVE",
+      "answer": "TRIO",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ADD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "AIR",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 5,
-      "direction": "ACROSS",
-      "answer": "CAW",
+      "answer": "ANT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "CONFUSION",
+      "answer": "DIAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "ARC",
+      "answer": "DATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
-      "direction": "DOWN",
-      "answer": "WEE",
+      "direction": "ACROSS",
+      "answer": "GARDENIAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
-      "direction": "ACROSS",
-      "answer": "YETI",
+      "direction": "DOWN",
+      "answer": "DENY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "ACROSS",
-      "answer": "ORE",
+      "direction": "DOWN",
+      "answer": "ENSURES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
-      "direction": "ACROSS",
-      "answer": "EMERGENCE",
+      "direction": "DOWN",
+      "answer": "SEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "DOWN",
-      "answer": "GOTTA",
+      "direction": "ACROSS",
+      "answer": "ORIENTATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
-      "direction": "DOWN",
-      "answer": "EAR",
+      "direction": "ACROSS",
+      "answer": "EONS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "SIR",
+      "answer": "LEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "OAF",
+      "answer": "YUM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
+      "direction": "DOWN",
+      "answer": "MANS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
       "direction": "ACROSS",
-      "answer": "TANTRUM",
+      "answer": "PER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "NOT",
+      "answer": "PEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "MOVED",
+      "answer": "EVEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
-      "direction": "ACROSS",
-      "answer": "TOT",
+      "direction": "DOWN",
+      "answer": "RICE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "ACROSS",
-      "answer": "SOB",
+      "answer": "RASH",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "BEDS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 21,
-      "direction": "ACROSS",
-      "answer": "IMITATIVE",
+      "answer": "SCAB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "IRE",
+      "answer": "HERE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
-      "direction": "DOWN",
-      "answer": "MEW",
+      "direction": "ACROSS",
+      "answer": "EVIDENCED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "DOWN",
-      "answer": "THE",
+      "answer": "DEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
-      "direction": "ACROSS",
-      "answer": "REV",
+      "direction": "DOWN",
+      "answer": "DYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "HOED",
+      "answer": "NECESSARY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "EWE",
+      "answer": "NEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 27,
       "direction": "ACROSS",
-      "answer": "ENDS",
+      "answer": "BEE",
       "clue": "",
       "explanation": ""
     }

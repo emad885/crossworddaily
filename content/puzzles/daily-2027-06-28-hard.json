@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-28-hard",
+  "title": "Hard · Monday 28 June 2027",
+  "date": "2027-06-28",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AIM##SKI##CHI",
+    "SNITCHING#HUM",
+    "INSOLENCE#AMP",
+    "DEEMED#HELLO#",
+    "ERR#ADD##OKRA",
+    "###TRIOS#SEEN",
+    "YETI#NOT#EDDY",
+    "EXAM#GROSS###",
+    "SITE##SUM#TAM",
+    "#STRAW#TIRADE",
+    "ATE#SHOELACES",
+    "HER#HOUSETOPS",
+    "ADS##ART##STY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ASIDE",
+      "clue": "Remark to the audience",
+      "explanation": "An aside is a comment not meant for everyone."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INNER",
+      "clue": "Interior",
+      "explanation": "Inner means inside."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MISER",
+      "clue": "Penny-pincher",
+      "explanation": "A miser hoards money."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SKI",
+      "clue": "Slalom need",
+      "explanation": "A ski glides over snow."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SHEDDING",
+      "clue": "Moulting",
+      "explanation": "Shedding means losing hair or skin."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "KIN",
+      "clue": "Relatives",
+      "explanation": "Kin are family."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "INCH",
+      "clue": "Creep forward",
+      "explanation": "To inch is to move slowly; an inch is about 2.5 cm."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "CHALKED",
+      "clue": "Scored (up)",
+      "explanation": "Chalked up means recorded."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "HUMORED",
+      "clue": "Indulged, in the US",
+      "explanation": "To humor (humour) someone is to go along with them."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "IMP",
+      "clue": "Little devil",
+      "explanation": "An imp is a mischievous sprite or child."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "SNITCHING",
+      "clue": "Telling tales",
+      "explanation": "Snitching means informing."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "TOM",
+      "clue": "Male cat",
+      "explanation": "A tom is a male cat."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "CLEAR",
+      "clue": "Transparent",
+      "explanation": "Clear means see-through."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "HUM",
+      "clue": "Sing with closed lips",
+      "explanation": "To hum is to make a low continuous sound."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "INSOLENCE",
+      "clue": "Cheek",
+      "explanation": "Insolence is rudeness."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "AMP",
+      "clue": "Electric current unit",
+      "explanation": "The amp (ampere) measures current."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "DEEMED",
+      "clue": "Judged",
+      "explanation": "Deemed means considered."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "HELLO",
+      "clue": "Greeting",
+      "explanation": "Hello is a greeting."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "LOSES",
+      "clue": "Mislays",
+      "explanation": "To lose is to misplace."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "DOORS",
+      "clue": "Entrances",
+      "explanation": "Doors open."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "OKRA",
+      "clue": "Gumbo vegetable",
+      "explanation": "Okra is a green pod vegetable."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "TRIOS",
+      "clue": "Threesomes",
+      "explanation": "Trios are groups of three."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "TIMER",
+      "clue": "Egg ___",
+      "explanation": "A timer counts down time."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "STOUTEST",
+      "clue": "Sturdiest",
+      "explanation": "Stoutest means strongest."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "SEEN",
+      "clue": "Observed",
+      "explanation": "Seen is the past participle of see."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "YETI",
+      "clue": "Abominable Snowman",
+      "explanation": "The yeti is a legendary creature of the Himalayas."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "EXISTED",
+      "clue": "Lived",
+      "explanation": "Existed means was."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "TATTERS",
+      "clue": "Shreds",
+      "explanation": "Tatters are rags."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "NOT",
+      "clue": "Negative word",
+      "explanation": "Not makes a statement negative."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "EDDY",
+      "clue": "Little whirlpool",
+      "explanation": "An eddy is a circular current of water."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "EXAM",
+      "clue": "Test",
+      "explanation": "An exam is a formal test of knowledge."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "GROSS",
+      "clue": "Total before tax",
+      "explanation": "Gross means overall."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "SMILE",
+      "clue": "Beam",
+      "explanation": "A smile shows happiness."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "SITE",
+      "clue": "Location",
+      "explanation": "A site is a place."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "SUM",
+      "clue": "Total",
+      "explanation": "A sum is the result of adding."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "TAM",
+      "clue": "Scottish cap",
+      "explanation": "A tam is a tam-o'-shanter."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "TACOS",
+      "clue": "Mexican shells",
+      "explanation": "Tacos are filled tortillas."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ADEPT",
+      "clue": "Skilled",
+      "explanation": "Adept means expert."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "MESSY",
+      "clue": "Untidy",
+      "explanation": "Messy means disordered."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "STRAW",
+      "clue": "Drinking tube",
+      "explanation": "A straw is a tube for sipping drinks."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "WHOA",
+      "clue": "\"Stop!\"",
+      "explanation": "Whoa halts a horse."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "TIRADE",
+      "clue": "Rant",
+      "explanation": "A tirade is an angry speech."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "RAT",
+      "clue": "Rodent",
+      "explanation": "A rat is a large rodent."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "SHOELACES",
+      "clue": "Ties for trainers",
+      "explanation": "Shoelaces fasten shoes."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "OUR",
+      "clue": "Belonging to us",
+      "explanation": "OUR means belonging to us."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her is a pronoun."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "HOUSETOPS",
+      "clue": "Roofs",
+      "explanation": "Housetops are rooftops."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    }
+  ]
+}

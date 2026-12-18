@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-30-easy",
+  "title": "Easy · Wednesday 30 June 2027",
+  "date": "2027-06-30",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BET#",
+    "TONAL",
+    "EXTRA",
+    "NEEDY",
+    "#DRY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BET",
+      "clue": "Wager",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BOXED",
+      "clue": "Packed",
+      "explanation": "Boxed means put in a box."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ENTER",
+      "clue": "Go in",
+      "explanation": "To enter is to come or go into a place."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TARDY",
+      "clue": "Late",
+      "explanation": "Tardy means delayed."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "TONAL",
+      "clue": "Of musical tone",
+      "explanation": "Tonal relates to tone."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TEN",
+      "clue": "Number of fingers",
+      "explanation": "Most people have ten fingers."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LAY",
+      "clue": "Put down",
+      "explanation": "To lay is to place."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "EXTRA",
+      "clue": "Additional",
+      "explanation": "Extra means more than usual."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "NEEDY",
+      "clue": "Poor",
+      "explanation": "Needy means lacking money or care."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    }
+  ]
+}

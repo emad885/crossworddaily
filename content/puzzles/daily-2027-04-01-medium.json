@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-01-medium",
+  "title": "Medium · Thursday 1 April 2027",
+  "date": "2027-04-01",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#DUE##MOO",
+    "DISREGARD",
+    "ENERGIZED",
+    "WED#ONES#",
+    "###ITS###",
+    "#MINI#ADS",
+    "BOOTSTRAP",
+    "OPTOMETRY",
+    "PEA##ASK#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DUE",
+      "clue": "Owed",
+      "explanation": "Due means owed or expected at a certain time."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DINE",
+      "clue": "Have dinner",
+      "explanation": "To dine is to eat a meal, especially dinner."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "USED",
+      "clue": "Secondhand",
+      "explanation": "Used means owned before."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "MOO",
+      "clue": "Cow's call",
+      "explanation": "A moo is the sound a cow makes."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MAZE",
+      "clue": "Labyrinth",
+      "explanation": "A maze is a puzzle of paths."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ORES",
+      "clue": "Mined rocks",
+      "explanation": "Ores contain metals."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DISREGARD",
+      "clue": "Ignore",
+      "explanation": "To disregard is to pay no attention."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DEW",
+      "clue": "Morning moisture on grass",
+      "explanation": "Dew is water droplets that form on cool surfaces overnight."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "EGOTISM",
+      "clue": "Vanity",
+      "explanation": "Egotism is self-importance."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "GINS",
+      "clue": "Cotton machines",
+      "explanation": "Gins separate cotton seeds; gin is also a spirit."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "ENERGIZED",
+      "clue": "Pepped up",
+      "explanation": "Energized means invigorated."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "WED",
+      "clue": "Marry",
+      "explanation": "To wed is to marry."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ONES",
+      "clue": "Singles",
+      "explanation": "Ones are units."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "MINI",
+      "clue": "Short skirt",
+      "explanation": "A mini is a miniskirt, or a small car."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "MOPE",
+      "clue": "Sulk",
+      "explanation": "To mope is to be listless and sad."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "IOTA",
+      "clue": "Tiny bit",
+      "explanation": "An iota is a very small amount."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "ARTS",
+      "clue": "Humanities",
+      "explanation": "The arts include painting and music."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "DARK",
+      "clue": "Unlit",
+      "explanation": "Dark means without light."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secret information."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "BOOTSTRAP",
+      "clue": "Self-starting process",
+      "explanation": "To bootstrap is to start with little help."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "BOP",
+      "clue": "Bebop",
+      "explanation": "Bop is a jazz style; also a light hit."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "OPTOMETRY",
+      "clue": "Eye-testing profession",
+      "explanation": "Optometry is examining eyes."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    }
+  ]
+}

@@ -4,10 +4,10 @@
 
 ```
 █ A L L █
-G L O A T
-A T O N E
-P E N C E
-█ R Y E █
+P L A I N
+L I N G O
+Y A C H T
+█ S E T █
 ```
 
 ## Across
@@ -15,17 +15,17 @@ P E N C E
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
 | 1 | ALL | Everything | All means the whole amount. |
-| 4 | GLOAT | Show smug delight | To gloat is to take pleasure in someone else's misfortune. |
-| 6 | ATONE | Make up for a wrong | To atone is to make amends for something you did wrong. |
-| 7 | PENCE | Small British coins | Pence is the plural of penny. |
-| 8 | RYE | Grain for dark bread | Rye is a cereal grain used in bread and whisky. |
+| 4 | PLAIN | Simple | Plain means simple, with no decoration. |
+| 6 | LINGO | Jargon | Lingo is informal for a language or special vocabulary. |
+| 7 | YACHT | Sailing boat for pleasure | A yacht is a boat used for racing or leisure. |
+| 8 | SET | Put down | To set is to place something somewhere. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | ALTER | Change | To alter is to change something, like the fit of clothes. |
-| 2 | LOONY | Crazy, informally | Loony means crazy or silly. |
-| 3 | LANCE | Knight's long spear | A lance is a long spear used by knights on horseback. |
-| 4 | GAP | Space between two things | A gap is an opening or break. |
-| 5 | TEE | Golf ball holder | A tee holds a golf ball for the first shot. |
+| 1 | ALIAS | False name | An alias is a name someone uses instead of their own. |
+| 2 | LANCE | Knight's long spear | A lance is a long spear used by knights on horseback. |
+| 3 | LIGHT | Not heavy | Light means not heavy; it also means brightness. |
+| 4 | PLY | Layer of tissue or wood | Ply is a layer; three-ply tissue has three layers. |
+| 5 | NOT | Word of refusal | Not makes a statement negative. |

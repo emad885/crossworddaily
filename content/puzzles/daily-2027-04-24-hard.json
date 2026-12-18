@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-24-hard",
+  "title": "Hard · Saturday 24 April 2027",
+  "date": "2027-04-24",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ANGLE#ADD#EYE",
+    "PURER#SIR#PAR",
+    "ORATE#LOOPING",
+    "STY##WEDLOCK#",
+    "TUN##HEELS###",
+    "ARE#POP#ESTER",
+    "TESTS###SERVE",
+    "ESSAY#PUT#OIL",
+    "###SCRAP##ODE",
+    "#GATHERS##PEA",
+    "RECEIVE#SKINS",
+    "ANT#NUN#HENCE",
+    "YES#GET#EGGED"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ANGLE",
+      "clue": "Corner measured in degrees",
+      "explanation": "An angle is the space between two meeting lines."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "APOSTATE",
+      "clue": "One who abandons a faith",
+      "explanation": "An apostate renounces their beliefs."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NURTURES",
+      "clue": "Fosters",
+      "explanation": "To nurture is to care for."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "GRAYNESS",
+      "clue": "Dullness",
+      "explanation": "Grayness is being grey."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ASLEEP",
+      "clue": "Out like a light",
+      "explanation": "Asleep means sleeping."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DIODE",
+      "clue": "Current valve",
+      "explanation": "A diode lets current flow one way."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "DROLLEST",
+      "clue": "Wryest",
+      "explanation": "Drollest means most amusingly dry."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "EPIC",
+      "clue": "Heroic poem",
+      "explanation": "An epic is a long story of heroic deeds."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "YANK",
+      "clue": "Tug",
+      "explanation": "To yank is to pull sharply."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "PURER",
+      "clue": "Cleaner",
+      "explanation": "Purer means more pure."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "SIR",
+      "clue": "Knight's title",
+      "explanation": "Sir is the title of a knight."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "PAR",
+      "clue": "Golf standard",
+      "explanation": "Par is the expected number of strokes for a golf hole."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ORATE",
+      "clue": "Speechify",
+      "explanation": "To orate is to give a formal speech."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "LOOPING",
+      "clue": "Circling",
+      "explanation": "Looping means making loops."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "POSSE",
+      "clue": "Gang",
+      "explanation": "A posse is a group."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "WEDLOCK",
+      "clue": "Matrimony",
+      "explanation": "Wedlock is marriage."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "WHO",
+      "clue": "Which person?",
+      "explanation": "Who asks about a person."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "TUN",
+      "clue": "Large cask",
+      "explanation": "A tun is a barrel."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "HEELS",
+      "clue": "Backs of the feet",
+      "explanation": "Heels are the back parts of your feet, or raised shoe backs."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "POP",
+      "clue": "Fizzy drink, or burst",
+      "explanation": "Pop is a soft drink, a music style, or a burst."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "PSYCHING",
+      "clue": "Rousing (oneself)",
+      "explanation": "Psyching up means getting ready mentally."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ESTER",
+      "clue": "Fruity-smelling compound",
+      "explanation": "An ester is a chemical compound, often with a fruity smell."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "TROOPING",
+      "clue": "___ the Colour",
+      "explanation": "Trooping means marching."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "EVIDENCE",
+      "clue": "Proof",
+      "explanation": "Evidence supports a claim."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "RELEASED",
+      "clue": "Let out",
+      "explanation": "Released means freed."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "TESTS",
+      "clue": "Exams",
+      "explanation": "Tests are assessments."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "TASTE",
+      "clue": "Flavour",
+      "explanation": "Taste is the sense of flavour; also style."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "SERVE",
+      "clue": "Start a tennis point",
+      "explanation": "Every point in tennis starts with a serve."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ESSAY",
+      "clue": "Attempt, or composition",
+      "explanation": "An essay is a short piece of writing; to essay is to try."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "PUT",
+      "clue": "Placed",
+      "explanation": "Put means placed."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "PARENT",
+      "clue": "Mum or dad",
+      "explanation": "A parent raises a child."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "UPS",
+      "clue": "Highs",
+      "explanation": "Ups and downs are good times and bad times."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "SCRAP",
+      "clue": "Fight",
+      "explanation": "A scrap is a fight, or a fragment."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "REVUE",
+      "clue": "Variety show",
+      "explanation": "A revue is a show of sketches and songs."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "GATHERS",
+      "clue": "Collects",
+      "explanation": "To gather is to assemble."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "GENE",
+      "clue": "Unit of heredity",
+      "explanation": "Genes are passed from parents to children and shape traits."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "RECEIVE",
+      "clue": "Get",
+      "explanation": "To receive is to be given."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "RAY",
+      "clue": "Beam of light",
+      "explanation": "A ray is a narrow line of light; it is also a flat fish."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "SKINS",
+      "clue": "Peels",
+      "explanation": "Skins are outer layers."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "KEG",
+      "clue": "Beer barrel",
+      "explanation": "A keg is a small barrel."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "ANT",
+      "clue": "Picnic pest",
+      "explanation": "Ants are small insects that often find picnics."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "NUN",
+      "clue": "Convent resident",
+      "explanation": "A nun is a member of a religious order of women."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "HENCE",
+      "clue": "Therefore",
+      "explanation": "Hence means for this reason."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "GET",
+      "clue": "Obtain",
+      "explanation": "To get is to receive or acquire."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "EGGED",
+      "clue": "___ on (urged)",
+      "explanation": "To egg someone on is to encourage them."
+    }
+  ]
+}

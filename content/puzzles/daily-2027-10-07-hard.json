@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-07-hard",
+  "title": "Hard · Thursday 7 October 2027",
+  "date": "2027-10-07",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "DAY#SAFE##YOU",
+    "ICEBOXES#DENS",
+    "SHALLOWS#RACE",
+    "HEREIN#ERASER",
+    "##LED##NOW###",
+    "CHIPS#ICE#OAF",
+    "HUES#ALE#TUTU",
+    "ITS#OIL#DETER",
+    "###ERR##INS##",
+    "ASLEEP#LASTLY",
+    "BOIL#ORATORIO",
+    "LAMS#RUMORING",
+    "EKE##TEAM#PEA"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DAY",
+      "clue": "Twenty-four hours",
+      "explanation": "A day is 24 hours."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DISH",
+      "clue": "Plate",
+      "explanation": "A dish is a plate, or a meal."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ACHE",
+      "clue": "Dull, steady pain",
+      "explanation": "An ache is a continuous, dull pain, like a toothache."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YEARLIES",
+      "clue": "Annual publications",
+      "explanation": "Yearlies are things that happen or appear once a year."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SAFE",
+      "clue": "Secure",
+      "explanation": "Safe means protected; a safe is a strongbox."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SOLIDS",
+      "clue": "Non-liquids",
+      "explanation": "Solids are firm."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AXON",
+      "clue": "Nerve fibre",
+      "explanation": "An axon carries signals."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "FEW",
+      "clue": "Not many",
+      "explanation": "Few means a small number."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ESSENCE",
+      "clue": "Core nature",
+      "explanation": "The essence is the fundamental quality."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "YOU",
+      "clue": "The reader",
+      "explanation": "You refers to the person being addressed."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "YEAS",
+      "clue": "Ayes",
+      "explanation": "Yeas are yes votes."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ONCE",
+      "clue": "Formerly",
+      "explanation": "Once means at one time."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "USER",
+      "clue": "Consumer",
+      "explanation": "A user uses something."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ICEBOXES",
+      "clue": "Old-fashioned fridges",
+      "explanation": "Iceboxes kept food cold with ice."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "BLEEPS",
+      "clue": "Censors",
+      "explanation": "To bleep is to mask a word."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "DENS",
+      "clue": "Lairs",
+      "explanation": "Dens are animals' homes, or cosy rooms."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "DRAW",
+      "clue": "Tie, or sketch",
+      "explanation": "A draw is a tied game; to draw is to sketch."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "SHALLOWS",
+      "clue": "Shoals",
+      "explanation": "Shallows are shallow water."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "RACE",
+      "clue": "Contest of speed",
+      "explanation": "A race is a competition."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "HEREIN",
+      "clue": "In this",
+      "explanation": "Herein means here."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ERASER",
+      "clue": "Pencil's partner",
+      "explanation": "An eraser rubs out pencil marks."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "NOW",
+      "clue": "At once",
+      "explanation": "Now means at this moment."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "CHIPS",
+      "clue": "Fries",
+      "explanation": "Chips are fried potato."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "HUT",
+      "clue": "Simple shelter",
+      "explanation": "A hut is a small, simple building."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "OAF",
+      "clue": "Clumsy lout",
+      "explanation": "An oaf is a clumsy person."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "OUTSTRIP",
+      "clue": "Exceed",
+      "explanation": "To outstrip is to surpass."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "FUR",
+      "clue": "Pelt",
+      "explanation": "Fur is animal hair."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "HUES",
+      "clue": "Shades",
+      "explanation": "Hues are colours."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "AIRPORT",
+      "clue": "Terminal",
+      "explanation": "An airport handles flights."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "TUTU",
+      "clue": "Ballet skirt",
+      "explanation": "A tutu is a ballerina's skirt."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "TENSOR",
+      "clue": "Stretching muscle",
+      "explanation": "A tensor stretches."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "DETER",
+      "clue": "Put off",
+      "explanation": "To deter is to discourage."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "DIATOM",
+      "clue": "Single-celled alga",
+      "explanation": "A diatom has a silica shell."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "EELS",
+      "clue": "Snakelike swimmers",
+      "explanation": "Eels are long, slippery fish."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "INS",
+      "clue": "Ways ___ (entrances)",
+      "explanation": "Ins are ways in; the ins and outs are the details."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "ASLEEP",
+      "clue": "Out like a light",
+      "explanation": "Asleep means sleeping."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ABLE",
+      "clue": "Competent",
+      "explanation": "Able means having the skill or power to do something."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "SOAK",
+      "clue": "Drench",
+      "explanation": "To soak is to wet thoroughly."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "LIME",
+      "clue": "Citrus fruit",
+      "explanation": "A lime is green."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "LASTLY",
+      "clue": "Finally",
+      "explanation": "Lastly means in conclusion."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "LAMA",
+      "clue": "Tibetan monk",
+      "explanation": "A lama is a Buddhist teacher."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "LINE",
+      "clue": "Queue",
+      "explanation": "A line is a queue, or a row."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "YOGA",
+      "clue": "Stretching practice",
+      "explanation": "Yoga is exercise with poses and breathing."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "BOIL",
+      "clue": "Seethe",
+      "explanation": "To boil is to bubble."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "ORATORIO",
+      "clue": "Choral work",
+      "explanation": "An oratorio is a sacred piece."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "RUE",
+      "clue": "Regret",
+      "explanation": "To rue is to be sorry about something."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "LAMS",
+      "clue": "Wallops",
+      "explanation": "To lam is to beat; on the lam is fleeing."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "RUMORING",
+      "clue": "Gossiping",
+      "explanation": "Rumoring means spreading rumours."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "EKE",
+      "clue": "Make (out) a living, barely",
+      "explanation": "To eke out a living is to just about get by."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "TEAM",
+      "clue": "Side",
+      "explanation": "A team is a group."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    }
+  ]
+}

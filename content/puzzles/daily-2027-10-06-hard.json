@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-06-hard",
+  "title": "Hard · Wednesday 6 October 2027",
+  "date": "2027-10-06",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BAN#BAA#AMP#",
+    "GIBE#ADVISOR#",
+    "ACHE#DOORKNOB",
+    "GEODE##COSINE",
+    "SPRIG#VAN#TOE",
+    "###NOBODY#OUR",
+    "LONG#AGO#URNS",
+    "ICE#CRUSTS###",
+    "SUB#HOE#AEGIS",
+    "PLUGIN##BLUSH",
+    "SALARIES#ELSE",
+    "#RAMPART#SCUD",
+    "#SEE#LAY#SHE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAN",
+      "clue": "Forbid",
+      "explanation": "To ban is to officially prohibit."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BICEP",
+      "clue": "Upper-arm muscle",
+      "explanation": "The bicep (biceps) is the muscle at the front of the upper arm."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ABHOR",
+      "clue": "Detest",
+      "explanation": "To abhor is to loathe."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NEEDING",
+      "clue": "Requiring",
+      "explanation": "Needing means lacking something essential."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "BAA",
+      "clue": "Sheep's call",
+      "explanation": "Baa is the sound a sheep makes."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BAD",
+      "clue": "Like a rotten apple",
+      "explanation": "Bad means poor or spoiled."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "AVOCADOS",
+      "clue": "Guacamole fruit",
+      "explanation": "Avocados are creamy."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AMP",
+      "clue": "Electric current unit",
+      "explanation": "The amp (ampere) measures current."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ASKS",
+      "clue": "Questions",
+      "explanation": "To ask is to put a question to someone."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "MONITOR",
+      "clue": "Screen",
+      "explanation": "A monitor displays; to monitor is to watch."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "PRONOUN",
+      "clue": "He or she",
+      "explanation": "A pronoun replaces a noun."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "GIBE",
+      "clue": "Taunt",
+      "explanation": "A gibe is a mocking remark."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "GAGS",
+      "clue": "Jokes",
+      "explanation": "Gags are jokes."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ADVISOR",
+      "clue": "Counsellor",
+      "explanation": "An advisor advises."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "IRONY",
+      "clue": "Opposite of what you'd expect",
+      "explanation": "Irony is when the outcome is the opposite of what was intended."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ACHE",
+      "clue": "Dull, steady pain",
+      "explanation": "An ache is a continuous, dull pain, like a toothache."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "DOORKNOB",
+      "clue": "Handle",
+      "explanation": "A doorknob opens doors."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "BEERS",
+      "clue": "Ales",
+      "explanation": "Beers are brewed drinks."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "GEODE",
+      "clue": "Crystal-lined rock",
+      "explanation": "A geode is a hollow rock lined with crystals."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "COSINE",
+      "clue": "Trig function",
+      "explanation": "Cosine relates angles and sides."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SPRIG",
+      "clue": "Small stem",
+      "explanation": "A sprig is a twig."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "VAN",
+      "clue": "Delivery vehicle",
+      "explanation": "A van carries goods."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "VOGUE",
+      "clue": "Fashion",
+      "explanation": "Vogue is a trend."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "TOE",
+      "clue": "Foot digit",
+      "explanation": "Your toes are at the end of your feet."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "NOBODY",
+      "clue": "Nonentity",
+      "explanation": "A nobody is unimportant."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "BARONIAL",
+      "clue": "Lordly",
+      "explanation": "Baronial means grand."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "OUR",
+      "clue": "Belonging to us",
+      "explanation": "OUR means belonging to us."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "LONG",
+      "clue": "Lengthy",
+      "explanation": "Long means of great length."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "LISPS",
+      "clue": "Speaks with a th for s",
+      "explanation": "A lisp is a speech difference."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "OCULARS",
+      "clue": "Eyepieces",
+      "explanation": "Oculars are lenses."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "NEBULAE",
+      "clue": "Star nurseries",
+      "explanation": "Nebulae are clouds in space."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "URNS",
+      "clue": "Tea dispensers",
+      "explanation": "Urns are large vessels."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "USELESS",
+      "clue": "Futile",
+      "explanation": "Useless means of no use."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "CRUSTS",
+      "clue": "Bread ends",
+      "explanation": "Crusts are outer layers."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "CHIRP",
+      "clue": "Tweet",
+      "explanation": "A chirp is a bird call."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "TAB",
+      "clue": "Bill at a bar",
+      "explanation": "A tab is a bill; also a small flap or a browser page."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "SUB",
+      "clue": "Substitute",
+      "explanation": "A sub is a replacement player."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "HOE",
+      "clue": "Garden tool",
+      "explanation": "A hoe is used for weeding."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "AEGIS",
+      "clue": "Protection",
+      "explanation": "Under the aegis of means with the backing of."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "GULCH",
+      "clue": "Ravine",
+      "explanation": "A gulch is a gully."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "ISSUE",
+      "clue": "Edition",
+      "explanation": "An issue is an edition, or a problem."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "SHED",
+      "clue": "Lean-to",
+      "explanation": "A shed is a hut; to shed is to cast off."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "PLUGIN",
+      "clue": "Software add-on",
+      "explanation": "A plugin extends a program."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "GAME",
+      "clue": "Match",
+      "explanation": "A game is a contest."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "BLUSH",
+      "clue": "Redden",
+      "explanation": "To blush is to flush."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "SALARIES",
+      "clue": "Pay",
+      "explanation": "Salaries are wages."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "RAMPART",
+      "clue": "Defensive wall",
+      "explanation": "A rampart is a bulwark."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "SCUD",
+      "clue": "Scurry",
+      "explanation": "To scud is to move fast."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "LAY",
+      "clue": "Put down",
+      "explanation": "To lay is to place."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    }
+  ]
+}

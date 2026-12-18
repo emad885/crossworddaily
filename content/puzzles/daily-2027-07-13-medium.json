@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-13-medium",
+  "title": "Medium · Tuesday 13 July 2027",
+  "date": "2027-07-13",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALL##ADS#",
+    "DIE#SPITS",
+    "DEATHTRAP",
+    "##FRY#ERA",
+    "#PLY#ACT#",
+    "IRE#PIT##",
+    "TOTTERING",
+    "SMEAR#VIE",
+    "#ODD##ELM"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LIE",
+      "clue": "Fib",
+      "explanation": "A lie is something said that isn't true; to lie is also to recline."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LEAFLETED",
+      "clue": "Handed out flyers",
+      "explanation": "Leafleted means distributed leaflets."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DIRECTIVE",
+      "clue": "Order",
+      "explanation": "A directive is an instruction."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "START",
+      "clue": "Begin",
+      "explanation": "To start is to begin."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DIE",
+      "clue": "Cube with spots, used in games",
+      "explanation": "A die (plural dice) is rolled in board games."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SPITS",
+      "clue": "Skewers",
+      "explanation": "Spits roast meat; also sandbars."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SHY",
+      "clue": "Bashful",
+      "explanation": "Shy means nervous around others."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Health resort",
+      "explanation": "A spa offers treatments and relaxation."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "DEATHTRAP",
+      "clue": "Dangerous place",
+      "explanation": "A deathtrap is very unsafe."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "FRY",
+      "clue": "Cook in hot oil",
+      "explanation": "To fry is to cook food in hot fat or oil."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "PLY",
+      "clue": "Layer of wood or tissue",
+      "explanation": "A ply is a layer, as in two-ply tissue."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "PROMO",
+      "clue": "Advert",
+      "explanation": "A promo is a promotion."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "PIT",
+      "clue": "Stone in a cherry",
+      "explanation": "A pit is a hole, or a fruit stone."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "TOTTERING",
+      "clue": "Wobbling",
+      "explanation": "Tottering means unsteady."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "TAD",
+      "clue": "Small amount",
+      "explanation": "A tad means a little bit."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "NIL",
+      "clue": "Zero, in a football score",
+      "explanation": "Nil means nothing."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "GEM",
+      "clue": "Jewel",
+      "explanation": "A gem is a precious stone."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "SMEAR",
+      "clue": "Smudge",
+      "explanation": "A smear is a mark."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "VIE",
+      "clue": "Compete",
+      "explanation": "To vie is to contend."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ELM",
+      "clue": "Shade tree",
+      "explanation": "The elm is a tall tree with saw-edged leaves."
+    }
+  ]
+}

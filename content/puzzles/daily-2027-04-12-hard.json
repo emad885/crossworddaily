@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-12-hard",
+  "title": "Hard · Monday 12 April 2027",
+  "date": "2027-04-12",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "###PAGE##LATE",
+    "APPAREL#ALPHA",
+    "CREDITS#TARES",
+    "RINDS#ECONOMY",
+    "OVULE##ALONE#",
+    "SERE#GIRLS###",
+    "STY#HOLDS#MAR",
+    "###TOOLS#SARI",
+    "#BRAND##STROP",
+    "WEAKEST#PRIME",
+    "ELVES#IGUANAS",
+    "ALERT#EERIEST",
+    "REDS##SENT###"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "PAGE",
+      "clue": "Book leaf",
+      "explanation": "A page is one side of a sheet in a book."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "PADDLE",
+      "clue": "Oar",
+      "explanation": "A paddle rows; to paddle is to wade."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ARISE",
+      "clue": "Get up; come about",
+      "explanation": "To arise is to stand up, or for something to happen."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "GET",
+      "clue": "Obtain",
+      "explanation": "To get is to receive or acquire."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "LATE",
+      "clue": "Overdue",
+      "explanation": "Late means after time."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LLANOS",
+      "clue": "Grassy plains",
+      "explanation": "Llanos are South American plains."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "APRON",
+      "clue": "Pinny",
+      "explanation": "An apron protects clothes."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "THEME",
+      "clue": "Topic",
+      "explanation": "A theme is a subject."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "EASY",
+      "clue": "Not difficult",
+      "explanation": "Easy means simple to do, like this puzzle!"
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "APPAREL",
+      "clue": "Clothing",
+      "explanation": "Apparel is dress."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ACROSS",
+      "clue": "Over",
+      "explanation": "Across means from side to side."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "PRIVET",
+      "clue": "Hedge shrub",
+      "explanation": "Privet makes hedges."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "PENURY",
+      "clue": "Poverty",
+      "explanation": "Penury is destitution."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ALPHA",
+      "clue": "First Greek letter",
+      "explanation": "Alpha is the first letter of the Greek alphabet."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ATOLLS",
+      "clue": "Ring islands",
+      "explanation": "Atolls are coral reefs."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "CREDITS",
+      "clue": "Film acknowledgments",
+      "explanation": "Credits list contributors."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TARES",
+      "clue": "Weeds",
+      "explanation": "Tares are vetches."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "RINDS",
+      "clue": "Peels",
+      "explanation": "A rind is the tough outer layer of fruit or cheese."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ECONOMY",
+      "clue": "Thrift",
+      "explanation": "Economy is saving, or a system of trade."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "CARDS",
+      "clue": "Birthday greetings",
+      "explanation": "Cards are greetings, or a pack for games."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "OVULE",
+      "clue": "Plant egg",
+      "explanation": "An ovule becomes a seed."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ALONE",
+      "clue": "On your own",
+      "explanation": "Alone means without anyone else."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "SERE",
+      "clue": "Withered",
+      "explanation": "Sere means dry."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "GIRLS",
+      "clue": "Young ladies",
+      "explanation": "Girls are female children."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "GOODS",
+      "clue": "Merchandise",
+      "explanation": "Goods are items for sale."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "HOLDS",
+      "clue": "Grips",
+      "explanation": "Holds are grasps."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "HONEST",
+      "clue": "Truthful",
+      "explanation": "Honest means sincere."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "MAR",
+      "clue": "Spoil",
+      "explanation": "To mar is to damage."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "MARINE",
+      "clue": "Of the sea",
+      "explanation": "Marine means maritime."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "AROMAS",
+      "clue": "Scents",
+      "explanation": "Aromas are smells."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "RIPEST",
+      "clue": "Most mature",
+      "explanation": "Ripest means most ripe."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "TOOLS",
+      "clue": "Implements",
+      "explanation": "Tools help with work."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "TAKERS",
+      "clue": "Interested parties",
+      "explanation": "Takers accept offers."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "SARI",
+      "clue": "Draped Indian garment",
+      "explanation": "A sari is a long piece of cloth worn draped around the body."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "STRAIT",
+      "clue": "Narrow channel",
+      "explanation": "A strait joins two seas."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "BRAND",
+      "clue": "Make",
+      "explanation": "A brand is a trademark."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "BELLE",
+      "clue": "Ball beauty",
+      "explanation": "A belle is the prettiest woman present."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "RAVED",
+      "clue": "Enthused",
+      "explanation": "Raved means praised."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "STROP",
+      "clue": "Razor strap",
+      "explanation": "A strop sharpens; also a sulk."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "SPURN",
+      "clue": "Reject",
+      "explanation": "To spurn is to snub."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "WEAKEST",
+      "clue": "Feeblest",
+      "explanation": "Weakest means least strong."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "WEAR",
+      "clue": "Have on",
+      "explanation": "To wear is to dress in."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "TIES",
+      "clue": "Bonds",
+      "explanation": "Ties are links; also neckwear."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "PRIME",
+      "clue": "Best",
+      "explanation": "Prime means top quality."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ELVES",
+      "clue": "Santa's helpers",
+      "explanation": "Elves are sprites."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "IGUANAS",
+      "clue": "Big lizards",
+      "explanation": "Iguanas are tropical reptiles."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ALERT",
+      "clue": "Wide awake",
+      "explanation": "Alert means watchful; an alert is also a warning."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "EERIEST",
+      "clue": "Most spooky",
+      "explanation": "Eeriest means most strange and frightening."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "REDS",
+      "clue": "Wines like claret",
+      "explanation": "Reds are red wines."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "SENT",
+      "clue": "Dispatched",
+      "explanation": "Sent is the past of send."
+    }
+  ]
+}

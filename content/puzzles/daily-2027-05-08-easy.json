@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-08-easy",
+  "title": "Easy · Saturday 8 May 2027",
+  "date": "2027-05-08",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "EAT##",
+    "AROMA",
+    "SINEW",
+    "EAGER",
+    "##SKY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Dine",
+      "explanation": "To eat is to have food."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "EASE",
+      "clue": "Comfort",
+      "explanation": "Ease is freedom from difficulty."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ARIA",
+      "clue": "Opera solo",
+      "explanation": "An aria is a song for one voice in an opera."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TONGS",
+      "clue": "Barbecue grabbers",
+      "explanation": "Tongs pick things up."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AROMA",
+      "clue": "Pleasant smell",
+      "explanation": "An aroma is a nice scent."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "MEEK",
+      "clue": "Timid",
+      "explanation": "Meek means quiet and gentle."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "AWRY",
+      "clue": "Askew",
+      "explanation": "Awry means off course."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SINEW",
+      "clue": "Tendon",
+      "explanation": "A sinew is a tough cord."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EAGER",
+      "clue": "Keen",
+      "explanation": "Eager means enthusiastic."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SKY",
+      "clue": "Blue overhead",
+      "explanation": "The sky is above us."
+    }
+  ]
+}

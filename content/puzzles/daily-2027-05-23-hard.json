@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-23-hard",
+  "title": "Hard · Sunday 23 May 2027",
+  "date": "2027-05-23",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#RIDS##ELF###",
+    "CORONA#LEAVES",
+    "APOGEE#MARINA",
+    "TEN#ARE#PETTY",
+    "###SKATE#SARI",
+    "SOCIETAL##MAN",
+    "OVERDO#EBBING",
+    "LED##REMOUNTS",
+    "IRIS#SMELT###",
+    "CULTS#ONE#OFF",
+    "ISLETS#TRAVEL",
+    "TEAPOT#SOLELY",
+    "###SPY##SENT#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "RIDS",
+      "clue": "Clears",
+      "explanation": "To rid is to free."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ROPE",
+      "clue": "Cord",
+      "explanation": "Rope is thick string."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IRON",
+      "clue": "Metal, or press clothes",
+      "explanation": "Iron is a metal; an iron smooths clothes."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DOG",
+      "clue": "Man's best friend",
+      "explanation": "The dog is a loyal pet."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SNEAKED",
+      "clue": "Crept",
+      "explanation": "Sneaked means moved stealthily."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ELF",
+      "clue": "Santa's helper",
+      "explanation": "An elf is a small magical being."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ELM",
+      "clue": "Shade tree",
+      "explanation": "The elm is a tall tree with saw-edged leaves."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "LEAP",
+      "clue": "Jump",
+      "explanation": "To leap is to jump high or far."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "FARES",
+      "clue": "Gets on",
+      "explanation": "To fare is to manage; fares are ticket prices."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "CORONA",
+      "clue": "Sun's halo",
+      "explanation": "A corona is a ring of light."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "CAT",
+      "clue": "Purring pet",
+      "explanation": "A cat is a small furry pet."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "AERATORS",
+      "clue": "Lawn spikers",
+      "explanation": "Aerators add air."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "LEAVES",
+      "clue": "Departs",
+      "explanation": "To leave is to go; leaves grow on trees."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "VITAMIN",
+      "clue": "Nutrient",
+      "explanation": "A vitamin is essential."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ENTRANT",
+      "clue": "Competitor",
+      "explanation": "An entrant enters."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "SAYINGS",
+      "clue": "Proverbs",
+      "explanation": "Sayings are adages."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "APOGEE",
+      "clue": "High point",
+      "explanation": "The apogee is the farthest point of an orbit."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "MARINA",
+      "clue": "Yacht harbour",
+      "explanation": "A marina has moorings."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "PETTY",
+      "clue": "Small-minded",
+      "explanation": "Petty means trivial or mean-spirited."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "SKATE",
+      "clue": "Glide on ice",
+      "explanation": "To skate is to glide on blades."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "SIR",
+      "clue": "Knight's title",
+      "explanation": "Sir is the title of a knight."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ELEMENTS",
+      "clue": "Weather, collectively",
+      "explanation": "The elements are wind, rain and cold; also chemical substances."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "SARI",
+      "clue": "Draped Indian garment",
+      "explanation": "A sari is a long piece of cloth worn draped around the body."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "SOCIETAL",
+      "clue": "Social",
+      "explanation": "Societal relates to society."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "SOLICIT",
+      "clue": "Request",
+      "explanation": "To solicit is to ask for."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "OVERUSE",
+      "clue": "Exhaust",
+      "explanation": "To overuse is to use too much."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "CEDILLA",
+      "clue": "Mark under a C",
+      "explanation": "A cedilla softens a C."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "MAN",
+      "clue": "Crew",
+      "explanation": "To man is to staff."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "OVERDO",
+      "clue": "Exaggerate",
+      "explanation": "To overdo is to do too much."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "EBBING",
+      "clue": "Waning",
+      "explanation": "Ebbing means receding."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "BOLEROS",
+      "clue": "Short jackets",
+      "explanation": "Boleros are jackets, or dances."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "BUT",
+      "clue": "However",
+      "explanation": "But introduces a contrast."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "REMOUNTS",
+      "clue": "Gets back on",
+      "explanation": "To remount is to mount again."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "IRIS",
+      "clue": "Coloured part of the eye",
+      "explanation": "The iris controls the size of the pupil; also a flower."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "STEPS",
+      "clue": "Stairs",
+      "explanation": "Steps are stages."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "SMELT",
+      "clue": "Refine ore",
+      "explanation": "To smelt is to extract metal."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "CULTS",
+      "clue": "Devoted followings, like those for certain films",
+      "explanation": "A cult can be a small religious group or a devoted fan following."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "STOP",
+      "clue": "Halt",
+      "explanation": "To stop is to come to an end."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "OFF",
+      "clue": "Not on",
+      "explanation": "Off means not switched on."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "OVEN",
+      "clue": "Baker's appliance",
+      "explanation": "An oven cooks food with heat."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "FELT",
+      "clue": "Sensed",
+      "explanation": "Felt means perceived; also a fabric."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "FLY",
+      "clue": "Zip on trousers",
+      "explanation": "A fly is an insect or a trouser opening."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ISLETS",
+      "clue": "Little islands",
+      "explanation": "Islets are small islands."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "TRAVEL",
+      "clue": "Journey",
+      "explanation": "To travel is to go places."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "TEAPOT",
+      "clue": "Brewing vessel",
+      "explanation": "A teapot is for making tea."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "SOLELY",
+      "clue": "Only",
+      "explanation": "Solely means exclusively."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secret information."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "SENT",
+      "clue": "Dispatched",
+      "explanation": "Sent is the past of send."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-31-easy",
+  "title": "Easy · Wednesday 31 March 2027",
+  "date": "2027-03-31",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BOY#",
+    "RELIC",
+    "OLDER",
+    "DOILY",
+    "#WED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BOY",
+      "clue": "Young lad",
+      "explanation": "A boy is a male child."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BELOW",
+      "clue": "Underneath",
+      "explanation": "Below means lower than or under."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "OLDIE",
+      "clue": "Golden ___ (classic song)",
+      "explanation": "An oldie is an old song or film that is still popular."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YIELD",
+      "clue": "Give way",
+      "explanation": "To yield is to give way; also a harvest."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "RELIC",
+      "clue": "Old object",
+      "explanation": "A relic survives from the past."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ROD",
+      "clue": "Fishing pole",
+      "explanation": "A rod is a thin stick."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "CRY",
+      "clue": "Weep",
+      "explanation": "To cry is to shed tears."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "OLDER",
+      "clue": "More aged",
+      "explanation": "Older means having lived longer."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DOILY",
+      "clue": "Lacy mat",
+      "explanation": "A doily is a decorative paper or lace mat."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "WED",
+      "clue": "Marry",
+      "explanation": "To wed is to marry."
+    }
+  ]
+}

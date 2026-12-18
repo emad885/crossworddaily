@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-16-easy",
+  "title": "Easy · Monday 16 August 2027",
+  "date": "2027-08-16",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "CAT##",
+    "ABETS",
+    "GLARE",
+    "EERIE",
+    "##SON"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CAT",
+      "clue": "Pet that purrs",
+      "explanation": "A cat is a small furry pet that purrs and meows."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CAGE",
+      "clue": "Birdcage",
+      "explanation": "A cage holds animals."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ABLE",
+      "clue": "Capable",
+      "explanation": "Able means having the skill to do something."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TEARS",
+      "clue": "Drops from eyes",
+      "explanation": "Tears are shed when crying."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ABETS",
+      "clue": "Helps a villain",
+      "explanation": "To abet is to assist wrongdoing."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TRIO",
+      "clue": "Group of three",
+      "explanation": "A trio is a group of three people or things."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SEEN",
+      "clue": "Spotted",
+      "explanation": "Seen is the past participle of see."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "GLARE",
+      "clue": "Fierce stare",
+      "explanation": "A glare is an angry look."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EERIE",
+      "clue": "Spooky",
+      "explanation": "Eerie means strange and frightening."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SON",
+      "clue": "Male child",
+      "explanation": "A son is someone's male child."
+    }
+  ]
+}

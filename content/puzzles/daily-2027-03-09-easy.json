@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-09-easy",
+  "title": "Easy · Tuesday 9 March 2027",
+  "date": "2027-03-09",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#SCAD",
+    "#PAIR",
+    "BELLY",
+    "EAVE#",
+    "EKED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "SCAD",
+      "clue": "Large amount",
+      "explanation": "A scad is a lot (usually scads)."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "SPEAK",
+      "clue": "Talk",
+      "explanation": "To speak is to say words."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CALVE",
+      "clue": "Give birth, as a cow",
+      "explanation": "To calve is to have a calf."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "AILED",
+      "clue": "Was poorly",
+      "explanation": "Ailed means was ill."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "PAIR",
+      "clue": "Couple",
+      "explanation": "A pair is two of a kind."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "BELLY",
+      "clue": "Tummy",
+      "explanation": "Your belly is your stomach."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "BEE",
+      "clue": "Honey maker",
+      "explanation": "A bee makes honey."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "EAVE",
+      "clue": "Roof edge",
+      "explanation": "The eave overhangs a wall."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EKED",
+      "clue": "Scraped (out)",
+      "explanation": "Eked out means made something last."
+    }
+  ]
+}

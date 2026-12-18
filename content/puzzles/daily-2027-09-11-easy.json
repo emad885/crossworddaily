@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-11-easy",
+  "title": "Easy · Saturday 11 September 2027",
+  "date": "2027-09-11",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#HIT#",
+    "POSED",
+    "ESSAY",
+    "REUSE",
+    "#SEE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HIT",
+      "clue": "Chart topper",
+      "explanation": "A hit is a success, or a blow."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HOSES",
+      "clue": "Garden pipes",
+      "explanation": "Hoses carry water."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ISSUE",
+      "clue": "Edition of a magazine",
+      "explanation": "An issue is one edition of a magazine; it also means a problem."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TEASE",
+      "clue": "Mock playfully",
+      "explanation": "To tease is to make fun of someone."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "POSED",
+      "clue": "Stood for a photo",
+      "explanation": "To pose is to hold a position for a picture."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ESSAY",
+      "clue": "School composition",
+      "explanation": "An essay is a short piece of writing."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "REUSE",
+      "clue": "Use again",
+      "explanation": "To reuse is to recycle."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    }
+  ]
+}

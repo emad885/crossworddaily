@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-31-hard",
+  "title": "Hard · Sunday 31 October 2027",
+  "date": "2027-10-31",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AGAIN##LOCAL#",
+    "NORMAL#ANALOG",
+    "DAMAGE#REGALE",
+    "#LOG#DRY#ISLE",
+    "FIRES#ONCE###",
+    "LEI#COUGARS##",
+    "USE#ENTER#ACE",
+    "##SUNRISE#VOW",
+    "###STUN#SCALE",
+    "AIDE#SET#EGO#",
+    "LOOFAH#INDENT",
+    "ENDURE#NEARER",
+    "#SOLES##WRYLY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGAIN",
+      "clue": "Once more",
+      "explanation": "Again means one more time."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GOALIES",
+      "clue": "Keepers",
+      "explanation": "Goalies guard goals."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ARMORIES",
+      "clue": "Arsenals, in the US",
+      "explanation": "Armories store weapons."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "IMAGE",
+      "clue": "Picture",
+      "explanation": "An image is a picture or likeness."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "NAG",
+      "clue": "Keep on at someone",
+      "explanation": "To nag is to keep complaining; a nag is also an old horse."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "LOCAL",
+      "clue": "Nearby",
+      "explanation": "Local means from your area."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "LARYNGES",
+      "clue": "Voice boxes",
+      "explanation": "Larynges are larynxes."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "CAGIER",
+      "clue": "More secretive",
+      "explanation": "Cagier means more evasive."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ALAS",
+      "clue": "\"Sadly...\"",
+      "explanation": "Alas expresses sorrow."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "LOLL",
+      "clue": "Lounge lazily",
+      "explanation": "To loll is to sit or lie in a relaxed, lazy way."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "NORMAL",
+      "clue": "Standard",
+      "explanation": "Normal means usual."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ANALOG",
+      "clue": "Not digital, in the US",
+      "explanation": "Analog (analogue) uses continuous signals, like a dial watch."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "DAMAGE",
+      "clue": "Harm",
+      "explanation": "Damage is injury."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "REGALE",
+      "clue": "Entertain",
+      "explanation": "To regale is to amuse with stories."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "LOG",
+      "clue": "Captain's record",
+      "explanation": "A log is a record; also a piece of a tree."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "ROUTINE",
+      "clue": "Habit",
+      "explanation": "A routine is a regular pattern."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ISLE",
+      "clue": "Small island",
+      "explanation": "An isle is an island, usually a small one."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "FIRES",
+      "clue": "Sacks",
+      "explanation": "To fire is to dismiss."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "FLU",
+      "clue": "Winter illness",
+      "explanation": "Flu (influenza) is a viral infection."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SCENT",
+      "clue": "Bloodhound's trail",
+      "explanation": "A scent is a smell."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ONCE",
+      "clue": "Formerly",
+      "explanation": "Once means at one time."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "CARES",
+      "clue": "Worries",
+      "explanation": "Cares are concerns."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "LEI",
+      "clue": "Hawaiian garland",
+      "explanation": "A lei is a flower necklace."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "COUGARS",
+      "clue": "Pumas",
+      "explanation": "Cougars are big cats."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "ONRUSHES",
+      "clue": "Surges",
+      "explanation": "Onrushes are forward rushes."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "SAVAGERY",
+      "clue": "Brutality",
+      "explanation": "Savagery is ferocity."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ENTER",
+      "clue": "Go in",
+      "explanation": "To enter is to come or go into a place."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "COLONEL",
+      "clue": "Army officer",
+      "explanation": "A colonel is above a major."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "EWE",
+      "clue": "Female sheep",
+      "explanation": "A ewe is a female sheep."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SUNRISE",
+      "clue": "Dawn",
+      "explanation": "Sunrise is daybreak."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "USEFUL",
+      "clue": "Handy",
+      "explanation": "Useful means helpful."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "VOW",
+      "clue": "Pledge",
+      "explanation": "A vow is a promise."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "STUN",
+      "clue": "Daze",
+      "explanation": "To stun is to shock."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "SCALE",
+      "clue": "Climb",
+      "explanation": "To scale is to ascend; a scale weighs."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "CEDAR",
+      "clue": "Fragrant wood",
+      "explanation": "Cedar is a conifer."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "AIDE",
+      "clue": "Assistant to an official",
+      "explanation": "An aide helps a person in an important job."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "IONS",
+      "clue": "Charged atoms",
+      "explanation": "Ions are atoms that have gained or lost electrons."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "DODO",
+      "clue": "Extinct bird",
+      "explanation": "The dodo died out."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "TIN",
+      "clue": "Can",
+      "explanation": "Tin is a metal and a food container."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "LOOFAH",
+      "clue": "Bath sponge",
+      "explanation": "A loofah scrubs."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "INDENT",
+      "clue": "Order, in Britain",
+      "explanation": "To indent is to set in text, or order goods."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ENDURE",
+      "clue": "Last",
+      "explanation": "To endure is to persist."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "NEARER",
+      "clue": "Closer",
+      "explanation": "Nearer means less far."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "SOLES",
+      "clue": "Flatfish",
+      "explanation": "Soles are fish, or bottoms of feet."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "WRYLY",
+      "clue": "Drily",
+      "explanation": "Wryly means with dry humour."
+    }
+  ]
+}

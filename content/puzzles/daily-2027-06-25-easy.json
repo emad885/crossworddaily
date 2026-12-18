@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-25-easy",
+  "title": "Easy · Friday 25 June 2027",
+  "date": "2027-06-25",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ARM#",
+    "SWOOP",
+    "PADRE",
+    "ARENA",
+    "#DOS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARM",
+      "clue": "Limb with an elbow",
+      "explanation": "Your arm joins your shoulder to your hand."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AWARD",
+      "clue": "Prize",
+      "explanation": "An award is a prize for achievement."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RODEO",
+      "clue": "Cowboy show",
+      "explanation": "A rodeo features riding."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MORNS",
+      "clue": "Dawns, poetically",
+      "explanation": "Morns are dawns."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SWOOP",
+      "clue": "Dive",
+      "explanation": "To swoop is to dive down."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Health resort",
+      "explanation": "A spa offers treatments."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "PEA",
+      "clue": "Green pod veg",
+      "explanation": "A pea is a small round green vegetable."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "PADRE",
+      "clue": "Army chaplain",
+      "explanation": "A padre is a priest."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ARENA",
+      "clue": "Stadium for sports or concerts",
+      "explanation": "An arena is a large enclosed space for events."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DOS",
+      "clue": "Parties",
+      "explanation": "Dos are social events."
+    }
+  ]
+}

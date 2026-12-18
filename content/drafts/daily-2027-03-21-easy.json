@@ -6,80 +6,80 @@
   "difficulty": "EASY",
   "author": "Crossword Daily",
   "grid": [
-    "#ART#",
-    "FLIRT",
-    "LONER",
-    "UNSAY",
-    "#GET#"
+    "#AID#",
+    "HUMOR",
+    "ERASE",
+    "WAGED",
+    "#LED#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ART",
+      "answer": "AID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ALONG",
+      "answer": "AURAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "RINSE",
+      "answer": "IMAGE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "TREAT",
+      "answer": "DOSED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "FLIRT",
+      "answer": "HUMOR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "FLU",
+      "answer": "HEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "TRY",
+      "answer": "RED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "ACROSS",
-      "answer": "LONER",
+      "answer": "ERASE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "UNSAY",
+      "answer": "WAGED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "GET",
+      "answer": "LED",
       "clue": "",
       "explanation": ""
     }

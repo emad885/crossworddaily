@@ -6,226 +6,240 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "CACTI#LOW",
-    "AGAIN#ONE",
-    "RENTS#SUE",
-    "#SELECTS#",
-    "###ERR###",
-    "#COSTUME#",
-    "RUB#IDEAS",
-    "ARE#NERVE",
-    "PLY#GREET"
+    "#ARM##CRY",
+    "GLEAN#HUE",
+    "ITINERANT",
+    "NET#WAR##",
+    "#RED#WAS#",
+    "##RID#COT",
+    "GLADIATOR",
+    "OAT#PIETY",
+    "DYE##DRY#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "CACTI",
-      "clue": "Desert plants",
-      "explanation": "Cacti is a plural of cactus."
+      "answer": "ARM",
+      "clue": "Limb with an elbow",
+      "explanation": "Your arm runs from shoulder to hand."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "CAR",
-      "clue": "Vehicle with four wheels",
-      "explanation": "A car is a road vehicle."
+      "answer": "ALTER",
+      "clue": "Change",
+      "explanation": "To alter is to change something, like the fit of clothes."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "AGES",
-      "clue": "A very long time, informally",
-      "explanation": "\"It took ages\" means it took a very long time."
+      "answer": "REITERATE",
+      "clue": "Say again",
+      "explanation": "To reiterate is to repeat."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "CANE",
-      "clue": "Walking stick",
-      "explanation": "A cane is a stick for walking; also a stem like sugar cane."
+      "answer": "MAN",
+      "clue": "Adult male",
+      "explanation": "A man is an adult male."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "CRY",
+      "clue": "Shed tears",
+      "explanation": "To cry is to weep."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "TITLES",
-      "clue": "Book names",
-      "explanation": "A title is the name of a book, film or song."
+      "answer": "CHARACTER",
+      "clue": "Role in a play",
+      "explanation": "A character is a person in a story; also personality."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "INSERTING",
-      "clue": "Putting in",
-      "explanation": "Inserting means placing something inside."
-    },
-    {
-      "number": 6,
-      "direction": "ACROSS",
-      "answer": "LOW",
-      "clue": "Not high",
-      "explanation": "Low means near the ground; also sad."
+      "answer": "RUN",
+      "clue": "Jog",
+      "explanation": "To run is to move fast on foot."
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "LOST",
-      "clue": "Can't find the way",
-      "explanation": "Lost means unable to find your way."
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "GLEAN",
+      "clue": "Gather",
+      "explanation": "To glean is to collect."
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "ONUS",
-      "clue": "Responsibility",
-      "explanation": "The onus is the burden or duty."
+      "answer": "GIN",
+      "clue": "Juniper spirit",
+      "explanation": "Gin is a spirit flavoured with juniper berries."
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "WEE",
-      "clue": "Tiny, in Scotland",
-      "explanation": "Wee means small."
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "AGAIN",
-      "clue": "Once more",
-      "explanation": "Again means one more time."
+      "answer": "HUE",
+      "clue": "Shade of colour",
+      "explanation": "A hue is a colour or tint."
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "ONE",
-      "clue": "Single unit",
-      "explanation": "One is the first number."
+      "answer": "ITINERANT",
+      "clue": "Travelling from place to place",
+      "explanation": "Itinerant means wandering, like a travelling worker."
     },
     {
       "number": 11,
-      "direction": "ACROSS",
-      "answer": "RENTS",
-      "clue": "Leases",
-      "explanation": "Rents are regular payments for property."
+      "direction": "DOWN",
+      "answer": "RAW",
+      "clue": "Uncooked",
+      "explanation": "Raw means not cooked."
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "SUE",
-      "clue": "Take to court",
-      "explanation": "To sue is to take legal action against someone."
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "SELECTS",
-      "clue": "Chooses",
-      "explanation": "To select is to pick."
+      "answer": "WAR",
+      "clue": "Conflict",
+      "explanation": "A war is armed conflict."
     },
     {
       "number": 14,
-      "direction": "DOWN",
-      "answer": "CRUDER",
-      "clue": "More primitive",
-      "explanation": "Cruder means rougher or less refined."
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
     },
     {
       "number": 15,
-      "direction": "ACROSS",
-      "answer": "ERR",
-      "clue": "Make a mistake",
-      "explanation": "\"To err is human\": to err means to be wrong."
-    },
-    {
-      "number": 16,
-      "direction": "ACROSS",
-      "answer": "COSTUME",
-      "clue": "Fancy dress outfit",
-      "explanation": "A costume is clothing worn to look like someone else."
-    },
-    {
-      "number": 16,
       "direction": "DOWN",
-      "answer": "CURL",
-      "clue": "Ringlet",
-      "explanation": "A curl is a lock of hair in a spiral."
+      "answer": "DID",
+      "clue": "Performed",
+      "explanation": "Did is the past tense of do."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "WAS",
+      "clue": "Existed",
+      "explanation": "Was is a past form of be."
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "OBEY",
-      "clue": "Follow orders",
-      "explanation": "To obey is to do as you are told."
+      "answer": "SOOTY",
+      "clue": "Grimy",
+      "explanation": "Sooty means covered in soot."
     },
     {
       "number": 18,
-      "direction": "DOWN",
-      "answer": "MERE",
-      "clue": "Only",
-      "explanation": "Mere means nothing more than."
+      "direction": "ACROSS",
+      "answer": "RID",
+      "clue": "Get ___ of (throw away)",
+      "explanation": "To get rid of something is to remove it."
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "EAVE",
-      "clue": "Overhanging roof edge",
-      "explanation": "An eave is the edge of a roof that sticks out."
+      "answer": "DIP",
+      "clue": "Swim",
+      "explanation": "A dip is a quick swim, or a sauce."
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "RUB",
-      "clue": "Massage",
-      "explanation": "To rub is to move a hand back and forth on something."
-    },
-    {
-      "number": 20,
-      "direction": "DOWN",
-      "answer": "RAP",
-      "clue": "Rhythmic spoken music",
-      "explanation": "Rap is a style of music; a rap is also a sharp knock."
+      "answer": "COT",
+      "clue": "Baby's bed",
+      "explanation": "A cot has bars."
     },
     {
       "number": 21,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 22,
       "direction": "ACROSS",
-      "answer": "IDEAS",
-      "clue": "Brainwaves",
-      "explanation": "Ideas are thoughts or plans."
+      "answer": "GLADIATOR",
+      "clue": "Roman arena fighter",
+      "explanation": "A gladiator fought in Rome."
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "SET",
-      "clue": "Put down",
-      "explanation": "To set is to place something somewhere."
+      "answer": "GOD",
+      "clue": "Zeus, for one",
+      "explanation": "Zeus was the king of the Greek gods."
     },
     {
       "number": 23,
-      "direction": "ACROSS",
-      "answer": "ARE",
-      "clue": "\"You ___ here\" (map sign)",
-      "explanation": "Are is a form of the verb \"to be\"."
+      "direction": "DOWN",
+      "answer": "LAY",
+      "clue": "Put down",
+      "explanation": "To lay is to place."
     },
     {
       "number": 24,
-      "direction": "ACROSS",
-      "answer": "NERVE",
-      "clue": "Courage, or cheek",
-      "explanation": "Nerve can mean bravery or impudence."
+      "direction": "DOWN",
+      "answer": "AID",
+      "clue": "Assistance",
+      "explanation": "Aid is help."
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "PLY",
-      "clue": "Layer of wood or tissue",
-      "explanation": "A ply is a layer, as in two-ply tissue."
+      "answer": "OAT",
+      "clue": "Porridge grain",
+      "explanation": "Oats are used for porridge."
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "GREET",
-      "clue": "Say hello to",
-      "explanation": "To greet is to welcome someone."
+      "answer": "PIETY",
+      "clue": "Devotion",
+      "explanation": "Piety is religious devotion."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
     }
   ]
 }

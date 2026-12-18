@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-03-easy",
+  "title": "Easy · Saturday 3 July 2027",
+  "date": "2027-07-03",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "DIMS#",
+    "OMIT#",
+    "GAMUT",
+    "#GENE",
+    "#EDGE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DIMS",
+      "clue": "Lowers the lights",
+      "explanation": "To dim is to make less bright."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DOG",
+      "clue": "Pet that barks",
+      "explanation": "A dog is a pet known for barking and loyalty."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IMAGE",
+      "clue": "Picture",
+      "explanation": "An image is a picture or likeness."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MIMED",
+      "clue": "Acted without words",
+      "explanation": "Mimed means used gestures."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "STUNG",
+      "clue": "Hurt by a bee",
+      "explanation": "Stung is the past of sting."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "OMIT",
+      "clue": "Leave out",
+      "explanation": "To omit is to leave something out."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "GAMUT",
+      "clue": "Full range",
+      "explanation": "The gamut is the complete scale."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "GENE",
+      "clue": "Unit of heredity",
+      "explanation": "Genes are passed from parents to children and shape traits."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    }
+  ]
+}

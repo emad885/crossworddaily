@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-05-medium",
+  "title": "Medium · Friday 5 March 2027",
+  "date": "2027-03-05",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ALL##HIS",
+    "AGAIN#ALE",
+    "PINEAPPLE",
+    "END#YAP##",
+    "#GOT#RED#",
+    "##WOK#NUT",
+    "TANGERINE",
+    "AGE#GONNA",
+    "NOR##EGO#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AGING",
+      "clue": "Getting on in years, in the US",
+      "explanation": "Aging (ageing) means growing older."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LANDOWNER",
+      "clue": "Estate holder",
+      "explanation": "A landowner owns land."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LIE",
+      "clue": "Fib",
+      "explanation": "A lie is something said that isn't true; to lie is also to recline."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His shows something belongs to a man or boy."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HAPPENING",
+      "clue": "Occurring",
+      "explanation": "Happening means taking place."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AGAIN",
+      "clue": "Once more",
+      "explanation": "Again means one more time."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "NAY",
+      "clue": "No, old-style",
+      "explanation": "Nay means no."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "PINEAPPLE",
+      "clue": "Spiky tropical fruit",
+      "explanation": "A pineapple has a tough skin."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "PAR",
+      "clue": "Golf standard",
+      "explanation": "Par is the expected number of strokes for a golf hole."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "YAP",
+      "clue": "Small dog's bark",
+      "explanation": "A yap is a high-pitched bark."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "GOT",
+      "clue": "Received",
+      "explanation": "Got is the past tense of get."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "TOG",
+      "clue": "Unit of duvet warmth",
+      "explanation": "A tog measures how warm a duvet is; togs are also clothes."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "DUNNO",
+      "clue": "\"No idea\"",
+      "explanation": "Dunno means don't know."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "WOK",
+      "clue": "Stir-fry pan",
+      "explanation": "A wok is a bowl-shaped Chinese pan."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "KEG",
+      "clue": "Barrel",
+      "explanation": "A keg is a small cask."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "NUT",
+      "clue": "Squirrel's snack",
+      "explanation": "A nut is a hard-shelled seed; also a bolt's partner."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "TANGERINE",
+      "clue": "Small orange",
+      "explanation": "A tangerine is a citrus fruit."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "TAN",
+      "clue": "Brown from the sun",
+      "explanation": "A tan is skin darkened by the sun."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"long ago\"."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "GONNA",
+      "clue": "Going to, informally",
+      "explanation": "Gonna is casual for going to."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    }
+  ]
+}

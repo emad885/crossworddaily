@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-14-easy",
+  "title": "Easy · Monday 14 June 2027",
+  "date": "2027-06-14",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#DAY#",
+    "DARES",
+    "ALGAE",
+    "BLURT",
+    "#YES#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DAY",
+      "clue": "24 hours",
+      "explanation": "A day lasts 24 hours."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DALLY",
+      "clue": "Dawdle",
+      "explanation": "To dally is to waste time."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ARGUE",
+      "clue": "Disagree loudly",
+      "explanation": "To argue is to exchange different views, often heatedly."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YEARS",
+      "clue": "Decades contain ten",
+      "explanation": "A year is 365 days."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DARES",
+      "clue": "Challenges",
+      "explanation": "Dares are challenges."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DAB",
+      "clue": "Light touch with a cloth",
+      "explanation": "To dab is to touch lightly, as with a cloth or brush."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ALGAE",
+      "clue": "Green growth in a pond",
+      "explanation": "Algae are simple plants that grow in water."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BLURT",
+      "clue": "Say without thinking",
+      "explanation": "To blurt is to speak suddenly."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    }
+  ]
+}

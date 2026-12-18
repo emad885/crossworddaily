@@ -7,10 +7,10 @@
   "author": "Crossword Daily",
   "grid": [
     "#ALL#",
-    "BROAD",
-    "AGONY",
-    "DUNCE",
-    "#EYE#"
+    "PLAIN",
+    "LINGO",
+    "YACHT",
+    "#SET#"
   ],
   "clues": [
     {
@@ -23,63 +23,63 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ARGUE",
+      "answer": "ALIAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "LOONY",
+      "answer": "LANCE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "LANCE",
+      "answer": "LIGHT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "BROAD",
+      "answer": "PLAIN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "BAD",
+      "answer": "PLY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "DYE",
+      "answer": "NOT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "ACROSS",
-      "answer": "AGONY",
+      "answer": "LINGO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "DUNCE",
+      "answer": "YACHT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "EYE",
+      "answer": "SET",
       "clue": "",
       "explanation": ""
     }

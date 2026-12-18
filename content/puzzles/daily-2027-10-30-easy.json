@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-30-easy",
+  "title": "Easy · Saturday 30 October 2027",
+  "date": "2027-10-30",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#RIPS",
+    "#IDEA",
+    "ALLOW",
+    "TEEN#",
+    "EDDY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "RIPS",
+      "clue": "Tears",
+      "explanation": "Rips are tears."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "RILED",
+      "clue": "Annoyed",
+      "explanation": "Riled means irritated."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IDLED",
+      "clue": "Lazed",
+      "explanation": "Idled means did nothing."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "PEONY",
+      "clue": "Big frilly flower",
+      "explanation": "A peony has large blooms."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SAW",
+      "clue": "Cutting tool",
+      "explanation": "A saw cuts wood."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "IDEA",
+      "clue": "Thought or plan",
+      "explanation": "An idea is a thought or suggestion."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ALLOW",
+      "clue": "Let",
+      "explanation": "To allow is to permit."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had a meal",
+      "explanation": "Ate is the past tense of eat."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TEEN",
+      "clue": "Adolescent",
+      "explanation": "A teen is 13 to 19."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EDDY",
+      "clue": "Little whirlpool",
+      "explanation": "An eddy is a circular current of water."
+    }
+  ]
+}

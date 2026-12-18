@@ -6,238 +6,238 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "BAN#MET##",
-    "EGO#AREAS",
-    "DOMINANCE",
-    "##ICY#DIE",
-    "#ONE#RED#",
-    "OVA#CAR##",
-    "PETTINESS",
-    "TREAT#SUP",
-    "##SPY#TEA"
+    "ASK##ACT#",
+    "DON#STAR#",
+    "SNORKELED",
+    "##WAY#LAY",
+    "ALLY#DOTE",
+    "CUE#YOU##",
+    "ENDLESSLY",
+    "#AGES#EYE",
+    "#RED##SET"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "BAN",
+      "answer": "ASK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "BED",
+      "answer": "ADS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "AGO",
+      "answer": "SON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "NOMINATES",
+      "answer": "KNOWLEDGE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "MET",
+      "answer": "ACT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "MANY",
+      "answer": "ATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ERA",
+      "answer": "CALLOUSES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "TENDEREST",
+      "answer": "TREAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "EGO",
+      "answer": "DON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "AREAS",
+      "answer": "STAR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SKY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "DOWN",
-      "answer": "ACID",
+      "direction": "ACROSS",
+      "answer": "SNORKELED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "DOWN",
-      "answer": "SEE",
+      "answer": "RAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "ACROSS",
-      "answer": "DOMINANCE",
+      "direction": "DOWN",
+      "answer": "DYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
-      "direction": "DOWN",
-      "answer": "ICE",
+      "direction": "ACROSS",
+      "answer": "WAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "ICY",
+      "answer": "LAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "DIE",
+      "answer": "ALLY",
       "clue": "",
       "explanation": ""
     },
     {
-      "number": 15,
-      "direction": "ACROSS",
-      "answer": "ONE",
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "ACE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "OVER",
+      "answer": "LUNAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "RED",
+      "answer": "DOTE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "RAN",
+      "answer": "DOS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "OVA",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 17,
-      "direction": "DOWN",
-      "answer": "OPT",
+      "answer": "CUE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "CAR",
+      "answer": "YOU",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "CITY",
+      "answer": "YES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "ACROSS",
-      "answer": "PETTINESS",
+      "answer": "ENDLESSLY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "TAP",
+      "answer": "LED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "SUE",
+      "answer": "LYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "SPA",
+      "answer": "YET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "TREAT",
+      "answer": "AGES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "SUP",
+      "answer": "EYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "SPY",
+      "answer": "RED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "TEA",
+      "answer": "SET",
       "clue": "",
       "explanation": ""
     }

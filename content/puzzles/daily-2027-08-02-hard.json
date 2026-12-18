@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-02-hard",
+  "title": "Hard · Monday 2 August 2027",
+  "date": "2027-08-02",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ANY##TIE##IFS",
+    "HOEDOWNS##NIL",
+    "ARSONISTS#GNU",
+    "###GUN#ALLEGE",
+    "ARE#SECTIONED",
+    "IONS##REPAIR#",
+    "RICH#BUS#DOTS",
+    "#SOAKED##SUIT",
+    "STUPIDEST#SPY",
+    "TENETS#HAS###",
+    "ART#SILICATES",
+    "GEE##DEROGATE",
+    "ERR##EAT##BAT"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TWINE",
+      "clue": "String",
+      "explanation": "Twine is cord."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "INS",
+      "clue": "Ways ___ (entrances)",
+      "explanation": "Ins are ways in; the ins and outs are the details."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ESTATES",
+      "clue": "Large properties",
+      "explanation": "An estate is a large area of land with a big house."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "IFS",
+      "clue": "Conditions",
+      "explanation": "Ifs are uncertainties."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "INGENIOUS",
+      "clue": "Clever",
+      "explanation": "Ingenious means inventive."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "FINGERTIP",
+      "clue": "Digit end",
+      "explanation": "A fingertip touches."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SLUED",
+      "clue": "Swung round",
+      "explanation": "Slued means turned."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "HOEDOWNS",
+      "clue": "Square dances",
+      "explanation": "Hoedowns are barn dances."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "DOG",
+      "clue": "Man's best friend",
+      "explanation": "The dog is a loyal pet."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ONUS",
+      "clue": "Responsibility",
+      "explanation": "The onus is the burden or duty."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "NIL",
+      "clue": "Zero, in a football score",
+      "explanation": "Nil means nothing."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ARSONISTS",
+      "clue": "Firebugs",
+      "explanation": "Arsonists set fire to property on purpose."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "SLIP",
+      "clue": "Small mistake",
+      "explanation": "A slip is a small error; to slip is to slide."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "GNU",
+      "clue": "Wildebeest",
+      "explanation": "A gnu is an African antelope."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "GUN",
+      "clue": "Starting pistol at a race, say",
+      "explanation": "A starting gun signals the beginning of a race."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ALLEGE",
+      "clue": "Claim without proof",
+      "explanation": "To allege is to assert without evidence."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "LOADS",
+      "clue": "Lots",
+      "explanation": "Loads means a large amount."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ROISTERER",
+      "clue": "Rowdy reveller",
+      "explanation": "A roisterer is a merrymaker."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ENCOUNTER",
+      "clue": "Meeting",
+      "explanation": "An encounter is a chance meeting."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "SECTIONED",
+      "clue": "Divided",
+      "explanation": "Sectioned means split up."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "CRUDE",
+      "clue": "Unrefined",
+      "explanation": "Crude means raw."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "IONS",
+      "clue": "Charged atoms",
+      "explanation": "Ions are atoms that have gained or lost electrons."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "SHAPE",
+      "clue": "Form",
+      "explanation": "A shape is an outline."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "REPAIR",
+      "clue": "Fix",
+      "explanation": "To repair is to mend."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "RICH",
+      "clue": "Wealthy",
+      "explanation": "Rich means affluent."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "BUS",
+      "clue": "Double-decker, for one",
+      "explanation": "A bus is a large road vehicle for passengers."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "BEDSIDE",
+      "clue": "Nightstand area",
+      "explanation": "Bedside means beside a bed."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "DOTS",
+      "clue": "Points",
+      "explanation": "Dots are spots."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "SOAKED",
+      "clue": "Drenched",
+      "explanation": "Soaked means wet through."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "KITS",
+      "clue": "Sets of gear, or team strips",
+      "explanation": "A kit is a set of equipment or a sports uniform."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SUIT",
+      "clue": "Outfit",
+      "explanation": "A suit is clothing; to suit is to fit."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "STUPIDEST",
+      "clue": "Dumbest",
+      "explanation": "Stupidest means most foolish."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "STAGE",
+      "clue": "Platform",
+      "explanation": "A stage is for performing."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "SHIRT",
+      "clue": "Top with buttons",
+      "explanation": "A shirt is a garment."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "TACO",
+      "clue": "Mexican shell",
+      "explanation": "A taco is a folded tortilla."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secret information."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "TENETS",
+      "clue": "Doctrines",
+      "explanation": "Tenets are principles."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "HAS",
+      "clue": "Owns",
+      "explanation": "Has is a form of have."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "SAG",
+      "clue": "Droop",
+      "explanation": "To sag is to sink or hang down."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "SILICATES",
+      "clue": "Minerals",
+      "explanation": "Silicates contain silicon."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "LEA",
+      "clue": "Meadow, poetically",
+      "explanation": "A lea is open grassland."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "TAB",
+      "clue": "Bill at a bar",
+      "explanation": "A tab is a bill; also a small flap or a browser page."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "DEROGATE",
+      "clue": "Detract (from)",
+      "explanation": "To derogate is to belittle or deviate from."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "BAT",
+      "clue": "Cricket club",
+      "explanation": "A bat hits the ball; it's also a flying mammal."
+    }
+  ]
+}

@@ -80,7 +80,7 @@ S K Y █ S E W █ █ E D G E
 | 33 | ASSUME | Take for granted | To assume is to suppose something without proof. |
 | 34 | ACRES | Units of land area | An acre is a unit for measuring land, about 4,047 square metres. |
 | 35 | CLINK | Glass sound | A clink is a light ringing sound. |
-| 36 | TIPSY | Slightly drunk | Tipsy means a little drunk. |
+| 36 | TIPSY | Merry after a few | Tipsy means a little merry from drink. |
 | 38 | YAM | Sweet potato-like tuber | A yam is a starchy root vegetable. |
 | 40 | SERE | Withered | Sere means dry. |
 | 43 | DEW | Morning moisture | Dew forms on grass overnight. |

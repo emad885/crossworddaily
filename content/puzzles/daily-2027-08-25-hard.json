@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-25-hard",
+  "title": "Hard · Wednesday 25 August 2027",
+  "date": "2027-08-25",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "GOSSIP##DOUSE",
+    "ANYONE#TEASEL",
+    "SENDER#ESTEEM",
+    "##ASP#YAK####",
+    "TAG#TWO#TAMS#",
+    "AGO##AUTOMATE",
+    "REGAIN#UPPERS",
+    "SNUGGEST##LIP",
+    "#TEEN#OUT#SPY",
+    "####OIL#OPT##",
+    "ASSERT#SNARES",
+    "SPINES#ANGORA",
+    "HANDS##TEEMED"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "GOSSIP",
+      "clue": "Tittle-tattle",
+      "explanation": "Gossip is idle talk."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "SYNAGOGUE",
+      "clue": "Jewish house of worship",
+      "explanation": "A synagogue is a place of prayer."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SODS",
+      "clue": "Turfs",
+      "explanation": "Sods are pieces of turf."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "INEPT",
+      "clue": "Clumsy and unskilled",
+      "explanation": "Inept means lacking skill or ability."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DOUSE",
+      "clue": "Drench",
+      "explanation": "To douse is to soak with water."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DESKTOP",
+      "clue": "Computer screen",
+      "explanation": "A desktop is a computer, or its screen."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "OAT",
+      "clue": "Porridge grain",
+      "explanation": "Oats are used for porridge."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ELM",
+      "clue": "Shade tree",
+      "explanation": "The elm is a tall tree with saw-edged leaves."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ANYONE",
+      "clue": "Whoever",
+      "explanation": "Anyone means any person."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "TEASEL",
+      "clue": "Prickly plant",
+      "explanation": "A teasel has spiny heads."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "SENDER",
+      "clue": "Mailer",
+      "explanation": "A sender sends."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ESTEEM",
+      "clue": "Regard highly",
+      "explanation": "Esteem is respect."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ASP",
+      "clue": "Cleopatra's undoing",
+      "explanation": "An asp is a venomous snake; legend says one killed Cleopatra."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "YAK",
+      "clue": "Shaggy Tibetan ox",
+      "explanation": "A yak is a long-haired ox of the Himalayas."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "YOU",
+      "clue": "The reader",
+      "explanation": "You refers to the person being addressed."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "TAG",
+      "clue": "Playground chasing game",
+      "explanation": "Tag is a game where one player chases the others; also a label."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "TARS",
+      "clue": "Sailors",
+      "explanation": "Tars are seamen; tar is pitch."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "AGENT",
+      "clue": "Spy, or someone who finds actors work",
+      "explanation": "An agent can be a secret spy or a person who represents an actor or writer."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "TWO",
+      "clue": "Pair",
+      "explanation": "Two is one plus one."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "WANE",
+      "clue": "Diminish",
+      "explanation": "To wane is to decrease, like the Moon."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "TAMS",
+      "clue": "Scottish caps",
+      "explanation": "Tams are tam-o'-shanters."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "AMP",
+      "clue": "Electric current unit",
+      "explanation": "The amp (ampere) measures current."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "MAELSTROM",
+      "clue": "Whirlpool",
+      "explanation": "A maelstrom is a powerful whirlpool, or turmoil."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "STRIP",
+      "clue": "Comic panel series",
+      "explanation": "A strip is a long narrow piece, or a comic."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "AUTOMATE",
+      "clue": "Mechanise",
+      "explanation": "To automate is to make automatic."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "TUTU",
+      "clue": "Ballet skirt",
+      "explanation": "A tutu is a ballerina's skirt."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "ESPY",
+      "clue": "Catch sight of",
+      "explanation": "To espy is to spot."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "REGAIN",
+      "clue": "Get back",
+      "explanation": "To regain is to recover."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "IGNORES",
+      "clue": "Disregards",
+      "explanation": "To ignore is to pay no attention."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "UPPERS",
+      "clue": "Shoe tops",
+      "explanation": "Uppers are the top parts of shoes."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SNUGGEST",
+      "clue": "Cosiest",
+      "explanation": "Snuggest means most snug."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "SOL",
+      "clue": "Do-re-mi note",
+      "explanation": "Sol is the fifth note of the scale."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "LIP",
+      "clue": "Cheek",
+      "explanation": "Lip means insolence; also part of the mouth."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "TEEN",
+      "clue": "Adolescent",
+      "explanation": "A teen is aged 13 to 19."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "OUT",
+      "clue": "Not at home",
+      "explanation": "Out means away; in cricket, dismissed."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "TONNE",
+      "clue": "Metric ton",
+      "explanation": "A tonne is 1,000 kg."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secret information."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "OPT",
+      "clue": "Choose",
+      "explanation": "To opt is to make a choice."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "PAGE",
+      "clue": "Book leaf",
+      "explanation": "A page is one side of a sheet in a book."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ASSERT",
+      "clue": "Claim",
+      "explanation": "To assert is to declare."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "SIN",
+      "clue": "Wrongdoing",
+      "explanation": "A sin is a moral wrong."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "SNARES",
+      "clue": "Traps",
+      "explanation": "Snares catch animals."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 51,
+      "direction": "DOWN",
+      "answer": "SAD",
+      "clue": "Blue",
+      "explanation": "Sad means unhappy."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "SPINES",
+      "clue": "Book backs",
+      "explanation": "Spines are backs of books, or prickles."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "ANGORA",
+      "clue": "Fluffy wool",
+      "explanation": "Angora comes from goats or rabbits."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "HANDS",
+      "clue": "Workers",
+      "explanation": "Hands are labourers."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "TEEMED",
+      "clue": "Poured",
+      "explanation": "Teemed means rained heavily."
+    }
+  ]
+}

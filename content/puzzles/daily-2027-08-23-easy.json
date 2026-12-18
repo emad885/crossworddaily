@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-23-easy",
+  "title": "Easy · Monday 23 August 2027",
+  "date": "2027-08-23",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#DUE#",
+    "GONNA",
+    "ACTED",
+    "SKIMS",
+    "#SLY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DUE",
+      "clue": "Owed",
+      "explanation": "Due means owed or expected."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DOCKS",
+      "clue": "Harbour",
+      "explanation": "Docks are where ships load."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "UNTIL",
+      "clue": "Till",
+      "explanation": "Until means up to."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ENEMY",
+      "clue": "Foe",
+      "explanation": "An enemy opposes you."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GONNA",
+      "clue": "Going to, casually",
+      "explanation": "Gonna means going to."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GAS",
+      "clue": "Air is one",
+      "explanation": "Gas is a state of matter, like air or steam."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ADS",
+      "clue": "Commercials, for short",
+      "explanation": "Ads is short for advertisements."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ACTED",
+      "clue": "Performed",
+      "explanation": "Acted means played a role."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SKIMS",
+      "clue": "Reads quickly",
+      "explanation": "To skim is to scan."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning",
+      "explanation": "Sly means clever in a sneaky way, like a fox."
+    }
+  ]
+}

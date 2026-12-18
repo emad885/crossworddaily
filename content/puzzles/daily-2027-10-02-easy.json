@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-02-easy",
+  "title": "Easy · Saturday 2 October 2027",
+  "date": "2027-10-02",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ATE##",
+    "SONIC",
+    "KIDDO",
+    "SLEEP",
+    "##DAY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had a meal",
+      "explanation": "Ate is the past tense of eat."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ASKS",
+      "clue": "Enquires",
+      "explanation": "To ask is to question."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TOIL",
+      "clue": "Hard work",
+      "explanation": "Toil is long, tiring work."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ENDED",
+      "clue": "Finished",
+      "explanation": "Ended is the past tense of end."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SONIC",
+      "clue": "Of sound",
+      "explanation": "Sonic relates to sound."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Thought or plan",
+      "explanation": "An idea is a thought or suggestion."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "COPY",
+      "clue": "Duplicate",
+      "explanation": "A copy is a replica."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "KIDDO",
+      "clue": "Youngster",
+      "explanation": "Kiddo is a pet name for a child."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SLEEP",
+      "clue": "Doze",
+      "explanation": "Sleep is rest."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "DAY",
+      "clue": "24 hours",
+      "explanation": "A day lasts 24 hours."
+    }
+  ]
+}

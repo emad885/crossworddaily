@@ -3,85 +3,87 @@
 `daily-2027-01-24-hard` · HARD · 13×13
 
 ```
-N O R █ █ E R G O █ A N D
-A P E █ A V O I D █ T O O
-T E A █ L I B R E T T O S
-U N R O L L E D █ E A S E
-R E E D █ █ █ █ F A C E S
-E D D Y █ R E M A R K S █
-█ █ █ S E A W A R D █ █ █
-█ A S S A Y E D █ R I T E
-S N E E R █ █ █ █ O M E N
-E A S Y █ S T R A P P E D
-P L A S T E R E D █ A T E
-T O M █ A M E N D █ L E A
-A G E █ D I E D █ █ E R R
+A R E A █ D E S E R T S █
+S A R I █ I N I T I A T E
+S P U R █ S T R A P P E D
+A I D █ I C E █ █ █ E N D
+I D I O M █ R U N █ S T Y
+L E T U P █ S P A █ █ █ █
+█ R E R U N █ S U G A R █
+█ █ █ █ R O W █ G O R E S
+H A G █ E W E █ H O R S E
+A D O █ █ █ A C T █ A P T
+M A N T I S S A █ S N I T
+S P E E D I E R █ O G R E
+█ T R E S T L E █ D E E R
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | NOR | Neither's partner | "Neither ... nor" joins two negatives. |
-| 4 | ERGO | Therefore, in Latin | Ergo means "therefore", as in "I think, ergo I am". |
-| 8 | AND | Plus | And joins words or ideas together. |
-| 11 | APE | Copy, or a gorilla | To ape is to imitate; an ape is a primate such as a gorilla. |
-| 12 | AVOID | Steer clear of | To avoid is to keep away from. |
-| 13 | TOO | Also | Too means as well, or excessively. |
-| 14 | TEA | Afternoon brew | Tea is a drink made from leaves. |
-| 15 | LIBRETTOS | Opera texts | A libretto is the text of an opera. |
-| 17 | UNROLLED | Spread out | Unrolled means opened out from a roll. |
-| 19 | EASE | Comfort | Ease is freedom from difficulty. |
-| 20 | REED | Clarinet part | A reed vibrates to make sound in a woodwind instrument. |
-| 21 | FACES | Confronts | To face is to deal with. |
-| 22 | EDDY | Little whirlpool | An eddy is a circular current of water. |
-| 23 | REMARKS | Comments | Remarks are spoken comments. |
-| 26 | SEAWARD | Towards the ocean | Seaward means towards the sea. |
-| 28 | ASSAYED | Tested for purity | Assayed means analysed, especially metal. |
-| 30 | RITE | Ceremony | A rite is a religious or solemn ceremony. |
-| 34 | SNEER | Scornful smile | A sneer is a mocking expression. |
-| 35 | OMEN | Sign of things to come | An omen is a sign of good or bad luck to come. |
-| 36 | EASY | Not difficult | Easy means simple to do, like this puzzle! |
-| 37 | STRAPPED | Short of cash | Strapped means lacking money. |
-| 41 | PLASTERED | Covered thickly | Plastered means coated with plaster, or smothered. |
-| 43 | ATE | Had dinner | ATE is the past tense of 'eat'. |
-| 44 | TOM | Male cat | A tom is a male cat. |
-| 45 | AMEND | Correct or improve | To amend is to make changes to improve something, like a law. |
-| 46 | LEA | Meadow, poetically | A lea is open grassland. |
-| 47 | AGE | Bronze or Iron, say | The Bronze Age and the Iron Age are periods of prehistory. |
-| 48 | DIED | Passed away | Died is the past of die. |
-| 49 | ERR | Make a mistake | "To err is human": to err means to be wrong. |
+| 1 | AREA | Length times width | Area is the size of a surface, found by multiplying length by width. |
+| 5 | DESERTS | Arid lands | Deserts are dry. |
+| 12 | SARI | Draped Indian garment | A sari is a long piece of cloth worn draped around the body. |
+| 13 | INITIATE | Begin | To initiate is to start. |
+| 15 | SPUR | Incentive | A spur is a goad. |
+| 16 | STRAPPED | Short of cash | Strapped means lacking money. |
+| 17 | AID | Relief | Aid is help, especially for people in need. |
+| 18 | ICE | Frozen water | Ice is water that has frozen solid. |
+| 19 | END | Finish | The end of something is where it finishes. |
+| 20 | IDIOM | Expression | An idiom is a figurative phrase. |
+| 22 | RUN | Jog | To run is to move fast on foot. |
+| 25 | STY | Pig pen | A sty houses pigs. |
+| 26 | LETUP | Pause | A letup is a slackening. |
+| 27 | SPA | Place to unwind | A spa is a place for relaxing treatments like massages and saunas. |
+| 28 | RERUN | Repeat broadcast | A rerun is a repeat. |
+| 30 | SUGAR | Sweetener | Sugar is sweet. |
+| 34 | ROW | Line of seats, or a quarrel | A row is a line; said differently, it's an argument. |
+| 36 | GORES | Pierces with a horn | To gore is to wound with horns. |
+| 38 | HAG | Witch in a fairy tale | A hag is an ugly old woman in stories. |
+| 41 | EWE | Female sheep | A ewe is a female sheep. |
+| 42 | HORSE | Jockey's mount | A horse is ridden in races. |
+| 43 | ADO | Fuss, as in "Much ___ About Nothing" | Ado means fuss or bother; Shakespeare used it in a comedy title. |
+| 44 | ACT | Part of a play | A play is divided into acts; to act is also to perform. |
+| 46 | APT | Fitting | Apt means suitable. |
+| 47 | MANTISSA | Part of a logarithm | A mantissa is the decimal part. |
+| 51 | SNIT | Huff | A snit is a fit of irritation. |
+| 52 | SPEEDIER | Faster | Speedier means quicker. |
+| 53 | OGRE | Fairy-tale brute | An ogre is a man-eating giant in stories. |
+| 54 | TRESTLE | Support frame | A trestle holds a table. |
+| 55 | DEER | Doe or stag | Deer have antlers. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | NATURE | Character | Nature is the natural world, or someone's character. |
-| 2 | OPENED | Unlocked | Opened means made open. |
-| 3 | REARED | Brought up | Reared means raised children or animals. |
-| 4 | EVIL | Wickedness | Evil is profound wrongness. |
-| 5 | ROBE | Judge's garb | A robe is a long loose garment. |
-| 6 | GIRD | Prepare, as one's loins | To gird yourself is to prepare for action. |
-| 7 | ODE | Poem of praise | An ode is a poem addressed to a person or thing. |
-| 8 | ATTACK | Go on the offensive | An attack is an assault. |
-| 9 | NOOSES | Lasso loops | Nooses are loops that tighten. |
-| 10 | DOSES | Measured amounts of medicine | A dose is the amount of medicine taken at one time. |
-| 12 | ALL | Every single one | All means the whole quantity. |
-| 16 | TEARDROP | Shape of a sad drip | A teardrop is a single tear. |
-| 18 | ODYSSEYS | Epic journeys | An odyssey is a long adventurous trip. |
-| 21 | FAR | Distant | Far means a long way away. |
-| 23 | RAY | Beam of light | A ray is a narrow line of light; it is also a flat fish. |
-| 24 | EWE | Female sheep | A ewe is a female sheep. |
-| 25 | MAD | Angry, informally | Mad means insane, or angry. |
-| 27 | EAR | Hearing organ | You hear with your ears. |
-| 28 | ANALOG | Not digital, in the US | Analog (analogue) uses continuous signals, like a dial watch. |
-| 29 | SESAME | "Open ___!" | Sesame seeds; "Open sesame" is a magic password. |
-| 31 | IMPALE | Skewer | To impale is to pierce with a sharp object. |
-| 32 | TEETER | Wobble | To teeter is to sway unsteadily. |
-| 33 | ENDEAR | Win affection | To endear is to make loved. |
-| 34 | SEPTA | Dividing walls in the body | Septa is the plural of septum, like the nasal septum. |
-| 37 | SEMI | Kind of detached house | A semi is a semi-detached house, or a semi-final. |
-| 38 | TREE | Family diagram | A tree is a woody plant; also a family tree. |
-| 39 | REND | Tear apart | To rend is to rip. |
-| 40 | ADD | Tot up | To add is to put numbers together to find a total. |
-| 42 | TAD | Small amount | A tad means a little bit. |
+| 1 | ASSAIL | Attack | To assail is to assault. |
+| 2 | RAPIDER | Faster | Rapider means more rapid. |
+| 3 | ERUDITE | Scholarly | Erudite means having great knowledge. |
+| 4 | AIR | What we breathe | Air is the mixture of gases around the Earth. |
+| 5 | DISC | Record | A disc is a flat circle. |
+| 6 | ENTERS | Comes in | To enter is to go in. |
+| 7 | SIR | Knight's title | Sir is the title of a knight. |
+| 8 | ETA | Greek H | Eta is a Greek letter; ETA is also estimated time of arrival. |
+| 9 | RIP | Tear | To rip is to tear quickly. |
+| 10 | TAPES | Cassettes | Tapes record sound. |
+| 11 | STENT | Tube that keeps an artery open | A stent is a small mesh tube placed in a blood vessel to keep it open. |
+| 14 | EDDY | Little whirlpool | An eddy is a circular current of water. |
+| 18 | IMPURE | Adulterated | Impure means mixed with something else. |
+| 21 | OUR | Belonging to us | OUR means belonging to us. |
+| 23 | UPS | Highs | Ups and downs are good times and bad times. |
+| 24 | NAUGHT | Nothing | Naught means zero. |
+| 29 | NOW | At once | Now means at this moment. |
+| 31 | GOO | Sticky stuff | Goo is a sticky substance. |
+| 32 | ARRANGE | Organise | To arrange is to put in order. |
+| 33 | RESPIRE | Breathe | To respire is to breathe. |
+| 35 | WEASEL | Sly sort | A weasel is an animal, or a sneaky person. |
+| 37 | SETTER | Gun dog | A setter is a hunting dog; also a puzzle maker. |
+| 38 | HAMS | Overactors | Hams overact; also cured pork. |
+| 39 | ADAPT | Rewrite for the screen, say | To adapt is to adjust for a new use. |
+| 40 | GONER | One who is doomed | A goner is someone in a hopeless situation. |
+| 45 | CARE | Mind | Care is attention or concern. |
+| 48 | TEE | Golf ball holder | A tee holds a golf ball for the first shot. |
+| 49 | IDS | Passports, e.g. | IDs are identity documents. |
+| 50 | SIT | Pose | To sit is to be seated, or model. |
+| 51 | SOD | Turf | Sod is grass with soil attached. |

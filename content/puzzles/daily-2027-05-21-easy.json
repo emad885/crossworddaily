@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-21-easy",
+  "title": "Easy · Friday 21 May 2027",
+  "date": "2027-05-21",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ARM",
+    "AGREE",
+    "DIRER",
+    "DRAKE",
+    "SLY##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARM",
+      "clue": "Limb with an elbow",
+      "explanation": "Your arm joins your shoulder to your hand."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARRAY",
+      "clue": "Impressive range or display",
+      "explanation": "An array is an ordered arrangement or a wide selection."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "REEK",
+      "clue": "Stink",
+      "explanation": "To reek is to smell bad."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MERE",
+      "clue": "Only",
+      "explanation": "Mere means nothing more than."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AGREE",
+      "clue": "Say yes to",
+      "explanation": "To agree is to share an opinion."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ADDS",
+      "clue": "Totals",
+      "explanation": "To add is to sum."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GIRL",
+      "clue": "Young lady",
+      "explanation": "A girl is a young female."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "DIRER",
+      "clue": "More dreadful",
+      "explanation": "Direr means more dire, or more serious and urgent."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DRAKE",
+      "clue": "Male duck",
+      "explanation": "A drake is a male duck."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning",
+      "explanation": "Sly means clever in a sneaky way, like a fox."
+    }
+  ]
+}

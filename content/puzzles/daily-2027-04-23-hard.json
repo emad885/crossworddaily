@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-23-hard",
+  "title": "Hard · Friday 23 April 2027",
+  "date": "2027-04-23",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AID#WARE##OWE",
+    "GNU#ANIMATION",
+    "OHS#RIDICULED",
+    "#ATOMS#TUB###",
+    "#LIFTED#TAUNT",
+    "#ANTHER#ESTER",
+    "ATE##DOT##TOY",
+    "HOSTS#PEPPED#",
+    "ARSON#SALARY#",
+    "###ROT#MADAM#",
+    "ISOTROPIC#NIP",
+    "COASTLINE#CUR",
+    "ELF##LEGS#EMO"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AID",
+      "clue": "Relief",
+      "explanation": "Aid is help, especially for people in need."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INHALATOR",
+      "clue": "Breathing device",
+      "explanation": "An inhalator delivers medicine."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DUSTINESS",
+      "clue": "Grime",
+      "explanation": "Dustiness is being dusty."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "WARE",
+      "clue": "Goods",
+      "explanation": "Ware is merchandise."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "WARMTH",
+      "clue": "Heat",
+      "explanation": "Warmth is cosiness."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ANISEED",
+      "clue": "Liquorice-flavoured seed",
+      "explanation": "Aniseed flavours sweets."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "RID",
+      "clue": "Free (of)",
+      "explanation": "To be rid of something is to be free of it."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "EMIT",
+      "clue": "Give off",
+      "explanation": "To emit is to send out, like light or smoke."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "OWE",
+      "clue": "Be in debt",
+      "explanation": "To owe is to have to pay."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "WOE",
+      "clue": "Sorrow",
+      "explanation": "Woe is great sadness."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "GNU",
+      "clue": "Wildebeest",
+      "explanation": "A gnu is an African antelope."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ANIMATION",
+      "clue": "Cartoon art",
+      "explanation": "Animation makes drawings move; also liveliness."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "ACUTE",
+      "clue": "Sharp or severe",
+      "explanation": "Acute means sharp or intense; an acute angle is less than 90 degrees."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "TUBAS",
+      "clue": "Big brass",
+      "explanation": "Tubas are large instruments."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "OHS",
+      "clue": "Sounds of surprise",
+      "explanation": "Ohs are exclamations."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "RIDICULED",
+      "clue": "Mocked",
+      "explanation": "Ridiculed means made fun of."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ATOMS",
+      "clue": "Tiny building blocks of matter",
+      "explanation": "Atoms are the basic units that all matter is made from."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "OFT",
+      "clue": "Frequently, in verse",
+      "explanation": "Oft means often."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "TUB",
+      "clue": "Bath, or ice cream container",
+      "explanation": "A tub is an open container, such as a bathtub."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "LIFTED",
+      "clue": "Raised",
+      "explanation": "Lifted means picked up."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "DROPS",
+      "clue": "Sweets",
+      "explanation": "Drops are lozenges, or falls."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "TAUNT",
+      "clue": "Jeer",
+      "explanation": "A taunt is a mocking remark."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "UTTERANCE",
+      "clue": "Spoken word",
+      "explanation": "An utterance is something said."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "NEODYMIUM",
+      "clue": "Magnet metal",
+      "explanation": "Neodymium is a rare-earth element."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ANTHER",
+      "clue": "Pollen holder",
+      "explanation": "An anther is part of a stamen."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ESTER",
+      "clue": "Fruity-smelling compound",
+      "explanation": "An ester is a chemical compound, often with a fruity smell."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "DOT",
+      "clue": "Full stop",
+      "explanation": "A dot is a small round mark."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "TEAMING",
+      "clue": "Joining (up)",
+      "explanation": "Teaming up means working together."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "TOY",
+      "clue": "Plaything",
+      "explanation": "A toy is something children play with."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "HOSTS",
+      "clue": "Multitudes",
+      "explanation": "Hosts are many; hosts also entertain."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "TORTS",
+      "clue": "Civil wrongs",
+      "explanation": "Torts are wrongs in law."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "SNORT",
+      "clue": "Scoff",
+      "explanation": "A snort is a derisive noise."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "PEPPED",
+      "clue": "Perked (up)",
+      "explanation": "Pepped up means energised."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "PLACES",
+      "clue": "Locations",
+      "explanation": "Places are spots."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "PAD",
+      "clue": "Notebook",
+      "explanation": "A pad is a block of paper; also a cushion or a home."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "ARSON",
+      "clue": "Crime involving deliberate fire",
+      "explanation": "Arson is the crime of setting fire to property on purpose."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "SALARY",
+      "clue": "Pay",
+      "explanation": "A salary is regular pay."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ROT",
+      "clue": "Decay",
+      "explanation": "To rot is to decompose."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "TOLL",
+      "clue": "Road fee",
+      "explanation": "A toll is a charge to use a road or bridge."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "MADAM",
+      "clue": "Polite form of address",
+      "explanation": "Madam is a respectful word for a woman."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ISOTROPIC",
+      "clue": "Same in all directions",
+      "explanation": "Isotropic means uniform."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "SOL",
+      "clue": "Do-re-mi note",
+      "explanation": "Sol is the fifth note of the scale."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "OAF",
+      "clue": "Clumsy lout",
+      "explanation": "An oaf is a clumsy person."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "PIE",
+      "clue": "Shepherd's ___",
+      "explanation": "A pie has a pastry crust."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "NIP",
+      "clue": "Pinch",
+      "explanation": "A nip is a small bite or a little sip."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "COASTLINE",
+      "clue": "Shore",
+      "explanation": "A coastline is the edge of land."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "CUR",
+      "clue": "Mongrel",
+      "explanation": "A cur is a scruffy dog."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ELF",
+      "clue": "Santa's helper",
+      "explanation": "An elf is a small magical being."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "LEGS",
+      "clue": "Stages of a journey",
+      "explanation": "Legs are limbs, or sections of a trip."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    }
+  ]
+}

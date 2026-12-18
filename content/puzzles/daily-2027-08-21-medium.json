@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-21-medium",
+  "title": "Medium · Saturday 21 August 2027",
+  "date": "2027-08-21",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "ANY#SUP##",
+    "LIE#OGRES",
+    "ELSEWHERE",
+    "##TAN#JAW",
+    "#HER#BUS#",
+    "BAR#LAD##",
+    "ORDAINING",
+    "ADAGE#COO",
+    "##YOU#END"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NIL",
+      "clue": "Zero, in a football score",
+      "explanation": "Nil means nothing."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YESTERDAY",
+      "clue": "The day before today",
+      "explanation": "Yesterday was the day before today."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SUP",
+      "clue": "Have supper",
+      "explanation": "To sup is to eat supper; it also means sip."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SOWN",
+      "clue": "Planted",
+      "explanation": "Sown means seeded."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "UGH",
+      "clue": "Expression of disgust",
+      "explanation": "Ugh! shows distaste."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "PREJUDICE",
+      "clue": "Bias",
+      "explanation": "Prejudice is preconception."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "LIE",
+      "clue": "Fib",
+      "explanation": "A lie is something said that isn't true; to lie is also to recline."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "OGRES",
+      "clue": "Giants",
+      "explanation": "Ogres are monsters."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ERAS",
+      "clue": "Historical periods",
+      "explanation": "An era is a period of history."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SEW",
+      "clue": "Stitch",
+      "explanation": "To sew is to join fabric with a needle and thread."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ELSEWHERE",
+      "clue": "Somewhere else",
+      "explanation": "Elsewhere means in another place."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "EAR",
+      "clue": "Hearing organ",
+      "explanation": "You hear with your ears."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "TAN",
+      "clue": "Brown from the sun",
+      "explanation": "A tan is skin darkened by the sun."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "JAW",
+      "clue": "Mandible",
+      "explanation": "The jaw holds teeth."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her refers to a woman or girl already mentioned."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "HARD",
+      "clue": "Not soft",
+      "explanation": "Hard means firm, or difficult."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "BUS",
+      "clue": "Double-decker, for one",
+      "explanation": "A bus is a large road vehicle for passengers."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "BAN",
+      "clue": "Forbid",
+      "explanation": "To ban is to officially prohibit."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "BAR",
+      "clue": "Chocolate unit",
+      "explanation": "A bar is a solid block, like chocolate; it is also a pub counter."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "BOA",
+      "clue": "Feathery scarf, or a big snake",
+      "explanation": "A boa is a large constricting snake, or a fluffy scarf."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "LAD",
+      "clue": "Young fellow",
+      "explanation": "A lad is a boy or young man."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "LIEU",
+      "clue": "In ___ of (instead of)",
+      "explanation": "In lieu of means instead of."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ORDAINING",
+      "clue": "Making a priest",
+      "explanation": "Ordaining means appointing to ministry."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"long ago\"."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "NON",
+      "clue": "Not, as a prefix",
+      "explanation": "Non- means not, as in nonsense."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "GOD",
+      "clue": "Zeus, for one",
+      "explanation": "Zeus was the king of the Greek gods."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ADAGE",
+      "clue": "Proverb",
+      "explanation": "An adage is a traditional saying."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "COO",
+      "clue": "Pigeon's sound",
+      "explanation": "A coo is the soft call of a dove or pigeon."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "YOU",
+      "clue": "The reader",
+      "explanation": "You refers to the person being addressed."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    }
+  ]
+}

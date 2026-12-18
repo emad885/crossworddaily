@@ -6,210 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "ARE###ADS",
-    "GUSTO#FIN",
-    "ENTER#OVA",
-    "#AREA#REP",
-    "#RANCHER#",
-    "SON#LESS#",
-    "HUG#EMAIL",
-    "ONE#SPITE",
-    "ODD###DYE"
+    "DUE#POT##",
+    "UPS#RURAL",
+    "DOCTORATE",
+    "#NOES#NET",
+    "##RATES##",
+    "ART#ROAD#",
+    "NUISANCES",
+    "TENET#TAP",
+    "##GEE#SLY"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ARE",
+      "answer": "DUE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "AGE",
+      "answer": "DUD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "RUNAROUND",
+      "answer": "UPON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "ESTRANGED",
+      "answer": "ESCORTING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "ADS",
+      "answer": "POT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "AFORESAID",
+      "answer": "PROSTRATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "DIVERSITY",
+      "answer": "OUR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "SNAP",
+      "answer": "TRANSACTS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "GUSTO",
+      "answer": "UPS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
-      "direction": "DOWN",
-      "answer": "TEEN",
+      "direction": "ACROSS",
+      "answer": "RURAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "ORACLES",
+      "answer": "ATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
-      "direction": "ACROSS",
-      "answer": "FIN",
+      "direction": "DOWN",
+      "answer": "LET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "ENTER",
+      "answer": "DOCTORATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
-      "direction": "ACROSS",
-      "answer": "OVA",
+      "direction": "DOWN",
+      "answer": "TEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "AREA",
+      "answer": "NOES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "REP",
+      "answer": "NET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "RANCHER",
+      "answer": "RATES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "HEMP",
+      "answer": "EON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "SON",
+      "answer": "ART",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "SHOO",
+      "answer": "ANT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
-      "direction": "ACROSS",
-      "answer": "LESS",
+      "direction": "DOWN",
+      "answer": "RUE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "ACROSS",
-      "answer": "HUG",
+      "answer": "ROAD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "ACROSS",
-      "answer": "EMAIL",
+      "direction": "DOWN",
+      "answer": "DEAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "LEE",
+      "direction": "ACROSS",
+      "answer": "NUISANCES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
-      "direction": "ACROSS",
-      "answer": "ONE",
+      "direction": "DOWN",
+      "answer": "SEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
-      "direction": "ACROSS",
-      "answer": "SPITE",
+      "direction": "DOWN",
+      "answer": "SPY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "ODD",
+      "answer": "TENET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "DYE",
+      "answer": "TAP",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "GEE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "SLY",
       "clue": "",
       "explanation": ""
     }

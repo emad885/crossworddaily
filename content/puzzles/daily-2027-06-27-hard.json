@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-27-hard",
+  "title": "Hard · Sunday 27 June 2027",
+  "date": "2027-06-27",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ACCORD##BEEFS",
+    "COOLER#CARPAL",
+    "TODDLE#ARRIVE",
+    "###EIDERS#TOW",
+    "##DREGS##NOR#",
+    "AGE#SICK#AMID",
+    "REPS#NON#PITA",
+    "MOAT#GREW#ZED",
+    "#CRY##TEASE##",
+    "PAT#MUSCLE###",
+    "SCUBAS#ALPACA",
+    "SHRINE#POTION",
+    "TEENY##SWAMPY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACCORD",
+      "clue": "Agreement",
+      "explanation": "An accord is a pact."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "COO",
+      "clue": "Pigeon's sound",
+      "explanation": "A coo is the soft call of a dove or pigeon."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "COD",
+      "clue": "Fish for chips",
+      "explanation": "Cod is a white fish."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "OLDER",
+      "clue": "More aged",
+      "explanation": "Older means having lived longer."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RELIES",
+      "clue": "Depends",
+      "explanation": "To rely is to depend."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "DREDGING",
+      "clue": "Clearing a riverbed",
+      "explanation": "Dredging means scooping mud."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BEEFS",
+      "clue": "Complaints",
+      "explanation": "Beefs are grievances."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "BARS",
+      "clue": "Pubs",
+      "explanation": "Bars serve drinks; also metal rods."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "EPITOMIZE",
+      "clue": "Be the perfect example of",
+      "explanation": "To epitomize is to be a typical example."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "FAVORITE",
+      "clue": "Preferred",
+      "explanation": "Favorite means best-liked."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "SLEW",
+      "clue": "Large number",
+      "explanation": "A slew is a lot; slew is also the past of slay."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "COOLER",
+      "clue": "Chiller",
+      "explanation": "A cooler keeps drinks cold."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "CARPAL",
+      "clue": "Of the wrist",
+      "explanation": "Carpal bones are in the wrist."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a road vehicle."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TODDLE",
+      "clue": "Totter",
+      "explanation": "To toddle is to walk unsteadily."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ARRIVE",
+      "clue": "Turn up",
+      "explanation": "To arrive is to reach a destination."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "EIDERS",
+      "clue": "Ducks with fine down",
+      "explanation": "Eiders are sea ducks whose soft down fills duvets."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ESCORTS",
+      "clue": "Accompanies",
+      "explanation": "To escort is to guide."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "TOW",
+      "clue": "Pull, as a car",
+      "explanation": "To tow is to pull behind."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "DREGS",
+      "clue": "Sediment at the bottom",
+      "explanation": "Dregs are the leftovers at the bottom of a cup."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "DEPARTURE",
+      "clue": "Leaving",
+      "explanation": "A departure is an exit."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "NAP",
+      "clue": "Forty winks",
+      "explanation": "A nap is a short sleep."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ARM",
+      "clue": "Branch of a company",
+      "explanation": "An arm is a limb or a division of an organisation."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "GEOCACHE",
+      "clue": "GPS treasure",
+      "explanation": "A geocache is a hidden container."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "SICK",
+      "clue": "Ill",
+      "explanation": "Sick means unwell."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "KNEECAPS",
+      "clue": "Patellae",
+      "explanation": "Kneecaps protect knees."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "AMID",
+      "clue": "Surrounded by",
+      "explanation": "Amid means in the middle of."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "DAD",
+      "clue": "Father, informally",
+      "explanation": "DAD is an everyday word for father."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "REPS",
+      "clue": "Gym repetitions",
+      "explanation": "Reps are repeated exercises; also sales representatives."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "NON",
+      "clue": "Not, as a prefix",
+      "explanation": "Non- means not, as in nonsense."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "PITA",
+      "clue": "Pocket bread",
+      "explanation": "Pita (pitta) is flat bread."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "MOAT",
+      "clue": "Castle ditch",
+      "explanation": "A moat surrounds a castle."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "GREW",
+      "clue": "Increased",
+      "explanation": "Grew is the past of grow."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "WALLOW",
+      "clue": "Wade",
+      "explanation": "To wallow is to roll about."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "ZED",
+      "clue": "Last letter, in Britain",
+      "explanation": "Zed is the British name for Z."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "CRY",
+      "clue": "Shed tears",
+      "explanation": "To cry is to weep."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "TEASE",
+      "clue": "Mock playfully",
+      "explanation": "To tease is to make fun of someone."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "SEPTA",
+      "clue": "Dividing walls in the body",
+      "explanation": "Septa is the plural of septum, like the nasal septum."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "PAT",
+      "clue": "Butter portion",
+      "explanation": "A pat is a gentle tap, or a small piece of butter."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "PSST",
+      "clue": "\"Over here, quietly!\"",
+      "explanation": "Psst is used to get attention discreetly."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "MUSCLE",
+      "clue": "Brawn",
+      "explanation": "Muscle is strength."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "MANY",
+      "clue": "Numerous",
+      "explanation": "Many means a large number."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "SCUBAS",
+      "clue": "Diving kits",
+      "explanation": "Scubas are breathing apparatus."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "BIN",
+      "clue": "Rubbish container",
+      "explanation": "A bin is a container for waste."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ALPACA",
+      "clue": "Llama cousin",
+      "explanation": "An alpaca has fine wool."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "COP",
+      "clue": "Police officer, informally",
+      "explanation": "Cop is a casual word for a police officer."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "SHRINE",
+      "clue": "Holy place",
+      "explanation": "A shrine is sacred."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "POTION",
+      "clue": "Brew",
+      "explanation": "A potion is a magic drink."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "TEENY",
+      "clue": "Tiny",
+      "explanation": "Teeny means very small."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "SWAMPY",
+      "clue": "Boggy",
+      "explanation": "Swampy means marshy."
+    }
+  ]
+}

@@ -7,10 +7,10 @@
   "author": "Crossword Daily",
   "grid": [
     "#GUN#",
-    "BELOW",
-    "UNTIE",
-    "TERSE",
-    "#SAY#"
+    "PENAL",
+    "ARTSY",
+    "SMITE",
+    "#SLY#"
   ],
   "clues": [
     {
@@ -23,65 +23,65 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "GENES",
-      "clue": "Units of heredity",
-      "explanation": "Genes are passed from parents to children and shape how we look."
+      "answer": "GERMS",
+      "clue": "Bugs",
+      "explanation": "Germs cause illness."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ULTRA",
-      "clue": "Extreme",
-      "explanation": "Ultra means extremely; an ultra is also an extreme supporter."
+      "answer": "UNTIL",
+      "clue": "Till",
+      "explanation": "Until means up to."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "NOISY",
-      "clue": "Loud",
-      "explanation": "Noisy means making a lot of noise."
+      "answer": "NASTY",
+      "clue": "Mean",
+      "explanation": "Nasty means unpleasant."
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "BELOW",
-      "clue": "Underneath",
-      "explanation": "Below means lower than or under."
+      "answer": "PENAL",
+      "clue": "Of punishment",
+      "explanation": "Penal relates to punishment, as in penal code."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "BUT",
-      "clue": "However",
-      "explanation": "But joins two contrasting ideas."
+      "answer": "PAS",
+      "clue": "Ballet step",
+      "explanation": "A pas is a step in ballet, as in pas de deux."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "WEE",
-      "clue": "Tiny, in Scotland",
-      "explanation": "Wee means very small, especially in Scotland."
+      "answer": "LYE",
+      "clue": "Soap chemical",
+      "explanation": "Lye is caustic soda."
     },
     {
       "number": 6,
       "direction": "ACROSS",
-      "answer": "UNTIE",
-      "clue": "Undo, as a knot",
-      "explanation": "To untie is to loosen a knot or bow."
+      "answer": "ARTSY",
+      "clue": "Arty, in the US",
+      "explanation": "Artsy means interested in the arts."
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "TERSE",
-      "clue": "Brief and curt",
-      "explanation": "Terse means short and to the point."
+      "answer": "SMITE",
+      "clue": "Strike hard",
+      "explanation": "To smite is to hit hard."
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "SAY",
-      "clue": "Speak",
-      "explanation": "To say is to speak words."
+      "answer": "SLY",
+      "clue": "Cunning",
+      "explanation": "Sly means clever in a sneaky way, like a fox."
     }
   ]
 }

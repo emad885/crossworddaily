@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-01-hard",
+  "title": "Hard · Tuesday 1 June 2027",
+  "date": "2027-06-01",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ATOM#ELDEST",
+    "ESCAPE#NEEDLE",
+    "BEEPER#DANGER",
+    "BATING###SEWN",
+    "#WAR#ANGLE###",
+    "VAT#SNARE#ROT",
+    "IRE#ISSUE#EVE",
+    "ADS#DETER#LEE",
+    "###BERYL#CAR#",
+    "TUNA###ISOBAR",
+    "ERASES#NAMELY",
+    "REGIME#GRILLE",
+    "MASCOT#SICS##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ATOM",
+      "clue": "Smallest unit of an element",
+      "explanation": "An atom is the smallest particle of an element."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACETATES",
+      "clue": "Film materials",
+      "explanation": "Acetates are plastics or salts of acetic acid."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TAPIR",
+      "clue": "Snouted jungle animal",
+      "explanation": "A tapir has a short trunk."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "OPEN",
+      "clue": "Candid",
+      "explanation": "Open means not shut, or frank."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MERGANSER",
+      "clue": "Fish-eating duck",
+      "explanation": "A merganser is a diving duck."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ELDEST",
+      "clue": "Firstborn",
+      "explanation": "Eldest means oldest."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "LEA",
+      "clue": "Meadow, poetically",
+      "explanation": "A lea is open grassland."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DENSE",
+      "clue": "Thick, or slow on the uptake",
+      "explanation": "Dense means closely packed, or stupid."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SLEW",
+      "clue": "Large number",
+      "explanation": "A slew is a lot; slew is also the past of slay."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "TERN",
+      "clue": "Fork-tailed seabird",
+      "explanation": "A tern is a seabird like a gull."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ESCAPE",
+      "clue": "Break out",
+      "explanation": "To escape is to get free."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "EBB",
+      "clue": "Recede",
+      "explanation": "The ebb tide flows out."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "SEAWARD",
+      "clue": "Towards the ocean",
+      "explanation": "Seaward means towards the sea."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "NEEDLE",
+      "clue": "Provoke",
+      "explanation": "To needle is to annoy; a needle sews."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "BEEPER",
+      "clue": "Pager",
+      "explanation": "A beeper alerts you."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "DANGER",
+      "clue": "Peril",
+      "explanation": "Danger is risk of harm."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "BATING",
+      "clue": "Holding, as breath",
+      "explanation": "Bating means restraining."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "SEWN",
+      "clue": "Stitched",
+      "explanation": "Sewn is the past participle of sew."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "WAR",
+      "clue": "Conflict",
+      "explanation": "War is armed fighting."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ANGLE",
+      "clue": "Corner measured in degrees",
+      "explanation": "An angle is the space between two meeting lines."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "NASTY",
+      "clue": "Unpleasant",
+      "explanation": "Nasty means horrible."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "GRUELINGS",
+      "clue": "Ordeals",
+      "explanation": "Gruelings are punishing experiences."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "LEER",
+      "clue": "Sly look",
+      "explanation": "A leer is an unpleasant glance."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "VAT",
+      "clue": "Large tank",
+      "explanation": "A vat holds liquids, as in brewing."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "SNARE",
+      "clue": "Trap",
+      "explanation": "A snare catches animals."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "SIDE",
+      "clue": "Team",
+      "explanation": "A side is a team, or an edge."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ROT",
+      "clue": "Decay",
+      "explanation": "To rot is to decompose."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "RELABELS",
+      "clue": "Retags",
+      "explanation": "To relabel is to label again."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "OVERALL",
+      "clue": "Total",
+      "explanation": "Overall means taking everything into account."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ISSUE",
+      "clue": "Edition",
+      "explanation": "An issue is an edition, or a problem."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "EVE",
+      "clue": "Night before a holiday",
+      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "DETER",
+      "clue": "Put off",
+      "explanation": "To deter is to discourage."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "BERYL",
+      "clue": "Emerald mineral",
+      "explanation": "Beryl includes emerald and aquamarine."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "BASIC",
+      "clue": "Elementary",
+      "explanation": "Basic means simple or fundamental."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a road vehicle."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "COMIC",
+      "clue": "Comedian",
+      "explanation": "A comic is a comedian, or a magazine."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "TUNA",
+      "clue": "Fish in a sandwich",
+      "explanation": "Tuna is a large sea fish, often tinned."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "TERM",
+      "clue": "School period",
+      "explanation": "A term is a time span, or a word."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "UREA",
+      "clue": "Fertiliser compound",
+      "explanation": "Urea is a nitrogen compound used in fertilisers."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "NAGS",
+      "clue": "Pesters",
+      "explanation": "To nag is to keep complaining."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ISOBAR",
+      "clue": "Weather map line",
+      "explanation": "An isobar joins points of equal pressure."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "SARI",
+      "clue": "Draped Indian garment",
+      "explanation": "A sari is a long piece of cloth worn draped around the body."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "ERASES",
+      "clue": "Wipes",
+      "explanation": "To erase is to rub out."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "NAMELY",
+      "clue": "That is to say",
+      "explanation": "Namely introduces details."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "REGIME",
+      "clue": "Government",
+      "explanation": "A regime is a system of rule."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "GRILLE",
+      "clue": "Car grating",
+      "explanation": "A grille is a grating."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "MASCOT",
+      "clue": "Team emblem",
+      "explanation": "A mascot brings luck."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "SICS",
+      "clue": "Sets (on)",
+      "explanation": "To sic is to urge to attack."
+    }
+  ]
+}

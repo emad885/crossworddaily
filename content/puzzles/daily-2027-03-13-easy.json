@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-13-easy",
+  "title": "Easy · Saturday 13 March 2027",
+  "date": "2027-03-13",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AGE#",
+    "ALONG",
+    "POTTY",
+    "TOTEM",
+    "#FAR#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALOOF",
+      "clue": "Cool and distant",
+      "explanation": "Aloof means unfriendly and reserved."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GOTTA",
+      "clue": "Have to, informally",
+      "explanation": "Gotta means got to."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ENTER",
+      "clue": "Go in",
+      "explanation": "To enter is to come or go into a place."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ALONG",
+      "clue": "Forward",
+      "explanation": "Along means onward, or beside."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GYM",
+      "clue": "Workout place",
+      "explanation": "A gym is for exercise."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "POTTY",
+      "clue": "Slightly crazy",
+      "explanation": "Potty means a bit mad, informally."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TOTEM",
+      "clue": "Carved pole symbol",
+      "explanation": "A totem is a sacred emblem."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "FAR",
+      "clue": "Distant",
+      "explanation": "Far means a long way away."
+    }
+  ]
+}

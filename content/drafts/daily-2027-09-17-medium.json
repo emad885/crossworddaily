@@ -6,224 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#AIR##ICE",
-    "TUNA##NOW",
-    "ITEM#ISLE",
-    "COB#ALTO#",
-    "SPRAWLING",
-    "#SIRE#LIE",
-    "FIAT#SLAT",
-    "LET##EELS",
-    "USE##ADS#"
+    "FUN###CAP",
+    "ASIDE#OWE",
+    "TUTOR#MEN",
+    "EARDRUM##",
+    "#LAG#SUP#",
+    "##TETANUS",
+    "SKI#AGILE",
+    "HEN#DENSE",
+    "EGG###GEM"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "AIR",
+      "answer": "FUN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "AUTOPSIES",
+      "answer": "FATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "INEBRIATE",
+      "answer": "USUAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "RAM",
+      "answer": "NITRATING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "ICE",
+      "answer": "CAP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "INSTILLED",
+      "answer": "COMMUNING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "COLONIALS",
+      "answer": "AWE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "EWE",
+      "answer": "PEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "TUNA",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 7,
-      "direction": "DOWN",
-      "answer": "TICS",
+      "answer": "ASIDE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
-      "direction": "ACROSS",
-      "answer": "NOW",
+      "direction": "DOWN",
+      "answer": "DODGE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "ACROSS",
-      "answer": "ITEM",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 10,
-      "direction": "ACROSS",
-      "answer": "ISLE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 10,
       "direction": "DOWN",
-      "answer": "ILL",
+      "answer": "ERR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "OWE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "COB",
+      "answer": "TUTOR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "ALTO",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 12,
-      "direction": "DOWN",
-      "answer": "AWE",
+      "answer": "MEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "SPRAWLING",
+      "answer": "EARDRUM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "DOWN",
-      "answer": "ART",
+      "answer": "USAGE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
-      "direction": "DOWN",
-      "answer": "GETS",
+      "direction": "ACROSS",
+      "answer": "LAG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "SIRE",
+      "answer": "SUP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
-      "direction": "ACROSS",
-      "answer": "LIE",
+      "direction": "DOWN",
+      "answer": "PULSE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "FIAT",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 18,
-      "direction": "DOWN",
-      "answer": "FLU",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 19,
-      "direction": "ACROSS",
-      "answer": "SLAT",
+      "answer": "TETANUS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "SEA",
+      "answer": "TAD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "ACROSS",
-      "answer": "LET",
+      "direction": "DOWN",
+      "answer": "SEEM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "ACROSS",
-      "answer": "EELS",
+      "answer": "SKI",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "SHE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
-      "direction": "ACROSS",
-      "answer": "USE",
+      "direction": "DOWN",
+      "answer": "KEG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "ADS",
+      "answer": "AGILE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "HEN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "DENSE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "EGG",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "GEM",
       "clue": "",
       "explanation": ""
     }

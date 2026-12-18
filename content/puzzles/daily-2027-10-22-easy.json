@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-22-easy",
+  "title": "Easy · Friday 22 October 2027",
+  "date": "2027-10-22",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ARM",
+    "MANIA",
+    "AUNTS",
+    "TREES",
+    "SAX##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARM",
+      "clue": "Limb with an elbow",
+      "explanation": "Your arm joins your shoulder to your hand."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ANNEX",
+      "clue": "Extension",
+      "explanation": "An annex is an added building."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RITE",
+      "clue": "Ritual",
+      "explanation": "A rite is a ceremony."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MASS",
+      "clue": "Large amount",
+      "explanation": "A mass is a large quantity; it is also a church service."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "MANIA",
+      "clue": "Craze",
+      "explanation": "A mania is a wild enthusiasm."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MATS",
+      "clue": "Rugs",
+      "explanation": "Mats cover floors."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AURA",
+      "clue": "Glow",
+      "explanation": "An aura is a special feeling around someone."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "AUNTS",
+      "clue": "Parents' sisters",
+      "explanation": "Your aunts are your parents' sisters."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TREES",
+      "clue": "Woods",
+      "explanation": "Trees grow in forests."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SAX",
+      "clue": "Jazz horn",
+      "explanation": "Sax is short for saxophone."
+    }
+  ]
+}

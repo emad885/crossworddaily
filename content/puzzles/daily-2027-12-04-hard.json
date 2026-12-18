@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-04-hard",
+  "title": "Hard · Saturday 4 December 2027",
+  "date": "2027-12-04",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "SMASH#SAD#RUG",
+    "PURPOSELY#APE",
+    "ELSEWHERE#DEN",
+    "CLEW#EKE#SINE",
+    "KEN####APHIDS",
+    "#TIPS#IDEA###",
+    "#SCHOOLYARDS#",
+    "###ORAL#KEEP#",
+    "PLANET####LAM",
+    "LODE#MAP#MERE",
+    "AGE#TERABYTES",
+    "ZIP#HAIRINESS",
+    "ACT#OLD#TASTY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "SMASH",
+      "clue": "Hit",
+      "explanation": "A smash is a big success, or a hard shot."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "SPECK",
+      "clue": "Tiny spot",
+      "explanation": "A speck is a very small mark."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "MULLETS",
+      "clue": "Fish",
+      "explanation": "Mullets are fish; also haircuts."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ARSENIC",
+      "clue": "Poison in many a whodunnit",
+      "explanation": "Arsenic is a toxic element popular in crime fiction."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SPEW",
+      "clue": "Pour out",
+      "explanation": "To spew is to gush out."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HOW",
+      "clue": "In what way?",
+      "explanation": "How asks about the method."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "SAD",
+      "clue": "Blue",
+      "explanation": "Sad means unhappy."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SEEK",
+      "clue": "Look for",
+      "explanation": "To seek is to search."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ALREADY",
+      "clue": "By now",
+      "explanation": "Already means before now."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "RUG",
+      "clue": "Small carpet",
+      "explanation": "A rug covers part of a floor."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "RADII",
+      "clue": "Lines from a circle's centre",
+      "explanation": "Radii is the plural of radius."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "UPEND",
+      "clue": "Overturn",
+      "explanation": "To upend is to tip over."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "GENES",
+      "clue": "Units of heredity",
+      "explanation": "Genes are passed from parents to children and shape how we look."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "PURPOSELY",
+      "clue": "Deliberately",
+      "explanation": "Purposely means on purpose."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ELSEWHERE",
+      "clue": "Not here",
+      "explanation": "Elsewhere means somewhere else."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "CLEW",
+      "clue": "Sail corner",
+      "explanation": "A clew is a corner of a sail; also clue."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "EKE",
+      "clue": "Make (out) a living, barely",
+      "explanation": "To eke out a living is to just about get by."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SINE",
+      "clue": "Trig function",
+      "explanation": "Sine is a trigonometric ratio."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "SHARE",
+      "clue": "Portion",
+      "explanation": "A share is a part."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "KEN",
+      "clue": "Range of knowledge",
+      "explanation": "Beyond your ken means outside what you know."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "APHIDS",
+      "clue": "Greenfly",
+      "explanation": "Aphids suck plant sap."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "PEAK",
+      "clue": "Mountain top",
+      "explanation": "A peak is the pointed top of a mountain."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "TIPS",
+      "clue": "Gratuities",
+      "explanation": "Tips are extra payments, or hints."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "PHONE",
+      "clue": "Ring",
+      "explanation": "To phone is to call."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "SORE",
+      "clue": "Aching",
+      "explanation": "Sore means painful."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "SCHOOLYARDS",
+      "clue": "Playgrounds",
+      "explanation": "Schoolyards are school grounds."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "OATMEAL",
+      "clue": "Porridge",
+      "explanation": "Oatmeal is ground oats."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "DELETES",
+      "clue": "Erases",
+      "explanation": "To delete is to remove."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "SPAREST",
+      "clue": "Leanest",
+      "explanation": "Sparest means thinnest."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ORAL",
+      "clue": "Spoken rather than written",
+      "explanation": "An oral exam is spoken, not written."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "KEEP",
+      "clue": "Castle tower",
+      "explanation": "A keep is a castle's stronghold; to keep is to retain."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "PLANET",
+      "clue": "Mars or Venus",
+      "explanation": "A planet orbits a star."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "PLAZA",
+      "clue": "Square",
+      "explanation": "A plaza is an open space."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "LOGIC",
+      "clue": "Reasoning",
+      "explanation": "Logic is sound thinking."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ADEPT",
+      "clue": "Skilled",
+      "explanation": "Adept means expert."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "LAM",
+      "clue": "On the ___ (fleeing)",
+      "explanation": "On the lam means escaping."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "MESSY",
+      "clue": "Untidy",
+      "explanation": "Messy means disordered."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "LODE",
+      "clue": "Vein of ore",
+      "explanation": "A lode is a mineral deposit."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "MAP",
+      "clue": "Atlas page",
+      "explanation": "A map shows the layout of an area."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ARID",
+      "clue": "Very dry",
+      "explanation": "Arid means having little or no rain."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "PAR",
+      "clue": "Golf standard",
+      "explanation": "Par is the expected number of strokes for a golf hole."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "MERE",
+      "clue": "Only",
+      "explanation": "Mere means nothing more than."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "MYNA",
+      "clue": "Talking bird",
+      "explanation": "A myna is a bird that mimics speech."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "TERABYTES",
+      "clue": "Data units",
+      "explanation": "Terabytes are trillions of bytes."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "THO",
+      "clue": "Although, casually",
+      "explanation": "Tho is short for though."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "BIT",
+      "clue": "Small piece",
+      "explanation": "A bit is a small amount; also part of a horse's bridle."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ZIP",
+      "clue": "Fastener",
+      "explanation": "A zip closes clothes."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "HAIRINESS",
+      "clue": "Furriness",
+      "explanation": "Hairiness is being hairy."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "TASTY",
+      "clue": "Delicious",
+      "explanation": "Tasty means flavourful."
+    }
+  ]
+}

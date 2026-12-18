@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-26-easy",
+  "title": "Easy · Sunday 26 September 2027",
+  "date": "2027-09-26",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "CHUG#",
+    "ROSE#",
+    "YOUNG",
+    "#TRIO",
+    "#SPED"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CHUG",
+      "clue": "Gulp",
+      "explanation": "To chug is to drink quickly."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CRY",
+      "clue": "Weep",
+      "explanation": "To cry is to shed tears."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "HOOTS",
+      "clue": "Owl calls",
+      "explanation": "Hoots are owl sounds."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "USURP",
+      "clue": "Seize",
+      "explanation": "To usurp is to take power wrongly."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GENIE",
+      "clue": "Granter of three wishes",
+      "explanation": "A genie is a spirit, often from a lamp, who grants wishes."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ROSE",
+      "clue": "Red flower",
+      "explanation": "A rose is a bloom."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "YOUNG",
+      "clue": "Not old",
+      "explanation": "Young means at an early stage of life."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "GOD",
+      "clue": "Zeus, for one",
+      "explanation": "Zeus was the king of the Greek gods."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TRIO",
+      "clue": "Group of three",
+      "explanation": "A trio is a group of three people or things."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SPED",
+      "clue": "Raced",
+      "explanation": "Sped is the past of speed."
+    }
+  ]
+}

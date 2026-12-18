@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-08-hard",
+  "title": "Hard · Friday 8 October 2027",
+  "date": "2027-10-08",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ARE#COCOAS#",
+    "DECOR#ORANGE#",
+    "INCUR#VENEERS",
+    "KNOT#FEST#NIP",
+    "EUREKA##OLDER",
+    "DID#ITEM#EASY",
+    "###STAYING###",
+    "FIVE#LENT#SPA",
+    "OBOES##DHOTIS",
+    "OIL#LESS#MEEK",
+    "TSUNAMI#PEACE",
+    "#EMETIC#OGLED",
+    "#SEWERS#PAS##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACCORD",
+      "clue": "Agreement",
+      "explanation": "An accord is a pact."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROUTE",
+      "clue": "Itinerary",
+      "explanation": "A route is a way."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "COCOAS",
+      "clue": "Hot chocolates",
+      "explanation": "Cocoas are chocolate drinks."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "COVE",
+      "clue": "Small bay",
+      "explanation": "A cove is an inlet."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ORES",
+      "clue": "Mined rocks",
+      "explanation": "Ores contain metals."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "CANTO",
+      "clue": "Section of a long poem",
+      "explanation": "A canto is a division of a poem."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "AGENDA",
+      "clue": "Meeting order",
+      "explanation": "An agenda lists items to discuss."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SERIES",
+      "clue": "Sequence",
+      "explanation": "A series is a set of things in order."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "DECOR",
+      "clue": "Furnishings",
+      "explanation": "Decor is interior design."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "DIKED",
+      "clue": "Embanked",
+      "explanation": "Diked means protected by an embankment."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ENNUI",
+      "clue": "Boredom",
+      "explanation": "Ennui is weariness."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ORANGE",
+      "clue": "Citrus fruit",
+      "explanation": "An orange is a citrus fruit and a colour."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "INCUR",
+      "clue": "Bring on oneself",
+      "explanation": "To incur is to become liable for."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "VENEERS",
+      "clue": "Facades",
+      "explanation": "Veneers are thin coverings."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "SPRY",
+      "clue": "Nimble for one's age",
+      "explanation": "Spry means lively, especially when older."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "KNOT",
+      "clue": "Tie",
+      "explanation": "A knot secures rope."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "FEST",
+      "clue": "Festival, informally",
+      "explanation": "A fest is a celebration."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "FATAL",
+      "clue": "Deadly",
+      "explanation": "Fatal means causing death or disaster."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "NIP",
+      "clue": "Pinch",
+      "explanation": "A nip is a small bite or a little sip."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "EUREKA",
+      "clue": "\"I've found it!\"",
+      "explanation": "Eureka was Archimedes' cry."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "KIT",
+      "clue": "Sports uniform",
+      "explanation": "Kit is equipment or clothing."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "OLDER",
+      "clue": "More aged",
+      "explanation": "Older means having lived longer."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "LEG",
+      "clue": "Limb for walking",
+      "explanation": "Your legs are the limbs you walk on."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "DID",
+      "clue": "Performed",
+      "explanation": "Did is the past tense of do."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ITEM",
+      "clue": "Article",
+      "explanation": "An item is a single thing."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "MINDS",
+      "clue": "Looks after",
+      "explanation": "To mind is to care for."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "EASY",
+      "clue": "Not difficult",
+      "explanation": "Easy means simple to do, like this puzzle!"
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "STAYING",
+      "clue": "Remaining",
+      "explanation": "Staying means not leaving."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "NTH",
+      "clue": "Utmost degree",
+      "explanation": "To the nth means to the utmost."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "FIVE",
+      "clue": "Number of fingers on a hand",
+      "explanation": "Five is one more than four."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "FOOT",
+      "clue": "Pay (the bill)",
+      "explanation": "To foot the bill is to pay."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "IBISES",
+      "clue": "Sacred birds of Egypt",
+      "explanation": "Ibises are wading birds."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "VOLUME",
+      "clue": "Tome",
+      "explanation": "A volume is a book, or loudness."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "LENT",
+      "clue": "Period before Easter",
+      "explanation": "Lent is forty days of fasting before Easter."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "STEALS",
+      "clue": "Bargains",
+      "explanation": "Steals are great deals; to steal is to rob."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "PIECE",
+      "clue": "Slice or portion",
+      "explanation": "A piece is part of something."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "ASKED",
+      "clue": "Questioned",
+      "explanation": "Asked means enquired."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "OBOES",
+      "clue": "Reed instruments",
+      "explanation": "Oboes are woodwinds."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "SLATE",
+      "clue": "Roofing stone",
+      "explanation": "Slate is grey rock that splits into thin sheets."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "DHOTIS",
+      "clue": "Indian loincloths",
+      "explanation": "Dhotis are wrapped garments."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "OMEGA",
+      "clue": "The end",
+      "explanation": "Omega is the last Greek letter."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "LESS",
+      "clue": "Fewer",
+      "explanation": "Less means a smaller amount."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "EMIR",
+      "clue": "Gulf ruler",
+      "explanation": "An emir is a Muslim ruler."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "SICS",
+      "clue": "Sets (on)",
+      "explanation": "To sic is to urge to attack."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "MEEK",
+      "clue": "Timid",
+      "explanation": "Meek means quiet and gentle."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "TSUNAMI",
+      "clue": "Giant wave",
+      "explanation": "A tsunami is a huge sea wave."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "PEACE",
+      "clue": "Calm",
+      "explanation": "Peace is tranquillity."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "POP",
+      "clue": "Fizzy drink, or burst",
+      "explanation": "Pop is a soft drink, a music style, or a burst."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "EMETIC",
+      "clue": "Causing sickness",
+      "explanation": "An emetic induces vomiting."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "OGLED",
+      "clue": "Stared at",
+      "explanation": "Ogled means eyed greedily."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "SEWERS",
+      "clue": "Drains",
+      "explanation": "Sewers carry waste; also people who sew."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "PAS",
+      "clue": "Ballet step",
+      "explanation": "A pas is a step in ballet, as in pas de deux."
+    }
+  ]
+}

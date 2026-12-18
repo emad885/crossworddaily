@@ -3,51 +3,53 @@
 `daily-2027-02-12-medium` · MEDIUM · 9×9
 
 ```
-N O W █ █ █ D O T
-O V A █ G L I D E
-T A R █ R I S E N
-E L E G A N T █ █
-█ S H A V E R S █
-█ █ O B E S I T Y
-H A U L S █ C O O
-A S S E T █ T O G
-T H E █ █ █ S P A
+█ B U T █ M A M A
+B I N O C U L A R
+I T I N E R A N T
+G E T █ M A S █ █
+█ █ █ E E L █ █ █
+█ █ C A N █ B A A
+S H O R T H A N D
+H I L L S I D E S
+E D D Y █ M E W █
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | NOW | At this moment | Now means at present. |
-| 4 | DOT | Full stop | A dot is a small round mark. |
-| 7 | OVA | Eggs, scientifically | Ova is the plural of ovum, an egg cell. |
-| 8 | GLIDE | Slide smoothly | To glide is to move smoothly. |
-| 10 | TAR | Sticky black road material | Tar is a thick, black, sticky substance used to surface roads. |
-| 11 | RISEN | Got up, like the sun | Risen is the past participle of rise. |
-| 12 | ELEGANT | Stylish | Elegant means graceful and refined. |
-| 14 | SHAVERS | Electric razors | Shavers remove hair. |
-| 16 | OBESITY | Being very overweight | Obesity is a condition of excess body fat. |
-| 18 | HAULS | Drags | To haul is to pull; hauls are also loot. |
-| 20 | COO | Pigeon's sound | A coo is the soft call of a dove or pigeon. |
-| 21 | ASSET | Valuable resource | An asset is something useful or valuable. |
-| 22 | TOG | Unit of duvet warmth | A tog measures how warm a duvet is; togs are also clothes. |
-| 23 | THE | Most common English word | The is the most frequently used word in English. |
-| 24 | SPA | Health resort | A spa offers treatments and relaxation. |
+| 1 | BUT | However | But introduces a contrast. |
+| 4 | MAMA | Mum | Mama means mother. |
+| 8 | BINOCULAR | Two-eyed | Binocular means using both eyes. |
+| 10 | ITINERANT | Travelling from place to place | Itinerant means wandering, like a travelling worker. |
+| 11 | GET | Obtain | To get is to receive or acquire. |
+| 12 | MAS | Mums, informally | Mas is the plural of ma. |
+| 13 | EEL | Slippery fish | An eel is a long, snake-like fish. |
+| 14 | CAN | Tin for soup | A can is a sealed metal container. |
+| 15 | BAA | Sheep's call | Baa is the sound a sheep makes. |
+| 18 | SHORTHAND | Speedwriting | Shorthand uses symbols. |
+| 21 | HILLSIDES | Slopes | Hillsides are sides of hills. |
+| 22 | EDDY | Little whirlpool | An eddy is a circular current of water. |
+| 23 | MEW | Kitten's cry | A mew is a soft cat's cry. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | NOTE | Memo | A note is a short message or a musical sound. |
-| 2 | OVALS | Egg shapes | Ovals are elongated circles. |
-| 3 | WAREHOUSE | Storage building | A warehouse stores goods. |
-| 4 | DISTRICTS | Areas | Districts are regions of a country or city. |
-| 5 | ODE | Poem of praise | An ode is a poem addressed to a person or thing. |
-| 6 | TEN | Number of toes | Ten is one more than nine. |
-| 8 | GRAVEST | Most serious | Gravest means most serious. |
-| 9 | LINES | Actor's script | Lines are the words an actor says. |
-| 13 | GABLE | Triangular wall end | A gable is the pointed end of a roof. |
-| 15 | STOOP | Bend down | To stoop is to bend forward. |
-| 17 | YOGA | Stretching practice | Yoga is exercise with poses and breathing. |
-| 18 | HAT | Bowler or beret | A hat is a covering for the head. |
-| 19 | ASH | Grey remains of a fire | Ash is the powder left after something burns. |
+| 1 | BITE | Nibble | A bite is a mouthful. |
+| 2 | UNIT | Single item | A unit is one thing. |
+| 3 | TON | Heavy weight | A ton is a large unit of weight. |
+| 4 | MURAL | Wall painting | A mural is painted on a wall. |
+| 5 | ALAS | "Sadly..." | Alas expresses sorrow. |
+| 6 | MAN | Adult male | A man is an adult male. |
+| 7 | ART | Gallery display | Art is painting, sculpture and other creative work. |
+| 8 | BIG | Large | Big means great in size. |
+| 9 | CEMENTS | Binds | To cement is to fix firmly. |
+| 13 | EARLY | Before the expected time | Early means ahead of time. |
+| 14 | COLD | Sniffly illness | A cold is a minor virus; cold also means not warm. |
+| 15 | BADE | Commanded, old-style | Bade is an old past tense of bid. |
+| 16 | ANEW | Once more, from the start | Anew means afresh, in a new way. |
+| 17 | ADS | Commercials | Ads are advertisements. |
+| 18 | SHE | That woman | She is a pronoun for a female. |
+| 19 | HID | Concealed | Hid is the past of hide. |
+| 20 | HIM | That man | Him is a male pronoun. |

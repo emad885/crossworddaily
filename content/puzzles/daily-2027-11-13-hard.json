@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-13-hard",
+  "title": "Hard · Saturday 13 November 2027",
+  "date": "2027-11-13",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "CAN##EGOS#DID",
+    "AREA#NONE#ACE",
+    "REWRITTEN#TOE",
+    "###CART#STAND",
+    "BRR#MEEKER###",
+    "LIE#BANE#ASPS",
+    "OLDEST#YIPPEE",
+    "BLOC#EBBS#USE",
+    "###RADIOS#ROD",
+    "INCUR#TAUT###",
+    "DOE#RETREATED",
+    "EON#OWED#BORE",
+    "ANT#WENS##RAW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CAN",
+      "clue": "Tin for soup",
+      "explanation": "A can is a sealed metal container."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a road vehicle."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "EGOS",
+      "clue": "Self-images",
+      "explanation": "Egos are senses of self."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ENTREATED",
+      "clue": "Begged",
+      "explanation": "Entreated means pleaded with."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GOTTEN",
+      "clue": "Got, in the US",
+      "explanation": "Gotten is the US past participle of get."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SENSE",
+      "clue": "Sight or touch",
+      "explanation": "The senses are sight, hearing, smell, taste and touch."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DID",
+      "clue": "Performed",
+      "explanation": "Did is the past tense of do."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "DATA",
+      "clue": "Figures to analyse",
+      "explanation": "Data are facts and statistics."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ICON",
+      "clue": "Desktop symbol",
+      "explanation": "An icon is a small image, or a famous figure."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "DEED",
+      "clue": "Feat",
+      "explanation": "A deed is an act, or a legal document."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ARC",
+      "clue": "Curved line",
+      "explanation": "An arc is part of the curve of a circle."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "NONE",
+      "clue": "Not any",
+      "explanation": "None means not one."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "REWRITTEN",
+      "clue": "Revised",
+      "explanation": "Rewritten means written again."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "IAMBS",
+      "clue": "Feet in poetry",
+      "explanation": "Iambs are unstressed-stressed pairs."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "TOE",
+      "clue": "Foot digit",
+      "explanation": "Your toes are at the end of your feet."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "CART",
+      "clue": "Shopping trolley, in the US",
+      "explanation": "A cart is a wheeled vehicle."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "STAND",
+      "clue": "Bear",
+      "explanation": "To stand is to tolerate; a stand is a stall."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TRAP",
+      "clue": "Snare",
+      "explanation": "A trap catches."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "BRR",
+      "clue": "\"It's freezing!\"",
+      "explanation": "Brr expresses feeling cold."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "BLOB",
+      "clue": "Dollop",
+      "explanation": "A blob is a drop."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "RILL",
+      "clue": "Brook",
+      "explanation": "A rill is a small stream."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "REDO",
+      "clue": "Do again",
+      "explanation": "To redo is to repeat."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "MEEKER",
+      "clue": "Less assertive",
+      "explanation": "MEEKER means more quiet and submissive."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "KEYBOARDS",
+      "clue": "Pianos and synths",
+      "explanation": "Keyboards have keys."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "LIE",
+      "clue": "Porky",
+      "explanation": "A lie is an untruth."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "BANE",
+      "clue": "Constant source of trouble",
+      "explanation": "The bane of your life is what constantly annoys you."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ASPS",
+      "clue": "Nile serpents",
+      "explanation": "Asps are small venomous snakes."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "SPUR",
+      "clue": "Incentive",
+      "explanation": "A spur is a goad."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "PESO",
+      "clue": "Mexican money",
+      "explanation": "The peso is the currency of Mexico and others."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "SEED",
+      "clue": "Ranked player",
+      "explanation": "A seed is a ranked competitor; also what plants grow from."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "OLDEST",
+      "clue": "Most senior",
+      "explanation": "Oldest means of the greatest age."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ECRU",
+      "clue": "Beige",
+      "explanation": "Ecru is unbleached colour."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "YIPPEE",
+      "clue": "\"Hooray!\"",
+      "explanation": "Yippee expresses delight."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ISSUE",
+      "clue": "Edition",
+      "explanation": "An issue is an edition, or a problem."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "BLOC",
+      "clue": "Alliance",
+      "explanation": "A bloc is a group of countries."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "EBBS",
+      "clue": "Recedes",
+      "explanation": "To ebb is to flow back."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "BITTEN",
+      "clue": "Nipped",
+      "explanation": "Bitten means bit."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "RADIOS",
+      "clue": "Wireless sets",
+      "explanation": "Radios receive broadcasts."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ARROW",
+      "clue": "Archer's missile",
+      "explanation": "An arrow is shot from a bow."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "ROD",
+      "clue": "Fishing pole",
+      "explanation": "A rod is a long thin stick."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "INCUR",
+      "clue": "Bring on oneself",
+      "explanation": "To incur is to become liable for."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "NOON",
+      "clue": "Midday",
+      "explanation": "Noon is 12 o'clock."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "CENT",
+      "clue": "Hundredth of a dollar",
+      "explanation": "A cent is a coin."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "TAUT",
+      "clue": "Tight",
+      "explanation": "Taut means stretched tight."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "TAB",
+      "clue": "Bill at a bar",
+      "explanation": "A tab is a bill; also a small flap or a browser page."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "RETREATED",
+      "clue": "Withdrew",
+      "explanation": "Retreated means moved back."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "EWE",
+      "clue": "Female sheep",
+      "explanation": "A ewe is a female sheep."
+    },
+    {
+      "number": 51,
+      "direction": "DOWN",
+      "answer": "TOR",
+      "clue": "Rocky hilltop",
+      "explanation": "A tor is a rocky peak, especially on Dartmoor."
+    },
+    {
+      "number": 52,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 53,
+      "direction": "DOWN",
+      "answer": "DEW",
+      "clue": "Morning moisture",
+      "explanation": "Dew forms on grass overnight."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "EON",
+      "clue": "Very long time",
+      "explanation": "An eon (or aeon) is an immensely long period."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "OWED",
+      "clue": "Had a debt",
+      "explanation": "Owed means needed to pay back."
+    },
+    {
+      "number": 56,
+      "direction": "ACROSS",
+      "answer": "BORE",
+      "clue": "Dull person",
+      "explanation": "A bore is someone dull; to bore is also to drill."
+    },
+    {
+      "number": 57,
+      "direction": "ACROSS",
+      "answer": "ANT",
+      "clue": "Picnic pest",
+      "explanation": "Ants are small insects that often find picnics."
+    },
+    {
+      "number": 58,
+      "direction": "ACROSS",
+      "answer": "WENS",
+      "clue": "Cysts",
+      "explanation": "Wens are skin growths."
+    },
+    {
+      "number": 59,
+      "direction": "ACROSS",
+      "answer": "RAW",
+      "clue": "Uncooked",
+      "explanation": "Raw means not cooked."
+    }
+  ]
+}

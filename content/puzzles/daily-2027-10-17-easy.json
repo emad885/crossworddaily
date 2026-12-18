@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-17-easy",
+  "title": "Easy · Sunday 17 October 2027",
+  "date": "2027-10-17",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ADDS#",
+    "CROP#",
+    "TODAY",
+    "#OGRE",
+    "#PEEP"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ADDS",
+      "clue": "Totals",
+      "explanation": "To add is to sum."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DROOP",
+      "clue": "Sag",
+      "explanation": "To droop is to hang down."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DODGE",
+      "clue": "Duck",
+      "explanation": "To dodge is to avoid."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SPARE",
+      "clue": "Extra",
+      "explanation": "Spare means additional."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "CROP",
+      "clue": "Harvest",
+      "explanation": "A crop is grown produce."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "TODAY",
+      "clue": "This day",
+      "explanation": "Today is the present day."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "YEP",
+      "clue": "Yes, casually",
+      "explanation": "Yep means yes."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "OGRE",
+      "clue": "Monster",
+      "explanation": "An ogre is a giant."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "PEEP",
+      "clue": "Peek",
+      "explanation": "To peep is to glance."
+    }
+  ]
+}

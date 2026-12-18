@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-16-easy",
+  "title": "Easy · Wednesday 16 June 2027",
+  "date": "2027-06-16",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##AGE",
+    "EARLY",
+    "ALGAE",
+    "STUDS",
+    "TOE##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARGUE",
+      "clue": "Disagree loudly",
+      "explanation": "To argue is to exchange different views, often heatedly."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GLAD",
+      "clue": "Happy",
+      "explanation": "Glad means pleased."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EYES",
+      "clue": "Organs of sight",
+      "explanation": "Eyes let you see."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "EARLY",
+      "clue": "Before the expected time",
+      "explanation": "Early means ahead of time."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "EAST",
+      "clue": "Where the sun rises",
+      "explanation": "The sun rises in the east."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ALTO",
+      "clue": "Low female singing voice",
+      "explanation": "An alto sings the lower part for women's voices."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ALGAE",
+      "clue": "Green growth in a pond",
+      "explanation": "Algae are simple plants that grow in water."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "STUDS",
+      "clue": "Earrings",
+      "explanation": "Studs are small earrings."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TOE",
+      "clue": "Foot digit",
+      "explanation": "A toe is on your foot."
+    }
+  ]
+}

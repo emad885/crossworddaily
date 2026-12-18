@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-28-easy",
+  "title": "Easy · Wednesday 28 April 2027",
+  "date": "2027-04-28",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "CART#",
+    "AWAY#",
+    "TARPS",
+    "#REEK",
+    "#EDDY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CART",
+      "clue": "Shopping trolley, in the US",
+      "explanation": "A cart is a wheeled vehicle."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CAT",
+      "clue": "Pet that purrs",
+      "explanation": "A cat is a small furry pet that purrs and meows."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AWARE",
+      "clue": "Conscious (of)",
+      "explanation": "Aware means knowing about something."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RARED",
+      "clue": "Reared up",
+      "explanation": "Rared means rose eagerly."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TYPED",
+      "clue": "Keyed in",
+      "explanation": "Typed means wrote on a keyboard."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "AWAY",
+      "clue": "Not at home",
+      "explanation": "Away means absent or at a distance."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "TARPS",
+      "clue": "Waterproof covers",
+      "explanation": "Tarps are tarpaulins."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SKY",
+      "clue": "Blue overhead",
+      "explanation": "The sky is above us."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "REEK",
+      "clue": "Stink",
+      "explanation": "To reek is to smell bad."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "EDDY",
+      "clue": "Little whirlpool",
+      "explanation": "An eddy is a circular current of water."
+    }
+  ]
+}

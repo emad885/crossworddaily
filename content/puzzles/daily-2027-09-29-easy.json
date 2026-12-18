@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-29-easy",
+  "title": "Easy · Wednesday 29 September 2027",
+  "date": "2027-09-29",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ACT#",
+    "SPREE",
+    "OPERA",
+    "BLAST",
+    "#EKE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "APPLE",
+      "clue": "Fruit that \"keeps the doctor away\"",
+      "explanation": "\"An apple a day keeps the doctor away\" is a famous saying."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CREAK",
+      "clue": "Squeak, as a door",
+      "explanation": "A creak is a squeaky noise."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TERSE",
+      "clue": "Brief and curt",
+      "explanation": "Terse means short and to the point."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SPREE",
+      "clue": "Shopping binge",
+      "explanation": "A spree is a burst of activity."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SOB",
+      "clue": "Cry",
+      "explanation": "To sob is to weep."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "EAT",
+      "clue": "Dine",
+      "explanation": "To eat is to have food."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "OPERA",
+      "clue": "Sung drama",
+      "explanation": "An opera tells a story through music."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BLAST",
+      "clue": "Explosion",
+      "explanation": "A blast is a bang."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EKE",
+      "clue": "___ out (just manage)",
+      "explanation": "To eke out a living is to just manage to get by."
+    }
+  ]
+}

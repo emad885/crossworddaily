@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-03-easy",
+  "title": "Easy · Thursday 3 June 2027",
+  "date": "2027-06-03",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#HAD#",
+    "HOLES",
+    "ATONE",
+    "SENSE",
+    "#LEE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HAD",
+      "clue": "Owned",
+      "explanation": "Had is the past of have."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HOTEL",
+      "clue": "Place to stay",
+      "explanation": "A hotel has rooms for guests."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALONE",
+      "clue": "On your own",
+      "explanation": "Alone means without anyone else."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DENSE",
+      "clue": "Thick, as fog",
+      "explanation": "Dense means closely packed."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HOLES",
+      "clue": "Gaps",
+      "explanation": "Holes are openings."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HAS",
+      "clue": "Owns",
+      "explanation": "Has means possesses."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ATONE",
+      "clue": "Make up for a wrong",
+      "explanation": "To atone is to make amends for something you did wrong."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SENSE",
+      "clue": "Feel",
+      "explanation": "To sense is to perceive."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is out of the wind."
+    }
+  ]
+}

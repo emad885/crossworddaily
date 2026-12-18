@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-09-hard",
+  "title": "Hard · Tuesday 9 March 2027",
+  "date": "2027-03-09",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AIM##AHA##DEW",
+    "SNUB#REPRIEVE",
+    "KITE#TREADLED",
+    "#TACO###JOINS",
+    "SITAR#DUAL###",
+    "NAILBRUSH#SPA",
+    "ATOM#ONE#STOP",
+    "PEN#FACSIMILE",
+    "###MADE#CAGED",
+    "ABBOT###ELMS#",
+    "LOADABLE#LATE",
+    "ALLELUIA#STAY",
+    "SAD##GET##ARE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INITIATE",
+      "clue": "Begin",
+      "explanation": "To initiate is to start."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MUTATION",
+      "clue": "Change",
+      "explanation": "A mutation is an alteration."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her is a pronoun."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DEW",
+      "clue": "Morning moisture",
+      "explanation": "Dew forms on grass overnight."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DELI",
+      "clue": "Sandwich shop",
+      "explanation": "A deli sells prepared foods."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "EVEN",
+      "clue": "Like 2, 4 or 6",
+      "explanation": "Even numbers can be divided exactly by two."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "WEDS",
+      "clue": "Marries",
+      "explanation": "To wed is to marry."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "SNUB",
+      "clue": "Cold shoulder",
+      "explanation": "A snub is a deliberate slight."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "BECALM",
+      "clue": "Leave a sailboat windless",
+      "explanation": "To becalm is to stop a ship for lack of wind."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "REPRIEVE",
+      "clue": "Stay of execution",
+      "explanation": "A reprieve is a temporary relief."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "RAJAH",
+      "clue": "Indian prince",
+      "explanation": "A rajah is a king."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "IDOL",
+      "clue": "Pop star",
+      "explanation": "An idol is someone greatly admired."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "KITE",
+      "clue": "Flying toy",
+      "explanation": "A kite flies on a string; also a bird of prey."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "TREADLED",
+      "clue": "Pedalled",
+      "explanation": "Treadled means worked a treadle."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "TACO",
+      "clue": "Mexican shell",
+      "explanation": "A taco is a folded tortilla."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ORB",
+      "clue": "Sphere",
+      "explanation": "An orb is a globe."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "JOINS",
+      "clue": "Links",
+      "explanation": "To join is to connect."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "SITAR",
+      "clue": "Indian lute",
+      "explanation": "A sitar is a stringed instrument."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "SNAP",
+      "clue": "Photo",
+      "explanation": "A snap is a quick picture."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "DUAL",
+      "clue": "Twofold",
+      "explanation": "Dual means double."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "DUNCE",
+      "clue": "Slow learner",
+      "explanation": "A dunce wore a pointed cap."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "USES",
+      "clue": "Puts to work",
+      "explanation": "To use is to employ for a purpose."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "NAILBRUSH",
+      "clue": "Fingertip scrubber",
+      "explanation": "A nailbrush cleans nails."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ROAD",
+      "clue": "Street",
+      "explanation": "A road is a route for vehicles."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "STIGMATA",
+      "clue": "Marks of wounds",
+      "explanation": "Stigmata are holy marks."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "POLESTAR",
+      "clue": "Guiding light",
+      "explanation": "The polestar is the North Star."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "APED",
+      "clue": "Mimicked",
+      "explanation": "Aped means copied."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ATOM",
+      "clue": "Smallest unit of an element",
+      "explanation": "An atom is the smallest particle of an element."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "STOP",
+      "clue": "Halt",
+      "explanation": "To stop is to come to an end."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "SMALLS",
+      "clue": "Underwear, in Britain",
+      "explanation": "Smalls are underwear."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "PEN",
+      "clue": "Writing tool",
+      "explanation": "A pen writes in ink."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "FACSIMILE",
+      "clue": "Copy",
+      "explanation": "A facsimile is an exact copy."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "FATAL",
+      "clue": "Deadly",
+      "explanation": "Fatal means causing death or disaster."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "MADE",
+      "clue": "Created",
+      "explanation": "Made is the past of make."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "MODE",
+      "clue": "Fashion",
+      "explanation": "A mode is a way of doing something."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "CAGED",
+      "clue": "Confined",
+      "explanation": "Caged means locked up."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ABBOT",
+      "clue": "Monastery head",
+      "explanation": "An abbot leads monks."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "ALAS",
+      "clue": "\"Sadly...\"",
+      "explanation": "Alas expresses sorrow."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "BOLA",
+      "clue": "Gaucho's throwing weapon",
+      "explanation": "A bola has weighted cords."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "BALD",
+      "clue": "Without hair",
+      "explanation": "Bald means having little or no hair on the head."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ELMS",
+      "clue": "Shade trees",
+      "explanation": "Elms are tall trees."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "LOADABLE",
+      "clue": "Installable",
+      "explanation": "Loadable means can be loaded."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "BUG",
+      "clue": "Annoy",
+      "explanation": "To bug is to irritate."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "LIE",
+      "clue": "Porky",
+      "explanation": "A lie is an untruth."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "LATE",
+      "clue": "Overdue",
+      "explanation": "Late means after time."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ALLELUIA",
+      "clue": "Praise song",
+      "explanation": "Alleluia means praise God."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "STAY",
+      "clue": "Remain",
+      "explanation": "To stay is to not leave."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "SAD",
+      "clue": "Blue",
+      "explanation": "Sad means unhappy."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "GET",
+      "clue": "Obtain",
+      "explanation": "To get is to receive or acquire."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-17-hard",
+  "title": "Hard · Monday 17 May 2027",
+  "date": "2027-05-17",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "DRY#ACTED#SPA",
+    "WOE#TRULY#EEL",
+    "ADAPTABLE#ARE",
+    "REREADS##IFS#",
+    "FOSSIL###LOOK",
+    "###ONES#ALONE",
+    "ASP#ESTER#DAY",
+    "GUARD#YAMS###",
+    "ECRU###GOOBER",
+    "#TON##HEROINE",
+    "OIL#WEARINESS",
+    "ROE#AGREE#RUE",
+    "END#DOERS#SET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DWARF",
+      "clue": "Snow White's companion",
+      "explanation": "Snow White lives with seven dwarfs."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RODEO",
+      "clue": "Cowboy contest",
+      "explanation": "A rodeo is a show of riding skills."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YEARS",
+      "clue": "Birthdays count them",
+      "explanation": "Years are periods of 12 months."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ACTED",
+      "clue": "Played a role",
+      "explanation": "Acted means performed in a play or film, or took action."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ATTAINED",
+      "clue": "Achieved",
+      "explanation": "Attained means reached."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "CRADLES",
+      "clue": "Rocks gently",
+      "explanation": "To cradle is to hold protectively."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TUBS",
+      "clue": "Baths",
+      "explanation": "Tubs are containers."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ELL",
+      "clue": "Building wing at a right angle",
+      "explanation": "An ell is an extension at right angles; also an old length."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SEAFOOD",
+      "clue": "Fish and shellfish",
+      "explanation": "Seafood comes from the sea."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "PERSONA",
+      "clue": "Public image",
+      "explanation": "A persona is an adopted character."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "WOE",
+      "clue": "Sorrow",
+      "explanation": "Woe is great sadness."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "TRULY",
+      "clue": "Honestly",
+      "explanation": "Truly means really."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ADAPTABLE",
+      "clue": "Flexible",
+      "explanation": "Adaptable means able to adjust."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "PESO",
+      "clue": "Mexican money",
+      "explanation": "The peso is the currency of Mexico and others."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "REREADS",
+      "clue": "Goes over again",
+      "explanation": "Rereads means reads again."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "IFS",
+      "clue": "Conditions",
+      "explanation": "Ifs are uncertainties."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "FOSSIL",
+      "clue": "Ancient remains",
+      "explanation": "A fossil is preserved in rock."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "LOOK",
+      "clue": "Glance",
+      "explanation": "To look is to use your eyes."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "KEY",
+      "clue": "Piano part, or lock opener",
+      "explanation": "A key opens locks; pianos have keys."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ONES",
+      "clue": "Single notes",
+      "explanation": "Ones are single units."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ALONE",
+      "clue": "On your own",
+      "explanation": "Alone means without anyone else."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ARMORIES",
+      "clue": "Arsenals, in the US",
+      "explanation": "Armories store weapons."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ASP",
+      "clue": "Cleopatra's undoing",
+      "explanation": "An asp is a venomous snake; legend says one killed Cleopatra."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "SUCTION",
+      "clue": "Vacuum pull",
+      "explanation": "Suction draws by vacuum."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "PAROLED",
+      "clue": "Released early",
+      "explanation": "Paroled means freed on condition."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ESTER",
+      "clue": "Fruity-smelling compound",
+      "explanation": "An ester is a chemical compound, often with a fruity smell."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "EAGERER",
+      "clue": "More keen",
+      "explanation": "Eagerer means more eager."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "DAY",
+      "clue": "Twenty-four hours",
+      "explanation": "A day is 24 hours."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "GUARD",
+      "clue": "Sentry",
+      "explanation": "A guard keeps watch over something."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "RUN",
+      "clue": "Jog",
+      "explanation": "To run is to move fast on foot."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "YAMS",
+      "clue": "Sweet potatoes",
+      "explanation": "Yams are starchy tubers."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "SOON",
+      "clue": "Before long",
+      "explanation": "Soon means shortly."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ECRU",
+      "clue": "Beige",
+      "explanation": "Ecru is unbleached colour."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "GOOBER",
+      "clue": "Peanut, in the US South",
+      "explanation": "A goober is a peanut."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "BIERS",
+      "clue": "Coffin stands",
+      "explanation": "Biers hold coffins."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ENSUE",
+      "clue": "Follow as a result",
+      "explanation": "To ensue is to happen afterwards."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "RESET",
+      "clue": "Restart",
+      "explanation": "To reset is to set again."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "TON",
+      "clue": "Heavy weight",
+      "explanation": "A ton is a large unit of weight."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "HEROINE",
+      "clue": "Brave woman",
+      "explanation": "A heroine is a female hero."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "HARE",
+      "clue": "Long-eared runner",
+      "explanation": "A hare is like a big rabbit."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "WEARINESS",
+      "clue": "Exhaustion",
+      "explanation": "Weariness is tiredness."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "WAD",
+      "clue": "Bundle",
+      "explanation": "A wad is a pad or roll."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "AGREE",
+      "clue": "Say yes to",
+      "explanation": "To agree is to share an opinion."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "RUE",
+      "clue": "Regret",
+      "explanation": "To rue is to be sorry about something."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "DOERS",
+      "clue": "Active people",
+      "explanation": "Doers get things done."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-23-easy",
+  "title": "Easy · Thursday 23 December 2027",
+  "date": "2027-12-23",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ADD#",
+    "GLORY",
+    "ALGAE",
+    "BOMBS",
+    "#WAS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Total up",
+      "explanation": "To add is to sum."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALLOW",
+      "clue": "Let",
+      "explanation": "To allow is to permit."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DOGMA",
+      "clue": "Doctrine",
+      "explanation": "Dogma is fixed belief."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DRABS",
+      "clue": "Dribs and ___",
+      "explanation": "Drabs are small amounts."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GLORY",
+      "clue": "Fame",
+      "explanation": "Glory is honour."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GAB",
+      "clue": "Chatter",
+      "explanation": "To gab is to talk a lot."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ALGAE",
+      "clue": "Green growth in a pond",
+      "explanation": "Algae are simple plants that grow in water."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BOMBS",
+      "clue": "Flops",
+      "explanation": "Bombs are failures, in showbiz."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "WAS",
+      "clue": "Existed",
+      "explanation": "Was is past of is."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-23-easy",
+  "title": "Easy · Tuesday 23 November 2027",
+  "date": "2027-11-23",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ANY##",
+    "MEATS",
+    "MACHO",
+    "OTHER",
+    "##TEE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AMMO",
+      "clue": "Bullets, for short",
+      "explanation": "Ammo is short for ammunition."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NEAT",
+      "clue": "Tidy",
+      "explanation": "Neat means orderly."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YACHT",
+      "clue": "Sailing boat for pleasure",
+      "explanation": "A yacht is a boat used for racing or leisure."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "MEATS",
+      "clue": "Beef and pork",
+      "explanation": "Meats are animal flesh."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "THEE",
+      "clue": "\"You\", old-style",
+      "explanation": "Thee is an old form of \"you\"."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SORE",
+      "clue": "Achy",
+      "explanation": "Sore means painful."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "MACHO",
+      "clue": "Manly",
+      "explanation": "Macho means tough."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "OTHER",
+      "clue": "Different",
+      "explanation": "Other means alternative."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    }
+  ]
+}

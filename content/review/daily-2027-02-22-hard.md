@@ -3,89 +3,83 @@
 `daily-2027-02-22-hard` · HARD · 13×13
 
 ```
-F E D █ F L E W █ A L S O
-E A R █ A I D E █ R E A D
-E R A █ B R I E F C A S E
-L A G █ L E T █ A S K S █
-█ C O N E █ O W N █ █ █ █
-S H O O █ █ R E C I P E S
-P E N N O N █ D Y N A M O
-A S S E R T S █ █ T R I P
-█ █ █ █ A H A █ L O A N █
-█ P U T T █ D R Y █ N E T
-S U R R E N D E R █ O N E
-A R E A █ E L S E █ I C E
-T E A M █ W E T S █ D E N
+N A P S █ █ A T T R A C T
+E M O T E █ C H O I C E R
+R O T O R █ T E M P E R A
+D R A P E S █ █ █ █ T I C
+S A T █ █ C O M P R I S E
+█ L O G █ A V A R I C E █
+█ █ █ A I L E R O N █ █ █
+█ D E S C A N T █ K I D █
+D I S P E R S E █ █ G A P
+A R C █ █ █ █ N A T U R E
+T E A R F U L █ R O A N S
+E S P O U S E █ T E N E T
+S T E E R E D █ █ D A D S
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | FED | Gave a meal to | FED is the past tense of 'feed'. |
-| 4 | FLEW | Winged it | Flew is the past of fly. |
-| 8 | ALSO | In addition | Also means as well. |
-| 12 | EAR | Hearing organ | You hear with your ears. |
-| 13 | AIDE | Assistant to an official | An aide helps a person in an important job. |
-| 14 | READ | Interpret | To read is to look at text. |
-| 15 | ERA | Historical period | An era is a long period of history, like the Victorian era. |
-| 16 | BRIEFCASE | Executive's carrier | A briefcase holds documents. |
-| 18 | LAG | Fall behind | To lag is to fall behind; jet lag is tiredness after a flight. |
-| 19 | LET | Allow | To let is to permit. |
-| 20 | ASKS | Questions | To ask is to put a question to someone. |
-| 21 | CONE | Ice cream holder | A cone is a shape tapering to a point. |
-| 23 | OWN | Possess | To own is to have something as yours. |
-| 25 | SHOO | Go away! | Shoo! drives off an animal. |
-| 26 | RECIPES | Cookbook entries | Recipes are cooking instructions. |
-| 31 | PENNON | Lance flag | A pennon is a long narrow flag. |
-| 34 | DYNAMO | Energetic go-getter | A dynamo is a generator, or a very energetic person. |
-| 35 | ASSERTS | Maintains | To assert is to state firmly. |
-| 37 | TRIP | Journey | A trip is a journey; to trip is to stumble. |
-| 38 | AHA | "Eureka!" | Aha! is what you say when you suddenly understand something. |
-| 39 | LOAN | Advance | A loan is money lent. |
-| 40 | PUTT | Green shot | A putt is a gentle golf stroke. |
-| 43 | DRY | Not wet | Dry means free from moisture. |
-| 45 | NET | Goal's back, or after-tax pay | A goal has a net behind it; net pay is what's left after deductions. |
-| 47 | SURRENDER | Give in | To surrender is to give up. |
-| 49 | ONE | Single unit | One is the first number. |
-| 50 | AREA | Length times width | Area is the size of a surface, found by multiplying length by width. |
-| 51 | ELSE | Otherwise | Else means in addition or instead. |
-| 52 | ICE | Frozen water | Ice is water that has frozen solid. |
-| 53 | TEAM | Side | A team is a group. |
-| 54 | WETS | Moistens | To wet is to make damp. |
-| 55 | DEN | Lion's home | A den is a wild animal's lair, or a cosy room. |
+| 1 | NAPS | Short sleeps | Naps are short sleeps. |
+| 5 | ATTRACT | Draw | To attract is to pull in. |
+| 12 | EMOTE | Overact | To emote is to show emotion theatrically. |
+| 14 | CHOICER | Finer | Choicer means better. |
+| 15 | ROTOR | Helicopter blade | A rotor spins. |
+| 16 | TEMPERA | Egg-based paint | Tempera is a medium. |
+| 17 | DRAPES | Curtains | Drapes hang. |
+| 19 | TIC | Twitch | A tic is an involuntary movement. |
+| 20 | SAT | Took a seat | SAT is the past tense of 'sit'. |
+| 21 | COMPRISE | Consist of | To comprise is to include. |
+| 26 | LOG | Captain's record | A log is a record; also a piece of a tree. |
+| 28 | AVARICE | Greed | Avarice is greed for wealth. |
+| 29 | AILERON | Wing flap | An aileron is a hinged flap on an aircraft wing that controls roll. |
+| 31 | DESCANT | Melody above | A descant is a high harmony. |
+| 33 | KID | Child | A kid is a child, or young goat. |
+| 36 | DISPERSE | Scatter | To disperse is to spread. |
+| 37 | GAP | Space between two things | A gap is an opening or break. |
+| 39 | ARC | Curved line | An arc is part of the curve of a circle. |
+| 40 | NATURE | Character | Nature is the natural world, or someone's character. |
+| 43 | TEARFUL | Weepy | Tearful means crying. |
+| 48 | ROANS | Speckled horses | Roans have mixed coats. |
+| 49 | ESPOUSE | Adopt | To espouse is to support. |
+| 50 | TENET | Principle | A tenet is a core belief. |
+| 51 | STEERED | Guided | Steered means directed. |
+| 52 | DADS | Fathers | Dads are fathers. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | FEEL | Touch | To feel is to sense by touch. |
-| 2 | EARACHES | Ear pains | Earaches are pains in the ear. |
-| 3 | DRAGOONS | Coerces | To dragoon is to force; dragoons were mounted soldiers. |
-| 4 | FABLE | Moral story, often with animals | A fable is a short tale teaching a lesson, like Aesop's. |
-| 5 | LIRE | Old Italian money | Lire was Italy's currency before the euro. |
-| 6 | EDITOR | Newspaper boss | An editor oversees content. |
-| 7 | WEE | Tiny, in Scotland | Wee means small. |
-| 8 | ARCS | Rainbow shapes | Arcs are curves, like part of a circle. |
-| 9 | LEAK | Drip | A leak is an escape of liquid or information. |
-| 10 | SASS | Lip | Sass is cheek. |
-| 11 | ODE | Poem of praise | An ode is a poem addressed to a person or thing. |
-| 17 | FANCY | Ornate | Fancy means elaborate; to fancy is to like. |
-| 22 | NONE | Not any | None means not one. |
-| 24 | WED | Tie the knot | To wed is to marry. |
-| 25 | SPA | Place to unwind | A spa is a place for relaxing treatments like massages and saunas. |
-| 27 | INTO | Very keen on, informally | If you're into something, you really like it, as in "I'm into jazz". |
-| 28 | PARANOID | Unduly suspicious | Paranoid means irrationally distrustful. |
-| 29 | EMINENCE | Fame | Eminence is distinction; also a title for cardinals. |
-| 30 | SOP | Bribe to keep someone happy | A sop is a small concession to pacify someone. |
-| 32 | ORATE | Speechify | To orate is to give a formal speech. |
-| 33 | NTH | Utmost degree | To the nth means to the utmost. |
-| 36 | SADDLE | Rider's seat | A saddle is a seat on a horse or bike. |
-| 39 | LYRES | Ancient harps | Lyres are stringed instruments from ancient Greece. |
-| 40 | PURE | Unmixed | Pure means not mixed with anything else. |
-| 41 | UREA | Fertiliser compound | Urea is a nitrogen compound used in fertilisers. |
-| 42 | TRAM | Streetcar | A tram runs on rails in the street. |
-| 44 | REST | Take a break | To rest is to relax or stop working. |
-| 46 | TEEN | Adolescent | A teen is aged 13 to 19. |
-| 47 | SAT | Took a seat | SAT is the past tense of 'sit'. |
-| 48 | NEW | Fresh | New means recently made. |
+| 1 | NERDS | Brainy types | Nerds are people very interested in academic or technical things. |
+| 2 | AMORAL | Without morals | Amoral means lacking moral sense. |
+| 3 | POTATO | Spud | A potato is a tuber. |
+| 4 | STOP | Halt | To stop is to come to an end. |
+| 5 | ACT | Part of a play | A play is divided into acts; to act is also to perform. |
+| 6 | THE | Most common English word | The is the most frequently used word in English. |
+| 7 | TOM | Male cat | A tom is a male cat. |
+| 8 | RIP | Tear | To rip is to tear quickly. |
+| 9 | ACETIC | Vinegary | Acetic acid is in vinegar. |
+| 10 | CERISE | Cherry red | Cerise is a pinkish red. |
+| 11 | TRACE | Hint | A trace is a tiny amount. |
+| 13 | ERE | Before, poetically | Ere means before. |
+| 18 | SCALAR | Magnitude-only quantity | A scalar has no direction. |
+| 22 | OVENS | Kilns | Ovens are enclosed spaces for heating. |
+| 23 | MARTEN | Weasel relative | A marten is a tree-dwelling mammal. |
+| 24 | PRO | Expert | A pro is a professional. |
+| 25 | RINK | Skating arena | A rink is an ice surface. |
+| 27 | GASP | Sharp intake of breath | A gasp shows shock. |
+| 30 | ICE | Frozen water | Ice is water that has frozen solid. |
+| 31 | DIREST | Most urgent | Direst means most dire. |
+| 32 | ESCAPE | Break out | To escape is to get free. |
+| 34 | IGUANA | Large tropical lizard | An iguana is a large lizard from the Americas. |
+| 35 | DARNED | Mended, as socks | Darned means repaired with needle and thread. |
+| 36 | DATES | Calendar entries, or sweet fruits | Dates are days on a calendar, and also the fruit of the date palm. |
+| 38 | PESTS | Vermin | Pests are nuisances. |
+| 41 | ART | Gallery display | Art is painting, sculpture and other creative work. |
+| 42 | TOED | ___ the line (conformed) | To toe the line is to obey the rules. |
+| 44 | ROE | Fish eggs | Roe is the mass of eggs in a fish. |
+| 45 | FUR | Pelt | Fur is animal hair. |
+| 46 | USE | Employ | To use is to put to work. |
+| 47 | LED | Was in front | Led is the past tense of lead. |

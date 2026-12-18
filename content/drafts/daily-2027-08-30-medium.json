@@ -6,15 +6,15 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "AGE##DOS#",
-    "SUMS#ORAL",
-    "KNOWLEDGE",
-    "#STAY#EAT",
-    "##INNER##",
-    "AGO#CELL#",
-    "MONTHLIES",
-    "PEAR#SEEP",
-    "#SLY##SKY"
+    "#AGE##HUH",
+    "SLUNG#ERA",
+    "HINDERING",
+    "YAP#TAR##",
+    "#SON#YES#",
+    "##WOW#SPA",
+    "REDRESSES",
+    "AYE#BEECH",
+    "PER##ASK#"
   ],
   "clues": [
     {
@@ -27,203 +27,217 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ASK",
+      "answer": "ALIAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "GUNS",
+      "answer": "GUNPOWDER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "EMOTIONAL",
+      "answer": "END",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "DOS",
+      "answer": "HUH",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "DOE",
+      "answer": "HEIRESSES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ORDERLIES",
+      "answer": "URN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "SAGA",
+      "answer": "HAG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "SUMS",
+      "answer": "SLUNG",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SHY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "SWAN",
+      "answer": "GET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "ORAL",
+      "answer": "ERA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
-      "direction": "DOWN",
-      "answer": "LET",
+      "direction": "ACROSS",
+      "answer": "HINDERING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "ACROSS",
-      "answer": "KNOWLEDGE",
+      "direction": "DOWN",
+      "answer": "RAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
-      "direction": "DOWN",
-      "answer": "LYNCH",
+      "direction": "ACROSS",
+      "answer": "YAP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "STAY",
+      "answer": "TAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "EAT",
+      "answer": "SON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
-      "direction": "ACROSS",
-      "answer": "INNER",
+      "direction": "DOWN",
+      "answer": "NOR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
-      "direction": "DOWN",
-      "answer": "EELS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 17,
       "direction": "ACROSS",
-      "answer": "AGO",
+      "answer": "YES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "AMP",
+      "answer": "SPECK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
-      "direction": "DOWN",
-      "answer": "GOES",
+      "direction": "ACROSS",
+      "answer": "WOW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
-      "direction": "ACROSS",
-      "answer": "CELL",
+      "direction": "DOWN",
+      "answer": "WEB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "DOWN",
-      "answer": "LEEK",
+      "direction": "ACROSS",
+      "answer": "SPA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
+      "direction": "DOWN",
+      "answer": "ASH",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 22,
       "direction": "ACROSS",
-      "answer": "MONTHLIES",
+      "answer": "REDRESSES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "TRY",
+      "answer": "RAP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "DOWN",
-      "answer": "SPY",
+      "answer": "EYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
-      "direction": "ACROSS",
-      "answer": "PEAR",
+      "direction": "DOWN",
+      "answer": "SEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "SEEP",
+      "answer": "AYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "SLY",
+      "answer": "BEECH",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 27,
       "direction": "ACROSS",
-      "answer": "SKY",
+      "answer": "PER",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ASK",
       "clue": "",
       "explanation": ""
     }

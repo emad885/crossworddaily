@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-13-easy",
+  "title": "Easy · Wednesday 13 October 2027",
+  "date": "2027-10-13",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ALGA",
+    "#DELI",
+    "HOMER",
+    "IRON#",
+    "DENS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALGA",
+      "clue": "Pond plant",
+      "explanation": "An alga is a simple water plant."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ADORE",
+      "clue": "Love deeply",
+      "explanation": "To adore is to love or admire greatly."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LEMON",
+      "clue": "Sour fruit",
+      "explanation": "A lemon is yellow citrus."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "GLENS",
+      "clue": "Valleys",
+      "explanation": "Glens are Scottish valleys."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "DELI",
+      "clue": "Sandwich shop",
+      "explanation": "A deli sells cold meats and cheese."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "HOMER",
+      "clue": "Four-bagger, in baseball",
+      "explanation": "A homer is a home run."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "HID",
+      "clue": "Kept secret",
+      "explanation": "Hid is the past of hide."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "IRON",
+      "clue": "Metal, or press clothes",
+      "explanation": "Iron is a metal; an iron smooths clothes."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DENS",
+      "clue": "Lairs",
+      "explanation": "Dens are animal homes."
+    }
+  ]
+}

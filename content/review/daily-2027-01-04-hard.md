@@ -3,85 +3,85 @@
 `daily-2027-01-04-hard` · HARD · 13×13
 
 ```
-A I D █ █ I S O B A R S █
-G N A W █ M O I E T I E S
-A C H E █ P U N G E N C Y
-T O L L █ I N K █ █ S U N
-E M I T T E D █ █ H E R O
-S E A █ I T S █ █ U S E D
-█ █ █ A N Y █ A R M █ █ █
-A C E S █ █ L E I █ T W O
-W A S H █ █ O R D E R E D
-A R T █ █ B O A █ L A I D
-R E A R M O S T █ S I R E
-D E T A I N E E █ E N D S
-█ R E N D E R S █ █ S O T
+H E R E T O █ █ █ L E G S
+O R I G I N █ A T O N A L
+W A G G L E █ L E G U M E
+█ █ █ S E S A M E █ M I D
+E T A █ █ █ G O T T E N █
+M O W █ P I O N E E R █ █
+U N F U R L █ D R E A M S
+█ █ U S E L E S S █ T E A
+█ C L E V E R █ █ █ E N D
+T A N █ A G R E E S █ █ █
+A N E M I A █ A D O R E D
+R E S E L L █ T I D I L Y
+P S S T █ █ █ S T A B L E
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | AID | Relief | Aid is help, especially for people in need. |
-| 4 | ISOBARS | Weather map lines | Isobars join points of equal air pressure. |
-| 11 | GNAW | Chew like a rodent | To gnaw is to bite persistently. |
-| 13 | MOIETIES | Halves | A moiety is a half or a share. |
-| 15 | ACHE | Dull, steady pain | An ache is a continuous, dull pain, like a toothache. |
-| 16 | PUNGENCY | Sharp smell | Pungency is a strong taste or smell. |
-| 17 | TOLL | Road fee | A toll is a charge to use a road or bridge. |
-| 18 | INK | Squid's defence | Ink is used for writing; squids squirt it. |
-| 19 | SUN | Star at the centre of our solar system | The Sun is the star the Earth orbits. |
-| 20 | EMITTED | Gave off | Emitted means sent out, like light or gas. |
-| 22 | HERO | Champion | A hero is admired for bravery. |
-| 23 | SEA | Big body of salt water | The sea covers much of the Earth. |
-| 24 | ITS | Belonging to it | Its (no apostrophe) means belonging to it. |
-| 25 | USED | Secondhand | Used means owned before. |
-| 26 | ANY | Whichever | Any means one or some, no matter which. |
-| 27 | ARM | Branch of a company | An arm is a limb or a division of an organisation. |
-| 29 | ACES | Top cards in a deck | Aces are the highest-ranking cards in many card games. |
-| 32 | LEI | Hawaiian garland | A lei is a flower necklace. |
-| 33 | TWO | Pair | Two is one plus one. |
-| 36 | WASH | Laundry | A wash is a cleaning; laundry in progress. |
-| 37 | ORDERED | Commanded | Ordered means told to do something, or arranged. |
-| 39 | ART | Gallery display | Art is painting, sculpture and other creative work. |
-| 40 | BOA | Feathery scarf, or a big snake | A boa is a large constricting snake, or a fluffy scarf. |
-| 41 | LAID | Put down | Laid is the past of lay. |
-| 42 | REARMOST | Last in line | Rearmost means furthest back. |
-| 45 | SIRE | Father of a horse | A sire is an animal's male parent; also "Sire" to a king. |
-| 46 | DETAINEE | One held in custody | A detainee is someone held by the authorities. |
-| 47 | ENDS | Finishes | The end is the final part. |
-| 48 | RENDERS | Makes | To render is to make, or to give. |
-| 49 | SOT | Habitual drunkard | A sot is someone often drunk. |
+| 1 | HERETO | To this | Hereto means to this document. |
+| 7 | LEGS | Stages of a journey | Legs are limbs, or sections of a trip. |
+| 11 | ORIGIN | Source | The origin is where something began. |
+| 12 | ATONAL | Keyless, in music | Atonal music has no key. |
+| 14 | WAGGLE | Wiggle | To waggle is to shake. |
+| 15 | LEGUME | Pea or bean | A legume is a pulse. |
+| 16 | SESAME | "Open ___!" | Sesame seeds; "Open sesame" is a magic password. |
+| 18 | MID | Middle | Mid means in the middle. |
+| 19 | ETA | Greek H | Eta is a Greek letter; ETA is also estimated time of arrival. |
+| 22 | GOTTEN | Got, in the US | Gotten is the US past participle of get. |
+| 24 | MOW | Cut, as grass | To mow is to cut grass. |
+| 25 | PIONEER | Trailblazer | A pioneer leads the way. |
+| 27 | UNFURL | Unroll | To unfurl is to open out. |
+| 29 | DREAMS | Aspirations | Dreams are hopes. |
+| 32 | USELESS | Futile | Useless means of no use. |
+| 34 | TEA | Afternoon brew | Tea is a drink made from leaves. |
+| 35 | CLEVER | Smart | Clever means bright. |
+| 36 | END | Finish | The end of something is where it finishes. |
+| 37 | TAN | Brown from the sun | A tan is skin darkened by the sun. |
+| 38 | AGREES | Sees eye to eye | To agree is to have the same opinion. |
+| 42 | ANEMIA | Iron-deficiency condition, in the US | Anemia (anaemia) is a shortage of red blood cells. |
+| 44 | ADORED | Loved | Adored means worshipped. |
+| 48 | RESELL | Sell on | To resell is to sell again. |
+| 49 | TIDILY | Neatly | Tidily means in order. |
+| 50 | PSST | "Over here, quietly!" | Psst is used to get attention discreetly. |
+| 51 | STABLE | Steady | Stable means secure; a stable houses horses. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | AGATES | Banded gemstones | Agates are stones with coloured bands. |
-| 2 | INCOME | Earnings | Income is money received. |
-| 3 | DAHLIA | Pompom flower | The dahlia is a showy garden flower. |
-| 4 | IMPIETY | Irreverence | Impiety is lack of respect for religion. |
-| 5 | SOUNDS | Seems | To sound is to seem; sounds are also noises. |
-| 6 | OINK | Sty sound | Oink is the sound a pig makes. |
-| 7 | BEG | Plead, like a dog for treats | To beg is to ask for something earnestly. |
-| 8 | ATE | Had dinner | ATE is the past tense of 'eat'. |
-| 9 | RINSES | Hair tints | Rinses wash out soap, or tint hair. |
-| 10 | SECURE | Safe | Secure means protected. |
-| 12 | WELT | Raised mark on skin | A welt is a raised ridge on the skin. |
-| 14 | SYNOD | Church council | A synod is a church assembly. |
-| 21 | TIN | Can | Tin is a metal and a food container. |
-| 22 | HUM | Sing with closed lips | To hum is to make a low continuous sound. |
-| 26 | ASH | Grey remains of a fire | Ash is the powder left after something burns. |
-| 27 | AERATES | Puts air into, as a lawn | To aerate is to let air into something. |
-| 28 | RID | Free (of) | To be rid of something is to be free of it. |
-| 29 | AWARD | Prize | An award is given for achievement. |
-| 30 | CAREER | Hurtle | To career is to rush wildly; a career is also a job path. |
-| 31 | ESTATE | Inheritance | An estate is property left after death, or a large property. |
-| 32 | LOOSER | Less tight | Looser means less firmly fixed. |
-| 33 | TRAINS | Coaches | To train is to coach; trains are also railway vehicles. |
-| 34 | WEIRDO | Oddball | A weirdo is a strange person. |
-| 35 | ODDEST | Strangest | Oddest means most unusual. |
-| 38 | ELSE | Otherwise | Else means in addition or instead. |
-| 40 | BONE | Dog's chew | A bone is part of a skeleton. |
-| 43 | RAN | Sprinted | Ran is the past tense of run. |
-| 44 | MID | Middle | Mid means in the middle. |
+| 1 | HOW | In what way? | How asks about the method. |
+| 2 | ERA | Historical period | An era is a long period of history, like the Victorian era. |
+| 3 | RIG | Fix | To rig is to manipulate. |
+| 4 | EGGS | Breakfast items | Eggs are laid by birds. |
+| 5 | TILE | Roof slate | A tile is a thin covering piece. |
+| 6 | ONES | Single notes | Ones are single units. |
+| 7 | LOG | Captain's record | A log is a record; also a piece of a tree. |
+| 8 | ENUMERATE | List one by one | To enumerate is to name things in order. |
+| 9 | GAMIN | Street urchin | A gamin is a waif. |
+| 10 | SLED | Toboggan | A sled slides over snow. |
+| 12 | ALMONDS | Nuts | Almonds are nuts. |
+| 13 | TEETERS | Totters | To teeter is to wobble. |
+| 17 | AGO | Back in time | AGO means before now, as in 'two years ago'. |
+| 19 | EMU | Big flightless bird | The emu is a large Australian bird. |
+| 20 | TON | Heavy weight | A ton is a large unit of weight. |
+| 21 | AWFULNESS | Dreadfulness | Awfulness is badness. |
+| 23 | TEE | Golf ball holder | A tee holds a golf ball for the first shot. |
+| 25 | PREVAIL | Win out | To prevail is to triumph. |
+| 26 | ILLEGAL | Unlawful | Illegal means against the law. |
+| 28 | USE | Employ | To use is to put to work. |
+| 30 | MEN | Gentlemen | Men is the plural of man. |
+| 31 | SAD | Blue | Sad means unhappy. |
+| 33 | ERR | Make a mistake | "To err is human": to err means to be wrong. |
+| 35 | CANES | Walking sticks | Canes help people walk. |
+| 37 | TARP | Waterproof sheet | A tarp is a tarpaulin. |
+| 39 | EATS | Grub | Eats is slang for food. |
+| 40 | EDIT | Cut, perhaps | To edit is to revise. |
+| 41 | SODA | Fizzy drink | Soda is a carbonated drink. |
+| 43 | MET | Came across | Met is the past tense of meet. |
+| 45 | RIB | Tease | To rib is to tease. |
+| 46 | ELL | Building wing at a right angle | An ell is an extension at right angles; also an old length. |
+| 47 | DYE | Colour for fabric or hair | Dye is a substance used to change the colour of something. |

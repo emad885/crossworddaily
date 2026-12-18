@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-18-easy",
+  "title": "Easy · Saturday 18 September 2027",
+  "date": "2027-09-18",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#STUB",
+    "#MENU",
+    "MERIT",
+    "EAST#",
+    "TREE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "STUB",
+      "clue": "Ticket half",
+      "explanation": "A stub is a leftover piece."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "SMEAR",
+      "clue": "Smudge",
+      "explanation": "A smear is a mark."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TERSE",
+      "clue": "Brief and curt",
+      "explanation": "Terse means short and to the point."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "UNITE",
+      "clue": "Join together",
+      "explanation": "To unite is to come together."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BUT",
+      "clue": "However",
+      "explanation": "But joins two contrasting ideas."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "MENU",
+      "clue": "List of dishes",
+      "explanation": "A menu lists the food available in a restaurant."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "MERIT",
+      "clue": "Worth",
+      "explanation": "Merit is value."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "MET",
+      "clue": "Encountered",
+      "explanation": "Met is the past of meet."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "EAST",
+      "clue": "Where the sun rises",
+      "explanation": "The sun rises in the east."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TREE",
+      "clue": "Oak or elm",
+      "explanation": "A tree is a large woody plant."
+    }
+  ]
+}

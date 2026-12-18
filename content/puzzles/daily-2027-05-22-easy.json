@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-22-easy",
+  "title": "Easy · Saturday 22 May 2027",
+  "date": "2027-05-22",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#MEN#",
+    "SAVER",
+    "PROVE",
+    "ASKED",
+    "#HER#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "MARSH",
+      "clue": "Swamp",
+      "explanation": "A marsh is wet land."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EVOKE",
+      "clue": "Call to mind",
+      "explanation": "To evoke is to bring out."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NEVER",
+      "clue": "Not ever",
+      "explanation": "Never means at no time."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SAVER",
+      "clue": "Thrifty sort",
+      "explanation": "A saver puts money aside."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Health resort",
+      "explanation": "A spa offers treatments."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "PROVE",
+      "clue": "Show true",
+      "explanation": "To prove is to demonstrate."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ASKED",
+      "clue": "Questioned",
+      "explanation": "Asked means enquired."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her refers to a woman or girl already mentioned."
+    }
+  ]
+}

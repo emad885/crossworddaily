@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-10-medium",
+  "title": "Medium · Friday 10 September 2027",
+  "date": "2027-09-10",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "BAR##PLUS",
+    "ACID#RIPE",
+    "STORMIEST",
+    "ESTEEM###",
+    "##SAWED##",
+    "###REVEAL",
+    "AVOIDABLE",
+    "MINE#LUGS",
+    "PEER##GAS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAR",
+      "clue": "Chocolate unit",
+      "explanation": "A bar is a solid block, like chocolate; it is also a pub counter."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BASE",
+      "clue": "Foundation",
+      "explanation": "A base is the bottom part that something rests on."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RIOTS",
+      "clue": "Disturbances",
+      "explanation": "Riots are violent protests."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PLUS",
+      "clue": "Advantage",
+      "explanation": "A plus is a benefit."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PRIMEVAL",
+      "clue": "Ancient",
+      "explanation": "Primeval means primitive."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LIE",
+      "clue": "Fib",
+      "explanation": "A lie is something said that isn't true; to lie is also to recline."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "UPS",
+      "clue": "Highs",
+      "explanation": "Ups and downs are good times and bad times."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ACID",
+      "clue": "Lemon juice, chemically speaking",
+      "explanation": "Lemon juice contains citric acid, which gives it its sour taste."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "DREARIER",
+      "clue": "Gloomier",
+      "explanation": "Drearier means duller."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "RIPE",
+      "clue": "Ready to eat, as fruit",
+      "explanation": "Ripe means fully grown and ready."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "STORMIEST",
+      "clue": "Most turbulent",
+      "explanation": "Stormiest means wildest."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "MEWED",
+      "clue": "Miaowed",
+      "explanation": "Mewed means cried like a cat."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ESTEEM",
+      "clue": "Regard",
+      "explanation": "Esteem is respect."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "SAWED",
+      "clue": "Cut wood",
+      "explanation": "Sawed means used a saw."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "DEBUG",
+      "clue": "Fix software errors",
+      "explanation": "To debug is to remove errors from code."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "REVEAL",
+      "clue": "Disclose",
+      "explanation": "To reveal is to show."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ALGA",
+      "clue": "Seaweed, e.g.",
+      "explanation": "Alga is the singular of algae."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "LESS",
+      "clue": "Minus",
+      "explanation": "Less means not as much."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "AVOIDABLE",
+      "clue": "Preventable",
+      "explanation": "Avoidable means could be avoided."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "AMP",
+      "clue": "Electric current unit",
+      "explanation": "The amp (ampere) measures current."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "VIE",
+      "clue": "Compete",
+      "explanation": "To vie is to contend."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "MINE",
+      "clue": "Pit",
+      "explanation": "A mine is a pit; mine also means belonging to me."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "LUGS",
+      "clue": "Hauls",
+      "explanation": "To lug is to carry heavily."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "PEER",
+      "clue": "Equal",
+      "explanation": "A peer is an equal, or a noble."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-03-easy",
+  "title": "Easy · Wednesday 3 March 2027",
+  "date": "2027-03-03",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AREA",
+    "#LONG",
+    "ELUDE",
+    "ROTE#",
+    "AWED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALLOW",
+      "clue": "Let",
+      "explanation": "To allow is to permit."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROUTE",
+      "clue": "Way to go",
+      "explanation": "A route is a path."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ENDED",
+      "clue": "Finished",
+      "explanation": "Ended is the past tense of end."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "LONG",
+      "clue": "Lengthy",
+      "explanation": "Long means of great length."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ELUDE",
+      "clue": "Escape from",
+      "explanation": "To elude is to evade."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Age",
+      "explanation": "An era is a period of history."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ROTE",
+      "clue": "Learning by repetition",
+      "explanation": "Rote is memorising without understanding."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "AWED",
+      "clue": "Amazed",
+      "explanation": "Awed means filled with wonder."
+    }
+  ]
+}

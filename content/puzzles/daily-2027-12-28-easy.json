@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-28-easy",
+  "title": "Easy · Tuesday 28 December 2027",
+  "date": "2027-12-28",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#IDEA",
+    "#MORN",
+    "SPRAY",
+    "HEMS#",
+    "ELSE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "IDEA",
+      "clue": "Thought or plan",
+      "explanation": "An idea is a thought or suggestion."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "IMPEL",
+      "clue": "Drive",
+      "explanation": "To impel is to urge."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DORMS",
+      "clue": "Student halls",
+      "explanation": "Dorms are dormitories."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ERASE",
+      "clue": "Rub out",
+      "explanation": "To erase is to remove completely."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "MORN",
+      "clue": "Morning",
+      "explanation": "Morn is dawn."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "SPRAY",
+      "clue": "Mist",
+      "explanation": "A spray is fine drops."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SHE",
+      "clue": "Her",
+      "explanation": "She is a female pronoun."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "HEMS",
+      "clue": "Edges",
+      "explanation": "Hems are folded edges."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    }
+  ]
+}

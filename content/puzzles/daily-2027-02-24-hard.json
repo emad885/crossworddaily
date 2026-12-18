@@ -6,440 +6,454 @@
   "difficulty": "HARD",
   "author": "Crossword Daily",
   "grid": [
-    "ASK#NOOSE#DIM",
-    "LEE#ORIENTATE",
-    "SAY#RELEGATES",
-    "ORBS####IMAMS",
-    "#COO##HONE###",
-    "WHALEBONE#LEA",
-    "HER#NOBLE#INS",
-    "ODD#LABYRINTH",
-    "###CITY##MEH#",
-    "ATLAS####PARS",
-    "COUNTABLE#GOO",
-    "HORSEHAIR#END",
-    "ELK#EATER#SEA"
+    "PREFER###PATE",
+    "LOYALER#LABOR",
+    "OVERAGE#AERIE",
+    "YES#TAD#TAIL#",
+    "###GEL#TENDS#",
+    "AREAS#HER#GOT",
+    "REAP#VIA#DEMO",
+    "MAR#HAS#RISEN",
+    "#CLEAN#HAD###",
+    "#TILL#HOC#COO",
+    "SIEVE#AWKWARD",
+    "POSED#GLEANED",
+    "ANTS###STRESS"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ASK",
-      "clue": "Pose a question",
-      "explanation": "To ask is to request information."
+      "answer": "PREFER",
+      "clue": "Favour",
+      "explanation": "To prefer is to like better."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ALSO",
-      "clue": "In addition",
-      "explanation": "Also means as well."
+      "answer": "PLOY",
+      "clue": "Gambit",
+      "explanation": "A ploy is a tactic."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "SEARCHED",
-      "clue": "Hunted",
-      "explanation": "Searched means looked for."
+      "answer": "ROVE",
+      "clue": "Wander",
+      "explanation": "To rove is to roam."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "KEYBOARD",
-      "clue": "Typing panel",
-      "explanation": "A keyboard has keys for typing or playing."
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "NOOSE",
-      "clue": "Loop in a lasso",
-      "explanation": "A noose is a loop of rope that tightens when pulled."
+      "answer": "EYES",
+      "clue": "Potato spots",
+      "explanation": "Eyes are the buds on a potato; also organs of sight."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "NOR",
-      "clue": "Neither's partner",
-      "explanation": "\"Neither ... nor\" joins two negatives."
+      "answer": "FAR",
+      "clue": "Distant",
+      "explanation": "Far means a long way away."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ORE",
-      "clue": "Rock containing metal",
-      "explanation": "Ore is mined for the metal it contains."
+      "answer": "ELATES",
+      "clue": "Delights",
+      "explanation": "To elate is to make very happy."
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "OIL",
-      "clue": "Olive product",
-      "explanation": "Oil is pressed from olives and seeds."
+      "answer": "REGAL",
+      "clue": "Royal",
+      "explanation": "Regal means kingly."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PATE",
+      "clue": "Top of the head",
+      "explanation": "Your pate is the crown of your head."
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "SEE",
-      "clue": "Look at",
-      "explanation": "To see is to notice with your eyes."
+      "answer": "PAEAN",
+      "clue": "Hymn of praise",
+      "explanation": "A paean is a song of triumph."
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "ENGINEER",
-      "clue": "Contrive",
-      "explanation": "To engineer is to design or arrange."
-    },
-    {
-      "number": 9,
-      "direction": "ACROSS",
-      "answer": "DIM",
-      "clue": "Not bright",
-      "explanation": "Dim means faintly lit; also slow-witted."
+      "answer": "ABRIDGES",
+      "clue": "Shortens",
+      "explanation": "To abridge is to condense."
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "DATA",
-      "clue": "Figures to analyse",
-      "explanation": "Data are facts and statistics."
+      "answer": "TOILSOME",
+      "clue": "Laborious",
+      "explanation": "Toilsome means arduous."
     },
     {
       "number": 10,
       "direction": "DOWN",
-      "answer": "ITEM",
-      "clue": "Article",
-      "explanation": "An item is a single thing."
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
     },
     {
       "number": 11,
-      "direction": "DOWN",
-      "answer": "MESS",
-      "clue": "Army dining hall",
-      "explanation": "A mess is an untidy state, or a military canteen."
+      "direction": "ACROSS",
+      "answer": "LOYALER",
+      "clue": "More faithful",
+      "explanation": "Loyaler means more loyal."
     },
     {
       "number": 12,
-      "direction": "ACROSS",
-      "answer": "LEE",
-      "clue": "Sheltered side",
-      "explanation": "The lee is the side away from the wind."
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "ORIENTATE",
-      "clue": "Get one's bearings",
-      "explanation": "To orientate is to find your position."
+      "answer": "LABOR",
+      "clue": "Toil, in the US",
+      "explanation": "Labor is work."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "LATER",
+      "clue": "Afterwards",
+      "explanation": "Later means at a future time."
     },
     {
       "number": 14,
-      "direction": "DOWN",
-      "answer": "TAME",
-      "clue": "Domesticated",
-      "explanation": "Tame means not wild."
+      "direction": "ACROSS",
+      "answer": "OVERAGE",
+      "clue": "Surplus",
+      "explanation": "An overage is an excess."
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "SAY",
-      "clue": "Speak",
-      "explanation": "To say is to utter words."
+      "answer": "AERIE",
+      "clue": "Eyrie, in the US",
+      "explanation": "An aerie is an eagle's nest high up."
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "RELEGATES",
-      "clue": "Demotes",
-      "explanation": "To relegate is to move down a league."
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "ORBS",
-      "clue": "Spheres",
-      "explanation": "Orbs are globes."
+      "answer": "TAD",
+      "clue": "Small amount",
+      "explanation": "A tad means a little bit."
     },
     {
       "number": 18,
-      "direction": "DOWN",
-      "answer": "SOL",
-      "clue": "Do-re-mi note",
-      "explanation": "Sol is the fifth note of the scale."
+      "direction": "ACROSS",
+      "answer": "TAIL",
+      "clue": "Dog's wagger",
+      "explanation": "A tail is the part at the back of an animal."
     },
     {
       "number": 19,
       "direction": "ACROSS",
-      "answer": "IMAMS",
-      "clue": "Mosque leaders",
-      "explanation": "Imams lead prayers in a mosque."
+      "answer": "GEL",
+      "clue": "Hair-styling product",
+      "explanation": "Gel is a jelly-like product used to style hair."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "COO",
-      "clue": "Pigeon's sound",
-      "explanation": "A coo is the soft call of a dove or pigeon."
+      "answer": "TENDS",
+      "clue": "Nurses",
+      "explanation": "To tend is to care for."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
     },
     {
       "number": 21,
       "direction": "ACROSS",
-      "answer": "HONE",
-      "clue": "Sharpen",
-      "explanation": "To hone is to sharpen a blade or a skill."
+      "answer": "AREAS",
+      "clue": "Zones",
+      "explanation": "Areas are regions."
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "HOBBY",
-      "clue": "Pastime",
-      "explanation": "A hobby is an activity for pleasure."
+      "answer": "ARM",
+      "clue": "Branch of a company",
+      "explanation": "An arm is a limb or a division of an organisation."
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "ONLY",
-      "clue": "Sole",
-      "explanation": "Only means alone."
-    },
-    {
-      "number": 23,
-      "direction": "ACROSS",
-      "answer": "WHALEBONE",
-      "clue": "Corset stiffener",
-      "explanation": "Whalebone was used in corsets."
+      "answer": "REACTION",
+      "clue": "Response",
+      "explanation": "A reaction is a reply."
     },
     {
       "number": 23,
       "direction": "DOWN",
-      "answer": "WHO",
-      "clue": "Which person?",
-      "explanation": "Who asks about a person."
+      "answer": "EARLIEST",
+      "clue": "First",
+      "explanation": "Earliest means soonest."
     },
     {
       "number": 24,
-      "direction": "DOWN",
-      "answer": "ENLISTEE",
-      "clue": "New recruit",
-      "explanation": "An enlistee has joined the forces."
-    },
-    {
-      "number": 25,
-      "direction": "DOWN",
-      "answer": "BOAT",
-      "clue": "Vessel",
-      "explanation": "A boat travels on water."
-    },
-    {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "LEA",
-      "clue": "Meadow, poetically",
-      "explanation": "A lea is open grassland."
-    },
-    {
-      "number": 26,
-      "direction": "DOWN",
-      "answer": "LINEAGES",
-      "clue": "Ancestries",
-      "explanation": "Lineages are lines of descent."
-    },
-    {
-      "number": 27,
-      "direction": "DOWN",
-      "answer": "ENTHRONE",
-      "clue": "Crown",
-      "explanation": "To enthrone is to put on a throne."
-    },
-    {
-      "number": 28,
-      "direction": "DOWN",
-      "answer": "ASH",
-      "clue": "Grey remains of a fire",
-      "explanation": "Ash is the powder left after something burns."
-    },
-    {
-      "number": 29,
       "direction": "ACROSS",
       "answer": "HER",
       "clue": "That woman",
       "explanation": "Her is a pronoun."
     },
     {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His is a possessive."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "GOT",
+      "clue": "Received",
+      "explanation": "Got is the past tense of get."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "TON",
+      "clue": "Heavy weight",
+      "explanation": "A ton is a large unit of weight."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "REAP",
+      "clue": "Harvest",
+      "explanation": "To reap is to gather a crop."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "VAN",
+      "clue": "Delivery vehicle",
+      "explanation": "A van carries goods."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "DEMO",
+      "clue": "Trial version of a song or game",
+      "explanation": "A demo is a demonstration recording or sample."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "DID",
+      "clue": "Performed",
+      "explanation": "Did is the past tense of do."
+    },
+    {
       "number": 30,
       "direction": "ACROSS",
-      "answer": "NOBLE",
-      "clue": "Aristocratic",
-      "explanation": "Noble means of high rank, or morally good."
+      "answer": "MAR",
+      "clue": "Spoil",
+      "explanation": "To mar is to damage."
     },
     {
       "number": 31,
       "direction": "ACROSS",
-      "answer": "INS",
-      "clue": "Ways ___ (entrances)",
-      "explanation": "Ins are ways in; the ins and outs are the details."
+      "answer": "HAS",
+      "clue": "Owns",
+      "explanation": "Has is a form of have."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "HALED",
+      "clue": "Hauled",
+      "explanation": "Haled means dragged."
     },
     {
       "number": 32,
       "direction": "ACROSS",
-      "answer": "ODD",
-      "clue": "Strange, or like 3 or 5",
-      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+      "answer": "RISEN",
+      "clue": "Got up, like the sun",
+      "explanation": "Risen is the past participle of rise."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "RACKET",
+      "clue": "Din",
+      "explanation": "A racket is noise; also a tennis bat."
     },
     {
       "number": 33,
       "direction": "ACROSS",
-      "answer": "LABYRINTH",
-      "clue": "Maze",
-      "explanation": "A labyrinth is a complex network of paths."
+      "answer": "CLEAN",
+      "clue": "Spotless",
+      "explanation": "Clean means free of dirt."
     },
     {
       "number": 34,
       "direction": "DOWN",
-      "answer": "IMP",
-      "clue": "Little devil",
-      "explanation": "An imp is a mischievous sprite or child."
+      "answer": "ELVES",
+      "clue": "Santa's helpers",
+      "explanation": "Elves are sprites."
     },
     {
       "number": 35,
       "direction": "ACROSS",
-      "answer": "CITY",
-      "clue": "Metropolis",
-      "explanation": "A city is a large town."
+      "answer": "HAD",
+      "clue": "Owned",
+      "explanation": "Had is the past of have."
     },
     {
       "number": 35,
       "direction": "DOWN",
-      "answer": "CANS",
-      "clue": "Fires, informally",
-      "explanation": "To can is to dismiss; cans are tins."
+      "answer": "HOWLS",
+      "clue": "Wails",
+      "explanation": "Howls are long cries."
     },
     {
       "number": 36,
       "direction": "ACROSS",
-      "answer": "MEH",
-      "clue": "Unenthusiastic grunt",
-      "explanation": "Meh expresses indifference."
+      "answer": "TILL",
+      "clue": "Cash register",
+      "explanation": "A till holds money; to till is to plough."
     },
     {
       "number": 37,
       "direction": "ACROSS",
-      "answer": "ATLAS",
-      "clue": "Book of maps",
-      "explanation": "An atlas is a collection of maps."
+      "answer": "HOC",
+      "clue": "Ad ___",
+      "explanation": "Ad hoc means for this purpose."
     },
     {
       "number": 37,
       "direction": "DOWN",
-      "answer": "ACHE",
-      "clue": "Dull, steady pain",
-      "explanation": "An ache is a continuous, dull pain, like a toothache."
+      "answer": "HAG",
+      "clue": "Witch in a fairy tale",
+      "explanation": "A hag is an ugly old woman in stories."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "COO",
+      "clue": "Pigeon's sound",
+      "explanation": "A coo is the soft call of a dove or pigeon."
     },
     {
       "number": 38,
       "direction": "DOWN",
-      "answer": "TOOL",
-      "clue": "Implement",
-      "explanation": "A tool is a device for work."
+      "answer": "CANE",
+      "clue": "Walking stick",
+      "explanation": "A cane is a stick for walking; also a stem like sugar cane."
     },
     {
       "number": 39,
       "direction": "DOWN",
-      "answer": "LURK",
-      "clue": "Skulk",
-      "explanation": "To lurk is to wait hidden."
+      "answer": "ORES",
+      "clue": "Mined rocks",
+      "explanation": "Ores contain metals."
     },
     {
       "number": 40,
+      "direction": "DOWN",
+      "answer": "ODDS",
+      "clue": "Chances of winning",
+      "explanation": "Odds are the likelihood of something happening."
+    },
+    {
+      "number": 41,
       "direction": "ACROSS",
-      "answer": "PARS",
-      "clue": "Golfers' targets",
-      "explanation": "Par is the expected score for a hole."
+      "answer": "SIEVE",
+      "clue": "Strainer",
+      "explanation": "A sieve separates solids."
     },
     {
       "number": 41,
       "direction": "DOWN",
-      "answer": "SODA",
-      "clue": "Fizzy drink",
-      "explanation": "Soda is a carbonated drink."
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
     },
     {
       "number": 42,
       "direction": "ACROSS",
-      "answer": "COUNTABLE",
-      "clue": "Numerable",
-      "explanation": "Countable means able to be counted."
+      "answer": "AWKWARD",
+      "clue": "Clumsy",
+      "explanation": "Awkward means ungainly."
     },
     {
       "number": 43,
       "direction": "DOWN",
-      "answer": "AHA",
-      "clue": "\"Eureka!\"",
-      "explanation": "Aha! is what you say when you suddenly understand something."
+      "answer": "WAR",
+      "clue": "Conflict",
+      "explanation": "War is armed fighting."
     },
     {
       "number": 44,
-      "direction": "DOWN",
-      "answer": "BAT",
-      "clue": "Cricket club",
-      "explanation": "A bat hits the ball; it's also a flying mammal."
+      "direction": "ACROSS",
+      "answer": "POSED",
+      "clue": "Stood for a photo",
+      "explanation": "To pose is to hold a position for a picture."
     },
     {
       "number": 45,
-      "direction": "DOWN",
-      "answer": "LIE",
-      "clue": "Porky",
-      "explanation": "A lie is an untruth."
+      "direction": "ACROSS",
+      "answer": "GLEANED",
+      "clue": "Gathered",
+      "explanation": "Gleaned means collected bit by bit."
     },
     {
       "number": 46,
-      "direction": "DOWN",
-      "answer": "ERR",
-      "clue": "Make a mistake",
-      "explanation": "\"To err is human\": to err means to be wrong."
+      "direction": "ACROSS",
+      "answer": "ANTS",
+      "clue": "Picnic pests",
+      "explanation": "Ants are small insects that live in colonies."
     },
     {
       "number": 47,
       "direction": "ACROSS",
-      "answer": "GOO",
-      "clue": "Sticky stuff",
-      "explanation": "Goo is a sticky substance."
-    },
-    {
-      "number": 48,
-      "direction": "ACROSS",
-      "answer": "HORSEHAIR",
-      "clue": "Bow string material",
-      "explanation": "Horsehair is used for violin bows."
-    },
-    {
-      "number": 49,
-      "direction": "ACROSS",
-      "answer": "END",
-      "clue": "Finish",
-      "explanation": "The end of something is where it finishes."
-    },
-    {
-      "number": 50,
-      "direction": "ACROSS",
-      "answer": "ELK",
-      "clue": "Large deer",
-      "explanation": "The elk is a big deer."
-    },
-    {
-      "number": 51,
-      "direction": "ACROSS",
-      "answer": "EATER",
-      "clue": "Diner",
-      "explanation": "An eater consumes food."
-    },
-    {
-      "number": 52,
-      "direction": "ACROSS",
-      "answer": "SEA",
-      "clue": "Big body of salt water",
-      "explanation": "The sea covers much of the Earth."
+      "answer": "STRESS",
+      "clue": "Emphasis",
+      "explanation": "Stress is pressure, or emphasis."
     }
   ]
 }

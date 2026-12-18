@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-12-hard",
+  "title": "Hard · Wednesday 12 May 2027",
+  "date": "2027-05-12",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "SCARAB##CODE#",
+    "ALLEGE#RADON#",
+    "GABBED#ENIGMA",
+    "ARIA##ASSUMES",
+    "SENT#FLU#MASH",
+    "#TOENAILS#SHY",
+    "####ORATE####",
+    "AFT#RESEARCH#",
+    "COIL#WED#ORAL",
+    "IMPEDES##DIRE",
+    "DETAIL#AGENDA",
+    "#NOVEL#GONGED",
+    "#TEES##OTTERS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "SCARAB",
+      "clue": "Egyptian beetle",
+      "explanation": "A scarab is a sacred beetle."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "SAGAS",
+      "clue": "Long tales",
+      "explanation": "Sagas are epic stories."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CLARET",
+      "clue": "Bordeaux red",
+      "explanation": "Claret is red wine from Bordeaux."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ALBINO",
+      "clue": "One lacking pigment",
+      "explanation": "An albino person or animal has no natural colouring in skin, hair or eyes."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "REBATE",
+      "clue": "Refund",
+      "explanation": "A rebate is money back."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "CODE",
+      "clue": "Cipher",
+      "explanation": "A code is a secret system, or program text."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "CANS",
+      "clue": "Fires, informally",
+      "explanation": "To can is to dismiss; cans are tins."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ODIUM",
+      "clue": "Disgrace",
+      "explanation": "Odium is general hatred."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "DOGMAS",
+      "clue": "Creeds",
+      "explanation": "Dogmas are doctrines."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ENMESH",
+      "clue": "Entangle",
+      "explanation": "To enmesh is to catch in a net."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ALLEGE",
+      "clue": "Claim without proof",
+      "explanation": "To allege is to assert without evidence."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "RADON",
+      "clue": "Radioactive gas",
+      "explanation": "Radon is a noble gas."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "RESULTED",
+      "clue": "Followed as a consequence",
+      "explanation": "Resulted means came about."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "GABBED",
+      "clue": "Chatted",
+      "explanation": "Gabbed means talked idly."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ENIGMA",
+      "clue": "Puzzle",
+      "explanation": "An enigma is a mystery."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "ASHY",
+      "clue": "Pale",
+      "explanation": "Ashy means grey like ash."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ASSUMES",
+      "clue": "Takes for granted",
+      "explanation": "To assume is to suppose."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ALIASES",
+      "clue": "Pseudonyms",
+      "explanation": "Aliases are false names."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SENT",
+      "clue": "Dispatched",
+      "explanation": "Sent is the past of send."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "FLU",
+      "clue": "Winter illness",
+      "explanation": "Flu (influenza) is a viral infection."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "FAREWELL",
+      "clue": "Goodbye",
+      "explanation": "Farewell is a parting word."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "MASH",
+      "clue": "Potato dish",
+      "explanation": "Mash is mashed potato."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "TOENAILS",
+      "clue": "Pedicure targets",
+      "explanation": "Toenails grow on toes."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "SHY",
+      "clue": "Bashful",
+      "explanation": "Shy means nervous around others."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ORATE",
+      "clue": "Speechify",
+      "explanation": "To orate is to give a formal speech."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "AFT",
+      "clue": "Towards the back of a boat",
+      "explanation": "Aft means at the stern."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ACID",
+      "clue": "Lemon juice, chemically speaking",
+      "explanation": "Lemon juice contains citric acid, which gives it its sour taste."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "FOMENT",
+      "clue": "Stir up",
+      "explanation": "To foment is to instigate."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "TIPTOE",
+      "clue": "Creep",
+      "explanation": "To tiptoe is to walk quietly."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "RESEARCH",
+      "clue": "Study",
+      "explanation": "Research is investigation."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "RODENT",
+      "clue": "Rat or mouse",
+      "explanation": "A rodent gnaws."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "CRINGE",
+      "clue": "Squirm",
+      "explanation": "To cringe is to flinch in embarrassment."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "HARDER",
+      "clue": "More difficult",
+      "explanation": "Harder means tougher."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "COIL",
+      "clue": "Spiral",
+      "explanation": "A coil is a series of loops."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "LEAVE",
+      "clue": "Depart",
+      "explanation": "To leave is to go away; leave is also time off work."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "WED",
+      "clue": "Tie the knot",
+      "explanation": "To wed is to marry."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ORAL",
+      "clue": "Spoken rather than written",
+      "explanation": "An oral exam is spoken, not written."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "LEADS",
+      "clue": "Clues",
+      "explanation": "Leads are tips, or dog leashes."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "IMPEDES",
+      "clue": "Hinders",
+      "explanation": "To impede is to obstruct."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "DIES",
+      "clue": "Metal-stamping tools",
+      "explanation": "Dies are tools used to cut or shape metal; to die is also to stop living."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "DIRE",
+      "clue": "Dreadful",
+      "explanation": "Dire means extremely serious."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "DETAIL",
+      "clue": "Particular",
+      "explanation": "A detail is a small part."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "AGENDA",
+      "clue": "Meeting order",
+      "explanation": "An agenda lists items to discuss."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "GOT",
+      "clue": "Received",
+      "explanation": "Got is the past tense of get."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "NOVEL",
+      "clue": "Fresh",
+      "explanation": "Novel means new; a novel is a book."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "GONGED",
+      "clue": "Struck a big cymbal-like disc",
+      "explanation": "Gonged means struck a gong."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "TEES",
+      "clue": "Golf pegs",
+      "explanation": "Tees hold golf balls."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "OTTERS",
+      "clue": "River swimmers",
+      "explanation": "Otters are playful mammals."
+    }
+  ]
+}

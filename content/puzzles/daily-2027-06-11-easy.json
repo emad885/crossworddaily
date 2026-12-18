@@ -7,10 +7,10 @@
   "author": "Crossword Daily",
   "grid": [
     "#ALL#",
-    "GLOAT",
-    "ATONE",
-    "PENCE",
-    "#RYE#"
+    "ALLAY",
+    "SLAKE",
+    "HOMES",
+    "#WAS#"
   ],
   "clues": [
     {
@@ -23,65 +23,65 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ALTER",
-      "clue": "Change",
-      "explanation": "To alter is to change something, like the fit of clothes."
+      "answer": "ALLOW",
+      "clue": "Let",
+      "explanation": "To allow is to permit."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "LOONY",
-      "clue": "Crazy, informally",
-      "explanation": "Loony means crazy or silly."
+      "answer": "LLAMA",
+      "clue": "Woolly South American animal",
+      "explanation": "A llama is a woolly animal from the Andes, related to the camel."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "LANCE",
-      "clue": "Knight's long spear",
-      "explanation": "A lance is a long spear used by knights on horseback."
+      "answer": "LAKES",
+      "clue": "Lochs",
+      "explanation": "Lakes are big ponds."
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "GLOAT",
-      "clue": "Show smug delight",
-      "explanation": "To gloat is to take pleasure in someone else's misfortune."
+      "answer": "ALLAY",
+      "clue": "Calm",
+      "explanation": "To allay is to ease fears."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "GAP",
-      "clue": "Space between two things",
-      "explanation": "A gap is an opening or break."
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "TEE",
-      "clue": "Golf ball holder",
-      "explanation": "A tee holds a golf ball for the first shot."
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
     },
     {
       "number": 6,
       "direction": "ACROSS",
-      "answer": "ATONE",
-      "clue": "Make up for a wrong",
-      "explanation": "To atone is to make amends for something you did wrong."
+      "answer": "SLAKE",
+      "clue": "Quench",
+      "explanation": "To slake is to satisfy thirst."
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "PENCE",
-      "clue": "Small British coins",
-      "explanation": "Pence is the plural of penny."
+      "answer": "HOMES",
+      "clue": "Places where people live",
+      "explanation": "A home is the house or flat where someone lives."
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "RYE",
-      "clue": "Grain for dark bread",
-      "explanation": "Rye is a cereal grain used in bread and whisky."
+      "answer": "WAS",
+      "clue": "Existed",
+      "explanation": "Was is past of is."
     }
   ]
 }

@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-13-hard",
+  "title": "Hard · Saturday 13 March 2027",
+  "date": "2027-03-13",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ANIMAL###ACME",
+    "COMEDY#ABROAD",
+    "TIPTOE#BAKING",
+    "#SUE##AIL#FEE",
+    "#INS##IDOL###",
+    "LEI#RUMINATES",
+    "ESTEEM#NEBULA",
+    "ETYMOLOGY#BOY",
+    "###ORAL##TEN#",
+    "WHO#DUD##ERG#",
+    "REGRET#BEMOAN",
+    "ERRORS#IMPUTE",
+    "NEED###GUSSET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ANIMAL",
+      "clue": "Beast",
+      "explanation": "An animal is a living creature that can move and eat."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NOISIEST",
+      "clue": "Most rowdy",
+      "explanation": "Noisiest means loudest."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "IMPUNITY",
+      "clue": "Freedom from punishment",
+      "explanation": "With impunity means without penalty."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "METES",
+      "clue": "Allots",
+      "explanation": "To mete out is to dispense."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "LYE",
+      "clue": "Strong alkali for soap",
+      "explanation": "Lye is a caustic solution used in soap making."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ACME",
+      "clue": "Peak",
+      "explanation": "The acme is the highest point."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ARK",
+      "clue": "Noah's boat",
+      "explanation": "Noah built the ark to survive the flood."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "COIF",
+      "clue": "Hairdo",
+      "explanation": "A coif is a hairstyle."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "MANE",
+      "clue": "Lion's ruff",
+      "explanation": "A mane is long neck hair."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "COMEDY",
+      "clue": "Sitcom genre",
+      "explanation": "Comedy is funny entertainment."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ABROAD",
+      "clue": "Overseas",
+      "explanation": "Abroad means in a foreign country."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ABIDING",
+      "clue": "Lasting",
+      "explanation": "Abiding means enduring."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "BALONEY",
+      "clue": "Nonsense",
+      "explanation": "Baloney means rubbish."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TIPTOE",
+      "clue": "Creep",
+      "explanation": "To tiptoe is to walk quietly."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "BAKING",
+      "clue": "Very hot",
+      "explanation": "Baking means cooking in an oven, or sweltering."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "SUE",
+      "clue": "Take to court",
+      "explanation": "To sue is to take legal action against someone."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "AIL",
+      "clue": "Trouble",
+      "explanation": "To ail is to cause pain or trouble."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "FEE",
+      "clue": "Charge for a service",
+      "explanation": "A fee is a payment for work or entry."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "INS",
+      "clue": "Ways ___ (entrances)",
+      "explanation": "Ins are ways in; the ins and outs are the details."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "IDOL",
+      "clue": "Pop star",
+      "explanation": "An idol is someone greatly admired."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "LAB",
+      "clue": "Experiment room",
+      "explanation": "A lab is a laboratory."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "LEI",
+      "clue": "Hawaiian garland",
+      "explanation": "A lei is a flower necklace."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "RUMINATES",
+      "clue": "Chews over",
+      "explanation": "To ruminate is to ponder, or chew the cud."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "REORDER",
+      "clue": "Rearrange",
+      "explanation": "To reorder is to put in a new order."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "UMLAUTS",
+      "clue": "Two dots over vowels",
+      "explanation": "Umlauts are diacritics."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "TUBEROUS",
+      "clue": "Like a potato",
+      "explanation": "Tuberous means having tubers."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ELONGATE",
+      "clue": "Stretch",
+      "explanation": "To elongate is to lengthen."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "SAY",
+      "clue": "Speak",
+      "explanation": "To say is to utter words."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ESTEEM",
+      "clue": "Regard highly",
+      "explanation": "Esteem is respect."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "NEBULA",
+      "clue": "Cloud in space",
+      "explanation": "A nebula is a cloud of gas and dust."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ETYMOLOGY",
+      "clue": "Word origin",
+      "explanation": "Etymology is the history of words."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "BOY",
+      "clue": "Young lad",
+      "explanation": "A boy is a male child."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "ORAL",
+      "clue": "Spoken rather than written",
+      "explanation": "An oral exam is spoken, not written."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "TEMPS",
+      "clue": "Short-term workers",
+      "explanation": "Temps are temporary employees."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "WHO",
+      "clue": "Which person?",
+      "explanation": "Who asks about a person."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "WREN",
+      "clue": "Tiny brown songbird",
+      "explanation": "The wren is a very small bird."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "HERE",
+      "clue": "In this place",
+      "explanation": "Here means at this spot."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "OGRE",
+      "clue": "Fairy-tale brute",
+      "explanation": "An ogre is a man-eating giant in stories."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "DUD",
+      "clue": "Flop",
+      "explanation": "A dud is a failure."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "REGRET",
+      "clue": "Rue",
+      "explanation": "To regret is to feel sorry about."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ROD",
+      "clue": "Fishing pole",
+      "explanation": "A rod is a long thin stick."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "BEMOAN",
+      "clue": "Lament",
+      "explanation": "To bemoan is to complain about."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "BIG",
+      "clue": "Large",
+      "explanation": "Big means large in size."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "EMU",
+      "clue": "Big flightless bird",
+      "explanation": "The emu is a large Australian bird."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ERRORS",
+      "clue": "Mistakes",
+      "explanation": "Errors are faults."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "IMPUTE",
+      "clue": "Attribute",
+      "explanation": "To impute is to ascribe."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "NEED",
+      "clue": "Necessity",
+      "explanation": "A need is something required."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "GUSSET",
+      "clue": "Fabric insert",
+      "explanation": "A gusset strengthens a seam."
+    }
+  ]
+}

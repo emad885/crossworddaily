@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-22-hard",
+  "title": "Hard · Monday 22 November 2027",
+  "date": "2027-11-22",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ARM##RAT#SKEW",
+    "RUE#LUCRATIVE",
+    "END#ANTEDATES",
+    "#AIDS##MOMENT",
+    "AWAIT##ORE###",
+    "RATE#TALENTED",
+    "EYE##AGO##EVE",
+    "ASSESSES#BEEF",
+    "###ROT##RETRY",
+    "SAFARI##ITEM#",
+    "CLUSTERED#ROW",
+    "ASSESSORS#ERE",
+    "NOES#TEA##DEN"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARM",
+      "clue": "Branch of a company",
+      "explanation": "An arm is a limb or a division of an organisation."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RUNAWAYS",
+      "clue": "Fugitives",
+      "explanation": "Runaways have fled."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MEDIATES",
+      "clue": "Arbitrates",
+      "explanation": "To mediate is to settle a dispute."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "RAT",
+      "clue": "Rodent",
+      "explanation": "A rat is a large rodent."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "RUN",
+      "clue": "Jog",
+      "explanation": "To run is to move fast on foot."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TREMOLOS",
+      "clue": "Wavering notes",
+      "explanation": "Tremolos are trembling effects."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SKEW",
+      "clue": "Distort",
+      "explanation": "To skew is to make uneven or misleading."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "STAMEN",
+      "clue": "Pollen holder",
+      "explanation": "A stamen is a flower part."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "KITE",
+      "clue": "Flying toy",
+      "explanation": "A kite flies on a string; also a bird of prey."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "EVEN",
+      "clue": "Like 2, 4 or 6",
+      "explanation": "Even numbers can be divided exactly by two."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "WEST",
+      "clue": "Sunset direction",
+      "explanation": "The west is where the sun sets."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "RUE",
+      "clue": "Regret",
+      "explanation": "To rue is to be sorry about something."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "LUCRATIVE",
+      "clue": "Profitable",
+      "explanation": "Lucrative means well paid."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "LAST",
+      "clue": "Final",
+      "explanation": "Last means coming at the end."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "ADORE",
+      "clue": "Love deeply",
+      "explanation": "To adore is to love or admire greatly."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ANTEDATES",
+      "clue": "Predates",
+      "explanation": "To antedate is to precede."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "AIDS",
+      "clue": "Helps",
+      "explanation": "To aid is to assist."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "DIE",
+      "clue": "One of a pair of dice",
+      "explanation": "DIE is the singular of 'dice'."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "MOMENT",
+      "clue": "Instant",
+      "explanation": "A moment is a short time."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "AWAIT",
+      "clue": "Wait for",
+      "explanation": "To await is to wait for something."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "RATE",
+      "clue": "Speed",
+      "explanation": "A rate is a pace, or a price."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "TALENTED",
+      "clue": "Gifted",
+      "explanation": "Talented means able."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "TASTIEST",
+      "clue": "Most delicious",
+      "explanation": "Tastiest means most flavourful."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "TEETERED",
+      "clue": "Wobbled",
+      "explanation": "Teetered means swayed."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "EVERMORE",
+      "clue": "Forever",
+      "explanation": "Evermore means always."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "DEFY",
+      "clue": "Disobey",
+      "explanation": "To defy is to resist."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "EVE",
+      "clue": "Night before a holiday",
+      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ASSESSES",
+      "clue": "Evaluates",
+      "explanation": "To assess is to judge."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "ERASES",
+      "clue": "Wipes",
+      "explanation": "To erase is to rub out."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "SORTS",
+      "clue": "Kinds",
+      "explanation": "Sorts are types."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "BEEF",
+      "clue": "Complaint",
+      "explanation": "Beef is a grievance; also meat."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "BET",
+      "clue": "Wager",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "ROT",
+      "clue": "Decay",
+      "explanation": "To rot is to decompose."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "RETRY",
+      "clue": "Try again",
+      "explanation": "To retry is to attempt again."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "RIDS",
+      "clue": "Clears",
+      "explanation": "To rid is to free."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "SAFARI",
+      "clue": "Wildlife trip",
+      "explanation": "A safari is an expedition."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "SCAN",
+      "clue": "Look over quickly",
+      "explanation": "To scan is to glance through, or to make a digital image."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "ALSO",
+      "clue": "In addition",
+      "explanation": "Also means as well."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "FUSE",
+      "clue": "Join",
+      "explanation": "To fuse is to merge; a fuse is a safety device."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ITEM",
+      "clue": "Article",
+      "explanation": "An item is a single thing."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "CLUSTERED",
+      "clue": "Bunched",
+      "explanation": "Clustered means grouped."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ROW",
+      "clue": "Line of seats, or a quarrel",
+      "explanation": "A row is a line; said differently, it's an argument."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "WEN",
+      "clue": "Cyst",
+      "explanation": "A wen is a benign growth; London was \"the great wen\"."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ASSESSORS",
+      "clue": "Evaluators",
+      "explanation": "Assessors judge value."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "NOES",
+      "clue": "Negative votes",
+      "explanation": "Noes are votes against."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    }
+  ]
+}

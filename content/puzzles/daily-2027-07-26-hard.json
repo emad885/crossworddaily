@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-26-hard",
+  "title": "Hard · Monday 26 July 2027",
+  "date": "2027-07-26",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AID##DUAL#SPY",
+    "UNIT#OMNIVORE",
+    "GNAW#EPITOMES",
+    "HERON##SEWED#",
+    "TRY#OSIER#HAW",
+    "###ITEM##TOTE",
+    "HEAT#APT#OWED",
+    "ARTS##LOOP###",
+    "DOT#BAYOU#SPA",
+    "#SUPER##TIMES",
+    "LINEAGES#LEAK",
+    "OVERTURE#LACE",
+    "BED#SEAT##RED"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AID",
+      "clue": "Relief",
+      "explanation": "Aid is help, especially for people in need."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AUGHT",
+      "clue": "Anything",
+      "explanation": "Aught means anything at all."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INNER",
+      "clue": "Interior",
+      "explanation": "Inner means inside."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DIARY",
+      "clue": "Daily journal",
+      "explanation": "A diary records daily events."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DUAL",
+      "clue": "Twofold",
+      "explanation": "Dual means double."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "UMP",
+      "clue": "Referee, informally",
+      "explanation": "Ump is short for umpire."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ANISE",
+      "clue": "Liquorice flavour",
+      "explanation": "Anise is a spice."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "LITER",
+      "clue": "Metric volume, in the US",
+      "explanation": "A liter (litre) is 1,000 millilitres."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secret information."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SOMEHOW",
+      "clue": "By hook or by crook",
+      "explanation": "Somehow means by some means."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "PREDATE",
+      "clue": "Come before",
+      "explanation": "To predate is to precede."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "UNIT",
+      "clue": "Module",
+      "explanation": "A unit is a single thing or measure."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "TWO",
+      "clue": "Pair",
+      "explanation": "Two is one plus one."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "OMNIVORE",
+      "clue": "Eater of everything",
+      "explanation": "An omnivore eats plants and meat."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "VOW",
+      "clue": "Pledge",
+      "explanation": "A vow is a promise."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "GNAW",
+      "clue": "Chew like a rodent",
+      "explanation": "To gnaw is to bite persistently."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "EPITOMES",
+      "clue": "Perfect examples",
+      "explanation": "Epitomes are embodiments."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "HERON",
+      "clue": "Wading bird",
+      "explanation": "A heron fishes in shallows."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "NOT",
+      "clue": "Negative word",
+      "explanation": "Not makes a statement negative."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SEWED",
+      "clue": "Stitched",
+      "explanation": "Sewed means used a needle and thread."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "OSIER",
+      "clue": "Willow for baskets",
+      "explanation": "An osier is a willow used in basketry."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "IMPLY",
+      "clue": "Suggest",
+      "explanation": "To imply is to hint."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "HAW",
+      "clue": "Hem's partner in hesitation",
+      "explanation": "To 'hem and haw' is to hesitate before deciding."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "WED",
+      "clue": "Tie the knot",
+      "explanation": "To wed is to marry."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ITEM",
+      "clue": "Article",
+      "explanation": "An item is a single thing."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "TOTE",
+      "clue": "Carry",
+      "explanation": "To tote is to carry; a tote is a bag."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "TOP",
+      "clue": "Best",
+      "explanation": "At the top means the best."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "HEAT",
+      "clue": "Qualifying race",
+      "explanation": "A heat is a preliminary round; also warmth."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "HAD",
+      "clue": "Owned",
+      "explanation": "Had is the past of have."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "EROSIVE",
+      "clue": "Wearing away",
+      "explanation": "Erosive means causing erosion."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ATTUNED",
+      "clue": "In tune",
+      "explanation": "Attuned means receptive."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "OWED",
+      "clue": "Had a debt",
+      "explanation": "Owed means needed to pay back."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "ARTS",
+      "clue": "Humanities",
+      "explanation": "The arts include painting, music and literature."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "LOOP",
+      "clue": "Circle of rope",
+      "explanation": "A loop is a curved shape that crosses itself."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "OUT",
+      "clue": "Not at home",
+      "explanation": "Out means away; in cricket, dismissed."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "DOT",
+      "clue": "Full stop",
+      "explanation": "A dot is a small round mark."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "BAYOU",
+      "clue": "Louisiana swamp",
+      "explanation": "A bayou is a marshy outlet."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "BEATS",
+      "clue": "Rhythms",
+      "explanation": "Beats are the pulses in music; also defeats."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ARGUE",
+      "clue": "Disagree loudly",
+      "explanation": "To argue is to exchange different views, often heatedly."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "SMEAR",
+      "clue": "Smudge",
+      "explanation": "A smear is a mark."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "PEACE",
+      "clue": "Calm",
+      "explanation": "Peace is tranquillity."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ASKED",
+      "clue": "Questioned",
+      "explanation": "Asked means enquired."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "SUPER",
+      "clue": "Excellent",
+      "explanation": "Super means great."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "TIMES",
+      "clue": "Multiplied by",
+      "explanation": "Times means multiplied by, as in two times three."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "LINEAGES",
+      "clue": "Ancestries",
+      "explanation": "Lineages are lines of descent."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "LOB",
+      "clue": "High, gentle tennis shot",
+      "explanation": "A lob is a ball hit high into the air."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "LEAK",
+      "clue": "Drip",
+      "explanation": "A leak is an escape of liquid or information."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "OVERTURE",
+      "clue": "Opening piece",
+      "explanation": "An overture introduces an opera."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "LACE",
+      "clue": "Shoe tie",
+      "explanation": "Lace is delicate fabric, or a shoelace."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "SEAT",
+      "clue": "Parliamentary constituency",
+      "explanation": "A seat is a chair, or a place in parliament."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    }
+  ]
+}

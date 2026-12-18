@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-05-hard",
+  "title": "Hard · Thursday 5 August 2027",
+  "date": "2027-08-05",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "SHIFT##ONE###",
+    "CACAOS#PARED#",
+    "AVENGE#EVADES",
+    "BED##ABRASIVE",
+    "###CASUAL#FOE",
+    "CATALOG##SILK",
+    "REOPEN#SLEEVE",
+    "ARTS##SPEEDER",
+    "FIE#AVOIDS###",
+    "TAMARIND##CAN",
+    "SLICES#ENSURE",
+    "#SCENE#ROUTES",
+    "###DAD##WEEST"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "SHIFT",
+      "clue": "Work period",
+      "explanation": "A shift is a stint; to shift is to move."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "SCAB",
+      "clue": "Wound crust",
+      "explanation": "A scab forms on a cut."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "HAVE",
+      "clue": "Own",
+      "explanation": "To have is to possess."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ICED",
+      "clue": "Frosted, as a cake",
+      "explanation": "Iced means covered with icing, or made cold."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "FAN",
+      "clue": "Supporter",
+      "explanation": "A fan is an enthusiastic supporter; also a cooling device."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TOG",
+      "clue": "Unit of duvet warmth",
+      "explanation": "A tog measures how warm a duvet is; togs are also clothes."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "OPERA",
+      "clue": "Sung drama",
+      "explanation": "An opera tells a story through music."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "NAVAL",
+      "clue": "Of the fleet",
+      "explanation": "Naval relates to the navy."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ERAS",
+      "clue": "Historical periods",
+      "explanation": "An era is a period of history."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "CACAOS",
+      "clue": "Chocolate trees",
+      "explanation": "Cacaos yield cocoa."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SEASON",
+      "clue": "Add salt and pepper",
+      "explanation": "To season is to flavour; a season is a time of year."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "PARED",
+      "clue": "Trimmed",
+      "explanation": "Pared means cut back."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "EDIFIED",
+      "clue": "Instructed",
+      "explanation": "Edified means enlightened."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "DEVOLVE",
+      "clue": "Delegate",
+      "explanation": "To devolve is to pass down."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "AVENGE",
+      "clue": "Pay back",
+      "explanation": "To avenge is to take revenge for."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "EVADES",
+      "clue": "Dodges",
+      "explanation": "To evade is to avoid."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "SEEKER",
+      "clue": "Searcher",
+      "explanation": "A seeker looks for something."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ABRASIVE",
+      "clue": "Harsh",
+      "explanation": "Abrasive means rough."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "BUG",
+      "clue": "Annoy",
+      "explanation": "To bug is to irritate."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "CASUAL",
+      "clue": "Informal",
+      "explanation": "Casual means relaxed."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "CAPS",
+      "clue": "Hats",
+      "explanation": "Caps are peaked hats."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "FOE",
+      "clue": "Enemy",
+      "explanation": "A foe is an opponent."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "CATALOG",
+      "clue": "Mail-order book, in the US",
+      "explanation": "A catalog lists items."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "CRAFTS",
+      "clue": "Handiwork",
+      "explanation": "Crafts are skills."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "AERIALS",
+      "clue": "TV antennas",
+      "explanation": "Aerials receive signals."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "TOTEMIC",
+      "clue": "Symbolic",
+      "explanation": "Totemic means like a totem."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "SILK",
+      "clue": "Fine fabric",
+      "explanation": "Silk comes from worms."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "SEES",
+      "clue": "Dates, or bishops' seats",
+      "explanation": "Sees are dioceses; sees also means observes."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "REOPEN",
+      "clue": "Open again",
+      "explanation": "To reopen is to resume."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "SLEEVE",
+      "clue": "Record cover",
+      "explanation": "A sleeve covers an arm, or holds a record."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "SPIDER",
+      "clue": "Web spinner",
+      "explanation": "A spider has eight legs."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ARTS",
+      "clue": "Humanities",
+      "explanation": "The arts include painting, music and literature."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "SPEEDER",
+      "clue": "Fast driver",
+      "explanation": "A speeder goes too fast."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "SON",
+      "clue": "Male child",
+      "explanation": "A son is someone's male child."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "FIE",
+      "clue": "\"For shame!\"",
+      "explanation": "Fie is an old cry of disapproval."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "AVOIDS",
+      "clue": "Dodges",
+      "explanation": "To avoid is to keep away from."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ARENA",
+      "clue": "Stadium for sports or concerts",
+      "explanation": "An arena is a large enclosed space for events."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "VISED",
+      "clue": "Clamped",
+      "explanation": "Vised means gripped in a vise."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "TAMARIND",
+      "clue": "Tropical pod",
+      "explanation": "Tamarind is a sour fruit."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "ACED",
+      "clue": "Passed with flying colours",
+      "explanation": "To have aced a test is to have scored top marks."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "CAN",
+      "clue": "Tin for soup",
+      "explanation": "A can is a sealed metal container."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "CUTE",
+      "clue": "Adorable",
+      "explanation": "Cute means attractive in a sweet way."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ARES",
+      "clue": "Greek god of war",
+      "explanation": "Ares was the Greek god of war (Roman Mars)."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "NEST",
+      "clue": "Bird's home",
+      "explanation": "Birds build nests to lay eggs in."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "SLICES",
+      "clue": "Cuts",
+      "explanation": "Slices are thin pieces."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "ENSURE",
+      "clue": "Make certain",
+      "explanation": "To ensure is to guarantee."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "NOW",
+      "clue": "At once",
+      "explanation": "Now means at this moment."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "SUE",
+      "clue": "Take to court",
+      "explanation": "To sue is to take legal action against someone."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "SCENE",
+      "clue": "Setting",
+      "explanation": "A scene is a place, or part of a play."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ROUTES",
+      "clue": "Paths",
+      "explanation": "Routes are ways."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "DAD",
+      "clue": "Father, informally",
+      "explanation": "DAD is an everyday word for father."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "WEEST",
+      "clue": "Smallest, in Scotland",
+      "explanation": "Weest means tiniest."
+    }
+  ]
+}

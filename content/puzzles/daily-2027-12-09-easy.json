@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-09-easy",
+  "title": "Easy · Thursday 9 December 2027",
+  "date": "2027-12-09",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#EAT#",
+    "GALAS",
+    "ARGUE",
+    "PLANT",
+    "#YET#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Dine",
+      "explanation": "To eat is to have food."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "EARLY",
+      "clue": "Before the expected time",
+      "explanation": "Early means ahead of time."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALGAE",
+      "clue": "Green growth in a pond",
+      "explanation": "Algae are simple plants that grow in water."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TAUNT",
+      "clue": "Jeer",
+      "explanation": "To taunt is to mock."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GALAS",
+      "clue": "Grand parties",
+      "explanation": "Galas are special celebrations."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ARGUE",
+      "clue": "Disagree loudly",
+      "explanation": "To argue is to exchange different views, often heatedly."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PLANT",
+      "clue": "Put seeds in the ground",
+      "explanation": "To plant is to put something in soil to grow."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    }
+  ]
+}

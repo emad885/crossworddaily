@@ -6,226 +6,226 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "LET###AMP",
-    "EVE#NASAL",
-    "FED#ARTSY",
-    "TRIGGER##",
-    "#YOU#NOR#",
-    "##URBANER",
-    "ISSUE#OVA",
-    "FALSE#MUM",
-    "SPY###YES"
+    "#FUN##OFF",
+    "PINEAPPLE",
+    "INITIATED",
+    "GET#RISE#",
+    "###OLD###",
+    "#CODE#SKY",
+    "SANDSTONE",
+    "PRESSURES",
+    "ADS##GEE#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "LET",
-      "clue": "Allow",
-      "explanation": "To let is to permit."
+      "answer": "FUN",
+      "clue": "Enjoyment",
+      "explanation": "Fun is amusement."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "LEFT",
-      "clue": "Opposite of right",
-      "explanation": "Left is a direction; it also means departed."
+      "answer": "FINE",
+      "clue": "Penalty",
+      "explanation": "A fine is a charge; fine also means OK."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "EVERY",
-      "clue": "Each and all",
-      "explanation": "Every means each one without exception."
+      "answer": "UNIT",
+      "clue": "Single item",
+      "explanation": "A unit is one thing."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "TEDIOUSLY",
-      "clue": "Boringly",
-      "explanation": "Tediously means in a dull way."
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "AMP",
-      "clue": "Electric current unit",
-      "explanation": "The amp (ampere) measures current."
+      "answer": "OFF",
+      "clue": "Not on",
+      "explanation": "Off means not switched on."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "ASTRONOMY",
-      "clue": "Study of the stars",
-      "explanation": "Astronomy is the science of space and stars."
+      "answer": "OPTS",
+      "clue": "Chooses",
+      "explanation": "To opt is to choose."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "MAS",
-      "clue": "Mums, informally",
-      "explanation": "Mas is the plural of ma."
+      "answer": "FLEE",
+      "clue": "Run away",
+      "explanation": "To flee is to escape from danger."
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "PLY",
-      "clue": "Layer of wood or tissue",
-      "explanation": "A ply is a layer, as in two-ply tissue."
-    },
-    {
-      "number": 7,
-      "direction": "ACROSS",
-      "answer": "EVE",
-      "clue": "Night before a holiday",
-      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "NASAL",
-      "clue": "Of the nose",
-      "explanation": "Nasal means relating to the nose."
-    },
-    {
-      "number": 8,
-      "direction": "DOWN",
-      "answer": "NAG",
-      "clue": "Keep on at someone",
-      "explanation": "To nag is to keep complaining; a nag is also an old horse."
-    },
-    {
-      "number": 9,
-      "direction": "DOWN",
-      "answer": "ARENA",
-      "clue": "Stadium for sports or concerts",
-      "explanation": "An arena is a large enclosed space for events."
-    },
-    {
-      "number": 10,
-      "direction": "ACROSS",
       "answer": "FED",
       "clue": "Gave a meal to",
       "explanation": "FED is the past tense of 'feed'."
     },
     {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PINEAPPLE",
+      "clue": "Spiky tropical fruit",
+      "explanation": "A pineapple has a tough skin."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "PIG",
+      "clue": "Oinker",
+      "explanation": "A pig is a farm animal."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "AIRLESS",
+      "clue": "Stuffy",
+      "explanation": "Airless means close."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "PAID",
+      "clue": "Settled",
+      "explanation": "Paid means given money."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "INITIATED",
+      "clue": "Began",
+      "explanation": "Initiated means started."
+    },
+    {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "ARTSY",
-      "clue": "Pretentiously creative",
-      "explanation": "Artsy (or arty) describes something showily artistic."
+      "answer": "GET",
+      "clue": "Obtain",
+      "explanation": "To get is to receive or acquire."
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "TRIGGER",
-      "clue": "Set off",
-      "explanation": "To trigger is to cause something to start."
+      "answer": "RISE",
+      "clue": "Go up",
+      "explanation": "To rise is to move upward."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
     },
     {
       "number": 13,
       "direction": "DOWN",
-      "answer": "GURUS",
-      "clue": "Mentors",
-      "explanation": "Gurus are experts or teachers."
+      "answer": "ODDS",
+      "clue": "Chances of winning",
+      "explanation": "Odds are the likelihood of something happening."
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "YOU",
-      "clue": "The reader",
-      "explanation": "You refers to the person being addressed."
+      "answer": "CODE",
+      "clue": "Cipher",
+      "explanation": "A code is a secret system, or program text."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "CARD",
+      "clue": "Greeting note",
+      "explanation": "A card is sent on birthdays."
     },
     {
       "number": 15,
+      "direction": "DOWN",
+      "answer": "ONES",
+      "clue": "Singles",
+      "explanation": "Ones are units."
+    },
+    {
+      "number": 16,
       "direction": "ACROSS",
-      "answer": "NOR",
-      "clue": "Neither's partner",
-      "explanation": "\"Neither ... nor\" joins two negatives."
+      "answer": "SKY",
+      "clue": "Where clouds float",
+      "explanation": "The sky is the space above the Earth."
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "REVUE",
-      "clue": "Variety show",
-      "explanation": "A revue is a show of songs and sketches."
+      "answer": "SORE",
+      "clue": "Painful",
+      "explanation": "Sore means aching."
     },
     {
       "number": 17,
-      "direction": "ACROSS",
-      "answer": "URBANER",
-      "clue": "More sophisticated",
-      "explanation": "Urbaner means more polished in manner."
+      "direction": "DOWN",
+      "answer": "KNEE",
+      "clue": "Leg joint",
+      "explanation": "The knee is the joint in the middle of the leg."
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "BEE",
-      "clue": "Honey maker",
-      "explanation": "Bees make honey."
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SANDSTONE",
+      "clue": "Gritty rock",
+      "explanation": "Sandstone is sedimentary."
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "RAMS",
-      "clue": "Male sheep",
-      "explanation": "Rams are male sheep."
-    },
-    {
-      "number": 20,
-      "direction": "ACROSS",
-      "answer": "ISSUE",
-      "clue": "Edition of a magazine",
-      "explanation": "An issue is one edition of a magazine; it also means a problem."
+      "answer": "SPA",
+      "clue": "Health resort",
+      "explanation": "A spa offers treatments and relaxation."
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "IFS",
-      "clue": "Conditions",
-      "explanation": "\"No ifs or buts\" means no excuses."
+      "answer": "TUG",
+      "clue": "Pull",
+      "explanation": "A tug is a sharp pull."
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "SAP",
-      "clue": "Tree's juice",
-      "explanation": "Sap is the fluid in plants."
+      "direction": "ACROSS",
+      "answer": "PRESSURES",
+      "clue": "Stresses",
+      "explanation": "Pressures are strains."
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "OVA",
-      "clue": "Eggs, scientifically",
-      "explanation": "Ova is the plural of ovum, an egg cell."
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "FALSE",
-      "clue": "Untrue",
-      "explanation": "False means not correct."
-    },
-    {
-      "number": 24,
-      "direction": "ACROSS",
-      "answer": "MUM",
-      "clue": "Mother, in Britain",
-      "explanation": "Mum is a British word for mother."
-    },
-    {
-      "number": 25,
-      "direction": "ACROSS",
-      "answer": "SPY",
-      "clue": "Secret agent",
-      "explanation": "A spy gathers secret information."
-    },
-    {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "YES",
-      "clue": "Opposite of no",
-      "explanation": "Yes means agreement."
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
     }
   ]
 }

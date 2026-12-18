@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-03-hard",
+  "title": "Hard · Wednesday 3 March 2027",
+  "date": "2027-03-03",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "DID#WHERE#TOE",
+    "ICE#HOMEGROWN",
+    "PER#ELONGATED",
+    "#BORED#ANY###",
+    "MOGULS#MOST##",
+    "EXAMS#LEG#ERG",
+    "NET##BED##LEE",
+    "USE#SAT#THEME",
+    "##SECT#GROVES",
+    "###ROT#RAPID#",
+    "APPARELED#SIS",
+    "PRESCRIBE#EAT",
+    "TON#HYPER#SLY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DID",
+      "clue": "Performed",
+      "explanation": "Did is the past tense of do."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DIP",
+      "clue": "Quick swim",
+      "explanation": "A dip is a quick swim, or a sauce."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ICEBOXES",
+      "clue": "Old-fashioned fridges",
+      "explanation": "Iceboxes kept food cold with ice."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DEROGATES",
+      "clue": "Disparages",
+      "explanation": "To derogate is to belittle."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "WHERE",
+      "clue": "At what place?",
+      "explanation": "Where asks about place."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "WHEELS",
+      "clue": "Car, informally",
+      "explanation": "Wheels means a car."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HOLDS",
+      "clue": "Grips",
+      "explanation": "Holds are grasps."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "RENAMED",
+      "clue": "Rebranded",
+      "explanation": "Renamed means given a new name."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "EGGNOG",
+      "clue": "Festive drink",
+      "explanation": "Eggnog is a creamy drink with eggs."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "TOE",
+      "clue": "Foot digit",
+      "explanation": "Your toes are at the end of your feet."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "TOT",
+      "clue": "Small child",
+      "explanation": "A tot is a toddler; also a small drink."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "OWE",
+      "clue": "Be in debt",
+      "explanation": "To owe is to have to pay."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "HOMEGROWN",
+      "clue": "Local",
+      "explanation": "Homegrown means produced at home."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "RAYS",
+      "clue": "Beams of light",
+      "explanation": "Rays are lines of light; also flat fish."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ELONGATED",
+      "clue": "Drawn out",
+      "explanation": "Elongated means lengthened."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "BORED",
+      "clue": "Uninterested",
+      "explanation": "Bored means weary from dullness; also drilled."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "RUM",
+      "clue": "Pirate's drink",
+      "explanation": "Rum is a spirit made from sugar cane."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "MOGULS",
+      "clue": "Tycoons, or ski bumps",
+      "explanation": "Moguls are magnates and snow mounds."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "MENU",
+      "clue": "Restaurant list",
+      "explanation": "A menu lists the dishes available."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "MOST",
+      "clue": "Majority",
+      "explanation": "Most means the greatest amount."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "TELEVISES",
+      "clue": "Broadcasts",
+      "explanation": "To televise is to show on TV."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "EXAMS",
+      "clue": "Finals, say",
+      "explanation": "Exams are tests."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "LEG",
+      "clue": "Limb for walking",
+      "explanation": "Your legs are the limbs you walk on."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "REMEDIAL",
+      "clue": "Corrective",
+      "explanation": "Remedial means intended to fix."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "GEES",
+      "clue": "Exclamations of surprise",
+      "explanation": "Gees are mild exclamations."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "BATTERY",
+      "clue": "Power cell",
+      "explanation": "A battery stores electricity."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "SCORCH",
+      "clue": "Singe",
+      "explanation": "To scorch is to burn slightly."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "THEME",
+      "clue": "Topic",
+      "explanation": "A theme is a subject."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "TRADER",
+      "clue": "Merchant",
+      "explanation": "A trader buys and sells goods."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "HOP",
+      "clue": "Jump on one foot",
+      "explanation": "To hop is to jump on one leg."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "SECT",
+      "clue": "Splinter group",
+      "explanation": "A sect is a religious subgroup."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "ERAS",
+      "clue": "Historical periods",
+      "explanation": "An era is a period of history."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "GROVES",
+      "clue": "Orchards",
+      "explanation": "Groves are small woods."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "GREBE",
+      "clue": "Diving water bird",
+      "explanation": "A grebe is a waterbird."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "ROT",
+      "clue": "Decay",
+      "explanation": "To rot is to decompose."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "RAPID",
+      "clue": "Swift",
+      "explanation": "Rapid means fast."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "APPARELED",
+      "clue": "Clothed, in the US",
+      "explanation": "Appareled means dressed."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "PEN",
+      "clue": "Writing tool",
+      "explanation": "A pen writes in ink."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "LIP",
+      "clue": "Cheek",
+      "explanation": "Lip means insolence; also part of the mouth."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "SIS",
+      "clue": "Bro's sibling",
+      "explanation": "Sis is short for sister."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "PRESCRIBE",
+      "clue": "Order, as a doctor",
+      "explanation": "To prescribe is to recommend treatment."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "TON",
+      "clue": "Heavy weight",
+      "explanation": "A ton is a large unit of weight."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "HYPER",
+      "clue": "Overexcited",
+      "explanation": "Hyper means highly energetic."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-12-easy",
+  "title": "Easy · Wednesday 12 May 2027",
+  "date": "2027-05-12",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##BET",
+    "HORDE",
+    "AGAIN",
+    "SLITS",
+    "HEN##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BET",
+      "clue": "Wager",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BRAIN",
+      "clue": "Thinker",
+      "explanation": "The brain is in the head."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EDIT",
+      "clue": "Revise a text",
+      "explanation": "To edit is to correct and improve writing."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TENS",
+      "clue": "Ten-pound notes",
+      "explanation": "Tens are groups of ten, or banknotes."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HORDE",
+      "clue": "Crowd",
+      "explanation": "A horde is a mass."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HASH",
+      "clue": "The # symbol",
+      "explanation": "A hash is #; also a mess."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "OGLE",
+      "clue": "Leer at",
+      "explanation": "To ogle is to stare."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "AGAIN",
+      "clue": "One more time",
+      "explanation": "Again means once more."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SLITS",
+      "clue": "Narrow cuts",
+      "explanation": "Slits are thin openings."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "HEN",
+      "clue": "Female chicken",
+      "explanation": "A hen is a female bird, especially a chicken."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-25-easy",
+  "title": "Easy · Thursday 25 November 2027",
+  "date": "2027-11-25",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AREA",
+    "#BEAN",
+    "SORRY",
+    "OVAL#",
+    "DENY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ABOVE",
+      "clue": "Overhead",
+      "explanation": "Above means higher than or over something."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RERAN",
+      "clue": "Repeated",
+      "explanation": "Reran means showed again."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EARLY",
+      "clue": "Before the expected time",
+      "explanation": "Early means ahead of time."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "BEAN",
+      "clue": "Pulse",
+      "explanation": "A bean is a seed."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "SORRY",
+      "clue": "Apologetic",
+      "explanation": "Sorry means regretful."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SOD",
+      "clue": "Turf",
+      "explanation": "Sod is grassy soil."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "OVAL",
+      "clue": "Egg shape",
+      "explanation": "An oval is egg-shaped."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DENY",
+      "clue": "Refuse",
+      "explanation": "To deny is to say no."
+    }
+  ]
+}

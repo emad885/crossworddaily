@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-04-easy",
+  "title": "Easy · Monday 4 October 2027",
+  "date": "2027-10-04",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#TWO#",
+    "GROUP",
+    "AORTA",
+    "POSED",
+    "#PER#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "TWO",
+      "clue": "Number of a pair",
+      "explanation": "A pair has two items."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "TROOP",
+      "clue": "Band of soldiers",
+      "explanation": "A troop is a group."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "WORSE",
+      "clue": "Not as good",
+      "explanation": "Worse means poorer."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "OUTER",
+      "clue": "External",
+      "explanation": "Outer means outside."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GROUP",
+      "clue": "Band",
+      "explanation": "A group is a set."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "PAD",
+      "clue": "Writing tablet",
+      "explanation": "A pad is a block of paper, or a cushion."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "AORTA",
+      "clue": "Main artery from the heart",
+      "explanation": "The aorta is the body's largest artery, carrying blood from the heart."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "POSED",
+      "clue": "Stood for a photo",
+      "explanation": "To pose is to hold a position for a picture."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every."
+    }
+  ]
+}

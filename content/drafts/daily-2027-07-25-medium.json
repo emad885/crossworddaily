@@ -6,15 +6,15 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#AND##WOK",
-    "AFAR#EAVE",
-    "GORY#PREY",
-    "ERR#TIER#",
-    "#EARACHE#",
-    "#STOP#OAR",
-    "WAIT#CUTE",
-    "HIVE#USED",
-    "ODE##PEN#"
+    "#AND##PRO",
+    "PLAY#BRED",
+    "ELSE#ROAD",
+    "NOT#FIBS#",
+    "#CINEMAS#",
+    "#ANEW#TUB",
+    "STEW#SIRE",
+    "PEST#HOED",
+    "ADS##END#"
   ],
   "clues": [
     {
@@ -27,203 +27,203 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "AFORESAID",
+      "answer": "ALLOCATED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "NARRATIVE",
+      "answer": "NASTINESS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DRY",
+      "answer": "DYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "WOK",
+      "answer": "PRO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "WAREHOUSE",
+      "answer": "PROBATION",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "OVEREATEN",
+      "answer": "REASSURED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "KEY",
+      "answer": "ODD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "AFAR",
+      "answer": "PLAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "AGE",
+      "answer": "PEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "EAVE",
+      "answer": "BRED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "EPIC",
+      "answer": "BRIM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "GORY",
+      "answer": "ELSE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "PREY",
+      "answer": "ROAD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "ERR",
+      "answer": "NOT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "TIER",
+      "answer": "FIBS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "DOWN",
-      "answer": "TAP",
+      "answer": "FEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "EARACHE",
+      "answer": "CINEMAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "DOWN",
-      "answer": "ROTE",
+      "answer": "NEWT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "STOP",
+      "answer": "ANEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "OAR",
+      "answer": "TUB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "RED",
+      "answer": "BED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "WAIT",
+      "answer": "STEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "WHO",
+      "answer": "SPA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "ACROSS",
-      "answer": "CUTE",
+      "answer": "SIRE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "CUP",
+      "answer": "SHE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "HIVE",
+      "answer": "PEST",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "ACROSS",
-      "answer": "USED",
+      "answer": "HOED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "ODE",
+      "answer": "ADS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "PEN",
+      "answer": "END",
       "clue": "",
       "explanation": ""
     }

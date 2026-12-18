@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-25-hard",
+  "title": "Hard · Monday 25 October 2027",
+  "date": "2027-10-25",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#TAMS##ARCANE",
+    "NEBULA#ROLLER",
+    "ORATOR#EDITOR",
+    "ESTEEMS##FEN#",
+    "SEES##WOLFRAM",
+    "####SCENE#ETA",
+    "TOT#POETS#DEN",
+    "HUH#ALTOS####",
+    "ETERNAL##GALA",
+    "#LIE##YOUNGER",
+    "DISMAL#ANORAK",
+    "ENTICE#TIMERS",
+    "BESTED##TEEN#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "TAMS",
+      "clue": "Scottish caps",
+      "explanation": "Tams are tam-o'-shanters."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "TERSE",
+      "clue": "Brief and curt",
+      "explanation": "Terse means short and to the point."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ABATE",
+      "clue": "Die down",
+      "explanation": "To abate is to become less intense."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MUTES",
+      "clue": "Silences",
+      "explanation": "To mute is to quieten."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SLOE",
+      "clue": "Gin flavouring berry",
+      "explanation": "The sloe is the fruit of the blackthorn."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ARCANE",
+      "clue": "Obscure",
+      "explanation": "Arcane means mysterious."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ROD",
+      "clue": "Fishing pole",
+      "explanation": "A rod is a long thin stick."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "CLIFF",
+      "clue": "Precipice",
+      "explanation": "A cliff is a steep rock face."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ALTERED",
+      "clue": "Changed",
+      "explanation": "Altered means modified."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "NEONATE",
+      "clue": "Newborn",
+      "explanation": "A neonate is a newborn baby."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "NEBULA",
+      "clue": "Cloud in space",
+      "explanation": "A nebula is a cloud of gas and dust."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "NOES",
+      "clue": "Negative votes",
+      "explanation": "Noes are votes against."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ARM",
+      "clue": "Branch of a company",
+      "explanation": "An arm is a limb or a division of an organisation."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ROLLER",
+      "clue": "Curler",
+      "explanation": "A roller rolls; also a wave."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ORATOR",
+      "clue": "Speechmaker",
+      "explanation": "An orator gives speeches."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "EDITOR",
+      "clue": "Newspaper boss",
+      "explanation": "An editor oversees content."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ESTEEMS",
+      "clue": "Respects",
+      "explanation": "To esteem is to regard highly."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "SWEETLY",
+      "clue": "Pleasantly",
+      "explanation": "Sweetly means charmingly."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "FEN",
+      "clue": "Marshy land",
+      "explanation": "A fen is low, wet land, like the Fens of eastern England."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SEES",
+      "clue": "Dates, or bishops' seats",
+      "explanation": "Sees are dioceses; sees also means observes."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "WOLFRAM",
+      "clue": "Tungsten",
+      "explanation": "Wolfram is tungsten."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ONTO",
+      "clue": "Up and on top of",
+      "explanation": "Onto means moving to a position on something."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "LESS",
+      "clue": "Fewer",
+      "explanation": "Less means a smaller amount."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "MAN",
+      "clue": "Crew",
+      "explanation": "To man is to staff."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "SCENE",
+      "clue": "Setting",
+      "explanation": "A scene is a place, or part of a play."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "SPAN",
+      "clue": "Length from end to end",
+      "explanation": "A span is the full extent of something, like a bridge."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "COLA",
+      "clue": "Fizzy brown drink",
+      "explanation": "Cola is a sweet carbonated drink."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "TOT",
+      "clue": "Small child",
+      "explanation": "A tot is a toddler; also a small drink."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "OUTLINE",
+      "clue": "Sketch",
+      "explanation": "An outline is a rough plan."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "THEISTS",
+      "clue": "Believers",
+      "explanation": "Theists believe in God."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "POETS",
+      "clue": "Versifiers",
+      "explanation": "Poets write poems."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "HUH",
+      "clue": "\"Pardon?\"",
+      "explanation": "Huh expresses confusion or surprise."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ALTOS",
+      "clue": "Low female voices in a choir",
+      "explanation": "Altos sing the part between soprano and tenor."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "ETERNAL",
+      "clue": "Never-ending",
+      "explanation": "Eternal means everlasting."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "REMIT",
+      "clue": "Area of responsibility",
+      "explanation": "A remit is the scope of a job."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "GALA",
+      "clue": "Festive event",
+      "explanation": "A gala is a celebration."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "GNOME",
+      "clue": "Garden ornament",
+      "explanation": "A gnome is a small figure."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "AGREE",
+      "clue": "Say yes to",
+      "explanation": "To agree is to share an opinion."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "LEARN",
+      "clue": "Study",
+      "explanation": "To learn is to gain knowledge."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ARKS",
+      "clue": "Floating refuges",
+      "explanation": "Arks are boats, like Noah's."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "LIE",
+      "clue": "Porky",
+      "explanation": "A lie is an untruth."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "YOUNGER",
+      "clue": "Junior",
+      "explanation": "Younger means less old."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "OAT",
+      "clue": "Porridge grain",
+      "explanation": "Oats are used for porridge."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "UNIT",
+      "clue": "Module",
+      "explanation": "A unit is a single thing or measure."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "DISMAL",
+      "clue": "Gloomy",
+      "explanation": "Dismal means dreary."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "DEB",
+      "clue": "Society girl, for short",
+      "explanation": "A deb is a debutante."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ANORAK",
+      "clue": "Hooded jacket, or a geeky fan",
+      "explanation": "An anorak is a waterproof jacket; in Britain, also an obsessive hobbyist."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ENTICE",
+      "clue": "Lure",
+      "explanation": "To entice is to tempt."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "TIMERS",
+      "clue": "Egg clocks",
+      "explanation": "Timers measure time."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "BESTED",
+      "clue": "Outdid",
+      "explanation": "Bested means beaten."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "TEEN",
+      "clue": "Adolescent",
+      "explanation": "A teen is aged 13 to 19."
+    }
+  ]
+}

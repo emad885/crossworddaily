@@ -6,454 +6,412 @@
   "difficulty": "HARD",
   "author": "Crossword Daily",
   "grid": [
-    "ADD#NEWS#LOT#",
-    "LIE#ORAL#IBIS",
-    "LACERATE#MONO",
-    "#MAN##TIDIEST",
-    "PEDDLE#GET###",
-    "ATE#ALPHA#SPA",
-    "PEN#PERIL#ILL",
-    "ART#SCONE#DAM",
-    "###SET#GREETS",
-    "TRANSIT##AWE#",
-    "HULA#ORBITALS",
-    "YETI#NEAR#YEA",
-    "#SOL#SERE#STY"
+    "#DRACHMA#NOTE",
+    "QUATRAIN#OPAL",
+    "UNSEATED#MEWL",
+    "ANT#MEN#KINDS",
+    "KEEP###INNER#",
+    "ERRS##BLEARY#",
+    "###EPAULET###",
+    "#SPURNS##EASY",
+    "#TODAY###SITE",
+    "BROOM#STY#LEA",
+    "LORN#SLEEPIER",
+    "OBEY#PORTENDS",
+    "TERM#AWNINGS#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ADD",
-      "clue": "Tot up",
-      "explanation": "To add is to put numbers together to find a total."
+      "answer": "DRACHMA",
+      "clue": "Old Greek currency",
+      "explanation": "The drachma preceded the euro."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ALL",
-      "clue": "Every single one",
-      "explanation": "All means the whole quantity."
+      "answer": "DUNNER",
+      "clue": "Debt collector",
+      "explanation": "A dunner demands payment."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "DIAMETER",
-      "clue": "Line through a circle's centre",
-      "explanation": "The diameter is twice the radius."
+      "answer": "RASTER",
+      "clue": "Grid of pixels",
+      "explanation": "A raster is a dot pattern."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DECADENT",
-      "clue": "Self-indulgent",
-      "explanation": "Decadent means luxurious and self-indulgent."
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "NEWS",
-      "clue": "Headlines",
-      "explanation": "News is new information."
-    },
-    {
-      "number": 4,
-      "direction": "DOWN",
-      "answer": "NOR",
-      "clue": "Neither's partner",
-      "explanation": "\"Neither ... nor\" joins two negatives."
-    },
-    {
-      "number": 5,
-      "direction": "DOWN",
-      "answer": "ERA",
-      "clue": "Historical period",
-      "explanation": "An era is a long period of history, like the Victorian era."
-    },
-    {
-      "number": 6,
-      "direction": "DOWN",
-      "answer": "WATT",
-      "clue": "Unit of power",
-      "explanation": "The watt measures power."
-    },
-    {
-      "number": 7,
-      "direction": "DOWN",
-      "answer": "SLEIGHING",
-      "clue": "Riding over snow",
-      "explanation": "Sleighing is travelling by sleigh."
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "LOT",
-      "clue": "Auction item",
-      "explanation": "A lot is an item at auction; it also means a large amount."
-    },
-    {
-      "number": 8,
-      "direction": "DOWN",
-      "answer": "LIMIT",
-      "clue": "Speed ___",
-      "explanation": "A limit is the maximum allowed."
-    },
-    {
-      "number": 9,
-      "direction": "DOWN",
-      "answer": "OBOE",
-      "clue": "Woodwind with a double reed",
-      "explanation": "The oboe is a woodwind instrument."
-    },
-    {
-      "number": 10,
-      "direction": "DOWN",
-      "answer": "TINS",
-      "clue": "Cans",
-      "explanation": "Tins are metal containers."
-    },
-    {
-      "number": 11,
-      "direction": "ACROSS",
-      "answer": "LIE",
-      "clue": "Porky",
-      "explanation": "A lie is an untruth."
-    },
-    {
-      "number": 12,
-      "direction": "ACROSS",
-      "answer": "ORAL",
-      "clue": "Spoken rather than written",
-      "explanation": "An oral exam is spoken, not written."
-    },
-    {
-      "number": 13,
-      "direction": "ACROSS",
-      "answer": "IBIS",
-      "clue": "Sacred bird of Egypt",
-      "explanation": "The ibis was revered in ancient Egypt."
-    },
-    {
-      "number": 14,
-      "direction": "DOWN",
-      "answer": "SOT",
-      "clue": "Habitual drunkard",
-      "explanation": "A sot is someone often drunk."
-    },
-    {
-      "number": 15,
-      "direction": "ACROSS",
-      "answer": "LACERATE",
-      "clue": "Slash",
-      "explanation": "To lacerate is to tear the skin."
-    },
-    {
-      "number": 16,
-      "direction": "DOWN",
-      "answer": "END",
-      "clue": "Finish",
-      "explanation": "The end of something is where it finishes."
-    },
-    {
-      "number": 17,
-      "direction": "ACROSS",
-      "answer": "MONO",
-      "clue": "Not stereo",
-      "explanation": "Mono is single-channel sound."
-    },
-    {
-      "number": 18,
-      "direction": "ACROSS",
-      "answer": "MAN",
-      "clue": "Crew",
-      "explanation": "To man is to staff."
-    },
-    {
-      "number": 19,
-      "direction": "ACROSS",
-      "answer": "TIDIEST",
-      "clue": "Neatest",
-      "explanation": "Tidiest means most orderly."
-    },
-    {
-      "number": 20,
-      "direction": "DOWN",
-      "answer": "DEALER",
-      "clue": "Card distributor",
-      "explanation": "A dealer hands out cards, or trades goods."
-    },
-    {
-      "number": 21,
-      "direction": "ACROSS",
-      "answer": "PEDDLE",
-      "clue": "Hawk",
-      "explanation": "To peddle is to sell goods by going around."
-    },
-    {
-      "number": 21,
-      "direction": "DOWN",
-      "answer": "PAPA",
-      "clue": "Dad",
-      "explanation": "Papa is a word for father."
-    },
-    {
-      "number": 22,
-      "direction": "DOWN",
-      "answer": "LAPSES",
-      "clue": "Slips",
-      "explanation": "Lapses are brief failures."
-    },
-    {
-      "number": 23,
-      "direction": "DOWN",
-      "answer": "ELECTIONS",
-      "clue": "Polls",
-      "explanation": "Elections are votes to choose leaders."
-    },
-    {
-      "number": 24,
-      "direction": "ACROSS",
-      "answer": "GET",
-      "clue": "Obtain",
-      "explanation": "To get is to receive or acquire."
-    },
-    {
-      "number": 25,
-      "direction": "ACROSS",
       "answer": "ATE",
       "clue": "Had dinner",
       "explanation": "ATE is the past tense of 'eat'."
     },
     {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "ALPHA",
-      "clue": "First Greek letter",
-      "explanation": "Alpha is the first letter of the Greek alphabet."
-    },
-    {
-      "number": 27,
+      "number": 4,
       "direction": "DOWN",
-      "answer": "PRO",
-      "clue": "Expert",
-      "explanation": "A pro is a professional."
+      "answer": "CRAM",
+      "clue": "Study hard at the last minute",
+      "explanation": "To cram is to revise intensively."
     },
     {
-      "number": 28,
-      "direction": "ACROSS",
-      "answer": "SPA",
-      "clue": "Place to unwind",
-      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
-    },
-    {
-      "number": 28,
+      "number": 5,
       "direction": "DOWN",
-      "answer": "SIDEWAYS",
-      "clue": "Askance",
-      "explanation": "Sideways means to or from the side."
+      "answer": "HATE",
+      "clue": "Loathe",
+      "explanation": "To hate is to dislike strongly."
     },
     {
-      "number": 29,
+      "number": 6,
       "direction": "DOWN",
-      "answer": "PLATELET",
-      "clue": "Blood-clotting cell",
-      "explanation": "Platelets help blood clot."
+      "answer": "MIEN",
+      "clue": "Bearing",
+      "explanation": "Mien is appearance or manner."
     },
     {
-      "number": 30,
+      "number": 7,
       "direction": "DOWN",
-      "answer": "ALMS",
-      "clue": "Charity for the poor",
-      "explanation": "Alms are money or food given to the poor."
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
     },
     {
-      "number": 31,
+      "number": 8,
       "direction": "ACROSS",
-      "answer": "PEN",
-      "clue": "Writing tool",
-      "explanation": "A pen writes in ink."
+      "answer": "NOTE",
+      "clue": "Memo",
+      "explanation": "A note is a short message or a musical sound."
     },
     {
-      "number": 32,
-      "direction": "ACROSS",
-      "answer": "PERIL",
-      "clue": "Danger",
-      "explanation": "Peril is serious danger."
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "NOMINATES",
+      "clue": "Proposes",
+      "explanation": "To nominate is to put forward."
     },
     {
-      "number": 33,
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "OPENER",
+      "clue": "First game",
+      "explanation": "An opener starts something; also a tool."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "TAWDRY",
+      "clue": "Tacky",
+      "explanation": "Tawdry means cheap."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ELLS",
+      "clue": "Old cloth measures",
+      "explanation": "An ell was a unit of length for cloth."
+    },
+    {
+      "number": 12,
       "direction": "ACROSS",
+      "answer": "QUATRAIN",
+      "clue": "Four-line verse",
+      "explanation": "A quatrain is a stanza."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "QUAKE",
+      "clue": "Tremor",
+      "explanation": "A quake shakes."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "OPAL",
+      "clue": "Iridescent gem",
+      "explanation": "An opal is a gemstone with shifting colours."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "UNSEATED",
+      "clue": "Ousted",
+      "explanation": "Unseated means removed."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "MEWL",
+      "clue": "Whimper",
+      "explanation": "To mewl is to cry feebly."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ANT",
+      "clue": "Picnic pest",
+      "explanation": "Ants are small insects that often find picnics."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "KINDS",
+      "clue": "Sorts",
+      "explanation": "Kinds are types or categories."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "KNEE",
+      "clue": "Patella's place",
+      "explanation": "The kneecap is the patella."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "KEEP",
+      "clue": "Castle tower",
+      "explanation": "A keep is a castle's stronghold; to keep is to retain."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "PSEUDONYM",
+      "clue": "Pen name",
+      "explanation": "A pseudonym is an alias."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "INNER",
+      "clue": "Interior",
+      "explanation": "Inner means inside."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
       "answer": "ILL",
       "clue": "Unwell",
       "explanation": "Ill means sick."
     },
     {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ERRS",
+      "clue": "Slips up",
+      "explanation": "To err is to make a mistake."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "BLEARY",
+      "clue": "Unfocused, as eyes after waking",
+      "explanation": "Bleary eyes are blurry and tired."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "BUS",
+      "clue": "Double-decker, for one",
+      "explanation": "A bus is a large road vehicle for passengers."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "EPAULET",
+      "clue": "Shoulder ornament",
+      "explanation": "An epaulet decorates uniforms."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "PRAM",
+      "clue": "Baby carriage",
+      "explanation": "A pram is a wheeled carriage for a baby."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "SPURNS",
+      "clue": "Rejects",
+      "explanation": "To spurn is to rebuff."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "STROBE",
+      "clue": "Flashing light",
+      "explanation": "A strobe flashes."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "POORER",
+      "clue": "Less wealthy",
+      "explanation": "Poorer means having less money."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "EASY",
+      "clue": "Not difficult",
+      "explanation": "Easy means simple to do, like this puzzle!"
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "AILING",
+      "clue": "Sickly",
+      "explanation": "Ailing means unwell."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "STEEDS",
+      "clue": "Chargers",
+      "explanation": "Steeds are horses."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "YEARS",
+      "clue": "Birthdays count them",
+      "explanation": "Years are periods of 12 months."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "TODAY",
+      "clue": "This day",
+      "explanation": "Today is the present day."
+    },
+    {
       "number": 34,
       "direction": "ACROSS",
-      "answer": "ART",
-      "clue": "Gallery display",
-      "explanation": "Art is painting, sculpture and other creative work."
+      "answer": "SITE",
+      "clue": "Location",
+      "explanation": "A site is a place."
     },
     {
       "number": 35,
       "direction": "ACROSS",
-      "answer": "SCONE",
-      "clue": "Cream tea item",
-      "explanation": "A scone is a small cake served with jam and cream."
+      "answer": "BROOM",
+      "clue": "Sweeper",
+      "explanation": "A broom sweeps."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "BLOT",
+      "clue": "Stain",
+      "explanation": "A blot is a spot."
     },
     {
       "number": 36,
       "direction": "ACROSS",
-      "answer": "DAM",
-      "clue": "Beaver's barrier",
-      "explanation": "A dam holds back water."
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
     },
     {
-      "number": 37,
-      "direction": "ACROSS",
-      "answer": "SET",
-      "clue": "Put down",
-      "explanation": "To set is to place something somewhere."
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "SLOW",
+      "clue": "Sluggish",
+      "explanation": "Slow means not fast."
     },
     {
       "number": 37,
       "direction": "DOWN",
-      "answer": "SNAIL",
-      "clue": "Slow mover",
-      "explanation": "A snail is a slow mollusc with a shell."
+      "answer": "TERN",
+      "clue": "Fork-tailed seabird",
+      "explanation": "A tern is a seabird like a gull."
     },
     {
       "number": 38,
-      "direction": "ACROSS",
-      "answer": "GREETS",
-      "clue": "Welcomes",
-      "explanation": "To greet is to say hello to."
-    },
-    {
-      "number": 39,
       "direction": "DOWN",
-      "answer": "EAT",
-      "clue": "Have a meal",
-      "explanation": "To eat is to consume food."
-    },
-    {
-      "number": 40,
-      "direction": "ACROSS",
-      "answer": "TRANSIT",
-      "clue": "Passage",
-      "explanation": "Transit is movement from one place to another."
-    },
-    {
-      "number": 40,
-      "direction": "DOWN",
-      "answer": "THY",
-      "clue": "Your, old-style",
-      "explanation": "Thy is an old form of your."
-    },
-    {
-      "number": 41,
-      "direction": "DOWN",
-      "answer": "RUES",
-      "clue": "Regrets",
-      "explanation": "To rue is to regret."
-    },
-    {
-      "number": 42,
-      "direction": "DOWN",
-      "answer": "ALTO",
-      "clue": "Low female singing voice",
-      "explanation": "An alto sings the lower part for women's voices."
-    },
-    {
-      "number": 43,
-      "direction": "DOWN",
-      "answer": "TREE",
-      "clue": "Family diagram",
-      "explanation": "A tree is a woody plant; also a family tree."
-    },
-    {
-      "number": 44,
-      "direction": "ACROSS",
-      "answer": "AWE",
-      "clue": "Wonder mixed with respect",
-      "explanation": "Awe is a feeling of amazement."
-    },
-    {
-      "number": 45,
-      "direction": "ACROSS",
-      "answer": "HULA",
-      "clue": "Hawaiian dance",
-      "explanation": "The hula is a traditional Hawaiian dance."
-    },
-    {
-      "number": 46,
-      "direction": "ACROSS",
-      "answer": "ORBITALS",
-      "clue": "Electron zones",
-      "explanation": "Orbitals are regions where electrons are found."
-    },
-    {
-      "number": 47,
-      "direction": "DOWN",
-      "answer": "BAR",
-      "clue": "Chocolate unit",
-      "explanation": "A bar is a solid block, like chocolate; it is also a pub counter."
-    },
-    {
-      "number": 48,
-      "direction": "DOWN",
-      "answer": "IRE",
-      "clue": "Anger",
-      "explanation": "Ire is wrath."
-    },
-    {
-      "number": 49,
-      "direction": "DOWN",
-      "answer": "SAY",
-      "clue": "Speak",
-      "explanation": "To say is to utter words."
-    },
-    {
-      "number": 50,
-      "direction": "ACROSS",
       "answer": "YETI",
       "clue": "Abominable Snowman",
       "explanation": "The yeti is a legendary creature of the Himalayas."
     },
     {
-      "number": 51,
+      "number": 39,
       "direction": "ACROSS",
-      "answer": "NEAR",
-      "clue": "Close",
-      "explanation": "Near means not far."
+      "answer": "LEA",
+      "clue": "Meadow, poetically",
+      "explanation": "A lea is open grassland."
     },
     {
-      "number": 52,
+      "number": 40,
       "direction": "ACROSS",
-      "answer": "YEA",
-      "clue": "Yes vote",
-      "explanation": "Yea is an old word for yes."
+      "answer": "LORN",
+      "clue": "Forlorn",
+      "explanation": "Lorn means lonely."
     },
     {
-      "number": 53,
+      "number": 41,
       "direction": "ACROSS",
-      "answer": "SOL",
-      "clue": "Do-re-mi note",
-      "explanation": "Sol is the fifth note of the scale."
+      "answer": "SLEEPIER",
+      "clue": "Drowsier",
+      "explanation": "Sleepier means more tired."
     },
     {
-      "number": 54,
-      "direction": "ACROSS",
-      "answer": "SERE",
-      "clue": "Withered",
-      "explanation": "Sere means dry."
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
     },
     {
-      "number": 55,
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "PEN",
+      "clue": "Writing tool",
+      "explanation": "A pen writes in ink."
+    },
+    {
+      "number": 43,
       "direction": "ACROSS",
-      "answer": "STY",
-      "clue": "Pig pen",
-      "explanation": "A sty houses pigs."
+      "answer": "OBEY",
+      "clue": "Follow orders",
+      "explanation": "To obey is to do as you are told."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "PORTENDS",
+      "clue": "Foreshadows",
+      "explanation": "To portend is to signal."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "TERM",
+      "clue": "School period",
+      "explanation": "A term is a time span, or a word."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "AWNINGS",
+      "clue": "Canopies",
+      "explanation": "Awnings shade windows."
     }
   ]
 }

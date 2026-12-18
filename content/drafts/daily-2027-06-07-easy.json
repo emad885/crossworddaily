@@ -7,10 +7,10 @@
   "author": "Crossword Daily",
   "grid": [
     "AGO##",
-    "ROPES",
-    "TREAT",
-    "SENSE",
-    "##SEW"
+    "CRUSH",
+    "TITLE",
+    "SMEAR",
+    "##RYE"
   ],
   "clues": [
     {
@@ -23,63 +23,63 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ARTS",
+      "answer": "ACTS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "GORE",
+      "answer": "GRIM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "OPENS",
+      "answer": "OUTER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "ROPES",
+      "answer": "CRUSH",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "EASE",
+      "answer": "SLAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "STEW",
+      "answer": "HERE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "TREAT",
+      "answer": "TITLE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "SENSE",
+      "answer": "SMEAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "SEW",
+      "answer": "RYE",
       "clue": "",
       "explanation": ""
     }

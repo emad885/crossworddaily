@@ -7,10 +7,10 @@
   "author": "Crossword Daily",
   "grid": [
     "##BET",
-    "SMEAR",
-    "PULSE",
-    "ELITE",
-    "WEE##"
+    "HORDE",
+    "AGAIN",
+    "SLITS",
+    "HEN##"
   ],
   "clues": [
     {
@@ -23,63 +23,63 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "BELIE",
+      "answer": "BRAIN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "EAST",
+      "answer": "EDIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "TREE",
+      "answer": "TENS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "SMEAR",
+      "answer": "HORDE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "SPEW",
+      "answer": "HASH",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "MULE",
+      "answer": "OGLE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "ACROSS",
-      "answer": "PULSE",
+      "answer": "AGAIN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "ELITE",
+      "answer": "SLITS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "WEE",
+      "answer": "HEN",
       "clue": "",
       "explanation": ""
     }

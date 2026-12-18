@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-13-medium",
+  "title": "Medium · Saturday 13 March 2027",
+  "date": "2027-03-13",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALL##FED#",
+    "PIE#POLIO",
+    "TEN#ARENA",
+    "##INTEGER",
+    "#TEA#GAS#",
+    "MENTION##",
+    "OPTIC#TAG",
+    "DELVE#LYE",
+    "#EYE##YET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LIE",
+      "clue": "Fib",
+      "explanation": "A lie is something said that isn't true; to lie is also to recline."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LENIENTLY",
+      "clue": "Mercifully",
+      "explanation": "Leniently means gently."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "FED",
+      "clue": "Gave a meal to",
+      "explanation": "FED is the past tense of 'feed'."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "FOREGO",
+      "clue": "Precede",
+      "explanation": "To forego is to go before (or do without)."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ELEGANTLY",
+      "clue": "Gracefully",
+      "explanation": "Elegantly means stylishly."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "DINES",
+      "clue": "Eats dinner",
+      "explanation": "To dine is to eat a meal."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PIE",
+      "clue": "Pastry dish",
+      "explanation": "A pie is food baked in pastry."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "POLIO",
+      "clue": "Disease beaten by vaccine",
+      "explanation": "Polio is a viral disease."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "PAT",
+      "clue": "Gentle tap",
+      "explanation": "A pat is a light touch."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "OAR",
+      "clue": "Rowing blade",
+      "explanation": "An oar propels a rowing boat."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ARENA",
+      "clue": "Stadium for sports or concerts",
+      "explanation": "An arena is a large enclosed space for events."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "INTEGER",
+      "clue": "Whole number",
+      "explanation": "An integer has no fraction."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "NATIVE",
+      "clue": "Indigenous",
+      "explanation": "Native means born in a place."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "TEPEE",
+      "clue": "Cone-shaped tent",
+      "explanation": "A tepee is a cone-shaped tent of the Plains peoples."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "MENTION",
+      "clue": "Refer to",
+      "explanation": "To mention is to bring up."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "MOD",
+      "clue": "1960s style fan",
+      "explanation": "A mod was a stylish follower of 1960s British fashion."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "OPTIC",
+      "clue": "Of the eye",
+      "explanation": "Optic relates to sight."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "TAG",
+      "clue": "Playground chasing game",
+      "explanation": "Tag is a game where one player chases the others; also a label."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "AYE",
+      "clue": "Yes, in a vote",
+      "explanation": "Aye is an old word for yes, used in parliaments."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "GET",
+      "clue": "Obtain",
+      "explanation": "To get is to receive or acquire."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "DELVE",
+      "clue": "Dig deeply into a subject",
+      "explanation": "To delve is to research or search thoroughly."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "LYE",
+      "clue": "Strong alkali for soap",
+      "explanation": "Lye is a caustic solution used in soap making."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    }
+  ]
+}

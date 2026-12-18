@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-14-easy",
+  "title": "Easy · Sunday 14 March 2027",
+  "date": "2027-03-14",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "BED##",
+    "EDITS",
+    "AGLOW",
+    "DELTA",
+    "##SET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Place to sleep",
+      "explanation": "A bed is furniture for sleeping on."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BEAD",
+      "clue": "Necklace piece",
+      "explanation": "A bead is threaded on a string."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DILLS",
+      "clue": "Pickle herbs",
+      "explanation": "Dill is a herb used in pickles."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "EDITS",
+      "clue": "Corrects",
+      "explanation": "To edit is to change and improve writing."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TOTE",
+      "clue": "Carry",
+      "explanation": "To tote is to carry; a tote is a bag."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SWAT",
+      "clue": "Hit a fly",
+      "explanation": "To swat is to slap."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AGLOW",
+      "clue": "Shining warmly",
+      "explanation": "Aglow means glowing."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DELTA",
+      "clue": "River mouth",
+      "explanation": "A delta forms where a river spreads into the sea."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    }
+  ]
+}

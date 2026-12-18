@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-23-hard",
+  "title": "Hard · Monday 23 August 2027",
+  "date": "2027-08-23",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "CLUB###HASTES",
+    "RIMED#RESTART",
+    "EMPTY#ALLERGY",
+    "WET#EMBLEM###",
+    "#SET#OBOE#COP",
+    "#TEA#DISPROVE",
+    "HONK#####UREA",
+    "INTEGRAL#ERR#",
+    "MEH#RULE#DOE#",
+    "###AUDITS#SAP",
+    "ROTUNDA#EDITS",
+    "ORANGES#EAVES",
+    "WETTER###BENT"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CLUB",
+      "clue": "Golfer's stick",
+      "explanation": "A club is a golf stick, or a society."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "CREW",
+      "clue": "Ship's staff",
+      "explanation": "A crew works on a ship or plane."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LIMESTONE",
+      "clue": "Chalky rock",
+      "explanation": "Limestone forms caves."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "UMPTEENTH",
+      "clue": "Latest of many",
+      "explanation": "Umpteenth means countless."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BET",
+      "clue": "Wager",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "HASTES",
+      "clue": "Hurries",
+      "explanation": "To haste is to hurry."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HELLOS",
+      "clue": "Greetings",
+      "explanation": "Hellos are salutations."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ASLEEP",
+      "clue": "Out like a light",
+      "explanation": "Asleep means sleeping."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "STEM",
+      "clue": "Stalk",
+      "explanation": "A stem supports a plant."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "TAR",
+      "clue": "Sticky black road material",
+      "explanation": "Tar is a thick, black, sticky substance used to surface roads."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "RIMED",
+      "clue": "Frosted",
+      "explanation": "Rimed means coated with frost."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "RESTART",
+      "clue": "Reboot",
+      "explanation": "To restart is to begin again."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "RABBI",
+      "clue": "Synagogue leader",
+      "explanation": "A rabbi is a Jewish religious teacher."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "EMPTY",
+      "clue": "Vacant",
+      "explanation": "Empty means hollow."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ALLERGY",
+      "clue": "Hay fever, e.g.",
+      "explanation": "An allergy is a sensitivity."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "WET",
+      "clue": "Damp",
+      "explanation": "Wet means covered in liquid."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "EMBLEM",
+      "clue": "Symbol",
+      "explanation": "An emblem is a badge."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "MOD",
+      "clue": "1960s style fan",
+      "explanation": "A mod was a stylish follower of 1960s British fashion."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TAKE",
+      "clue": "Grab",
+      "explanation": "To take is to get hold of something."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "OBOE",
+      "clue": "Woodwind with a double reed",
+      "explanation": "The oboe is a woodwind instrument."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "COP",
+      "clue": "Police officer, informally",
+      "explanation": "Cop is a casual word for a police officer."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "CORROSIVE",
+      "clue": "Caustic",
+      "explanation": "Corrosive means eating away."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "OVEREATEN",
+      "clue": "Had too much food",
+      "explanation": "Overeaten means eaten more than you need."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "DISPROVE",
+      "clue": "Refute",
+      "explanation": "To disprove is to rebut."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "RUED",
+      "clue": "Regretted",
+      "explanation": "Rued means lamented."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "HONK",
+      "clue": "Toot",
+      "explanation": "A honk is a horn blast."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "HIM",
+      "clue": "That man",
+      "explanation": "Him refers to a male person."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "UREA",
+      "clue": "Fertiliser compound",
+      "explanation": "Urea is a nitrogen compound used in fertilisers."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "INTEGRAL",
+      "clue": "Essential",
+      "explanation": "Integral means fundamental."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "GRUNGE",
+      "clue": "1990s rock style",
+      "explanation": "Grunge is a music genre; also grime."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "RUDDER",
+      "clue": "Steering fin",
+      "explanation": "A rudder steers a boat."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ALIAS",
+      "clue": "False name",
+      "explanation": "An alias is a name someone uses instead of their own."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "MEH",
+      "clue": "Unenthusiastic grunt",
+      "explanation": "Meh expresses indifference."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "RULE",
+      "clue": "Govern",
+      "explanation": "To rule is to reign."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "AUDITS",
+      "clue": "Checks the books",
+      "explanation": "An audit examines accounts."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "AUNT",
+      "clue": "Parent's sister",
+      "explanation": "Your aunt is your mother's or father's sister."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "SAP",
+      "clue": "Tree's juice",
+      "explanation": "Sap is the fluid in plants."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "PSST",
+      "clue": "\"Over here, quietly!\"",
+      "explanation": "Psst is used to get attention discreetly."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ROTUNDA",
+      "clue": "Domed hall",
+      "explanation": "A rotunda is round."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ROW",
+      "clue": "Line of seats, or a quarrel",
+      "explanation": "A row is a line; said differently, it's an argument."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "TAT",
+      "clue": "Rubbish ornaments",
+      "explanation": "Tat is tasteless junk."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "EDITS",
+      "clue": "Revises",
+      "explanation": "To edit is to correct and improve text."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "DAB",
+      "clue": "Light touch",
+      "explanation": "A dab is a quick, light touch, like a dab of paint."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ORANGES",
+      "clue": "Citrus fruits",
+      "explanation": "Oranges are juicy."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "EAVES",
+      "clue": "Roof edges",
+      "explanation": "Eaves are the edges of a roof that overhang the walls."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "WETTER",
+      "clue": "Damper",
+      "explanation": "Wetter means more wet."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "BENT",
+      "clue": "Crooked",
+      "explanation": "Bent means not straight."
+    }
+  ]
+}

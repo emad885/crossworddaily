@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-19-hard",
+  "title": "Hard · Sunday 19 September 2027",
+  "date": "2027-09-19",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "GAP##EAT#POSH",
+    "LULL#GLOBALLY",
+    "ARIA#GERANIUM",
+    "SEAMS###SEVEN",
+    "SOB#ASSAILED#",
+    "ELL#TOPICS###",
+    "SEE##WAS##TAR",
+    "###NEEDLE#AGE",
+    "#REINDEER#BIN",
+    "HAVES###ROUTE",
+    "EVACUATE#FLAW",
+    "REDEEMER#FATE",
+    "ONES#PEA##RED"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "GLASSES",
+      "clue": "Specs",
+      "explanation": "Glasses help you see."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AUREOLE",
+      "clue": "Halo",
+      "explanation": "An aureole is a ring of light."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "PLIABLE",
+      "clue": "Flexible",
+      "explanation": "Pliable means bendy."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TOR",
+      "clue": "Rocky hilltop",
+      "explanation": "A tor is a rocky peak, especially on Dartmoor."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "POSH",
+      "clue": "Upmarket",
+      "explanation": "Posh means smart and expensive."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "PANELS",
+      "clue": "Boards",
+      "explanation": "Panels are flat sections, or committees."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "OLIVE",
+      "clue": "Small fruit for oil",
+      "explanation": "Olives are pressed to make olive oil."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SLUED",
+      "clue": "Swung round",
+      "explanation": "Slued means turned."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "HYMN",
+      "clue": "Church song",
+      "explanation": "A hymn is a song of praise."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "LULL",
+      "clue": "Quiet spell",
+      "explanation": "A lull is a pause in activity."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "LAM",
+      "clue": "On the ___ (fleeing)",
+      "explanation": "On the lam means escaping."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "GLOBALLY",
+      "clue": "Worldwide",
+      "explanation": "Globally means everywhere."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "BASIC",
+      "clue": "Elementary",
+      "explanation": "Basic means simple or fundamental."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "GERANIUM",
+      "clue": "Pot plant",
+      "explanation": "A geranium has red flowers."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "SEAMS",
+      "clue": "Coal layers",
+      "explanation": "Seams are joins in fabric, or strata."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SEVEN",
+      "clue": "Days in a week",
+      "explanation": "There are seven days in a week."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "SOB",
+      "clue": "Cry noisily",
+      "explanation": "To sob is to cry with gulps."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ASSAILED",
+      "clue": "Attacked",
+      "explanation": "Assailed means assaulted."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SOWED",
+      "clue": "Planted",
+      "explanation": "Sowed means scattered seed."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "SPADE",
+      "clue": "Shovel",
+      "explanation": "A spade digs."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "AISLE",
+      "clue": "Gap between rows of seats",
+      "explanation": "An aisle is a passage between seats or shelves."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ELL",
+      "clue": "Building wing at a right angle",
+      "explanation": "An ell is an extension at right angles; also an old length."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "TOPICS",
+      "clue": "Subjects",
+      "explanation": "Topics are themes."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "WAS",
+      "clue": "Existed",
+      "explanation": "Was is a past form of be."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "TAR",
+      "clue": "Sticky black road material",
+      "explanation": "Tar is a thick, black, sticky substance used to surface roads."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "TABULAR",
+      "clue": "Arranged in a table",
+      "explanation": "Tabular means set out in rows and columns."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "AGITATE",
+      "clue": "Stir up",
+      "explanation": "To agitate is to disturb or campaign."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "RENEWED",
+      "clue": "Refreshed",
+      "explanation": "Renewed means restored."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "NEEDLE",
+      "clue": "Provoke",
+      "explanation": "To needle is to annoy; a needle sews."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "NIECES",
+      "clue": "Siblings' daughters",
+      "explanation": "Nieces are your brothers' or sisters' daughters."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ENSUE",
+      "clue": "Follow as a result",
+      "explanation": "To ensue is to happen afterwards."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "REINDEER",
+      "clue": "Santa's sled pullers",
+      "explanation": "Reindeer are Arctic deer."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "RAVEN",
+      "clue": "Black bird",
+      "explanation": "A raven is a large crow."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "EVADE",
+      "clue": "Dodge",
+      "explanation": "To evade is to escape or avoid."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "BIN",
+      "clue": "Rubbish container",
+      "explanation": "A bin is a container for waste."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "HAVES",
+      "clue": "The well-off",
+      "explanation": "The haves are the wealthy."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "HERO",
+      "clue": "Champion",
+      "explanation": "A hero is admired for bravery."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ROUTE",
+      "clue": "Itinerary",
+      "explanation": "A route is a way."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "OFF",
+      "clue": "Not on",
+      "explanation": "Off means not switched on."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "EVACUATE",
+      "clue": "Clear",
+      "explanation": "To evacuate is to empty."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "AMP",
+      "clue": "Electric current unit",
+      "explanation": "The amp (ampere) measures current."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "FLAW",
+      "clue": "Weak spot",
+      "explanation": "A flaw is a defect."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "REDEEMER",
+      "clue": "Saviour",
+      "explanation": "A redeemer rescues."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "FATE",
+      "clue": "Destiny",
+      "explanation": "Fate is what is meant to happen."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ONES",
+      "clue": "Single notes",
+      "explanation": "Ones are single units."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    }
+  ]
+}

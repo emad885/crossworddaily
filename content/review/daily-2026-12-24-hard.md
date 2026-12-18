@@ -3,87 +3,87 @@
 `daily-2026-12-24-hard` · HARD · 13×13
 
 ```
-C R I S P █ M A T E █ █ █
-H E N C E █ E M U L A T E
-O L D E R █ N I N E P I N
-M I E N █ S U N █ V E N D
-P E C T I N █ O W E █ █ █
-E V E █ N O T █ A N E W █
-D E N █ E W E R S █ M E G
-█ S T E P █ N E T █ P A R
-█ █ █ A T E █ S E V E R E
-L I E S █ R A T █ A R I A
-E N L I V E N █ A L O E S
-I N F L I C T █ N U R S E
-█ █ █ Y E T I █ T E S T S
+█ E N D █ L O G █ █ A D O
+S P O I L A G E █ █ V E T
+W I S E A C R E █ V O L T
+A C T █ D Y E █ N A I V E
+M U R A L █ █ B O R D E R
+P R I M E █ C I T Y █ █ █
+Y E L P █ E A T █ I N C H
+█ █ █ E V E N █ S N A R E
+C H O R A L █ █ A G R E E
+R I P E N █ D E B █ R O D
+E K E S █ T E L L T A L E
+P E R █ █ I N S E R T E D
+E R A █ █ E Y E █ Y E S █
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | CRISP | Packet snack, or brisk | A crisp is a potato snack; crisp also means fresh and cold. |
-| 6 | MATE | Checkmate, briefly | Mate ends a chess game; also a friend. |
-| 10 | HENCE | Therefore | Hence means for this reason. |
-| 11 | EMULATE | Copy in admiration | To emulate is to imitate to equal. |
-| 15 | OLDER | More aged | Older means having lived longer. |
-| 16 | NINEPIN | Skittle | A ninepin is a skittle. |
-| 17 | MIEN | Bearing | Mien is appearance or manner. |
-| 18 | SUN | Star at the centre of our solar system | The Sun is the star the Earth orbits. |
-| 19 | VEND | Sell | To vend is to sell. |
-| 20 | PECTIN | Jam setter | Pectin helps jam set. |
-| 22 | OWE | Be in debt | To owe is to have to pay. |
-| 24 | EVE | Night before a holiday | An eve is the evening or day before an event, like Christmas Eve. |
-| 25 | NOT | Negative word | Not makes a statement negative. |
-| 27 | ANEW | Once more, from the start | Anew means afresh, in a new way. |
-| 30 | DEN | Lion's home | A den is a wild animal's lair, or a cosy room. |
-| 31 | EWERS | Large jugs | Ewers are wide-mouthed pitchers. |
-| 33 | MEG | Through the legs, in football slang | A meg (nutmeg) is kicking the ball between an opponent's legs. |
-| 35 | STEP | Stair | A step is a single stair, or a pace. |
-| 37 | NET | Goal's back, or after-tax pay | A goal has a net behind it; net pay is what's left after deductions. |
-| 38 | PAR | Golf standard | Par is the expected number of strokes for a golf hole. |
-| 39 | ATE | Had dinner | ATE is the past tense of 'eat'. |
-| 41 | SEVERE | Stern | Severe means harsh. |
-| 43 | LIES | Fibs | Lies are untruths; it also means rests flat. |
-| 46 | RAT | Rodent | A rat is a large rodent. |
-| 48 | ARIA | Operatic showpiece | An aria is a solo song in an opera. |
-| 49 | ENLIVEN | Liven up | To enliven is to make lively. |
-| 51 | ALOES | Soothing succulents | Aloes are plants whose gel soothes burns. |
-| 52 | INFLICT | Impose, as pain | To inflict is to cause something unpleasant. |
-| 53 | NURSE | Sip slowly, as a drink | To nurse a drink is to make it last a long time. |
-| 54 | YETI | Abominable Snowman | The yeti is a legendary creature of the Himalayas. |
-| 55 | TESTS | Exams | Tests are assessments. |
+| 1 | END | Finish | The end of something is where it finishes. |
+| 4 | LOG | Captain's record | A log is a record; also a piece of a tree. |
+| 7 | ADO | Fuss, as in "Much ___ About Nothing" | Ado means fuss or bother; Shakespeare used it in a comedy title. |
+| 10 | SPOILAGE | Decay | Spoilage is rotting. |
+| 12 | VET | Check out | To vet is to examine; a vet treats animals. |
+| 13 | WISEACRE | Know-all | A wiseacre is a smart alec. |
+| 14 | VOLT | Electrical unit | A volt measures potential. |
+| 15 | ACT | Part of a play | A play is divided into acts; to act is also to perform. |
+| 16 | DYE | Colour for fabric or hair | Dye is a substance used to change the colour of something. |
+| 17 | NAIVE | Innocent and trusting | Naive means lacking experience. |
+| 18 | MURAL | Wall painting | A mural is painted on a wall. |
+| 20 | BORDER | Frontier | A border is a boundary. |
+| 21 | PRIME | Best | Prime means top quality. |
+| 22 | CITY | Metropolis | A city is a large town. |
+| 23 | YELP | Yap | A yelp is a sharp cry. |
+| 24 | EAT | Have a meal | To eat is to consume food. |
+| 25 | INCH | Creep forward | To inch is to move slowly; an inch is about 2.5 cm. |
+| 29 | EVEN | Like 2, 4 or 6 | Even numbers can be divided exactly by two. |
+| 31 | SNARE | Trap | A snare catches animals. |
+| 32 | CHORAL | Sung by a choir | Choral relates to a choir. |
+| 35 | AGREE | Say yes to | To agree is to share an opinion. |
+| 36 | RIPEN | Mature | To ripen is to become ripe. |
+| 37 | DEB | Society girl, for short | A deb is a debutante. |
+| 39 | ROD | Fishing pole | A rod is a long thin stick. |
+| 40 | EKES | Scrapes (out) | To eke out is to make something last. |
+| 41 | TELLTALE | Revealing | Telltale means giving away. |
+| 43 | PER | For each | Per means for every, as in per hour. |
+| 44 | INSERTED | Put in | Inserted means added. |
+| 45 | ERA | Historical period | An era is a long period of history, like the Victorian era. |
+| 46 | EYE | Organ of sight | You see with your eyes. |
+| 47 | YES | Opposite of no | Yes means agreement. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | CHOMPED | Munched noisily | Chomped means bit or chewed vigorously. |
-| 2 | RELIEVES | Takes over from | Relieves means eases or replaces. |
-| 3 | INDECENT | Improper | Indecent means offending standards. |
-| 4 | SCENT | Bloodhound's trail | A scent is a smell. |
-| 5 | PER | For each | Per means for every, as in per hour. |
-| 6 | MENU | Restaurant list | A menu lists the dishes available. |
-| 7 | AMINO | ___ acid (protein building block) | Amino acids combine to form proteins. |
-| 8 | TUN | Large cask | A tun is a barrel. |
-| 9 | ELEVEN | Football team | A team of eleven plays football or cricket. |
-| 12 | APE | Copy, or a gorilla | To ape is to imitate; an ape is a primate such as a gorilla. |
-| 13 | TIN | Can | Tin is a metal and a food container. |
-| 14 | END | Finish | The end of something is where it finishes. |
-| 18 | SNOW | Winter flakes | Snow is frozen water falling as flakes. |
-| 21 | INEPT | Clumsy and unskilled | Inept means lacking skill or ability. |
-| 23 | WASTE | Rubbish | Waste is unwanted material. |
-| 26 | TEN | Number of toes | Ten is one more than nine. |
-| 28 | EMPERORS | Rulers like Napoleon | Emperors rule empires. |
-| 29 | WEARIEST | Most tired | Weariest means most exhausted. |
-| 32 | REST | Take a break | To rest is to relax or stop working. |
-| 34 | GREASES | Lubricates | To grease is to oil. |
-| 36 | EASILY | Hands down | Easily means without difficulty. |
-| 40 | ERECT | Put up | To erect is to build. |
-| 42 | VALUE | Worth | Value is importance or price. |
-| 43 | LEI | Hawaiian garland | A lei is a flower necklace. |
-| 44 | INN | Country pub with rooms | An inn offers food, drink and lodging. |
-| 45 | ELF | Santa's helper | An elf is a small magical being. |
-| 47 | ANTI | Opposed | Anti means against. |
-| 50 | VIE | Compete | To vie is to contend. |
-| 51 | ANT | Picnic pest | Ants are small insects that often find picnics. |
+| 1 | EPICURE | Gourmet | An epicure loves fine food. |
+| 2 | NOSTRIL | Nose opening | A nostril breathes. |
+| 3 | DIE | One of a pair of dice | DIE is the singular of 'dice'. |
+| 4 | LACY | Delicate | Lacy means like lace. |
+| 5 | OGRE | Fairy-tale brute | An ogre is a man-eating giant in stories. |
+| 6 | GEE | Exclamation of surprise | Gee! expresses mild surprise. |
+| 7 | AVOID | Steer clear of | To avoid is to keep away from. |
+| 8 | DELVE | Dig deeply into a subject | To delve is to research or search thoroughly. |
+| 9 | OTTER | Playful river swimmer | Otters are playful mammals that live by rivers. |
+| 10 | SWAMPY | Boggy | Swampy means marshy. |
+| 11 | LADLE | Soup spoon | A ladle serves soup. |
+| 14 | VARYING | Changing | Varying means differing. |
+| 17 | NOT | Negative word | Not makes a statement negative. |
+| 19 | AMPERES | Units of current | Amperes measure current. |
+| 20 | BIT | Small piece | A bit is a small amount; also part of a horse's bridle. |
+| 22 | CAN | Tin for soup | A can is a sealed metal container. |
+| 24 | EEL | Slippery fish | An eel is a long, snake-like fish. |
+| 26 | NARRATE | Tell | To narrate is to relate a story. |
+| 27 | CREOLES | Mixed languages | Creoles develop from pidgins. |
+| 28 | HEEDED | Minded | Heeded means paid attention to. |
+| 30 | VAN | Delivery vehicle | A van carries goods. |
+| 31 | SABLE | Dark fur | Sable is a fur, or black. |
+| 32 | CREPE | Thin pancake | A crêpe is a thin French pancake. |
+| 33 | HIKER | Rambler | A hiker walks far. |
+| 34 | OPERA | Sung drama | An opera tells a story through music. |
+| 37 | DENY | Refuse to admit | To deny is to declare untrue. |
+| 38 | ELSE | Otherwise | Else means in addition or instead. |
+| 41 | TIE | Draw | A tie is a draw, or a neckpiece. |
+| 42 | TRY | Have a go | To have a go at something is to try it. |

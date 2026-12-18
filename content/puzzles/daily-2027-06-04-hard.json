@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-04-hard",
+  "title": "Hard · Friday 4 June 2027",
+  "date": "2027-06-04",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ITS#EBB#BUILT",
+    "DIE#WOE#ISSUE",
+    "ELEMENT#DELTA",
+    "ALSO#EAT#FEEL",
+    "###LED#YOU###",
+    "INDEX#OPULENT",
+    "COO#TUNES#OAR",
+    "ENGORGE#TANGY",
+    "###GAL#ASK###",
+    "SAIL#YES#IONS",
+    "LUCID#CHANNEL",
+    "IRONY#REP#TEE",
+    "MANGE#USE#ODD"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TILL",
+      "clue": "Cash register",
+      "explanation": "A till holds money; to till is to plough."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "SEES",
+      "clue": "Dates, or bishops' seats",
+      "explanation": "Sees are dioceses; sees also means observes."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "EBB",
+      "clue": "Recede",
+      "explanation": "The ebb tide flows out."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "EWE",
+      "clue": "Female sheep",
+      "explanation": "A ewe is a female sheep."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "BONED",
+      "clue": "Took out the skeleton of, as a fish",
+      "explanation": "Boned means with the bones removed."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "BETA",
+      "clue": "Second Greek letter",
+      "explanation": "Beta follows alpha; a beta version is a test release."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BUILT",
+      "clue": "Constructed",
+      "explanation": "Built is the past of build."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "BID",
+      "clue": "Offer at an auction",
+      "explanation": "A bid is an offer of a price."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "USEFUL",
+      "clue": "Handy",
+      "explanation": "Useful means helpful."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ISLE",
+      "clue": "Small island",
+      "explanation": "An isle is an island, usually a small one."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "LUTE",
+      "clue": "Old stringed instrument",
+      "explanation": "A lute is a pear-shaped stringed instrument."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "TEAL",
+      "clue": "Blue-green",
+      "explanation": "Teal is a colour and a duck."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "DIE",
+      "clue": "One of a pair of dice",
+      "explanation": "DIE is the singular of 'dice'."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "WOE",
+      "clue": "Sorrow",
+      "explanation": "Woe is great sadness."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ISSUE",
+      "clue": "Edition",
+      "explanation": "An issue is an edition, or a problem."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ELEMENT",
+      "clue": "Iron or neon",
+      "explanation": "An element is a basic chemical substance."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "MOLE",
+      "clue": "Spy",
+      "explanation": "A mole is a burrower, or an infiltrator."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "DELTA",
+      "clue": "River mouth",
+      "explanation": "A delta forms where a river spreads into the sea."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ALSO",
+      "clue": "In addition",
+      "explanation": "Also means as well."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TYPE",
+      "clue": "Kind or sort",
+      "explanation": "A type is a category; to type is to use a keyboard."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "FEEL",
+      "clue": "Touch",
+      "explanation": "To feel is to sense by touch."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "EXTRA",
+      "clue": "Film background player",
+      "explanation": "An extra has a non-speaking part."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "YOU",
+      "clue": "The reader",
+      "explanation": "You refers to the person being addressed."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "OUSTS",
+      "clue": "Expels",
+      "explanation": "To oust is to remove."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "INDEX",
+      "clue": "Back-of-book list",
+      "explanation": "An index lists topics."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "NON",
+      "clue": "Not, as a prefix",
+      "explanation": "Non- means not, as in nonsense."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "DOG",
+      "clue": "Man's best friend",
+      "explanation": "The dog is a loyal pet."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "OPULENT",
+      "clue": "Luxurious",
+      "explanation": "Opulent means lavish."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "EON",
+      "clue": "Very long time",
+      "explanation": "An eon (or aeon) is an immensely long period."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "NAG",
+      "clue": "Keep on at someone",
+      "explanation": "To nag is to keep complaining; a nag is also an old horse."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "COO",
+      "clue": "Pigeon's sound",
+      "explanation": "A coo is the soft call of a dove or pigeon."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "TUNES",
+      "clue": "Songs",
+      "explanation": "Tunes are melodies."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "UGLY",
+      "clue": "Unsightly",
+      "explanation": "Ugly means unattractive."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "OAR",
+      "clue": "Rowing blade",
+      "explanation": "An oar propels a rowing boat."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ENGORGE",
+      "clue": "Swell",
+      "explanation": "To engorge is to fill to excess."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "OGLING",
+      "clue": "Staring at",
+      "explanation": "Ogling means looking at greedily."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "TANGY",
+      "clue": "Zesty",
+      "explanation": "Tangy means sharp-tasting."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "AKIN",
+      "clue": "Related, in a way",
+      "explanation": "Akin means similar to, or related to, something."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "GAL",
+      "clue": "Girl, informally",
+      "explanation": "Gal is a casual word for a woman."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ASHES",
+      "clue": "Fireplace residue, or a cricket trophy",
+      "explanation": "The Ashes is the England v Australia cricket series."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "SAIL",
+      "clue": "Boat's canvas",
+      "explanation": "A sail catches the wind to move a boat."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "SLIM",
+      "clue": "Slender",
+      "explanation": "Slim means thin."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "AURA",
+      "clue": "Distinctive air",
+      "explanation": "An aura is a subtle atmosphere around someone."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ICON",
+      "clue": "Desktop symbol",
+      "explanation": "An icon is a small image, or a famous figure."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "ECRU",
+      "clue": "Beige",
+      "explanation": "Ecru is unbleached colour."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "IONS",
+      "clue": "Charged atoms",
+      "explanation": "Ions are atoms that have gained or lost electrons."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "ONTO",
+      "clue": "Up and on top of",
+      "explanation": "Onto means moving to a position on something."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "NEED",
+      "clue": "Necessity",
+      "explanation": "A need is something required."
+    },
+    {
+      "number": 51,
+      "direction": "DOWN",
+      "answer": "SLED",
+      "clue": "Toboggan",
+      "explanation": "A sled slides over snow."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "LUCID",
+      "clue": "Clear",
+      "explanation": "Lucid means easy to understand."
+    },
+    {
+      "number": 53,
+      "direction": "DOWN",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "CHANNEL",
+      "clue": "TV station",
+      "explanation": "A channel is a station, or a strait."
+    },
+    {
+      "number": 55,
+      "direction": "DOWN",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 56,
+      "direction": "ACROSS",
+      "answer": "IRONY",
+      "clue": "Opposite of what you'd expect",
+      "explanation": "Irony is when the outcome is the opposite of what was intended."
+    },
+    {
+      "number": 57,
+      "direction": "ACROSS",
+      "answer": "REP",
+      "clue": "Sales person, for short",
+      "explanation": "A rep is a representative."
+    },
+    {
+      "number": 58,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 59,
+      "direction": "ACROSS",
+      "answer": "MANGE",
+      "clue": "Dog's skin disease",
+      "explanation": "Mange causes hair loss in animals."
+    },
+    {
+      "number": 60,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 61,
+      "direction": "ACROSS",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    }
+  ]
+}

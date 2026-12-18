@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-11-easy",
+  "title": "Easy · Sunday 11 April 2027",
+  "date": "2027-04-11",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#EYE#",
+    "PROSE",
+    "REUSE",
+    "OCTAL",
+    "#THY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Window to the soul",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ERECT",
+      "clue": "Build",
+      "explanation": "To erect is to put up."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "YOUTH",
+      "clue": "Young person",
+      "explanation": "A youth is a teenager."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ESSAY",
+      "clue": "School composition",
+      "explanation": "An essay is a short piece of writing."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PROSE",
+      "clue": "Ordinary writing",
+      "explanation": "Prose is writing that isn't verse."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "EEL",
+      "clue": "Snake-like fish",
+      "explanation": "An eel is a long fish."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "REUSE",
+      "clue": "Use again",
+      "explanation": "To reuse is to recycle."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "OCTAL",
+      "clue": "Base eight",
+      "explanation": "Octal counts in eights."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "THY",
+      "clue": "Your, old-style",
+      "explanation": "Thy is an old word for your."
+    }
+  ]
+}

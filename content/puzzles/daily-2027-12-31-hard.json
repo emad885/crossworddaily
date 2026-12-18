@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-31-hard",
+  "title": "Hard · Friday 31 December 2027",
+  "date": "2027-12-31",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ACT##LAM#CITE",
+    "RUED#ERA#ROAM",
+    "ETERNITY#INTO",
+    "##TEE#SORT###",
+    "PREWAR##AIDED",
+    "OUR#RECONCILE",
+    "SLID#AHA#SNOB",
+    "SENIORITY#OPT",
+    "EDGED##HISSES",
+    "###SEEN#PEA##",
+    "ALOE#MASSEURS",
+    "SELL#IMP#DROP",
+    "PADS#TEA##STY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CUT",
+      "clue": "Snip",
+      "explanation": "To cut is to divide with a blade."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TEETERING",
+      "clue": "Wobbling",
+      "explanation": "Teetering means swaying unsteadily."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "LAM",
+      "clue": "On the ___ (fleeing)",
+      "explanation": "On the lam means escaping."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "LEI",
+      "clue": "Hawaiian garland",
+      "explanation": "A lei is a flower necklace."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ARTS",
+      "clue": "Humanities",
+      "explanation": "The arts include painting, music and literature."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "MAYO",
+      "clue": "Sandwich spread",
+      "explanation": "Mayo is mayonnaise."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "CITE",
+      "clue": "Quote",
+      "explanation": "To cite is to mention as evidence."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "CRITICS",
+      "clue": "Reviewers",
+      "explanation": "Critics judge."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ION",
+      "clue": "Charged particle",
+      "explanation": "An ion is an atom with an electric charge."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "TAT",
+      "clue": "Rubbish ornaments",
+      "explanation": "Tat is tasteless junk."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "RUED",
+      "clue": "Regretted",
+      "explanation": "Rued means lamented."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "DREW",
+      "clue": "Sketched",
+      "explanation": "Drew is the past of draw."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ROAM",
+      "clue": "Range",
+      "explanation": "To roam is to wander."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ETERNITY",
+      "clue": "Forever",
+      "explanation": "Eternity is endless time."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "NEAR",
+      "clue": "Close",
+      "explanation": "Near means not far."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SORT",
+      "clue": "Kind",
+      "explanation": "A sort is a type."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "RAN",
+      "clue": "Sprinted",
+      "explanation": "Ran is the past tense of run."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "PREWAR",
+      "clue": "Before the conflict",
+      "explanation": "Prewar means before a war."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "POSSE",
+      "clue": "Gang",
+      "explanation": "A posse is a group."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "RULED",
+      "clue": "Governed",
+      "explanation": "Ruled means controlled, or lined."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "REAR",
+      "clue": "Back",
+      "explanation": "The rear is the back part."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "AIDED",
+      "clue": "Helped",
+      "explanation": "Aided means gave help to."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "DINOSAURS",
+      "clue": "Prehistoric reptiles",
+      "explanation": "Dinosaurs are extinct."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ELOPE",
+      "clue": "Run off to marry",
+      "explanation": "To elope is to marry secretly."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "DEBTS",
+      "clue": "Liabilities",
+      "explanation": "Debts are money owed."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "OUR",
+      "clue": "Belonging to us",
+      "explanation": "OUR means belonging to us."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "RECONCILE",
+      "clue": "Make peace",
+      "explanation": "To reconcile is to restore harmony."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "OATH",
+      "clue": "Solemn promise",
+      "explanation": "An oath is a formal pledge."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "SLID",
+      "clue": "Glided",
+      "explanation": "Slid is the past of slide."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "DIESELS",
+      "clue": "Heavy-duty engines",
+      "explanation": "Diesels run on diesel."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "SNOB",
+      "clue": "Elitist",
+      "explanation": "A snob looks down on others."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "SENIORITY",
+      "clue": "Rank based on service",
+      "explanation": "Seniority is higher rank from longer service."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "YIPS",
+      "clue": "Yelps",
+      "explanation": "Yips are short cries."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "OPT",
+      "clue": "Choose",
+      "explanation": "To opt is to make a choice."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "EDGED",
+      "clue": "Moved gradually",
+      "explanation": "To edge is to move slowly and carefully."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "HISSES",
+      "clue": "Boos",
+      "explanation": "Hisses show disapproval."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "SEED",
+      "clue": "Ranked player",
+      "explanation": "A seed is a ranked competitor; also what plants grow from."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "SEEN",
+      "clue": "Observed",
+      "explanation": "Seen is the past participle of see."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "EMIT",
+      "clue": "Give off",
+      "explanation": "To emit is to send out, like light or smoke."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "NAME",
+      "clue": "Title",
+      "explanation": "A name identifies someone."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ALOE",
+      "clue": "Soothing plant gel source",
+      "explanation": "Aloe vera gel is used to soothe sunburn and dry skin."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "ASP",
+      "clue": "Cleopatra's undoing",
+      "explanation": "An asp is a venomous snake; legend says one killed Cleopatra."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "LEA",
+      "clue": "Meadow, poetically",
+      "explanation": "A lea is open grassland."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "MASSEURS",
+      "clue": "Rubdown givers",
+      "explanation": "Masseurs give massages."
+    },
+    {
+      "number": 51,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 52,
+      "direction": "DOWN",
+      "answer": "ROT",
+      "clue": "Decay",
+      "explanation": "To rot is to decompose."
+    },
+    {
+      "number": 53,
+      "direction": "DOWN",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secret information."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "SELL",
+      "clue": "Vend",
+      "explanation": "To sell is to exchange for money."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "IMP",
+      "clue": "Little devil",
+      "explanation": "An imp is a mischievous sprite or child."
+    },
+    {
+      "number": 56,
+      "direction": "ACROSS",
+      "answer": "DROP",
+      "clue": "Fall",
+      "explanation": "A drop is a fall, or a small amount of liquid."
+    },
+    {
+      "number": 57,
+      "direction": "ACROSS",
+      "answer": "PADS",
+      "clue": "Notebooks, or cushions",
+      "explanation": "Pads are paper blocks or soft cushions."
+    },
+    {
+      "number": 58,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 59,
+      "direction": "ACROSS",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    }
+  ]
+}

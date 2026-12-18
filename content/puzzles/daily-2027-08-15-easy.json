@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-15-easy",
+  "title": "Easy · Sunday 15 August 2027",
+  "date": "2027-08-15",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ACT##",
+    "ROAST",
+    "ERROR",
+    "ADORE",
+    "##TEE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CORD",
+      "clue": "String",
+      "explanation": "A cord is thin rope."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TAROT",
+      "clue": "Fortune-telling cards",
+      "explanation": "Tarot cards are used for fortune telling."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ROAST",
+      "clue": "Sunday dinner",
+      "explanation": "A roast is cooked meat."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SORE",
+      "clue": "Achy",
+      "explanation": "Sore means painful."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TREE",
+      "clue": "Oak or elm",
+      "explanation": "A tree is a large woody plant."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ERROR",
+      "clue": "Mistake",
+      "explanation": "An error is something done wrongly."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ADORE",
+      "clue": "Love deeply",
+      "explanation": "To adore is to love or admire greatly."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    }
+  ]
+}

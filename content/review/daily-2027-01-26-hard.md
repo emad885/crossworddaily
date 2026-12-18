@@ -74,7 +74,7 @@ W R E N S █ D O S █ N O D
 | 21 | HOLES | Golf course has 18 | A golf course usually has 18 holes. |
 | 22 | PREORDAIN | Destine | To preordain is to decide in advance. |
 | 23 | ROAM | Range | To roam is to wander. |
-| 24 | OWLS | Night hooters | Owls are nocturnal birds of prey. |
+| 24 | OWLS | Nocturnal birds of prey | Owls are nocturnal birds of prey. |
 | 25 | ROAD | Street | A road is a route for vehicles. |
 | 26 | ARIA | Operatic showpiece | An aria is a solo song in an opera. |
 | 27 | TABULAR | Arranged in a table | Tabular means set out in rows and columns. |

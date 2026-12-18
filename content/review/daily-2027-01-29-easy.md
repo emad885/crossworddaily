@@ -24,7 +24,7 @@ M E E T S
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | BONED | Like fish fillets with no bones | Boned fish has had its bones removed. |
+| 1 | BONED | Like fillets ready to cook | Boned fish has had its bones removed. |
 | 2 | ENTER | Go in | To enter is to come or go into a place. |
 | 3 | DEITY | God or goddess | A deity is a god or goddess. |
 | 4 | MUM | Mother, in Britain | Mum is a British word for mother. |

@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-21-hard",
+  "title": "Hard · Thursday 21 October 2027",
+  "date": "2027-10-21",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "BASTE#YAM#COP",
+    "UNTIL#EPOCHAL",
+    "SCRAM#TERRIFY",
+    "#HER##IDEA###",
+    "DONATE###MODE",
+    "ERG#AYE#UPPER",
+    "FIT#LEGAL#EMO",
+    "ETHIC#GUN#RID",
+    "REST###KARATE",
+    "###ENDS##ETA#",
+    "OATMEAL#GROSS",
+    "WHISTLE#NURSE",
+    "NAP#SEW#UNSET"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BASTE",
+      "clue": "Moisten a roast",
+      "explanation": "To baste is to pour juices over."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BUS",
+      "clue": "Double-decker, for one",
+      "explanation": "A bus is a large road vehicle for passengers."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ANCHORITE",
+      "clue": "Religious recluse",
+      "explanation": "An anchorite lived apart from society for religious reasons."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "STRENGTHS",
+      "clue": "Strong points",
+      "explanation": "Strengths are assets."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TIARA",
+      "clue": "Jewelled headband",
+      "explanation": "A tiara is a small crown."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ELM",
+      "clue": "Shade tree",
+      "explanation": "The elm is a tall tree with saw-edged leaves."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "YAM",
+      "clue": "Sweet potato-like tuber",
+      "explanation": "A yam is a starchy root vegetable."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "YETI",
+      "clue": "Abominable Snowman",
+      "explanation": "The yeti is a legendary creature of the Himalayas."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "APED",
+      "clue": "Mimicked",
+      "explanation": "Aped means copied."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "MORE",
+      "clue": "Extra",
+      "explanation": "More means a greater amount."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "COP",
+      "clue": "Police officer, informally",
+      "explanation": "Cop is a casual word for a police officer."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "OAF",
+      "clue": "Clumsy lout",
+      "explanation": "An oaf is a clumsy person."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "PLY",
+      "clue": "Layer of wood or tissue",
+      "explanation": "A ply is a layer, as in two-ply tissue."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "UNTIL",
+      "clue": "Up to",
+      "explanation": "Until means up to the time of."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "EPOCHAL",
+      "clue": "Momentous",
+      "explanation": "Epochal means highly significant."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "CRAMP",
+      "clue": "Muscle spasm",
+      "explanation": "A cramp is a painful tightening."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "SCRAM",
+      "clue": "Clear off",
+      "explanation": "Scram means go away."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "TERRIFY",
+      "clue": "Frighten",
+      "explanation": "To terrify is to scare."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her is a pronoun."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "DONATE",
+      "clue": "Give",
+      "explanation": "To donate is to contribute."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "DEFER",
+      "clue": "Postpone",
+      "explanation": "To defer is to delay."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TALC",
+      "clue": "Baby powder mineral",
+      "explanation": "Talc is a soft mineral used in talcum powder."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "MODE",
+      "clue": "Fashion",
+      "explanation": "A mode is a way of doing something."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "OPERATORS",
+      "clue": "Switchboard staff",
+      "explanation": "Operators run machines."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "DEMITASSE",
+      "clue": "Small coffee cup",
+      "explanation": "A demitasse holds espresso."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ERODE",
+      "clue": "Wear away slowly, like a cliff",
+      "explanation": "To erode is to be gradually worn away by wind or water."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "AYE",
+      "clue": "Yes, in a vote",
+      "explanation": "Aye is an old word for yes, used in parliaments."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "UPPER",
+      "clue": "Higher",
+      "explanation": "Upper means above."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "ULNA",
+      "clue": "Forearm bone",
+      "explanation": "The ulna is one of two forearm bones."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "FIT",
+      "clue": "In good shape",
+      "explanation": "Someone who is fit is healthy and in good physical condition."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "LEGAL",
+      "clue": "Lawful",
+      "explanation": "Legal means allowed by law."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "AUK",
+      "clue": "Diving seabird",
+      "explanation": "The auk is a northern seabird."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "ETHIC",
+      "clue": "Moral principle",
+      "explanation": "An ethic is a moral code."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ITEMS",
+      "clue": "Things on a list",
+      "explanation": "Each thing on a list is an item."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "GUN",
+      "clue": "Starting pistol at a race, say",
+      "explanation": "A starting gun signals the beginning of a race."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "RID",
+      "clue": "Free (of)",
+      "explanation": "To be rid of something is to be free of it."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "REST",
+      "clue": "Take a break",
+      "explanation": "To rest is to relax or stop working."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "KARATE",
+      "clue": "Martial art with belts",
+      "explanation": "Karate is a Japanese martial art."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "RERUN",
+      "clue": "Repeat broadcast",
+      "explanation": "A rerun is a repeat."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "ENDS",
+      "clue": "Finishes",
+      "explanation": "The end is the final part."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "NETS",
+      "clue": "Earns, after deductions",
+      "explanation": "Nets are meshes, or clear profit."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "DALE",
+      "clue": "Yorkshire valley",
+      "explanation": "A dale is a valley, especially in northern England."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "SLEW",
+      "clue": "Large number",
+      "explanation": "A slew is a lot; slew is also the past of slay."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "OATMEAL",
+      "clue": "Porridge",
+      "explanation": "Oatmeal is ground oats."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "OWN",
+      "clue": "Possess",
+      "explanation": "To own is to have something as yours."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "TIP",
+      "clue": "Waiter's reward",
+      "explanation": "A tip is extra money given to say thanks for good service."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "GROSS",
+      "clue": "Total before tax",
+      "explanation": "Gross means overall."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "GNU",
+      "clue": "Wildebeest",
+      "explanation": "A gnu is an African antelope."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "WHISTLE",
+      "clue": "Referee's tool",
+      "explanation": "A whistle makes a shrill sound."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "NURSE",
+      "clue": "Sip slowly, as a drink",
+      "explanation": "To nurse a drink is to make it last a long time."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "NAP",
+      "clue": "Forty winks",
+      "explanation": "A nap is a short sleep."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "SEW",
+      "clue": "Stitch",
+      "explanation": "To sew is to join fabric with a needle and thread."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "UNSET",
+      "clue": "Not yet firm, like jelly",
+      "explanation": "Unset means not solidified."
+    }
+  ]
+}

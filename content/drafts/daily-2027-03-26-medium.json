@@ -6,15 +6,15 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#AND##TEA",
-    "#TOO#HEAD",
-    "MOVEMENTS",
-    "ONE#ART##",
-    "DELINEATE",
-    "##IRE#TOG",
-    "ASSISTING",
-    "NETS#OVA#",
-    "YES##EEL#"
+    "#AND##CAM",
+    "#TOO#GURU",
+    "CONGEALED",
+    "ONE#LIT##",
+    "TENTATIVE",
+    "##TOT#VIA",
+    "ITINERANT",
+    "LETS#ATE#",
+    "LAY##YES#"
   ],
   "clues": [
     {
@@ -34,42 +34,42 @@
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "NOVELISTS",
+      "answer": "NONENTITY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DOE",
+      "answer": "DOG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "TEA",
+      "answer": "CAM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "TENTATIVE",
+      "answer": "CULTIVATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "EAT",
+      "answer": "ARE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "ADS",
+      "answer": "MUD",
       "clue": "",
       "explanation": ""
     },
@@ -83,35 +83,35 @@
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "HEAD",
+      "answer": "GURU",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "HERE",
+      "answer": "GAIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "MOVEMENTS",
+      "answer": "CONGEALED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "MOD",
+      "answer": "COT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "DOWN",
-      "answer": "MANES",
+      "answer": "ELATE",
       "clue": "",
       "explanation": ""
     },
@@ -125,105 +125,105 @@
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "ART",
+      "answer": "LIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "DELINEATE",
+      "answer": "TENTATIVE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "DOWN",
-      "answer": "IRIS",
+      "answer": "TONS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "TONAL",
+      "answer": "VINES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "EGG",
+      "answer": "EAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "IRE",
+      "answer": "TOT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "TOG",
+      "answer": "VIA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "ACROSS",
-      "answer": "ASSISTING",
+      "answer": "ITINERANT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "ANY",
+      "answer": "ILL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "SEE",
+      "answer": "TEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "TOE",
+      "answer": "RAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "NETS",
+      "answer": "LETS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "OVA",
+      "answer": "ATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "YES",
+      "answer": "LAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "EEL",
+      "answer": "YES",
       "clue": "",
       "explanation": ""
     }

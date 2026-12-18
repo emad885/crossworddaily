@@ -7,14 +7,14 @@
   "author": "Crossword Daily",
   "grid": [
     "#ADD#EBB#",
-    "FLEA#ARES",
-    "USER#TALK",
-    "ROPES#SLY",
+    "FLEA#GOAT",
+    "USER#GOSH",
+    "ROPED#KEY",
     "##EDITS##",
-    "BAN#RAISE",
-    "IRIS#RELY",
-    "GENE#TREE",
-    "#AGE#SEW#"
+    "MAN#DATUM",
+    "ARID#NONE",
+    "DENY#GRIN",
+    "#AGE#SET#"
   ],
   "clues": [
     {
@@ -55,21 +55,21 @@
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "EAT",
+      "answer": "EGG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "BRASSIERE",
+      "answer": "BOOKSTORE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "BELL",
+      "answer": "BASE",
       "clue": "",
       "explanation": ""
     },
@@ -90,14 +90,14 @@
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "ARES",
+      "answer": "GOAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "SKY",
+      "answer": "THY",
       "clue": "",
       "explanation": ""
     },
@@ -111,28 +111,28 @@
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "TALK",
+      "answer": "GOSH",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "ROPES",
+      "answer": "ROPED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "DOWN",
-      "answer": "SIR",
+      "answer": "DID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "SLY",
+      "answer": "KEY",
       "clue": "",
       "explanation": ""
     },
@@ -146,21 +146,21 @@
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "TARTS",
+      "answer": "TANGS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "BAN",
+      "answer": "MAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "BIG",
+      "answer": "MAD",
       "clue": "",
       "explanation": ""
     },
@@ -174,56 +174,56 @@
     {
       "number": 19,
       "direction": "ACROSS",
-      "answer": "RAISE",
+      "answer": "DATUM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "SLEW",
+      "answer": "UNIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "EYE",
+      "answer": "MEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "IRIS",
+      "answer": "ARID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "DOWN",
-      "answer": "SEE",
+      "answer": "DYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "RELY",
+      "answer": "NONE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "GENE",
+      "answer": "DENY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "TREE",
+      "answer": "GRIN",
       "clue": "",
       "explanation": ""
     },
@@ -237,7 +237,7 @@
     {
       "number": 28,
       "direction": "ACROSS",
-      "answer": "SEW",
+      "answer": "SET",
       "clue": "",
       "explanation": ""
     }

@@ -6,82 +6,82 @@
   "difficulty": "EASY",
   "author": "Crossword Daily",
   "grid": [
-    "#END#",
-    "PROOF",
-    "ARISE",
-    "POSED",
-    "#RED#"
+    "#CUP#",
+    "PENAL",
+    "ULTRA",
+    "PLIED",
+    "#OLD#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "END",
-      "clue": "Finish",
-      "explanation": "The end is the final part of something."
+      "answer": "CUP",
+      "clue": "Mug",
+      "explanation": "A cup holds drinks."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ERROR",
-      "clue": "Mistake",
-      "explanation": "An error is something done wrongly."
+      "answer": "CELLO",
+      "clue": "Big string instrument",
+      "explanation": "A cello is played seated."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "NOISE",
-      "clue": "Loud sound",
-      "explanation": "Noise is sound, especially an unpleasant one."
+      "answer": "UNTIL",
+      "clue": "Till",
+      "explanation": "Until means up to."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DOSED",
-      "clue": "Given medicine",
-      "explanation": "To be dosed is to be given a measured amount of medicine."
+      "answer": "PARED",
+      "clue": "Peeled",
+      "explanation": "Pared means trimmed."
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "PROOF",
-      "clue": "Evidence",
-      "explanation": "Proof is evidence that shows something is true."
+      "answer": "PENAL",
+      "clue": "Of punishment",
+      "explanation": "Penal relates to punishment, as in penal code."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "PAP",
-      "clue": "Soft, bland food",
-      "explanation": "Pap is mushy food, or reading matter with little value."
+      "answer": "PUP",
+      "clue": "Young dog",
+      "explanation": "A pup is a puppy."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "FED",
-      "clue": "Gave food to",
-      "explanation": "Fed is the past tense of feed."
+      "answer": "LAD",
+      "clue": "Boy",
+      "explanation": "A lad is a young man."
     },
     {
       "number": 6,
       "direction": "ACROSS",
-      "answer": "ARISE",
-      "clue": "Get up; come about",
-      "explanation": "To arise is to stand up, or for something to happen."
+      "answer": "ULTRA",
+      "clue": "Extreme",
+      "explanation": "Ultra means extremely; an ultra is also an extreme supporter."
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "POSED",
-      "clue": "Stood for a photo",
-      "explanation": "To pose is to hold a position for a picture."
+      "answer": "PLIED",
+      "clue": "Worked at, as a trade",
+      "explanation": "Plied means practised."
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "RED",
-      "clue": "Colour of a strawberry",
-      "explanation": "Red is the colour of ripe strawberries."
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
     }
   ]
 }

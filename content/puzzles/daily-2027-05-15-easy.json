@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-15-easy",
+  "title": "Easy · Saturday 15 May 2027",
+  "date": "2027-05-15",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AIR#",
+    "SPRIG",
+    "ATONE",
+    "DENSE",
+    "#RYE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "APTER",
+      "clue": "More fitting",
+      "explanation": "Apter means more apt."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IRONY",
+      "clue": "Opposite of what you'd expect",
+      "explanation": "Irony is when the outcome is the opposite of what was intended."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RINSE",
+      "clue": "Wash lightly",
+      "explanation": "To rinse is to clean with water."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SPRIG",
+      "clue": "Small stem",
+      "explanation": "A sprig is a twig."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SAD",
+      "clue": "Unhappy",
+      "explanation": "Sad means sorrowful."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GEE",
+      "clue": "\"Wow!\"",
+      "explanation": "Gee expresses surprise."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ATONE",
+      "clue": "Make up for a wrong",
+      "explanation": "To atone is to make amends for something you did wrong."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DENSE",
+      "clue": "Thick, as fog",
+      "explanation": "Dense means closely packed."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    }
+  ]
+}

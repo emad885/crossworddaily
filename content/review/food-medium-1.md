@@ -20,7 +20,7 @@ O D E █ █ S E E █
 |---|---|---|---|
 | 1 | TEA | Afternoon brew | Tea is a drink made from leaves. |
 | 4 | RUN | Jog off a big dinner | To run is to jog or move quickly on foot. |
-| 7 | BERRY | Strawberry or blackberry | A berry is a small juicy fruit. |
+| 7 | BERRY | Small juicy fruit | A berry is a small juicy fruit. |
 | 9 | ERA | Historical period | An era is a long period of history, like the Victorian era. |
 | 10 | UNSEATING | Removing from power | Unseating means removing someone from a position. |
 | 12 | NET | Bag for oranges at the market | Fruit like oranges is often sold in net bags. |

@@ -6,212 +6,226 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "NOW###DOT",
-    "OVA#GLIDE",
-    "TAR#RISEN",
-    "ELEGANT##",
-    "#SHAVERS#",
-    "##OBESITY",
-    "HAULS#COO",
-    "ASSET#TOG",
-    "THE###SPA"
+    "#BUT#MAMA",
+    "BINOCULAR",
+    "ITINERANT",
+    "GET#MAS##",
+    "###EEL###",
+    "##CAN#BAA",
+    "SHORTHAND",
+    "HILLSIDES",
+    "EDDY#MEW#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "NOW",
-      "clue": "At this moment",
-      "explanation": "Now means at present."
+      "answer": "BUT",
+      "clue": "However",
+      "explanation": "But introduces a contrast."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "NOTE",
-      "clue": "Memo",
-      "explanation": "A note is a short message or a musical sound."
+      "answer": "BITE",
+      "clue": "Nibble",
+      "explanation": "A bite is a mouthful."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "OVALS",
-      "clue": "Egg shapes",
-      "explanation": "Ovals are elongated circles."
+      "answer": "UNIT",
+      "clue": "Single item",
+      "explanation": "A unit is one thing."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "WAREHOUSE",
-      "clue": "Storage building",
-      "explanation": "A warehouse stores goods."
+      "answer": "TON",
+      "clue": "Heavy weight",
+      "explanation": "A ton is a large unit of weight."
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "DOT",
-      "clue": "Full stop",
-      "explanation": "A dot is a small round mark."
+      "answer": "MAMA",
+      "clue": "Mum",
+      "explanation": "Mama means mother."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "DISTRICTS",
-      "clue": "Areas",
-      "explanation": "Districts are regions of a country or city."
+      "answer": "MURAL",
+      "clue": "Wall painting",
+      "explanation": "A mural is painted on a wall."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ODE",
-      "clue": "Poem of praise",
-      "explanation": "An ode is a poem addressed to a person or thing."
+      "answer": "ALAS",
+      "clue": "\"Sadly...\"",
+      "explanation": "Alas expresses sorrow."
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "TEN",
-      "clue": "Number of toes",
-      "explanation": "Ten is one more than nine."
+      "answer": "MAN",
+      "clue": "Adult male",
+      "explanation": "A man is an adult male."
     },
     {
       "number": 7,
-      "direction": "ACROSS",
-      "answer": "OVA",
-      "clue": "Eggs, scientifically",
-      "explanation": "Ova is the plural of ovum, an egg cell."
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "GLIDE",
-      "clue": "Slide smoothly",
-      "explanation": "To glide is to move smoothly."
+      "answer": "BINOCULAR",
+      "clue": "Two-eyed",
+      "explanation": "Binocular means using both eyes."
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "GRAVEST",
-      "clue": "Most serious",
-      "explanation": "Gravest means most serious."
+      "answer": "BIG",
+      "clue": "Large",
+      "explanation": "Big means great in size."
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "LINES",
-      "clue": "Actor's script",
-      "explanation": "Lines are the words an actor says."
+      "answer": "CEMENTS",
+      "clue": "Binds",
+      "explanation": "To cement is to fix firmly."
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "TAR",
-      "clue": "Sticky black road material",
-      "explanation": "Tar is a thick, black, sticky substance used to surface roads."
+      "answer": "ITINERANT",
+      "clue": "Travelling from place to place",
+      "explanation": "Itinerant means wandering, like a travelling worker."
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "RISEN",
-      "clue": "Got up, like the sun",
-      "explanation": "Risen is the past participle of rise."
+      "answer": "GET",
+      "clue": "Obtain",
+      "explanation": "To get is to receive or acquire."
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "ELEGANT",
-      "clue": "Stylish",
-      "explanation": "Elegant means graceful and refined."
+      "answer": "MAS",
+      "clue": "Mums, informally",
+      "explanation": "Mas is the plural of ma."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
     },
     {
       "number": 13,
       "direction": "DOWN",
-      "answer": "GABLE",
-      "clue": "Triangular wall end",
-      "explanation": "A gable is the pointed end of a roof."
+      "answer": "EARLY",
+      "clue": "Before the expected time",
+      "explanation": "Early means ahead of time."
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "SHAVERS",
-      "clue": "Electric razors",
-      "explanation": "Shavers remove hair."
+      "answer": "CAN",
+      "clue": "Tin for soup",
+      "explanation": "A can is a sealed metal container."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "COLD",
+      "clue": "Sniffly illness",
+      "explanation": "A cold is a minor virus; cold also means not warm."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "BAA",
+      "clue": "Sheep's call",
+      "explanation": "Baa is the sound a sheep makes."
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "STOOP",
-      "clue": "Bend down",
-      "explanation": "To stoop is to bend forward."
+      "answer": "BADE",
+      "clue": "Commanded, old-style",
+      "explanation": "Bade is an old past tense of bid."
     },
     {
       "number": 16,
-      "direction": "ACROSS",
-      "answer": "OBESITY",
-      "clue": "Being very overweight",
-      "explanation": "Obesity is a condition of excess body fat."
+      "direction": "DOWN",
+      "answer": "ANEW",
+      "clue": "Once more, from the start",
+      "explanation": "Anew means afresh, in a new way."
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "YOGA",
-      "clue": "Stretching practice",
-      "explanation": "Yoga is exercise with poses and breathing."
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "HAULS",
-      "clue": "Drags",
-      "explanation": "To haul is to pull; hauls are also loot."
+      "answer": "SHORTHAND",
+      "clue": "Speedwriting",
+      "explanation": "Shorthand uses symbols."
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "HAT",
-      "clue": "Bowler or beret",
-      "explanation": "A hat is a covering for the head."
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "ASH",
-      "clue": "Grey remains of a fire",
-      "explanation": "Ash is the powder left after something burns."
+      "answer": "HID",
+      "clue": "Concealed",
+      "explanation": "Hid is the past of hide."
     },
     {
       "number": 20,
-      "direction": "ACROSS",
-      "answer": "COO",
-      "clue": "Pigeon's sound",
-      "explanation": "A coo is the soft call of a dove or pigeon."
+      "direction": "DOWN",
+      "answer": "HIM",
+      "clue": "That man",
+      "explanation": "Him is a male pronoun."
     },
     {
       "number": 21,
       "direction": "ACROSS",
-      "answer": "ASSET",
-      "clue": "Valuable resource",
-      "explanation": "An asset is something useful or valuable."
+      "answer": "HILLSIDES",
+      "clue": "Slopes",
+      "explanation": "Hillsides are sides of hills."
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "TOG",
-      "clue": "Unit of duvet warmth",
-      "explanation": "A tog measures how warm a duvet is; togs are also clothes."
+      "answer": "EDDY",
+      "clue": "Little whirlpool",
+      "explanation": "An eddy is a circular current of water."
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "THE",
-      "clue": "Most common English word",
-      "explanation": "The is the most frequently used word in English."
-    },
-    {
-      "number": 24,
-      "direction": "ACROSS",
-      "answer": "SPA",
-      "clue": "Health resort",
-      "explanation": "A spa offers treatments and relaxation."
+      "answer": "MEW",
+      "clue": "Kitten's cry",
+      "explanation": "A mew is a soft cat's cry."
     }
   ]
 }

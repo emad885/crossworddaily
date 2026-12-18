@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-16-hard",
+  "title": "Hard · Monday 16 August 2027",
+  "date": "2027-08-16",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ASKS#BED#LIRA",
+    "GAIT#ODOMETER",
+    "ONLY#LIGAMENT",
+    "#ENLIST#SORE#",
+    "###EAT##SNAGS",
+    "SAC#MESS##TAP",
+    "HEY#BREED#ODE",
+    "ORC##STAY#RED",
+    "POLAR##PER###",
+    "#SODA#MOSAIC#",
+    "HONESTER#IDLE",
+    "ELEPHANT#LEAN",
+    "PSST#BUS#SAND"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ASKS",
+      "clue": "Questions",
+      "explanation": "To ask is to put a question to someone."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "SANE",
+      "clue": "Rational",
+      "explanation": "Sane means of sound mind."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "KILN",
+      "clue": "Pottery oven",
+      "explanation": "A kiln fires pottery."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "STYLE",
+      "clue": "Flair",
+      "explanation": "Style is elegance."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "BOLSTERS",
+      "clue": "Props up",
+      "explanation": "To bolster is to support."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EDIT",
+      "clue": "Cut, perhaps",
+      "explanation": "To edit is to revise."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DOG",
+      "clue": "Man's best friend",
+      "explanation": "The dog is a loyal pet."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "LIRA",
+      "clue": "Turkish currency",
+      "explanation": "The lira is the currency of Turkey."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "LEMON",
+      "clue": "Sour fruit",
+      "explanation": "A lemon is a yellow citrus."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ITERATOR",
+      "clue": "Loop variable, in code",
+      "explanation": "An iterator steps through a collection."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "RENEGADE",
+      "clue": "Rebel or deserter",
+      "explanation": "A renegade betrays or abandons a cause."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "GAIT",
+      "clue": "Way of walking",
+      "explanation": "Your gait is the way you walk."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ODOMETER",
+      "clue": "Mileage counter",
+      "explanation": "An odometer records distance travelled."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "MASS",
+      "clue": "Weight, in physics",
+      "explanation": "Mass is the amount of matter in an object."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ONLY",
+      "clue": "Sole",
+      "explanation": "Only means alone."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "LIGAMENT",
+      "clue": "Joint tissue",
+      "explanation": "A ligament connects bones."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ENLIST",
+      "clue": "Join up",
+      "explanation": "To enlist is to sign up."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "IAMB",
+      "clue": "Da-DUM foot",
+      "explanation": "An iamb is a metrical foot."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SORE",
+      "clue": "Aching",
+      "explanation": "Sore means painful."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "SNAGS",
+      "clue": "Hitches",
+      "explanation": "Snags are problems."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SPED",
+      "clue": "Raced",
+      "explanation": "Sped is the past of speed."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "SAC",
+      "clue": "Pouch in a plant or animal",
+      "explanation": "A sac is a small bag-like part of a living thing."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "SHOP",
+      "clue": "Store",
+      "explanation": "A shop sells goods."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "AEROSOLS",
+      "clue": "Spray cans",
+      "explanation": "Aerosols release mist."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "CYCLONES",
+      "clue": "Storms",
+      "explanation": "Cyclones are rotating storms."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "MESS",
+      "clue": "Army dining hall",
+      "explanation": "A mess is an untidy state, or a military canteen."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "SEAPORTS",
+      "clue": "Harbours",
+      "explanation": "Seaports serve ships."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "TAP",
+      "clue": "Faucet",
+      "explanation": "A tap controls water flow; to tap is to knock lightly."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "HEY",
+      "clue": "\"Over here!\"",
+      "explanation": "Hey is used to get attention."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "BREED",
+      "clue": "Type of dog, such as a poodle",
+      "explanation": "A breed is a particular kind of animal."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "DYES",
+      "clue": "Colours fabric",
+      "explanation": "To dye is to change the colour of something by soaking it."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "ORC",
+      "clue": "Tolkien brute",
+      "explanation": "An orc is a monster in fantasy."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "STAY",
+      "clue": "Remain",
+      "explanation": "To stay is to not leave."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "POLAR",
+      "clue": "Arctic",
+      "explanation": "Polar relates to the poles."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ADEPT",
+      "clue": "Skilled",
+      "explanation": "Adept means expert."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "RASH",
+      "clue": "Hasty",
+      "explanation": "Rash means reckless."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "RAILS",
+      "clue": "Tracks",
+      "explanation": "Rails guide trains."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "SODA",
+      "clue": "Fizzy drink",
+      "explanation": "Soda is a carbonated drink."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "MOSAIC",
+      "clue": "Tile picture",
+      "explanation": "A mosaic is made of small pieces."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "MENU",
+      "clue": "Restaurant list",
+      "explanation": "A menu lists the dishes available."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "CLAN",
+      "clue": "Family group",
+      "explanation": "A clan is a kinship group."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "HONESTER",
+      "clue": "More truthful",
+      "explanation": "Honester means more honest."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "HEP",
+      "clue": "Hip, old-style",
+      "explanation": "Hep is old slang for fashionable."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "TAB",
+      "clue": "Bill at a bar",
+      "explanation": "A tab is a bill; also a small flap or a browser page."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "IDLE",
+      "clue": "Inactive",
+      "explanation": "Idle means not working or doing nothing."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ELEPHANT",
+      "clue": "Pachyderm",
+      "explanation": "An elephant has a trunk."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "LEAN",
+      "clue": "Thin",
+      "explanation": "Lean means slim; to lean is to tilt."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "PSST",
+      "clue": "\"Over here, quietly!\"",
+      "explanation": "Psst is used to get attention discreetly."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "BUS",
+      "clue": "Double-decker, for one",
+      "explanation": "A bus is a large road vehicle for passengers."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "SAND",
+      "clue": "Beach grains",
+      "explanation": "Sand covers beaches."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-06-easy",
+  "title": "Easy · Sunday 6 June 2027",
+  "date": "2027-06-06",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "AGO##",
+    "TOMBS",
+    "ONION",
+    "METRO",
+    "##SEW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"two days ago\"."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ATOM",
+      "clue": "Tiny particle",
+      "explanation": "An atom is a basic unit of matter."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GONE",
+      "clue": "Departed",
+      "explanation": "Gone means left."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "OMITS",
+      "clue": "Leaves out",
+      "explanation": "To omit is to skip."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "TOMBS",
+      "clue": "Crypts",
+      "explanation": "Tombs hold the dead."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "BORE",
+      "clue": "Drag",
+      "explanation": "A bore is dull; to bore is to drill."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SNOW",
+      "clue": "White flakes",
+      "explanation": "Snow falls in winter."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ONION",
+      "clue": "Tear-jerking veg",
+      "explanation": "An onion has layers."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "METRO",
+      "clue": "Underground railway",
+      "explanation": "A metro is a city rail system."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SEW",
+      "clue": "Stitch",
+      "explanation": "To sew is to join fabric with a needle and thread."
+    }
+  ]
+}

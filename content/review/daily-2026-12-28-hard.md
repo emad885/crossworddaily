@@ -3,87 +3,87 @@
 `daily-2026-12-28-hard` · HARD · 13×13
 
 ```
-C A R █ █ T R O D █ W E E
-H U E █ P H O N E █ E L K
-A D S █ L O W E R C A S E
-P I T E O U S █ I R K E D
-L E A K Y █ █ O V A █ █ █
-A N T E █ █ P I E B A L D
-I C E █ █ E E L █ █ P I E
-N E S T I N G █ █ B O S S
-█ █ █ O D D █ █ H A S T E
-F R A M E █ P O I N T E R
-R E L E A S I N G █ A N T
-E A T █ L E E C H █ T E E
-E M O █ S E R E █ █ E R R
+S C R A P █ █ S P E A R █
+E L A T E S █ H E A V E S
+P E S E T A █ E R R A T A
+T A P █ █ I T E M █ T I N
+A N Y █ U N I T █ █ A R E
+█ █ █ A N T E █ F A R E S
+A W A I T █ █ █ A S S E T
+M E T R O █ E A C H █ █ █
+O A T █ █ R A R E █ S A T
+E R R █ G E T S █ █ I R E
+B E A T E N █ O T H E R S
+A R C A N E █ N O U G A T
+█ S T R E W █ █ O B E Y S
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | CAR | Vehicle with four wheels | A car is a road vehicle. |
-| 4 | TROD | Stepped | Trod is the past of tread. |
-| 8 | WEE | Tiny, in Scotland | Wee means small. |
-| 11 | HUE | Shade of colour | A hue is a colour or tint. |
-| 12 | PHONE | Ring | To phone is to call. |
-| 13 | ELK | Large deer | The elk is a big deer. |
-| 14 | ADS | Commercials | Ads are advertisements. |
-| 15 | LOWERCASE | Not capitals | Lowercase letters are small letters. |
-| 17 | PITEOUS | Pitiful | Piteous means deserving pity. |
-| 19 | IRKED | Peeved | Irked means annoyed. |
-| 20 | LEAKY | Like a dripping tap | Leaky means letting liquid escape. |
-| 21 | OVA | Eggs, scientifically | Ova is the plural of ovum, an egg cell. |
-| 22 | ANTE | Poker stake | An ante is the bet each player puts in before a hand is dealt. |
-| 23 | PIEBALD | Patchy-coated, as a horse | Piebald means black and white patches. |
-| 27 | ICE | Frozen water | Ice is water that has frozen solid. |
-| 28 | EEL | Slippery fish | An eel is a long, snake-like fish. |
-| 29 | PIE | Shepherd's ___ | A pie has a pastry crust. |
-| 30 | NESTING | Like Russian dolls | Nesting means fitting inside one another. |
-| 33 | BOSS | Gaffer | A boss is in charge. |
-| 34 | ODD | Strange, or like 3 or 5 | Odd means peculiar; odd numbers can't be halved evenly. |
-| 35 | HASTE | Speed that makes waste? | Haste is hurry. |
-| 36 | FRAME | Set up, in a crime story | To frame is to make someone look guilty; a frame surrounds a picture. |
-| 39 | POINTER | Hint | A pointer is a tip, or a dog breed. |
-| 41 | RELEASING | Letting go | Releasing means freeing. |
-| 43 | ANT | Picnic pest | Ants are small insects that often find picnics. |
-| 44 | EAT | Have a meal | To eat is to consume food. |
-| 45 | LEECH | Bloodsucker | A leech is a parasitic worm. |
-| 46 | TEE | Golf ball holder | A tee holds a golf ball for the first shot. |
-| 47 | EMO | Angsty music genre | Emo is an emotional style of rock. |
-| 48 | SERE | Withered | Sere means dry. |
-| 49 | ERR | Make a mistake | "To err is human": to err means to be wrong. |
+| 1 | SCRAP | Fight | A scrap is a fight, or a fragment. |
+| 6 | SPEAR | Lance | A spear is a pointed weapon. |
+| 11 | ELATES | Delights | To elate is to make very happy. |
+| 13 | HEAVES | Hauls | To heave is to lift with effort. |
+| 15 | PESETA | Old Spanish currency | The peseta was Spain's money. |
+| 16 | ERRATA | List of corrections | Errata is a list of errors in a printed book. |
+| 17 | TAP | Faucet | A tap controls water flow; to tap is to knock lightly. |
+| 18 | ITEM | Article | An item is a single thing. |
+| 20 | TIN | Can | Tin is a metal and a food container. |
+| 21 | ANY | Whichever | Any means one or some, no matter which. |
+| 22 | UNIT | Module | A unit is a single thing or measure. |
+| 23 | ARE | Exist | 'We are' means 'we exist'; ARE is a form of 'to be'. |
+| 24 | ANTE | Poker stake | An ante is the bet each player puts in before a hand is dealt. |
+| 25 | FARES | Gets on | To fare is to manage; fares are ticket prices. |
+| 27 | AWAIT | Wait for | To await is to wait for something. |
+| 30 | ASSET | Valuable resource | An asset is something useful or valuable. |
+| 31 | METRO | Underground railway | A metro is a city rail system. |
+| 32 | EACH | Every | Each means every one. |
+| 34 | OAT | Porridge grain | Oats are used for porridge. |
+| 35 | RARE | Uncommon | Rare means unusual; rare steak is lightly cooked. |
+| 36 | SAT | Took a seat | SAT is the past tense of 'sit'. |
+| 39 | ERR | Make a mistake | "To err is human": to err means to be wrong. |
+| 40 | GETS | Understands | To get is to obtain or understand. |
+| 41 | IRE | Anger | Ire is wrath. |
+| 42 | BEATEN | Defeated | Beaten means lost, or whisked. |
+| 44 | OTHERS | The rest | Others means the remaining ones. |
+| 47 | ARCANE | Obscure | Arcane means mysterious. |
+| 48 | NOUGAT | Chewy sweet | Nougat has nuts and honey. |
+| 49 | STREW | Scatter | To strew is to scatter things untidily. |
+| 50 | OBEYS | Follows orders | To obey is to comply. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | CHAPLAIN | Clergy in the army | A chaplain serves an institution. |
-| 2 | AUDIENCE | House, in theatre terms | The audience is the people watching. |
-| 3 | RESTATES | Puts another way | Restates means says again. |
-| 4 | THOU | You, archaically | Thou is old-fashioned for you. |
-| 5 | ROWS | Spats | Rows are arguments, or lines. |
-| 6 | ONE | Single unit | One is the first number. |
-| 7 | DERIVE | Get from a source | To derive is to obtain from something else. |
-| 8 | WEAK | Feeble | Weak means lacking strength. |
-| 9 | ELSE | Otherwise | Else means in addition or instead. |
-| 10 | EKED | Scraped (out) | To eke out is to make last. |
-| 12 | PLOY | Gambit | A ploy is a tactic. |
-| 16 | CRAB | Sidestepping crustacean | Crabs walk sideways. |
-| 18 | EKE | Make (out) a living, barely | To eke out a living is to just about get by. |
-| 21 | OIL | Olive product | Oil is pressed from olives and seeds. |
-| 23 | PEG | Clothes-line clip | A peg holds washing on a line. |
-| 24 | APOSTATE | One who abandons a faith | An apostate renounces their beliefs. |
-| 25 | LISTENER | Radio audience member | A listener hears. |
-| 26 | DESERTER | AWOL soldier | A deserter abandons their post. |
-| 28 | END | Finish | The end of something is where it finishes. |
-| 31 | TOME | Big book | A tome is a large, heavy book. |
-| 32 | IDEALS | Lofty principles | Ideals are standards of perfection. |
-| 33 | BAN | Forbid | To ban is to officially prohibit. |
-| 35 | HIGH | Lofty | High means tall or elevated. |
-| 36 | FREE | On the house | Free means without charge. |
-| 37 | REAM | Paper quantity | A ream is 500 sheets. |
-| 38 | ALTO | Low female singing voice | An alto sings the lower part for women's voices. |
-| 39 | PIER | Seaside jetty | A pier juts out to sea. |
-| 40 | ONCE | Formerly | Once means at one time. |
-| 42 | SEE | Look at | To see is to notice with your eyes. |
+| 1 | SEPTA | Dividing walls in the body | Septa is the plural of septum, like the nasal septum. |
+| 2 | CLEAN | Spotless | Clean means free of dirt. |
+| 3 | RASPY | Hoarse | Raspy means grating. |
+| 4 | ATE | Had dinner | ATE is the past tense of 'eat'. |
+| 5 | PET | Hamster or goldfish | A pet is an animal kept for company. |
+| 6 | SHEET | Bed linen | A sheet covers a bed. |
+| 7 | PERM | Curly hairdo | A perm is a permanent wave. |
+| 8 | EAR | Hearing organ | You hear with your ears. |
+| 9 | AVATARS | Online personas | Avatars represent users. |
+| 10 | RETIREE | Pensioner | A retiree has stopped work. |
+| 12 | SAINT | Holy person | A saint is a very good or holy person. |
+| 14 | SANEST | Most rational | Sanest means most sensible. |
+| 19 | TIE | Draw | A tie is a draw, or a neckpiece. |
+| 22 | UNTO | "Do ___ others..." | Unto is an old word for "to". |
+| 24 | AIR | What we breathe | Air is the mixture of gases around the Earth. |
+| 25 | FACE | Confront | To face is to meet head-on. |
+| 26 | ASH | Grey remains of a fire | Ash is the powder left after something burns. |
+| 27 | AMOEBA | Shape-shifting single cell | An amoeba is a single-celled organism that changes shape as it moves. |
+| 28 | WEARERS | Users of clothes | Wearers wear things. |
+| 29 | ATTRACT | Draw | To attract is to pull in. |
+| 32 | EAT | Have a meal | To eat is to consume food. |
+| 33 | ARSON | Crime involving deliberate fire | Arson is the crime of setting fire to property on purpose. |
+| 35 | RENEW | Extend, like a library book | To renew is to extend or make new again. |
+| 36 | SIEGE | Blockade | A siege surrounds a place. |
+| 37 | ARRAY | Impressive range or display | An array is an ordered arrangement or a wide selection. |
+| 38 | TESTS | Exams | Tests are assessments. |
+| 40 | GENE | Unit of heredity | Genes are passed from parents to children and shape traits. |
+| 43 | TAR | Sticky black road material | Tar is a thick, black, sticky substance used to surface roads. |
+| 45 | TOO | Also | Too means as well, or excessively. |
+| 46 | HUB | Centre of a wheel | A hub is a central point. |

@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-07-medium",
+  "title": "Medium · Wednesday 7 April 2027",
+  "date": "2027-04-07",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "AIR#CHOW#",
+    "GLAMOURED",
+    "ELSEWHERE",
+    "##PEA#SEW",
+    "###TRY###",
+    "UGH#DEN##",
+    "PLATITUDE",
+    "SOLICITOR",
+    "#BONE#SEA"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RASP",
+      "clue": "Grate",
+      "explanation": "To rasp is to scrape."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "CHOW",
+      "clue": "Grub",
+      "explanation": "Chow is food."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "COWARDICE",
+      "clue": "Lack of courage",
+      "explanation": "Cowardice is timidity."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HUH",
+      "clue": "\"Pardon?\"",
+      "explanation": "Huh expresses confusion or surprise."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ORES",
+      "clue": "Mined rocks",
+      "explanation": "Ores contain metals."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "WERE",
+      "clue": "\"If I ___ you...\"",
+      "explanation": "Were is a past form of \"to be\"."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "GLAMOURED",
+      "clue": "Enchanted",
+      "explanation": "Glamoured means bewitched."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "MEET",
+      "clue": "Get together",
+      "explanation": "To meet is to come together."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "DEW",
+      "clue": "Morning moisture on grass",
+      "explanation": "Dew is water droplets that form on cool surfaces overnight."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ELSEWHERE",
+      "clue": "Somewhere else",
+      "explanation": "Elsewhere means in another place."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "SEW",
+      "clue": "Stitch",
+      "explanation": "To sew is to join fabric with a needle and thread."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "YETI",
+      "clue": "Abominable Snowman",
+      "explanation": "The yeti is a legendary creature of the Himalayas."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "UGH",
+      "clue": "Expression of disgust",
+      "explanation": "Ugh! shows distaste."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "UPS",
+      "clue": "Highs",
+      "explanation": "Ups and downs are good times and bad times."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "GLOB",
+      "clue": "Dollop",
+      "explanation": "A glob is a lump."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "HALO",
+      "clue": "Angel's ring",
+      "explanation": "A halo is a circle of light over a head."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "NUTS",
+      "clue": "Crazy",
+      "explanation": "Nuts means mad; also kernels."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "PLATITUDE",
+      "clue": "Cliché",
+      "explanation": "A platitude is a trite remark."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "TIN",
+      "clue": "Can",
+      "explanation": "Tin is a metal and a food container."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "SOLICITOR",
+      "clue": "Lawyer",
+      "explanation": "A solicitor gives legal advice."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "BONE",
+      "clue": "Skeleton part",
+      "explanation": "A bone is hard tissue."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    }
+  ]
+}

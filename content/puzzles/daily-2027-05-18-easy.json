@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-18-easy",
+  "title": "Easy · Tuesday 18 May 2027",
+  "date": "2027-05-18",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "LIDS#",
+    "OMIT#",
+    "TACIT",
+    "#GENE",
+    "#EDGE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "LIDS",
+      "clue": "Covers",
+      "explanation": "Lids close containers."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "LOT",
+      "clue": "Plenty",
+      "explanation": "A lot is a large amount."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IMAGE",
+      "clue": "Picture",
+      "explanation": "An image is a picture or likeness."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DICED",
+      "clue": "Chopped into cubes",
+      "explanation": "Diced means cubed."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "STING",
+      "clue": "Wasp's weapon",
+      "explanation": "A sting is a sharp pain."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "OMIT",
+      "clue": "Leave out",
+      "explanation": "To omit is to leave something out."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "TACIT",
+      "clue": "Unspoken",
+      "explanation": "Tacit means implied."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "GENE",
+      "clue": "Unit of heredity",
+      "explanation": "Genes are passed from parents to children and shape traits."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    }
+  ]
+}

@@ -6,38 +6,38 @@
   "difficulty": "EASY",
   "author": "Crossword Daily",
   "grid": [
-    "#AREA",
-    "#BEAR",
+    "#DATA",
+    "#EMIR",
     "ALARM",
-    "HELL#",
-    "ARMY#"
+    "DAZE#",
+    "DYED#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "AREA",
+      "answer": "DATA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ABLER",
+      "answer": "DELAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "REALM",
+      "answer": "AMAZE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "EARLY",
+      "answer": "TIRED",
       "clue": "",
       "explanation": ""
     },
@@ -51,7 +51,7 @@
     {
       "number": 5,
       "direction": "ACROSS",
-      "answer": "BEAR",
+      "answer": "EMIR",
       "clue": "",
       "explanation": ""
     },
@@ -65,21 +65,21 @@
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "AHA",
+      "answer": "ADD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "HELL",
+      "answer": "DAZE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "ARMY",
+      "answer": "DYED",
       "clue": "",
       "explanation": ""
     }

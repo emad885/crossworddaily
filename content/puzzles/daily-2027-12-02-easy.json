@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-02-easy",
+  "title": "Easy · Thursday 2 December 2027",
+  "date": "2027-12-02",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ATE##",
+    "DEMOS",
+    "DRANK",
+    "SMITE",
+    "##LOW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had a meal",
+      "explanation": "Ate is the past tense of eat."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ADDS",
+      "clue": "Totals",
+      "explanation": "To add is to sum."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TERM",
+      "clue": "School period",
+      "explanation": "A term is part of the school year."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EMAIL",
+      "clue": "Inbox message",
+      "explanation": "An email is an electronic message."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DEMOS",
+      "clue": "Trial versions",
+      "explanation": "Demos show how something works."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ONTO",
+      "clue": "Up and on top of",
+      "explanation": "Onto means moving to a position on something."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SKEW",
+      "clue": "Distort",
+      "explanation": "To skew is to make uneven or misleading."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DRANK",
+      "clue": "Sipped",
+      "explanation": "Drank is the past of drink."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SMITE",
+      "clue": "Strike hard",
+      "explanation": "To smite is to hit hard."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "LOW",
+      "clue": "Moo",
+      "explanation": "Low means not high; also a cow's sound."
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-30-hard",
+  "title": "Hard · Wednesday 30 June 2027",
+  "date": "2027-06-30",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ADD#OFF##STOW",
+    "IRE#BRIM#LOVE",
+    "DAM#SABOTAGED",
+    "#WOMEN#POWER#",
+    "###ESCHEW#TWO",
+    "ATLAS#ADS#HOW",
+    "WHEN#HIS#MERE",
+    "ART#FAR#PERKS",
+    "YET#ASYLUM###",
+    "#AEGIS#AROSE#",
+    "STROLLERS#ADO",
+    "HEED#EAVE#GIN",
+    "ENDS##TAD#ATE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AID",
+      "clue": "Relief",
+      "explanation": "Aid is help, especially for people in need."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DRAW",
+      "clue": "Tie, or sketch",
+      "explanation": "A draw is a tied game; to draw is to sketch."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DEMO",
+      "clue": "Trial version of a song or game",
+      "explanation": "A demo is a demonstration recording or sample."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "OFF",
+      "clue": "Not on",
+      "explanation": "Off means not switched on."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "OBSESS",
+      "clue": "Fixate",
+      "explanation": "To obsess is to preoccupy."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "FRANC",
+      "clue": "Old French money",
+      "explanation": "The franc was France's currency."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "FIB",
+      "clue": "White lie",
+      "explanation": "A fib is a small lie."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "STOW",
+      "clue": "Pack away",
+      "explanation": "To stow is to put away."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SLAW",
+      "clue": "Cabbage salad",
+      "explanation": "Slaw is coleslaw."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "TOGETHER",
+      "clue": "Jointly",
+      "explanation": "Together means with each other."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "OVERWORK",
+      "clue": "Strain",
+      "explanation": "Overwork is excessive work."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "WED",
+      "clue": "Tie the knot",
+      "explanation": "To wed is to marry."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "BRIM",
+      "clue": "Hat edge",
+      "explanation": "A brim is a rim."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "MOPEDS",
+      "clue": "Scooters",
+      "explanation": "Mopeds are small motorbikes."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "LOVE",
+      "clue": "Zero, in tennis",
+      "explanation": "Love is nil in tennis."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "DAM",
+      "clue": "Beaver's barrier",
+      "explanation": "A dam holds back water."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "SABOTAGED",
+      "clue": "Undermined",
+      "explanation": "Sabotaged means deliberately damaged."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "TOWS",
+      "clue": "Pulls along",
+      "explanation": "To tow is to drag."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "WOMEN",
+      "clue": "Ladies",
+      "explanation": "Women are adult females."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "MEAN",
+      "clue": "Stingy",
+      "explanation": "Mean means miserly, or average."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "POWER",
+      "clue": "Strength",
+      "explanation": "Power is force."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ESCHEW",
+      "clue": "Avoid",
+      "explanation": "To eschew is to shun."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "HAIRY",
+      "clue": "Furry",
+      "explanation": "Hairy means covered in hair."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "TWO",
+      "clue": "Pair",
+      "explanation": "Two is one plus one."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "OWES",
+      "clue": "Is in debt",
+      "explanation": "To owe is to be obliged to pay."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ATLAS",
+      "clue": "Book of maps",
+      "explanation": "An atlas is a collection of maps."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "AWAY",
+      "clue": "Not at home",
+      "explanation": "Away means absent, or at the opponent's ground."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "THREATEN",
+      "clue": "Menace",
+      "explanation": "To threaten is to intimidate."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "LETTERED",
+      "clue": "Educated",
+      "explanation": "Lettered means literate."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "HOW",
+      "clue": "In what way?",
+      "explanation": "How asks about the method."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "WHEN",
+      "clue": "At what time?",
+      "explanation": "When asks about time."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His is a possessive."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "HASSLE",
+      "clue": "Bother",
+      "explanation": "A hassle is annoying trouble."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "MERE",
+      "clue": "Only",
+      "explanation": "Mere means nothing more than."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "MEMO",
+      "clue": "Office note",
+      "explanation": "A memo is a short written message at work."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "FAR",
+      "clue": "Distant",
+      "explanation": "Far means a long way away."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "FAIL",
+      "clue": "Flunk",
+      "explanation": "To flunk a test is to fail it."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "PERKS",
+      "clue": "Benefits",
+      "explanation": "Perks are fringe benefits."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "PURSED",
+      "clue": "Puckered",
+      "explanation": "Pursed means drawn together."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ASYLUM",
+      "clue": "Refuge",
+      "explanation": "Asylum is protection."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "LARVA",
+      "clue": "Caterpillar, for one",
+      "explanation": "A larva is the young form of an insect, like a caterpillar."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "AEGIS",
+      "clue": "Protection",
+      "explanation": "Under the aegis of means with the backing of."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "GODS",
+      "clue": "Theatre's upper gallery",
+      "explanation": "The gods are the highest seats."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "AROSE",
+      "clue": "Got out of bed",
+      "explanation": "Arose is the past tense of arise."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "SAGA",
+      "clue": "Long story",
+      "explanation": "A saga is a long tale of heroic deeds."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "EDIT",
+      "clue": "Cut, perhaps",
+      "explanation": "To edit is to revise."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "STROLLERS",
+      "clue": "Pushchairs",
+      "explanation": "Strollers carry babies; also walkers."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "HEED",
+      "clue": "Pay attention to",
+      "explanation": "To heed advice is to follow it."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "EAVE",
+      "clue": "Overhanging roof edge",
+      "explanation": "An eave is the edge of a roof that sticks out."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "GIN",
+      "clue": "Juniper spirit",
+      "explanation": "Gin is a spirit flavoured with juniper berries."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ENDS",
+      "clue": "Finishes",
+      "explanation": "The end is the final part."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "TAD",
+      "clue": "Small amount",
+      "explanation": "A tad means a little bit."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-13-easy",
+  "title": "Easy · Monday 13 December 2027",
+  "date": "2027-12-13",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ATE#",
+    "ALONE",
+    "POKEY",
+    "THEME",
+    "#ANY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had a meal",
+      "explanation": "Ate is the past tense of eat."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALOHA",
+      "clue": "Hawaiian hello",
+      "explanation": "Aloha means hello and goodbye."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TOKEN",
+      "clue": "Symbol",
+      "explanation": "A token is a sign, or a voucher."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ENEMY",
+      "clue": "Foe",
+      "explanation": "An enemy opposes you."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ALONE",
+      "clue": "On your own",
+      "explanation": "Alone means without anyone else."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Window to the soul",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "POKEY",
+      "clue": "Jail, slangily",
+      "explanation": "The pokey is prison."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "THEME",
+      "clue": "Subject",
+      "explanation": "A theme is a topic."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some."
+    }
+  ]
+}

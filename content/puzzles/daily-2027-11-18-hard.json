@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-18-hard",
+  "title": "Hard · Thursday 18 November 2027",
+  "date": "2027-11-18",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "##GALA#BRAYED",
+    "PIECES#EERIER",
+    "INSTEP#SIMPLY",
+    "NIT###SON####",
+    "STAY#AIMS#AWE",
+    "#ITALIC#ENTER",
+    "HAIRED#GRATER",
+    "ATONE#HATRED#",
+    "YEN#CHIP#KNIT",
+    "####HOT###TEA",
+    "MIDAIR#ARTIST",
+    "ACORNS#SHOOTS",
+    "RENEGE#HORN##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "GALA",
+      "clue": "Festive event",
+      "explanation": "A gala is a celebration."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "GESTATION",
+      "clue": "Pregnancy period",
+      "explanation": "Gestation is development before birth."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ASP",
+      "clue": "Cleopatra's undoing",
+      "explanation": "An asp is a venomous snake; legend says one killed Cleopatra."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "BRAYED",
+      "clue": "Hee-hawed",
+      "explanation": "Brayed means made a donkey sound."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "BESOM",
+      "clue": "Twig broom",
+      "explanation": "A besom is a broom made of twigs."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "REINSERT",
+      "clue": "Put back",
+      "explanation": "To reinsert is to insert again."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ARM",
+      "clue": "Branch of a company",
+      "explanation": "An arm is a limb or a division of an organisation."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "YIP",
+      "clue": "Small bark",
+      "explanation": "A yip is a high-pitched bark."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "PIECES",
+      "clue": "Chessmen",
+      "explanation": "Pieces are parts, or game counters."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "PINS",
+      "clue": "Skittles",
+      "explanation": "Pins are struck in bowling."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "INITIATE",
+      "clue": "Begin",
+      "explanation": "To initiate is to start."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "EERIER",
+      "clue": "More uncanny",
+      "explanation": "Eerier means stranger and spookier."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "INSTEP",
+      "clue": "Arch of the foot",
+      "explanation": "The instep is the top of the foot."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "SIMPLY",
+      "clue": "Just",
+      "explanation": "Simply means merely."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "NIT",
+      "clue": "Louse egg",
+      "explanation": "A nit is the egg of a louse."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "SON",
+      "clue": "Male child",
+      "explanation": "A son is someone's male child."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "SIC",
+      "clue": "Thus, in a quote",
+      "explanation": "Sic marks an error copied exactly."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "STAY",
+      "clue": "Remain",
+      "explanation": "To stay is to not leave."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "YARN",
+      "clue": "Tall tale",
+      "explanation": "A yarn is a story or thread."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "AIMS",
+      "clue": "Points, as a camera",
+      "explanation": "To aim is to direct at a target."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "AID",
+      "clue": "Relief",
+      "explanation": "Aid is help, especially for people in need."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "AWE",
+      "clue": "Wonder mixed with respect",
+      "explanation": "Awe is a feeling of amazement."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ATTENTION",
+      "clue": "Focus",
+      "explanation": "Attention is the act of concentrating on something."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "WEEDIEST",
+      "clue": "Scrawniest",
+      "explanation": "Weediest means weakest."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ITALIC",
+      "clue": "Slanted type",
+      "explanation": "Italic text slopes."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "LEECHING",
+      "clue": "Sponging",
+      "explanation": "Leeching means freeloading."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ENTER",
+      "clue": "Go in",
+      "explanation": "To enter is to come or go into a place."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "NARK",
+      "clue": "Police informer, in British slang",
+      "explanation": "A nark is an informer."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "HAIRED",
+      "clue": "Furry",
+      "explanation": "Haired means having hair."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "HAY",
+      "clue": "Dried grass for horses",
+      "explanation": "Hay is cut and dried grass used as animal feed."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "GRATER",
+      "clue": "Cheese shredder",
+      "explanation": "A grater shreds."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ATONE",
+      "clue": "Make up for a wrong",
+      "explanation": "To atone is to make amends for something you did wrong."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "HATRED",
+      "clue": "Loathing",
+      "explanation": "Hatred is intense dislike."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "HIT",
+      "clue": "Chart-topper",
+      "explanation": "A hit is a successful song, film or show."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "YEN",
+      "clue": "Japanese currency",
+      "explanation": "The yen is Japan's currency; a yen is also a longing."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "CHIP",
+      "clue": "Fry",
+      "explanation": "A chip is a fried potato, or a microchip."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "HORSE",
+      "clue": "Jockey's mount",
+      "explanation": "A horse is ridden in races."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "KNIT",
+      "clue": "Make a scarf with needles",
+      "explanation": "To knit is to make fabric by looping yarn with needles."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "TATS",
+      "clue": "Tattoos, informally",
+      "explanation": "Tats is slang for tattoos."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "HOT",
+      "clue": "Stolen, slangily",
+      "explanation": "Hot means very warm, or stolen."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "MIDAIR",
+      "clue": "Aloft",
+      "explanation": "Midair means up in the air."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "MAR",
+      "clue": "Spoil",
+      "explanation": "To mar is to damage."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "DON",
+      "clue": "Put on, as clothes",
+      "explanation": "To don is to put on."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ARTIST",
+      "clue": "Painter, perhaps",
+      "explanation": "An artist creates art."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "RHO",
+      "clue": "Greek letter after pi",
+      "explanation": "Rho is the 17th letter of the Greek alphabet."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "TOR",
+      "clue": "Rocky hilltop",
+      "explanation": "A tor is a rocky peak, especially on Dartmoor."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ACORNS",
+      "clue": "Oak nuts",
+      "explanation": "Acorns are oak seeds."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "SHOOTS",
+      "clue": "Sprouts",
+      "explanation": "Shoots are new growth."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "RENEGE",
+      "clue": "Go back on one's word",
+      "explanation": "To renege is to break a promise."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "HORN",
+      "clue": "Hooter",
+      "explanation": "A horn sounds; also on a bull."
+    }
+  ]
+}

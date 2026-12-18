@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-04-easy",
+  "title": "Easy · Saturday 4 September 2027",
+  "date": "2027-09-04",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ADDS#",
+    "TEEN#",
+    "ENVOY",
+    "#TIRE",
+    "#SLEW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ADDS",
+      "clue": "Totals",
+      "explanation": "To add is to sum."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had a meal",
+      "explanation": "Ate is the past tense of eat."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DENTS",
+      "clue": "Dings",
+      "explanation": "Dents are hollows from knocks."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DEVIL",
+      "clue": "Imp",
+      "explanation": "A devil is a demon."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SNORE",
+      "clue": "Sleeper's noise",
+      "explanation": "A snore is a loud breath."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "TEEN",
+      "clue": "Adolescent",
+      "explanation": "A teen is 13 to 19."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ENVOY",
+      "clue": "Diplomatic messenger",
+      "explanation": "An envoy is someone sent to represent a government."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "YEW",
+      "clue": "Evergreen tree",
+      "explanation": "A yew is a dark evergreen."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TIRE",
+      "clue": "Wheel cover, in the US",
+      "explanation": "A tire (tyre) is on a wheel; to tire is to weary."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SLEW",
+      "clue": "Large number",
+      "explanation": "A slew is a lot."
+    }
+  ]
+}

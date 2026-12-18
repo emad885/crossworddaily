@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-18-hard",
+  "title": "Hard · Sunday 18 April 2027",
+  "date": "2027-04-18",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ASIDE##BOLTS#",
+    "INNER##IDIOMS",
+    "DIVER#SKEPTIC",
+    "#PAD#THIS#ETA",
+    "BID#THAN#AMEN",
+    "ONE#REMIND###",
+    "AGREE###EDITS",
+    "###YELLOW#LEI",
+    "ACME#OILS#LAX",
+    "BAA#KIND#YEP#",
+    "ENTENTE#LOGOS",
+    "DECREE##AGATE",
+    "#SHEER##BALSA"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ASIDE",
+      "clue": "Remark to the audience",
+      "explanation": "An aside is a comment not meant for everyone."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AID",
+      "clue": "Relief",
+      "explanation": "Aid is help, especially for people in need."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "SNIPING",
+      "clue": "Carping",
+      "explanation": "Sniping means criticising."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "INVADER",
+      "clue": "Space ___ (arcade foe)",
+      "explanation": "An invader enters by force; Space Invaders is an arcade game."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DEED",
+      "clue": "Feat",
+      "explanation": "A deed is an act, or a legal document."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "BOLTS",
+      "clue": "Dashes",
+      "explanation": "To bolt is to run off; bolts are fasteners."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "BIKINI",
+      "clue": "Two-piece swimsuit",
+      "explanation": "A bikini is beachwear."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ODES",
+      "clue": "Keats works",
+      "explanation": "Odes are lyrical poems."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "LIP",
+      "clue": "Cheek",
+      "explanation": "Lip means insolence; also part of the mouth."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "TOTEM",
+      "clue": "Carved pole symbol",
+      "explanation": "A totem is a sacred emblem."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SMITE",
+      "clue": "Strike hard",
+      "explanation": "To smite is to hit hard."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "INNER",
+      "clue": "Interior",
+      "explanation": "Inner means inside."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "IDIOMS",
+      "clue": "Expressions like \"raining cats and dogs\"",
+      "explanation": "Idioms are phrases with non-literal meanings."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "SCAN",
+      "clue": "Look over quickly",
+      "explanation": "To scan is to glance through, or to make a digital image."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "DIVER",
+      "clue": "Swimmer with an oxygen tank",
+      "explanation": "A diver works or explores underwater."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "SKEPTIC",
+      "clue": "Doubter",
+      "explanation": "A skeptic questions."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "SHAM",
+      "clue": "Fake",
+      "explanation": "A sham is a pretence."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "PAD",
+      "clue": "Notebook",
+      "explanation": "A pad is a block of paper; also a cushion or a home."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "THIS",
+      "clue": "The one here",
+      "explanation": "This refers to something close."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "BID",
+      "clue": "Offer at an auction",
+      "explanation": "A bid is an offer of a price."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "BOA",
+      "clue": "Feathery scarf, or a big snake",
+      "explanation": "A boa is a large constricting snake, or a fluffy scarf."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "THAN",
+      "clue": "Comparison word",
+      "explanation": "Than is used in comparisons."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TREE",
+      "clue": "Family diagram",
+      "explanation": "A tree is a woody plant; also a family tree."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "AMEN",
+      "clue": "Final word of a prayer",
+      "explanation": "Amen means \"so be it\"."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "REMIND",
+      "clue": "Prompt",
+      "explanation": "To remind is to jog memory."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "NEWS",
+      "clue": "Headlines",
+      "explanation": "News is new information."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "AGREE",
+      "clue": "Say yes to",
+      "explanation": "To agree is to share an opinion."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "EDITS",
+      "clue": "Revises",
+      "explanation": "To edit is to correct and improve text."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ILLEGAL",
+      "clue": "Unlawful",
+      "explanation": "Illegal means against the law."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "TEAPOTS",
+      "clue": "Brewing vessels",
+      "explanation": "Teapots make tea."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "SIX",
+      "clue": "Half a dozen",
+      "explanation": "Six is 6."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "YELLOW",
+      "clue": "Cowardly, colour-wise",
+      "explanation": "Yellow is a colour; also slang for cowardly."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "LOITER",
+      "clue": "Linger",
+      "explanation": "To loiter is to hang about."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "LINE",
+      "clue": "Queue",
+      "explanation": "A line is a queue, or a row."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "LEI",
+      "clue": "Hawaiian garland",
+      "explanation": "A lei is a flower necklace."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ACME",
+      "clue": "Peak",
+      "explanation": "The acme is the highest point."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "ABED",
+      "clue": "In bed",
+      "explanation": "Abed means in bed."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "CANES",
+      "clue": "Walking sticks",
+      "explanation": "Canes help people walk."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "MATCH",
+      "clue": "Game",
+      "explanation": "A match is a contest, or a light."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "OILS",
+      "clue": "Painter's medium",
+      "explanation": "Oils are oil paints; also cooking oils."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "LAX",
+      "clue": "Slack",
+      "explanation": "Lax means careless."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "BAA",
+      "clue": "Sheep's call",
+      "explanation": "Baa is the sound a sheep makes."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "KIND",
+      "clue": "Caring",
+      "explanation": "Kind means considerate."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "KNEE",
+      "clue": "Patella's place",
+      "explanation": "The kneecap is the patella."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "YEP",
+      "clue": "Informal yes",
+      "explanation": "Yep is casual for yes."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "YOGA",
+      "clue": "Stretching practice",
+      "explanation": "Yoga is exercise with poses and breathing."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "ENTENTE",
+      "clue": "Friendly understanding between nations",
+      "explanation": "An entente is an informal alliance."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "LOGOS",
+      "clue": "Emblems",
+      "explanation": "Logos are brand symbols."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "LAB",
+      "clue": "Experiment room",
+      "explanation": "A lab is a laboratory."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "DECREE",
+      "clue": "Edict",
+      "explanation": "A decree is an order."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "AGATE",
+      "clue": "Banded stone",
+      "explanation": "Agate is a striped gemstone."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "SHEER",
+      "clue": "Steep",
+      "explanation": "Sheer means vertical, or utter."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "BALSA",
+      "clue": "Model-maker's wood",
+      "explanation": "Balsa is light wood."
+    }
+  ]
+}

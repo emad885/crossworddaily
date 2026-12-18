@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-13-hard",
+  "title": "Hard · Monday 13 September 2027",
+  "date": "2027-09-13",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "DEADEN##DALE#",
+    "ALLEGE#EATEN#",
+    "YELLOW#PEEVED",
+    "#COLS#AIM#EMO",
+    "STY##DISOBEYS",
+    "PEEP#IRONY###",
+    "ADDS#MID#THAW",
+    "###SWINE#EACH",
+    "WRITINGS##BOY",
+    "HEN#SIS#PAIN#",
+    "ONUSES#LACTIC",
+    "#TRASH#ERRATA",
+    "#SECT##TEETER"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DEADEN",
+      "clue": "Numb",
+      "explanation": "To deaden is to dull."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DAY",
+      "clue": "Twenty-four hours",
+      "explanation": "A day is 24 hours."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ELECTED",
+      "clue": "Voted in",
+      "explanation": "Elected means chosen."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ALLOYED",
+      "clue": "Blended, as metals",
+      "explanation": "Alloyed means mixed."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DELL",
+      "clue": "Small wooded valley",
+      "explanation": "A dell is a small hollow with trees."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "EGOS",
+      "clue": "Self-images",
+      "explanation": "Egos are senses of self."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DALE",
+      "clue": "Yorkshire valley",
+      "explanation": "A dale is a valley, especially in northern England."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DAEMON",
+      "clue": "Spirit",
+      "explanation": "A daemon is a guiding spirit."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "LEVEE",
+      "clue": "Riverbank wall against floods",
+      "explanation": "A levee is an embankment that stops a river overflowing."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ENEMY",
+      "clue": "Foe",
+      "explanation": "An enemy is someone who opposes you."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ALLEGE",
+      "clue": "Claim without proof",
+      "explanation": "To allege is to assert without evidence."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "EATEN",
+      "clue": "Consumed",
+      "explanation": "Eaten is the past participle of eat."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "EPISODES",
+      "clue": "Instalments",
+      "explanation": "Episodes are parts of a series."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "YELLOW",
+      "clue": "Cowardly, colour-wise",
+      "explanation": "Yellow is a colour; also slang for cowardly."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "PEEVED",
+      "clue": "Annoyed",
+      "explanation": "Peeved means irked."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "DOS",
+      "clue": "Parties",
+      "explanation": "Dos are parties or celebrations."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "COLS",
+      "clue": "Mountain passes",
+      "explanation": "Cols are gaps between peaks."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "AIRINGS",
+      "clue": "Broadcasts",
+      "explanation": "Airings are showings."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "DISOBEYS",
+      "clue": "Defies",
+      "explanation": "To disobey is to flout."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "DIMINISH",
+      "clue": "Lessen",
+      "explanation": "To diminish is to reduce."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "BYTE",
+      "clue": "Eight bits",
+      "explanation": "A byte is a unit of computer data."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "PEEP",
+      "clue": "Quick look",
+      "explanation": "A peep is a glance; also a chirp."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "PSST",
+      "clue": "\"Over here, quietly!\"",
+      "explanation": "Psst is used to get attention discreetly."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "IRONY",
+      "clue": "Opposite of what you'd expect",
+      "explanation": "Irony is when the outcome is the opposite of what was intended."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ADDS",
+      "clue": "Tots up",
+      "explanation": "To add is to combine numbers."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "MID",
+      "clue": "Middle",
+      "explanation": "Mid means in the middle."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "THAW",
+      "clue": "Melt",
+      "explanation": "To thaw is to defrost."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "HABITAT",
+      "clue": "Natural home",
+      "explanation": "A habitat is an environment."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "ACONITE",
+      "clue": "Monkshood",
+      "explanation": "Aconite is a poisonous plant."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "WHY",
+      "clue": "For what reason?",
+      "explanation": "Why asks for a reason."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "SWINE",
+      "clue": "Hogs",
+      "explanation": "Swine are pigs."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "WISEST",
+      "clue": "Most sage",
+      "explanation": "Wisest means most wise."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "EACH",
+      "clue": "Every",
+      "explanation": "Each means every one."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "WRITINGS",
+      "clue": "Works",
+      "explanation": "Writings are texts."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "WHO",
+      "clue": "Which person?",
+      "explanation": "Who asks about a person."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "RENTS",
+      "clue": "Leases",
+      "explanation": "Rents are regular payments for property."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "INURE",
+      "clue": "Harden",
+      "explanation": "To inure is to accustom to hardship."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "BOY",
+      "clue": "Young lad",
+      "explanation": "A boy is a male child."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "HEN",
+      "clue": "Female chicken",
+      "explanation": "A hen is a female bird, especially a chicken."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "SIS",
+      "clue": "Bro's sibling",
+      "explanation": "Sis is short for sister."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "PAIN",
+      "clue": "Ache",
+      "explanation": "Pain is hurt."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "PARE",
+      "clue": "Peel",
+      "explanation": "To pare is to trim."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ACRE",
+      "clue": "Unit of farmland",
+      "explanation": "An acre is a unit of land, about 4,047 square metres."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "ONUSES",
+      "clue": "Burdens",
+      "explanation": "Onuses are responsibilities."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "SAC",
+      "clue": "Pouch in a plant or animal",
+      "explanation": "A sac is a small bag-like part of a living thing."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "LACTIC",
+      "clue": "Of milk",
+      "explanation": "Lactic acid is in sour milk."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a road vehicle."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "TRASH",
+      "clue": "Rubbish",
+      "explanation": "Trash is garbage."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ERRATA",
+      "clue": "List of corrections",
+      "explanation": "Errata is a list of errors in a printed book."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "SECT",
+      "clue": "Splinter group",
+      "explanation": "A sect is a religious subgroup."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "TEETER",
+      "clue": "Wobble",
+      "explanation": "To teeter is to sway unsteadily."
+    }
+  ]
+}

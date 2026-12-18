@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-13-hard",
+  "title": "Hard · Friday 13 August 2027",
+  "date": "2027-08-13",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "BISHOP##ERASE",
+    "UNTIDY#OPENER",
+    "TARGET#WINTER",
+    "#MEH#HENCE###",
+    "POT#TON##WORD",
+    "ORC#AND##AREA",
+    "SAHIB###BLAST",
+    "STEP##LAY#TIE",
+    "EASE##EVE#ODD",
+    "###CREDO#ARE#",
+    "MIDAIR#WAXING",
+    "ICICLE#APIECE",
+    "DENSE##LESSEE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BISHOP",
+      "clue": "Diagonal mover",
+      "explanation": "A bishop is a chess piece, or a cleric."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BUT",
+      "clue": "However",
+      "explanation": "But introduces a contrast."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INAMORATA",
+      "clue": "Sweetheart",
+      "explanation": "An inamorata is a woman one loves."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "STRETCHES",
+      "clue": "Extends",
+      "explanation": "To stretch is to lengthen."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HIGH",
+      "clue": "Lofty",
+      "explanation": "High means tall or elevated."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "PYTHON",
+      "clue": "Big snake",
+      "explanation": "A python is a constrictor."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ERASE",
+      "clue": "Rub out",
+      "explanation": "To erase is to remove."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "EPIC",
+      "clue": "Heroic poem",
+      "explanation": "An epic is a long story of heroic deeds."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "RENEWAL",
+      "clue": "Revival",
+      "explanation": "Renewal is renovation."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ANT",
+      "clue": "Picnic pest",
+      "explanation": "Ants are small insects that often find picnics."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "UNTIDY",
+      "clue": "Messy",
+      "explanation": "Untidy means disordered."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "OPENER",
+      "clue": "First game",
+      "explanation": "An opener starts something; also a tool."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "OWN",
+      "clue": "Possess",
+      "explanation": "To own is to have something as yours."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TARGET",
+      "clue": "Goal",
+      "explanation": "A target is an aim."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "WINTER",
+      "clue": "Cold season",
+      "explanation": "Winter is the coldest season."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "MEH",
+      "clue": "Unenthusiastic grunt",
+      "explanation": "Meh expresses indifference."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "HENCE",
+      "clue": "Therefore",
+      "explanation": "Hence means for this reason."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "POT",
+      "clue": "Cooking vessel",
+      "explanation": "A pot is used for cooking."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "POSSE",
+      "clue": "Gang",
+      "explanation": "A posse is a group."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "TON",
+      "clue": "Heavy weight",
+      "explanation": "A ton is a large unit of weight."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TAB",
+      "clue": "Bill at a bar",
+      "explanation": "A tab is a bill; also a small flap or a browser page."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "WORD",
+      "clue": "Promise",
+      "explanation": "A word is a unit of speech, or a pledge."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ORATORIES",
+      "clue": "Small chapels",
+      "explanation": "An oratory is a small chapel for prayer."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "RESIDENCE",
+      "clue": "Home",
+      "explanation": "A residence is a dwelling."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "DATED",
+      "clue": "Old-fashioned",
+      "explanation": "Dated means no longer fashionable."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ORC",
+      "clue": "Tolkien brute",
+      "explanation": "An orc is a monster in fantasy."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "SAHIB",
+      "clue": "Sir, in colonial India",
+      "explanation": "Sahib was a respectful title."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "IPECACS",
+      "clue": "Emetics",
+      "explanation": "Ipecacs are plant medicines."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "BLAST",
+      "clue": "Explosion",
+      "explanation": "A blast is a bang."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "BYE",
+      "clue": "Farewell",
+      "explanation": "Bye is short for goodbye."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "STEP",
+      "clue": "Stair",
+      "explanation": "A step is a single stair, or a pace."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "LAY",
+      "clue": "Put down",
+      "explanation": "To lay is to place."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "AVOWAL",
+      "clue": "Declaration",
+      "explanation": "An avowal is an open statement."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "EASE",
+      "clue": "Comfort",
+      "explanation": "Ease is freedom from difficulty."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "EVE",
+      "clue": "Night before a holiday",
+      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "CREDO",
+      "clue": "Belief",
+      "explanation": "A credo is a creed."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "RILE",
+      "clue": "Irk",
+      "explanation": "To rile is to annoy."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "AXIS",
+      "clue": "Pivot line",
+      "explanation": "An axis is a line of rotation."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "MIDAIR",
+      "clue": "Aloft",
+      "explanation": "Midair means up in the air."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "MID",
+      "clue": "Middle",
+      "explanation": "Mid means in the middle."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "DIN",
+      "clue": "Racket",
+      "explanation": "A din is a loud noise."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "WAXING",
+      "clue": "Growing, as the moon",
+      "explanation": "Waxing means increasing."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ICICLE",
+      "clue": "Hanging ice",
+      "explanation": "An icicle is a spike of ice."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "APIECE",
+      "clue": "Each",
+      "explanation": "Apiece means for each one."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "DENSE",
+      "clue": "Thick, or slow on the uptake",
+      "explanation": "Dense means closely packed, or stupid."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "LESSEE",
+      "clue": "Tenant",
+      "explanation": "A lessee is someone who holds a lease."
+    }
+  ]
+}

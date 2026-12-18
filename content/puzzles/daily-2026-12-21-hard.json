@@ -6,440 +6,426 @@
   "difficulty": "HARD",
   "author": "Crossword Daily",
   "grid": [
-    "ALL##TUBE#BEE",
-    "LEI#CESAREANS",
-    "LAM#HEADRESTS",
-    "EDITING##LIRA",
-    "GENE#SEAT#NAY",
-    "ERGS###GRASP#",
-    "###TOO#EYE###",
-    "#RESIN###RAMP",
-    "HER#LEFT#IDEA",
-    "ATOP##REREADS",
-    "VIDEOTAPE#PIT",
-    "ENERVATED#TAR",
-    "SAD#APSE##SLY"
+    "ARE#APT##ALL#",
+    "ION#BEAU#REAP",
+    "DEVELOPS#MUTE",
+    "#SYNOPSES#KEN",
+    "###SOL##ARENA",
+    "ASSUMES#WOMEN",
+    "STIR#SAT#DISC",
+    "SANER#DISEASE",
+    "ANISE##RAN###",
+    "IDS#DETENTES#",
+    "LOTS#LODESTAR",
+    "SUET#KEEL#CRY",
+    "#TRY##DRY#HIE"
   ],
   "clues": [
     {
       "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AID",
+      "clue": "Relief",
+      "explanation": "Aid is help, especially for people in need."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROES",
+      "clue": "Fish eggs",
+      "explanation": "Roes are masses of fish eggs; also small deer."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ENVY",
+      "clue": "Jealousy",
+      "explanation": "Envy is wanting what someone else has."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ABLOOM",
+      "clue": "In flower",
+      "explanation": "Abloom means blossoming."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "PEOPLES",
+      "clue": "Nations",
+      "explanation": "Peoples are populations."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TAPS",
+      "clue": "Faucets",
+      "explanation": "Taps release water."
+    },
+    {
+      "number": 7,
       "direction": "ACROSS",
       "answer": "ALL",
       "clue": "Every single one",
       "explanation": "All means the whole quantity."
     },
     {
-      "number": 1,
-      "direction": "DOWN",
-      "answer": "ALLEGE",
-      "clue": "Claim without proof",
-      "explanation": "To allege is to assert without evidence."
-    },
-    {
-      "number": 2,
-      "direction": "DOWN",
-      "answer": "LEADER",
-      "clue": "Head",
-      "explanation": "A leader guides others."
-    },
-    {
-      "number": 3,
-      "direction": "DOWN",
-      "answer": "LIMING",
-      "clue": "Treating soil with chalk",
-      "explanation": "Liming adds lime to soil."
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "TUBE",
-      "clue": "London Underground",
-      "explanation": "The Tube is London's metro."
-    },
-    {
-      "number": 4,
-      "direction": "DOWN",
-      "answer": "TEENS",
-      "clue": "Adolescents",
-      "explanation": "Teens are teenagers."
-    },
-    {
-      "number": 5,
-      "direction": "DOWN",
-      "answer": "USAGE",
-      "clue": "How something is used",
-      "explanation": "Usage is the way a word or thing is used."
-    },
-    {
-      "number": 6,
-      "direction": "DOWN",
-      "answer": "BAD",
-      "clue": "Like a rotten apple",
-      "explanation": "Bad means poor or spoiled."
-    },
-    {
       "number": 7,
       "direction": "DOWN",
-      "answer": "ERR",
-      "clue": "Make a mistake",
-      "explanation": "\"To err is human\": to err means to be wrong."
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "BEE",
-      "clue": "Spelling contest",
-      "explanation": "A spelling bee is a contest; a bee is also an insect."
+      "answer": "ARM",
+      "clue": "Branch of a company",
+      "explanation": "An arm is a limb or a division of an organisation."
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "BASINS",
-      "clue": "Sinks, or river drainage areas",
-      "explanation": "Basins are bowls or low-lying regions."
+      "answer": "LEUKEMIA",
+      "clue": "Blood cancer",
+      "explanation": "Leukemia affects white blood cells."
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "ENTRAP",
-      "clue": "Ensnare",
-      "explanation": "To entrap is to catch."
+      "answer": "LATENESS",
+      "clue": "Tardiness",
+      "explanation": "Lateness is being late."
     },
     {
       "number": 10,
-      "direction": "DOWN",
-      "answer": "ESSAY",
-      "clue": "Attempt, or composition",
-      "explanation": "An essay is a short piece of writing; to essay is to try."
+      "direction": "ACROSS",
+      "answer": "ION",
+      "clue": "Charged particle",
+      "explanation": "An ion is an atom with an electric charge."
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "LEI",
-      "clue": "Hawaiian garland",
-      "explanation": "A lei is a flower necklace."
-    },
-    {
-      "number": 12,
-      "direction": "ACROSS",
-      "answer": "CESAREANS",
-      "clue": "Some deliveries",
-      "explanation": "Caesareans are births by surgical incision."
+      "answer": "BEAU",
+      "clue": "Suitor",
+      "explanation": "A beau is a boyfriend."
     },
     {
       "number": 12,
       "direction": "DOWN",
-      "answer": "CHI",
-      "clue": "Greek letter that looks like X",
-      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
     },
     {
       "number": 13,
-      "direction": "DOWN",
-      "answer": "EEL",
-      "clue": "Slippery fish",
-      "explanation": "An eel is a long, snake-like fish."
+      "direction": "ACROSS",
+      "answer": "REAP",
+      "clue": "Harvest",
+      "explanation": "To reap is to gather a crop."
     },
     {
       "number": 14,
-      "direction": "ACROSS",
-      "answer": "LAM",
-      "clue": "On the ___ (fleeing)",
-      "explanation": "On the lam means escaping."
+      "direction": "DOWN",
+      "answer": "PENANCE",
+      "clue": "Atonement",
+      "explanation": "Penance is self-punishment."
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "HEADRESTS",
-      "clue": "Car seat cushions",
-      "explanation": "Headrests support the head."
+      "answer": "DEVELOPS",
+      "clue": "Grows",
+      "explanation": "To develop is to evolve."
     },
     {
       "number": 16,
-      "direction": "ACROSS",
-      "answer": "EDITING",
-      "clue": "Blue-pencilling",
-      "explanation": "Editing is preparing text for publication."
+      "direction": "DOWN",
+      "answer": "ENSURES",
+      "clue": "Guarantees",
+      "explanation": "To ensure is to make sure."
     },
     {
       "number": 17,
-      "direction": "DOWN",
-      "answer": "TESTS",
-      "clue": "Exams",
-      "explanation": "Tests are assessments."
+      "direction": "ACROSS",
+      "answer": "MUTE",
+      "clue": "Silent",
+      "explanation": "Mute means speechless."
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "LIRA",
-      "clue": "Turkish currency",
-      "explanation": "The lira is the currency of Turkey."
+      "answer": "SYNOPSES",
+      "clue": "Summaries",
+      "explanation": "Synopses are outlines."
     },
     {
       "number": 19,
-      "direction": "ACROSS",
-      "answer": "GENE",
-      "clue": "Unit of heredity",
-      "explanation": "Genes are passed from parents to children and shape traits."
+      "direction": "DOWN",
+      "answer": "SAW",
+      "clue": "Carpenter's cutter",
+      "explanation": "A saw cuts wood; saw is also the past of see."
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "SEAT",
-      "clue": "Parliamentary constituency",
-      "explanation": "A seat is a chair, or a place in parliament."
+      "answer": "KEN",
+      "clue": "Range of knowledge",
+      "explanation": "Beyond your ken means outside what you know."
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "AGE",
-      "clue": "Bronze or Iron, say",
-      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+      "direction": "ACROSS",
+      "answer": "SOL",
+      "clue": "Do-re-mi note",
+      "explanation": "Sol is the fifth note of the scale."
     },
     {
       "number": 22,
-      "direction": "DOWN",
-      "answer": "TRY",
-      "clue": "Have a go",
-      "explanation": "To have a go at something is to try it."
+      "direction": "ACROSS",
+      "answer": "ARENA",
+      "clue": "Stadium for sports or concerts",
+      "explanation": "An arena is a large enclosed space for events."
     },
     {
       "number": 23,
-      "direction": "ACROSS",
-      "answer": "NAY",
-      "clue": "No, old-style",
-      "explanation": "Nay means no."
+      "direction": "DOWN",
+      "answer": "RODENTS",
+      "clue": "Rats and mice",
+      "explanation": "Rodents gnaw."
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "ERGS",
-      "clue": "Units of work",
-      "explanation": "An erg is a small unit of energy."
+      "answer": "ASSUMES",
+      "clue": "Takes for granted",
+      "explanation": "To assume is to suppose."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ASSAILS",
+      "clue": "Attacks",
+      "explanation": "To assail is to assault."
     },
     {
       "number": 25,
-      "direction": "ACROSS",
-      "answer": "GRASP",
-      "clue": "Comprehend",
-      "explanation": "To grasp is to grip or understand."
+      "direction": "DOWN",
+      "answer": "STANDOUT",
+      "clue": "Star performer",
+      "explanation": "A standout is exceptional."
     },
     {
       "number": 26,
       "direction": "DOWN",
-      "answer": "AERIE",
-      "clue": "Eyrie, in the US",
-      "explanation": "An aerie is an eagle's nest high up."
+      "answer": "SINISTER",
+      "clue": "Menacing",
+      "explanation": "Sinister means threatening."
     },
     {
       "number": 27,
-      "direction": "ACROSS",
-      "answer": "TOO",
-      "clue": "Also",
-      "explanation": "Too means as well, or excessively."
+      "direction": "DOWN",
+      "answer": "SAD",
+      "clue": "Blue",
+      "explanation": "Sad means unhappy."
     },
     {
       "number": 28,
-      "direction": "DOWN",
-      "answer": "OIL",
-      "clue": "Olive product",
-      "explanation": "Oil is pressed from olives and seeds."
+      "direction": "ACROSS",
+      "answer": "WOMEN",
+      "clue": "Ladies",
+      "explanation": "Women are adult females."
     },
     {
       "number": 29,
-      "direction": "DOWN",
-      "answer": "ONE",
-      "clue": "Single unit",
-      "explanation": "One is the first number."
+      "direction": "ACROSS",
+      "answer": "STIR",
+      "clue": "Mix",
+      "explanation": "To stir is to mix with a spoon."
     },
     {
       "number": 30,
       "direction": "ACROSS",
-      "answer": "EYE",
-      "clue": "Organ of sight",
-      "explanation": "You see with your eyes."
-    },
-    {
-      "number": 31,
-      "direction": "ACROSS",
-      "answer": "RESIN",
-      "clue": "Sticky sap",
-      "explanation": "Resin is tree sap."
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
     },
     {
       "number": 31,
       "direction": "DOWN",
-      "answer": "RETINA",
-      "clue": "Eye's light-sensitive layer",
-      "explanation": "The retina lines the back of the eye."
+      "answer": "TIREDER",
+      "clue": "More weary",
+      "explanation": "Tireder means more tired."
     },
     {
       "number": 32,
-      "direction": "DOWN",
-      "answer": "ERODED",
-      "clue": "Worn away",
-      "explanation": "Eroded means gradually destroyed."
+      "direction": "ACROSS",
+      "answer": "DISC",
+      "clue": "Record",
+      "explanation": "A disc is a flat circle."
     },
     {
       "number": 33,
       "direction": "ACROSS",
-      "answer": "RAMP",
-      "clue": "Incline",
-      "explanation": "A ramp is a slope."
+      "answer": "SANER",
+      "clue": "More sensible",
+      "explanation": "Saner means more reasonable."
     },
     {
       "number": 34,
-      "direction": "DOWN",
-      "answer": "ADAPTS",
-      "clue": "Changes to suit",
-      "explanation": "Adapts means adjusts."
-    },
-    {
-      "number": 35,
-      "direction": "DOWN",
-      "answer": "MEDIAL",
-      "clue": "Middle",
-      "explanation": "Medial means in the middle."
-    },
-    {
-      "number": 36,
-      "direction": "DOWN",
-      "answer": "PASTRY",
-      "clue": "Pie crust",
-      "explanation": "Pastry is dough for pies."
-    },
-    {
-      "number": 37,
-      "direction": "ACROSS",
-      "answer": "HER",
-      "clue": "That woman",
-      "explanation": "Her is a pronoun."
-    },
-    {
-      "number": 37,
-      "direction": "DOWN",
-      "answer": "HAVES",
-      "clue": "Not have-nots",
-      "explanation": "The haves are the wealthy."
-    },
-    {
-      "number": 38,
-      "direction": "ACROSS",
-      "answer": "LEFT",
-      "clue": "Opposite of right",
-      "explanation": "Left is a direction; it also means departed."
-    },
-    {
-      "number": 39,
-      "direction": "DOWN",
-      "answer": "FRATS",
-      "clue": "Campus houses, in the US",
-      "explanation": "Frats are fraternities."
-    },
-    {
-      "number": 40,
-      "direction": "DOWN",
-      "answer": "TEPEE",
-      "clue": "Conical tent",
-      "explanation": "A tepee is a Native American tent."
-    },
-    {
-      "number": 41,
-      "direction": "ACROSS",
-      "answer": "IDEA",
-      "clue": "Bright thought",
-      "explanation": "An idea is a plan or thought."
-    },
-    {
-      "number": 42,
-      "direction": "ACROSS",
-      "answer": "ATOP",
-      "clue": "Perched on",
-      "explanation": "Atop means on top of."
-    },
-    {
-      "number": 43,
-      "direction": "DOWN",
-      "answer": "PER",
-      "clue": "For each",
-      "explanation": "Per means for every, as in per hour."
-    },
-    {
-      "number": 44,
-      "direction": "ACROSS",
-      "answer": "REREADS",
-      "clue": "Goes over again",
-      "explanation": "Rereads means reads again."
-    },
-    {
-      "number": 45,
       "direction": "DOWN",
       "answer": "RED",
       "clue": "Colour of a strawberry",
       "explanation": "Red is the colour of ripe strawberries."
     },
     {
-      "number": 46,
+      "number": 35,
       "direction": "ACROSS",
-      "answer": "VIDEOTAPE",
-      "clue": "Record on cassette",
-      "explanation": "Videotape stores video."
+      "answer": "DISEASE",
+      "clue": "Illness",
+      "explanation": "A disease is a sickness."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "SANELY",
+      "clue": "Rationally",
+      "explanation": "Sanely means sensibly."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ANISE",
+      "clue": "Liquorice flavour",
+      "explanation": "Anise is a spice."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "RAN",
+      "clue": "Sprinted",
+      "explanation": "Ran is the past tense of run."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "IDS",
+      "clue": "Passports, e.g.",
+      "explanation": "IDs are identity documents."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "DETENTES",
+      "clue": "Easings of tension",
+      "explanation": "Détentes are thaws in relations."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ELK",
+      "clue": "Large deer",
+      "explanation": "The elk is a big deer."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "TOED",
+      "clue": "___ the line (conformed)",
+      "explanation": "To toe the line is to obey the rules."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ETCH",
+      "clue": "Engrave with acid",
+      "explanation": "To etch is to cut a design into a surface."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "SARI",
+      "clue": "Draped Indian garment",
+      "explanation": "A sari is a long piece of cloth worn draped around the body."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "LOTS",
+      "clue": "Heaps",
+      "explanation": "Lots means a large amount."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
     },
     {
       "number": 47,
-      "direction": "DOWN",
-      "answer": "OVA",
-      "clue": "Eggs, scientifically",
-      "explanation": "Ova is the plural of ovum, an egg cell."
+      "direction": "ACROSS",
+      "answer": "LODESTAR",
+      "clue": "Guiding star",
+      "explanation": "A lodestar is a guide."
     },
     {
       "number": 48,
       "direction": "DOWN",
-      "answer": "TAP",
-      "clue": "Faucet",
-      "explanation": "A tap controls water flow; to tap is to knock lightly."
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
     },
     {
       "number": 49,
       "direction": "ACROSS",
-      "answer": "PIT",
-      "clue": "Stone in a peach",
-      "explanation": "A pit is a stone or a hole."
+      "answer": "SUET",
+      "clue": "Pudding fat",
+      "explanation": "Suet is beef fat."
     },
     {
       "number": 50,
       "direction": "ACROSS",
-      "answer": "ENERVATED",
-      "clue": "Drained of energy",
-      "explanation": "Enervated means weakened."
+      "answer": "KEEL",
+      "clue": "Boat's backbone",
+      "explanation": "A keel runs along the bottom of a boat."
     },
     {
       "number": 51,
       "direction": "ACROSS",
-      "answer": "TAR",
-      "clue": "Sticky black road material",
-      "explanation": "Tar is a thick, black, sticky substance used to surface roads."
+      "answer": "CRY",
+      "clue": "Shed tears",
+      "explanation": "To cry is to weep."
     },
     {
       "number": 52,
       "direction": "ACROSS",
-      "answer": "SAD",
-      "clue": "Blue",
-      "explanation": "Sad means unhappy."
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
     },
     {
       "number": 53,
       "direction": "ACROSS",
-      "answer": "APSE",
-      "clue": "Church recess",
-      "explanation": "An apse is a semicircular recess, often behind the altar."
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
     },
     {
       "number": 54,
       "direction": "ACROSS",
-      "answer": "SLY",
-      "clue": "Cunning, like a fox",
-      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+      "answer": "HIE",
+      "clue": "Hasten",
+      "explanation": "To hie is to hurry."
     }
   ]
 }

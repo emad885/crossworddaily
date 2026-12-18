@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-26-easy",
+  "title": "Easy · Saturday 26 June 2027",
+  "date": "2027-06-26",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ART##",
+    "REALM",
+    "EERIE",
+    "AFTER",
+    "##SUE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Painting or sculpture",
+      "explanation": "Art is creative work like painting, drawing or sculpture."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "REEF",
+      "clue": "Coral ridge",
+      "explanation": "A reef is a ridge of coral or rock in the sea."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TARTS",
+      "clue": "Pastries",
+      "explanation": "Tarts have fillings."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "REALM",
+      "clue": "Kingdom",
+      "explanation": "A realm is a kingdom or field."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LIEU",
+      "clue": "In ___ of (instead of)",
+      "explanation": "In lieu of means instead of."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "MERE",
+      "clue": "Only",
+      "explanation": "Mere means nothing more than."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "EERIE",
+      "clue": "Spooky",
+      "explanation": "Eerie means strange and frightening."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "AFTER",
+      "clue": "Later than",
+      "explanation": "After means following in time or place."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SUE",
+      "clue": "Take to court",
+      "explanation": "To sue is to start legal action."
+    }
+  ]
+}

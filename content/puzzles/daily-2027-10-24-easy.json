@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-24-easy",
+  "title": "Easy · Sunday 24 October 2027",
+  "date": "2027-10-24",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "FIRS#",
+    "OMIT#",
+    "RAVES",
+    "#GAME",
+    "#ELSE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FIRS",
+      "clue": "Evergreens",
+      "explanation": "Firs are conifers."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FOR",
+      "clue": "In favour of",
+      "explanation": "For can mean supporting something, as in \"votes for\"."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IMAGE",
+      "clue": "Picture",
+      "explanation": "An image is a picture or likeness."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RIVAL",
+      "clue": "Competitor",
+      "explanation": "A rival competes."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "STEMS",
+      "clue": "Stalks",
+      "explanation": "Stems hold leaves."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "OMIT",
+      "clue": "Leave out",
+      "explanation": "To omit is to leave something out."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "RAVES",
+      "clue": "Gushes",
+      "explanation": "To rave is to enthuse."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "GAME",
+      "clue": "Match",
+      "explanation": "A game is a contest."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-17-easy",
+  "title": "Easy · Friday 17 December 2027",
+  "date": "2027-12-17",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ADD#",
+    "ALERT",
+    "COLOR",
+    "ENVOY",
+    "#EEL#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Total up",
+      "explanation": "To add is to sum."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALONE",
+      "clue": "On your own",
+      "explanation": "Alone means without anyone else."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DELVE",
+      "clue": "Dig deeply into a subject",
+      "explanation": "To delve is to research or search thoroughly."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DROOL",
+      "clue": "Dribble",
+      "explanation": "To drool is to slobber."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ALERT",
+      "clue": "Watchful",
+      "explanation": "Alert means wide awake."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ACE",
+      "clue": "Top card",
+      "explanation": "An ace is the highest card, or an expert."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To try is to attempt something."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "COLOR",
+      "clue": "Red or blue, in the US",
+      "explanation": "Color is the American spelling of colour."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ENVOY",
+      "clue": "Diplomatic messenger",
+      "explanation": "An envoy is someone sent to represent a government."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EEL",
+      "clue": "Snake-like fish",
+      "explanation": "An eel is a long fish."
+    }
+  ]
+}

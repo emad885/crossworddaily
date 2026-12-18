@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-07-hard",
+  "title": "Hard · Tuesday 7 December 2027",
+  "date": "2027-12-07",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "BIT#WAS##ALES",
+    "AMENITY##CAMP",
+    "APPARENT#TYPO",
+    "ELEGY#TOG#ELK",
+    "DYE##PAPA#TOE",
+    "###PROXIMITY#",
+    "#STAID#CITES#",
+    "#CARDIGANS###",
+    "OAR#GULL##APE",
+    "APT#EMO#GELID",
+    "SUES#SWELLING",
+    "ELSE##EMULATE",
+    "SATE##DUE#SOD"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BIT",
+      "clue": "Small piece",
+      "explanation": "A bit is a small amount; also part of a horse's bridle."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BAAED",
+      "clue": "Bleated",
+      "explanation": "Baaed means made a sheep's sound."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IMPLY",
+      "clue": "Suggest",
+      "explanation": "To imply is to hint."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TEPEE",
+      "clue": "Conical tent",
+      "explanation": "A tepee is a Native American tent."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "WAS",
+      "clue": "Existed",
+      "explanation": "Was is a past form of be."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "WIRY",
+      "clue": "Lean and tough",
+      "explanation": "Wiry means thin but strong."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SYNTAX",
+      "clue": "Sentence structure",
+      "explanation": "Syntax is word order."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ALES",
+      "clue": "Pub orders",
+      "explanation": "Ales are types of beer."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "LAYETTE",
+      "clue": "Newborn's outfit set",
+      "explanation": "A layette is baby clothing."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "EMPLOYS",
+      "clue": "Hires",
+      "explanation": "To employ is to engage."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SPOKE",
+      "clue": "Wheel rod",
+      "explanation": "A spoke joins hub to rim."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "AMENITY",
+      "clue": "Facility",
+      "explanation": "An amenity is a convenience."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "NAG",
+      "clue": "Keep on at someone",
+      "explanation": "To nag is to keep complaining; a nag is also an old horse."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "CAMP",
+      "clue": "Pitch tents",
+      "explanation": "To camp is to stay outdoors."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "APPARENT",
+      "clue": "Obvious",
+      "explanation": "Apparent means clear."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "TOPICAL",
+      "clue": "Current",
+      "explanation": "Topical means relevant now."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "TYPO",
+      "clue": "Misprint",
+      "explanation": "A typo is a typing error."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ELEGY",
+      "clue": "Mournful poem",
+      "explanation": "An elegy laments someone's death."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "TOG",
+      "clue": "Unit of duvet warmth",
+      "explanation": "A tog measures how warm a duvet is; togs are also clothes."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "GAMIN",
+      "clue": "Street urchin",
+      "explanation": "A gamin is a waif."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ELK",
+      "clue": "Large deer",
+      "explanation": "The elk is a big deer."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "PAPA",
+      "clue": "Dad",
+      "explanation": "Papa is a word for father."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "PODIUMS",
+      "clue": "Platforms",
+      "explanation": "Podiums raise speakers."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "TOE",
+      "clue": "Foot digit",
+      "explanation": "Your toes are at the end of your feet."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "PROXIMITY",
+      "clue": "Nearness",
+      "explanation": "Proximity is closeness."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "PAR",
+      "clue": "Golf standard",
+      "explanation": "Par is the expected number of strokes for a golf hole."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "RIDGE",
+      "clue": "Crest",
+      "explanation": "A ridge is a long peak."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "STAID",
+      "clue": "Sedate",
+      "explanation": "Staid means respectable and dull."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "SCAPULA",
+      "clue": "Shoulder blade",
+      "explanation": "The scapula is a bone."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "TARTEST",
+      "clue": "Sourest",
+      "explanation": "Tartest means most tart."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "CITES",
+      "clue": "Quotes",
+      "explanation": "To cite is to refer to."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "CARDIGANS",
+      "clue": "Woolly jackets",
+      "explanation": "Cardigans button up."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "GLOWED",
+      "clue": "Shone",
+      "explanation": "Glowed means radiated light."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "OAR",
+      "clue": "Rowing blade",
+      "explanation": "An oar propels a rowing boat."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "OASES",
+      "clue": "Desert watering holes",
+      "explanation": "Oases are fertile spots in deserts."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "GULL",
+      "clue": "Seaside scavenger",
+      "explanation": "A gull is a seabird."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "ALIAS",
+      "clue": "False name",
+      "explanation": "An alias is a name someone uses instead of their own."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "PINTO",
+      "clue": "Patchy horse",
+      "explanation": "A pinto has patches; also a bean."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "EDGED",
+      "clue": "Moved gradually",
+      "explanation": "To edge is to move slowly and carefully."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "GELID",
+      "clue": "Icy",
+      "explanation": "Gelid means very cold."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "GLUE",
+      "clue": "Paste",
+      "explanation": "Glue sticks things."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ELL",
+      "clue": "Building wing at a right angle",
+      "explanation": "An ell is an extension at right angles; also an old length."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "SUES",
+      "clue": "Takes to court",
+      "explanation": "To sue is to take legal action."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "SWELLING",
+      "clue": "Lump",
+      "explanation": "A swelling is a bump."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "EMU",
+      "clue": "Big flightless bird",
+      "explanation": "The emu is a large Australian bird."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "EMULATE",
+      "clue": "Copy in admiration",
+      "explanation": "To emulate is to imitate to equal."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "SATE",
+      "clue": "Fill to the brim",
+      "explanation": "To sate is to satisfy fully."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "DUE",
+      "clue": "Owed",
+      "explanation": "Due means payable or expected."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "SOD",
+      "clue": "Turf",
+      "explanation": "Sod is grass with soil attached."
+    }
+  ]
+}

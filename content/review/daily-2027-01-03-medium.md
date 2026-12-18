@@ -3,51 +3,55 @@
 `daily-2027-01-03-medium` · MEDIUM · 9×9
 
 ```
-A C T █ █ C H E W
-B O A █ A L O N E
-L O T █ T I L D E
-E S T A T E S █ █
-█ █ E V E N T █ █
-█ █ R E N T E R S
-T H I R D █ R A P
-A U N T S █ E R A
-B E G S █ █ D E N
+█ A D D █ █ O F F
+A L E R T █ S E A
+P O L Y E S T E R
+T H E █ A I R █ █
+█ A G E █ P A S █
+█ █ A Y E █ C H I
+A T T E N T I O N
+R O E █ D O Z E N
+M O D █ █ Y E S █
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | ACT | Part of a play | A play is divided into acts; to act is also to perform. |
-| 4 | CHEW | Use one's molars | To chew is to grind food with your teeth. |
-| 8 | BOA | Feathery scarf, or a big snake | A boa is a large constricting snake, or a fluffy scarf. |
-| 9 | ALONE | On your own | Alone means without anyone else. |
-| 10 | LOT | Auction item | A lot is an item at auction; it also means a large amount. |
-| 11 | TILDE | Mark over an n in Spanish | A tilde (~) changes the sound of the letter n in Spanish. |
-| 12 | ESTATES | Large properties | An estate is a large area of land with a big house. |
-| 14 | EVENT | Occasion | An event is something that happens, especially something important. |
-| 15 | RENTERS | Tenants | Renters pay to live in a property. |
-| 18 | THIRD | Bronze medal position | Third place wins the bronze medal. |
-| 20 | RAP | Rhythmic spoken music | Rap is a style of music; a rap is also a sharp knock. |
-| 21 | AUNTS | Some relatives | Aunts are the sisters of your parents. |
-| 22 | ERA | Historical period | An era is a long period of history, like the Victorian era. |
-| 23 | BEGS | Pleads | To beg is to ask for something earnestly. |
-| 24 | DEN | Lion's home | A den is a wild animal's lair, or a cosy room. |
+| 1 | ADD | Tot up | To add is to put numbers together to find a total. |
+| 4 | OFF | Not on | Off means not switched on. |
+| 7 | ALERT | Watchful | Alert means wide awake. |
+| 9 | SEA | Big body of salt water | The sea covers much of the Earth. |
+| 10 | POLYESTER | Synthetic fabric | Polyester is a man-made fibre. |
+| 12 | THE | Most common English word | The is the most frequently used word in English. |
+| 13 | AIR | What we breathe | Air is the mixture of gases around the Earth. |
+| 14 | AGE | How old you are | Your age is the number of years you have lived. |
+| 16 | PAS | Ballet step | A pas is a step in ballet, as in pas de deux. |
+| 18 | AYE | Yes, in a vote | Aye is an old word for yes, used in parliaments. |
+| 20 | CHI | Greek letter that looks like X | Chi is the 22nd letter of the Greek alphabet. |
+| 22 | ATTENTION | Focus | Attention is the act of concentrating on something. |
+| 25 | ROE | Fish eggs | Roe is the mass of eggs in a fish. |
+| 26 | DOZEN | Twelve | A dozen is 12. |
+| 27 | MOD | 1960s style fan | A mod was a stylish follower of 1960s British fashion. |
+| 28 | YES | Opposite of no | Yes means agreement. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | ABLE | Competent | Able means having the skill or power to do something. |
-| 2 | COOS | Sounds like a dove | To coo is to make a soft murmuring sound. |
-| 3 | TATTERING | Tearing into rags | Tattering means becoming ragged. |
-| 4 | CLIENT | Customer of a lawyer | A client is someone who pays for professional services. |
-| 5 | HOLSTERED | Put away, as a pistol | Holstered means placed in a holster. |
-| 6 | END | Finish | The end of something is where it finishes. |
-| 7 | WEE | Tiny, in Scotland | Wee means small. |
-| 9 | ATTENDS | Goes to, as school | To attend is to be present at something. |
-| 13 | AVERTS | Turns away, as one's eyes | To avert is to turn away or to prevent something happening. |
-| 16 | RARE | Uncommon | Rare means unusual; rare steak is lightly cooked. |
-| 17 | SPAN | Length from end to end | A span is the full extent of something, like a bridge. |
-| 18 | TAB | Bill at a bar | A tab is a bill; also a small flap or a browser page. |
-| 19 | HUE | Shade of colour | A hue is a colour or tint. |
+| 1 | ALOHA | Hawaiian hello | Aloha means hello and goodbye. |
+| 2 | DELEGATED | Handed over | Delegated means assigned. |
+| 3 | DRY | Not wet | Dry means free from moisture. |
+| 4 | OSTRACIZE | Shun | To ostracize is to exclude. |
+| 5 | FEE | Charge for a service | A fee is a payment for work or entry. |
+| 6 | FAR | Distant | Far means a long way away. |
+| 7 | APT | Fitting | Apt means suitable. |
+| 8 | TEA | Afternoon brew | Tea is a drink made from leaves. |
+| 11 | SIP | Small drink | A sip is a tiny mouthful. |
+| 15 | EYE | Organ of sight | You see with your eyes. |
+| 17 | SHOES | Footwear | Shoes protect feet. |
+| 19 | END | Finish | The end of something is where it finishes. |
+| 21 | INN | Country pub with rooms | An inn offers food, drink and lodging. |
+| 22 | ARM | Limb with an elbow | Your arm runs from shoulder to hand. |
+| 23 | TOO | Also | Too means as well, or excessively. |
+| 24 | TOY | Plaything | A toy is something children play with. |

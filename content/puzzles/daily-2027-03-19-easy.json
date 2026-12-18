@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-19-easy",
+  "title": "Easy · Friday 19 March 2027",
+  "date": "2027-03-19",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALL##",
+    "COAST",
+    "TATTY",
+    "SNEAK",
+    "##RYE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Everything",
+      "explanation": "All means the whole amount."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LOAN",
+      "clue": "Money lent",
+      "explanation": "A loan must be repaid."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LATER",
+      "clue": "Afterwards",
+      "explanation": "Later means at a future time."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "COAST",
+      "clue": "Seaside",
+      "explanation": "The coast is where land meets sea."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "STAY",
+      "clue": "Remain",
+      "explanation": "To stay is to not leave."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TYKE",
+      "clue": "Small child",
+      "explanation": "A tyke is a young child."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TATTY",
+      "clue": "Shabby",
+      "explanation": "Tatty means worn and untidy."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SNEAK",
+      "clue": "Creep",
+      "explanation": "To sneak is to move secretly."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    }
+  ]
+}

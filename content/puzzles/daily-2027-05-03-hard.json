@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-03-hard",
+  "title": "Hard · Monday 3 May 2027",
+  "date": "2027-05-03",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "BOPS#BAD##STY",
+    "EPIC#IRONWARE",
+    "DATA#TEETOTAL",
+    "SLAMS##SHRIMP",
+    "###POI###RAM#",
+    "CEDILLA#BYTES",
+    "AYE#ALGAE#ELK",
+    "REFER#EMBASSY",
+    "#LEA###POP###",
+    "LINTEL##PILOT",
+    "UNDERAGE#EURO",
+    "TEENAGER#CRAM",
+    "ERR##SEE#EELS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BOPS",
+      "clue": "Dances",
+      "explanation": "Bops are dances, or light taps."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BEDS",
+      "clue": "Garden plots",
+      "explanation": "Beds are plots for growing flowers."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "OPAL",
+      "clue": "Iridescent gem",
+      "explanation": "An opal is a gemstone with shifting colours."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "PITA",
+      "clue": "Pocket bread",
+      "explanation": "Pita (pitta) is flat bread."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SCAMPI",
+      "clue": "Breaded prawns",
+      "explanation": "Scampi are langoustines."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "BAD",
+      "clue": "Like a rotten apple",
+      "explanation": "Bad means poor or spoiled."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "BIT",
+      "clue": "Small piece",
+      "explanation": "A bit is a small amount; also part of a horse's bridle."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DOES",
+      "clue": "Female deer",
+      "explanation": "Does are female deer; also a form of \"do\"."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SATIATES",
+      "clue": "Fills up",
+      "explanation": "To satiate is to satisfy."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "TRAMMELS",
+      "clue": "Restraints",
+      "explanation": "Trammels are shackles."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "YELP",
+      "clue": "Yap",
+      "explanation": "A yelp is a sharp cry."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "EPIC",
+      "clue": "Heroic poem",
+      "explanation": "An epic is a long story of heroic deeds."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "IRONWARE",
+      "clue": "Metal goods",
+      "explanation": "Ironware is iron utensils."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "NTH",
+      "clue": "Utmost degree",
+      "explanation": "To the nth means to the utmost."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "WORRY",
+      "clue": "Fret",
+      "explanation": "To worry is to be anxious."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "DATA",
+      "clue": "Figures to analyse",
+      "explanation": "Data are facts and statistics."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "TEETOTAL",
+      "clue": "Dry",
+      "explanation": "Teetotal means never drinking alcohol."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "SLAMS",
+      "clue": "Shuts loudly",
+      "explanation": "To slam is to close forcefully."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "SOLAR",
+      "clue": "Of the sun",
+      "explanation": "Solar relates to the sun."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SHRIMP",
+      "clue": "Prawn",
+      "explanation": "A shrimp is small."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "POI",
+      "clue": "Hawaiian taro paste",
+      "explanation": "Poi is a Hawaiian food made from taro root."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "RAM",
+      "clue": "Male sheep",
+      "explanation": "A ram is a male sheep; a female is a ewe."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "CEDILLA",
+      "clue": "Mark under a C",
+      "explanation": "A cedilla softens a C."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a road vehicle."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "EYELINER",
+      "clue": "Make-up pencil",
+      "explanation": "Eyeliner outlines eyes."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "DEFENDER",
+      "clue": "Protector",
+      "explanation": "A defender guards."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "BYTES",
+      "clue": "Units of digital data",
+      "explanation": "A byte is eight bits of computer data."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "BEBOP",
+      "clue": "Fast jazz style",
+      "explanation": "Bebop is a lively form of jazz from the 1940s."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "SKY",
+      "clue": "Where clouds float",
+      "explanation": "The sky is the space above the Earth."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "AYE",
+      "clue": "Yes, in a vote",
+      "explanation": "Aye is an old word for yes, used in parliaments."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ALGAE",
+      "clue": "Pond scum",
+      "explanation": "Algae are simple plants that grow in water, like seaweed and pond scum."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "AMP",
+      "clue": "Electric current unit",
+      "explanation": "The amp (ampere) measures current."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "ELK",
+      "clue": "Large deer",
+      "explanation": "The elk is a big deer."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "REFER",
+      "clue": "Direct",
+      "explanation": "To refer is to send on."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "EATEN",
+      "clue": "Consumed",
+      "explanation": "Eaten is the past participle of eat."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "EMBASSY",
+      "clue": "Diplomatic mission",
+      "explanation": "An embassy houses ambassadors."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "APIECE",
+      "clue": "Each",
+      "explanation": "Apiece means for each one."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "LEA",
+      "clue": "Meadow, poetically",
+      "explanation": "A lea is open grassland."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "POP",
+      "clue": "Fizzy drink, or burst",
+      "explanation": "Pop is a soft drink, a music style, or a burst."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "LINTEL",
+      "clue": "Beam over a door",
+      "explanation": "A lintel spans an opening."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "LUTE",
+      "clue": "Old stringed instrument",
+      "explanation": "A lute is a pear-shaped stringed instrument."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "LAGS",
+      "clue": "Falls behind",
+      "explanation": "To lag is to trail."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "PILOT",
+      "clue": "Plane flyer",
+      "explanation": "A pilot flies an aircraft."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "LURE",
+      "clue": "Fishing bait",
+      "explanation": "A lure attracts fish; to lure is to tempt."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "ORAL",
+      "clue": "Spoken rather than written",
+      "explanation": "An oral exam is spoken, not written."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "TOMS",
+      "clue": "Male cats",
+      "explanation": "Toms are tomcats."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "UNDERAGE",
+      "clue": "Too young",
+      "explanation": "Underage means minor."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "EURO",
+      "clue": "Continental currency",
+      "explanation": "The euro is used across much of Europe."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "TEENAGER",
+      "clue": "Adolescent",
+      "explanation": "A teenager is 13 to 19."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "CRAM",
+      "clue": "Study hard at the last minute",
+      "explanation": "To cram is to revise intensively."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "EELS",
+      "clue": "Snakelike swimmers",
+      "explanation": "Eels are long, slippery fish."
+    }
+  ]
+}

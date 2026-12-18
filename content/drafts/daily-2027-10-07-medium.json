@@ -6,15 +6,15 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "##AND#TAP",
-    "BELOW#HUE",
-    "ANSWERING",
-    "ADO#LASTS",
-    "###PLY###",
-    "RADII#WAY",
-    "ORIENTATE",
-    "WEE#GORES",
-    "SAD#SON##"
+    "##AND#ELK",
+    "AGLOW#DIE",
+    "POSTERITY",
+    "TOO#LUTES",
+    "###ALE###",
+    "MULTI#VIA",
+    "ORIENTING",
+    "AGO#GEESE",
+    "TEN#SAW##"
   ],
   "clues": [
     {
@@ -34,7 +34,7 @@
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "NOW",
+      "answer": "NOT",
       "clue": "",
       "explanation": ""
     },
@@ -48,196 +48,196 @@
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "TAP",
+      "answer": "ELK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "THIS",
+      "answer": "EDIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "AUNT",
+      "answer": "LITE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "PEGS",
+      "answer": "KEYS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "BELOW",
+      "answer": "AGLOW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "BAA",
+      "answer": "APT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "END",
+      "answer": "GOO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "HUE",
+      "answer": "DIE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "ANSWERING",
+      "answer": "POSTERITY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "RAY",
+      "answer": "RUE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "ADO",
+      "answer": "TOO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "LASTS",
+      "answer": "LUTES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "PLY",
+      "answer": "ALE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
-      "direction": "DOWN",
-      "answer": "PIE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 15,
-      "direction": "ACROSS",
-      "answer": "RADII",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 15,
-      "direction": "DOWN",
-      "answer": "ROWS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 16,
-      "direction": "DOWN",
-      "answer": "AREA",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 17,
-      "direction": "DOWN",
-      "answer": "DIED",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 18,
-      "direction": "ACROSS",
-      "answer": "WAY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 18,
-      "direction": "DOWN",
-      "answer": "WARN",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 19,
       "direction": "DOWN",
       "answer": "ATE",
       "clue": "",
       "explanation": ""
     },
     {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "MULTI",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "MOAT",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "URGE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "LION",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "VIA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "VIEW",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "INS",
+      "clue": "",
+      "explanation": ""
+    },
+    {
       "number": 20,
       "direction": "DOWN",
-      "answer": "YES",
+      "answer": "AGE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "ACROSS",
-      "answer": "ORIENTATE",
+      "answer": "ORIENTING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "TOO",
+      "answer": "TEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "WEE",
+      "answer": "AGO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "GORES",
+      "answer": "GEESE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "SAD",
+      "answer": "TEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "SON",
+      "answer": "SAW",
       "clue": "",
       "explanation": ""
     }

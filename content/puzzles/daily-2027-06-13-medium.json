@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-13-medium",
+  "title": "Medium · Sunday 13 June 2027",
+  "date": "2027-06-13",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "MEN##GOO#",
+    "AGO#KARMA",
+    "NOSTALGIC",
+    "#STAY#ATE",
+    "##AGAIN##",
+    "ALL#KNIT#",
+    "DIGRESSES",
+    "SPIED#MAP",
+    "#SAD##SKY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "MAN",
+      "clue": "Adult male",
+      "explanation": "A man is an adult male."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EGOS",
+      "clue": "Self-esteem",
+      "explanation": "Egos are senses of self."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NOSTALGIA",
+      "clue": "Longing for the good old days",
+      "explanation": "Nostalgia is fondness for the past."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GOO",
+      "clue": "Gunge",
+      "explanation": "Goo is sticky stuff."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GAL",
+      "clue": "Girl, informally",
+      "explanation": "Gal is a casual word for a woman."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ORGANISMS",
+      "clue": "Living things",
+      "explanation": "Organisms are life forms."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "OMIT",
+      "clue": "Leave out",
+      "explanation": "To omit is to exclude."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"long ago\"."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "KARMA",
+      "clue": "Fate",
+      "explanation": "Karma is cosmic consequence."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "KAYAKED",
+      "clue": "Paddled",
+      "explanation": "Kayaked means travelled by kayak."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "NOSTALGIC",
+      "clue": "Wistful about the past",
+      "explanation": "Nostalgic means longing for the past."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "TAG",
+      "clue": "Playground chasing game",
+      "explanation": "Tag is a game where one player chases the others; also a label."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "STAY",
+      "clue": "Remain",
+      "explanation": "To stay is to not leave."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "AGAIN",
+      "clue": "Once more",
+      "explanation": "Again means one more time."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "INS",
+      "clue": "Ways ___ (entrances)",
+      "explanation": "Ins are ways in; the ins and outs are the details."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "LIPS",
+      "clue": "Mouth edges",
+      "explanation": "Lips frame the mouth."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "KNIT",
+      "clue": "Make a scarf with needles",
+      "explanation": "To knit is to make fabric by looping yarn with needles."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "TEAK",
+      "clue": "Hard wood",
+      "explanation": "Teak is a durable tropical wood."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "DIGRESSES",
+      "clue": "Wanders off topic",
+      "explanation": "To digress is to stray."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secret information."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "SPIED",
+      "clue": "Saw",
+      "explanation": "Spied means caught sight of, or watched secretly."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "MAP",
+      "clue": "Atlas page",
+      "explanation": "A map shows the layout of an area."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "SAD",
+      "clue": "Unhappy",
+      "explanation": "Sad means feeling sorrow."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "SKY",
+      "clue": "Where clouds float",
+      "explanation": "The sky is the space above the Earth."
+    }
+  ]
+}

@@ -6,454 +6,440 @@
   "difficulty": "HARD",
   "author": "Crossword Daily",
   "grid": [
-    "LIABLE##SEES#",
-    "ANCIENT#OLDER",
-    "SHUDDER#OLIVE",
-    "SAT##MIEN#TEN",
-    "OLEO#YES##ERE",
-    "SERVE#SPY#DEW",
-    "###AND#YEP###",
-    "OHS#DRY#TEMPS",
-    "PET##AIR#ROOT",
-    "ERR#TWEE##RUE",
-    "RAISE#LACTATE",
-    "ALPHA#DROOLED",
-    "#DEEM##SPEEDS"
+    "#ARM#DATA#ETA",
+    "CREATURES#RUG",
+    "AESTHETES#ATE",
+    "WATER##NURSED",
+    "###SUNK#MAUL#",
+    "OWE##INTEGRAL",
+    "NAY##NOW##EGO",
+    "EYEPIECE##SET",
+    "#STEP#KEEP###",
+    "RIOTED##ALOHA",
+    "ADO#COARSENED",
+    "GET#ANNOTATED",
+    "ASH#CEDE#SOL#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "LIABLE",
-      "clue": "Responsible",
-      "explanation": "Liable means legally answerable."
+      "answer": "ARM",
+      "clue": "Branch of a company",
+      "explanation": "An arm is a limb or a division of an organisation."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "LASSOS",
-      "clue": "Rodeo ropes",
-      "explanation": "A lasso is a rope with a loop for catching animals."
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "INHALE",
-      "clue": "Breathe in",
-      "explanation": "To inhale is to draw air into the lungs."
+      "answer": "REST",
+      "clue": "Take a break",
+      "explanation": "To rest is to relax or stop working."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "ACUTER",
-      "clue": "More pointed",
-      "explanation": "Acuter means more acute, or sharper."
+      "answer": "MATES",
+      "clue": "Pals",
+      "explanation": "Mates are friends."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DATA",
+      "clue": "Figures to analyse",
+      "explanation": "Data are facts and statistics."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "BID",
-      "clue": "Offer at an auction",
-      "explanation": "A bid is an offer of a price."
+      "answer": "DUE",
+      "clue": "Owed",
+      "explanation": "Due means payable or expected."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "LED",
-      "clue": "Was in front",
-      "explanation": "Led is the past tense of lead."
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "ENEMY",
-      "clue": "Foe",
-      "explanation": "An enemy is someone who opposes you."
-    },
-    {
-      "number": 7,
-      "direction": "ACROSS",
-      "answer": "SEES",
-      "clue": "Dates, or bishops' seats",
-      "explanation": "Sees are dioceses; sees also means observes."
+      "answer": "TEEN",
+      "clue": "Adolescent",
+      "explanation": "A teen is aged 13 to 19."
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "SOON",
-      "clue": "Before long",
-      "explanation": "Soon means shortly."
+      "answer": "ASSUME",
+      "clue": "Take for granted",
+      "explanation": "To assume is to suppose something without proof."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "ELL",
-      "clue": "Building wing at a right angle",
-      "explanation": "An ell is an extension at right angles; also an old length."
+      "answer": "ERASURES",
+      "clue": "Deletions",
+      "explanation": "Erasures are rubbings-out."
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "EDITED",
-      "clue": "Revised",
-      "explanation": "Edited means corrected or changed."
+      "answer": "TUTELAGE",
+      "clue": "Guidance",
+      "explanation": "Tutelage is instruction."
     },
     {
       "number": 10,
       "direction": "DOWN",
-      "answer": "SEVERE",
-      "clue": "Stern",
-      "explanation": "Severe means harsh."
+      "answer": "AGED",
+      "clue": "Grew older",
+      "explanation": "To have aged is to have become older."
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "ANCIENT",
-      "clue": "Of long ago",
-      "explanation": "Ancient means very old."
+      "answer": "CREATURES",
+      "clue": "Beings",
+      "explanation": "Creatures are animals."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "CAW",
+      "clue": "Crow's call",
+      "explanation": "A caw is the harsh cry of a crow."
     },
     {
       "number": 12,
       "direction": "DOWN",
-      "answer": "TRIES",
-      "clue": "Rugby scores",
-      "explanation": "Tries score points in rugby; to try is to attempt."
+      "answer": "THRU",
+      "clue": "Through, informally",
+      "explanation": "Thru is a shortened spelling."
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "OLDER",
-      "clue": "More aged",
-      "explanation": "Older means having lived longer."
+      "answer": "RUG",
+      "clue": "Small carpet",
+      "explanation": "A rug covers part of a floor."
     },
     {
       "number": 14,
-      "direction": "DOWN",
-      "answer": "RENEW",
-      "clue": "Extend, like a library book",
-      "explanation": "To renew is to extend or make new again."
+      "direction": "ACROSS",
+      "answer": "AESTHETES",
+      "clue": "Art lovers",
+      "explanation": "Aesthetes appreciate beauty."
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "SHUDDER",
-      "clue": "Quiver with fear",
-      "explanation": "To shudder is to tremble."
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "OLIVE",
-      "clue": "Small fruit for oil",
-      "explanation": "Olives are pressed to make olive oil."
+      "answer": "WATER",
+      "clue": "H2O",
+      "explanation": "Water is the liquid of rivers and seas."
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "SAT",
-      "clue": "Took a seat",
-      "explanation": "SAT is the past tense of 'sit'."
+      "answer": "NURSED",
+      "clue": "Tended",
+      "explanation": "Nursed means cared for."
     },
     {
       "number": 18,
-      "direction": "ACROSS",
-      "answer": "MIEN",
-      "clue": "Bearing",
-      "explanation": "Mien is appearance or manner."
+      "direction": "DOWN",
+      "answer": "RAG",
+      "clue": "Old cloth",
+      "explanation": "A rag is a scrap of cloth."
     },
     {
       "number": 19,
-      "direction": "DOWN",
-      "answer": "ESPY",
-      "clue": "Catch sight of",
-      "explanation": "To espy is to spot."
+      "direction": "ACROSS",
+      "answer": "SUNK",
+      "clue": "Done for",
+      "explanation": "Sunk means submerged, or ruined."
     },
     {
       "number": 20,
-      "direction": "ACROSS",
-      "answer": "TEN",
-      "clue": "Number of toes",
-      "explanation": "Ten is one more than nine."
+      "direction": "DOWN",
+      "answer": "NINE",
+      "clue": "Square of three",
+      "explanation": "Nine is 9."
     },
     {
       "number": 21,
-      "direction": "ACROSS",
-      "answer": "OLEO",
-      "clue": "Margarine, in old US slang",
-      "explanation": "Oleo is short for oleomargarine."
+      "direction": "DOWN",
+      "answer": "KNOCK",
+      "clue": "Rap on a door",
+      "explanation": "A knock is a sharp blow."
     },
     {
       "number": 22,
-      "direction": "DOWN",
-      "answer": "OVA",
-      "clue": "Eggs, scientifically",
-      "explanation": "Ova is the plural of ovum, an egg cell."
+      "direction": "ACROSS",
+      "answer": "MAUL",
+      "clue": "Savage, as a bear might",
+      "explanation": "To maul is to attack and injure."
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "YES",
-      "clue": "Opposite of no",
-      "explanation": "Yes means agreement."
+      "answer": "OWE",
+      "clue": "Be in debt",
+      "explanation": "To owe is to have to pay."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
     },
     {
       "number": 24,
-      "direction": "ACROSS",
-      "answer": "ERE",
-      "clue": "Before, poetically",
-      "explanation": "Ere means before."
+      "direction": "DOWN",
+      "answer": "WAYSIDES",
+      "clue": "Roadsides",
+      "explanation": "Waysides are verges."
     },
     {
       "number": 25,
-      "direction": "ACROSS",
-      "answer": "SERVE",
-      "clue": "Start a tennis point",
-      "explanation": "Every point in tennis starts with a serve."
+      "direction": "DOWN",
+      "answer": "EYETOOTH",
+      "clue": "Canine",
+      "explanation": "An eyetooth is a pointed tooth."
     },
     {
       "number": 26,
-      "direction": "DOWN",
-      "answer": "END",
-      "clue": "Finish",
-      "explanation": "The end of something is where it finishes."
+      "direction": "ACROSS",
+      "answer": "INTEGRAL",
+      "clue": "Essential",
+      "explanation": "Integral means fundamental."
     },
     {
       "number": 27,
-      "direction": "ACROSS",
-      "answer": "SPY",
-      "clue": "Secret agent",
-      "explanation": "A spy gathers secret information."
-    },
-    {
-      "number": 28,
       "direction": "DOWN",
-      "answer": "YET",
-      "clue": "So far",
-      "explanation": "Yet means up until now."
-    },
-    {
-      "number": 29,
-      "direction": "ACROSS",
-      "answer": "DEW",
-      "clue": "Morning moisture",
-      "explanation": "Dew forms on grass overnight."
-    },
-    {
-      "number": 30,
-      "direction": "ACROSS",
-      "answer": "AND",
-      "clue": "Plus",
-      "explanation": "And joins words or ideas together."
-    },
-    {
-      "number": 31,
-      "direction": "DOWN",
-      "answer": "DRAW",
-      "clue": "Tie, or sketch",
-      "explanation": "A draw is a tied game; to draw is to sketch."
-    },
-    {
-      "number": 32,
-      "direction": "ACROSS",
-      "answer": "YEP",
-      "clue": "Informal yes",
-      "explanation": "Yep is casual for yes."
-    },
-    {
-      "number": 33,
-      "direction": "DOWN",
-      "answer": "PER",
-      "clue": "For each",
-      "explanation": "Per means for every, as in per hour."
-    },
-    {
-      "number": 34,
-      "direction": "ACROSS",
-      "answer": "OHS",
-      "clue": "Sounds of surprise",
-      "explanation": "Ohs are exclamations."
-    },
-    {
-      "number": 34,
-      "direction": "DOWN",
-      "answer": "OPERA",
-      "clue": "Sung drama",
-      "explanation": "An opera tells a story through music."
-    },
-    {
-      "number": 35,
-      "direction": "DOWN",
-      "answer": "HERALD",
-      "clue": "Harbinger",
-      "explanation": "A herald announces something coming."
-    },
-    {
-      "number": 36,
-      "direction": "DOWN",
-      "answer": "STRIPE",
-      "clue": "Zebra marking",
-      "explanation": "A stripe is a band of colour."
-    },
-    {
-      "number": 37,
-      "direction": "ACROSS",
-      "answer": "DRY",
-      "clue": "Not wet",
-      "explanation": "Dry means free from moisture."
-    },
-    {
-      "number": 38,
-      "direction": "DOWN",
-      "answer": "YIELD",
-      "clue": "Give way",
-      "explanation": "To yield is to surrender, or the amount produced."
-    },
-    {
-      "number": 39,
-      "direction": "ACROSS",
-      "answer": "TEMPS",
-      "clue": "Short-term workers",
-      "explanation": "Temps are temporary employees."
-    },
-    {
-      "number": 40,
-      "direction": "DOWN",
-      "answer": "MORALE",
-      "clue": "Team spirit",
-      "explanation": "Morale is confidence and enthusiasm."
-    },
-    {
-      "number": 41,
-      "direction": "DOWN",
-      "answer": "POUTED",
-      "clue": "Sulked",
-      "explanation": "Pouted means pushed out the lips in annoyance."
-    },
-    {
-      "number": 42,
-      "direction": "DOWN",
-      "answer": "STEEDS",
-      "clue": "Chargers",
-      "explanation": "Steeds are horses."
-    },
-    {
-      "number": 43,
-      "direction": "ACROSS",
-      "answer": "PET",
-      "clue": "Hamster or goldfish",
-      "explanation": "A pet is an animal kept for company."
-    },
-    {
-      "number": 44,
-      "direction": "ACROSS",
-      "answer": "AIR",
-      "clue": "What we breathe",
-      "explanation": "Air is the mixture of gases around the Earth."
-    },
-    {
-      "number": 45,
-      "direction": "DOWN",
-      "answer": "REARS",
-      "clue": "Rises on hind legs",
-      "explanation": "To rear is to stand up on back legs, like a horse."
-    },
-    {
-      "number": 46,
-      "direction": "ACROSS",
-      "answer": "ROOT",
-      "clue": "Cheer (for)",
-      "explanation": "To root for is to support; a root is also part of a plant."
-    },
-    {
-      "number": 47,
-      "direction": "ACROSS",
-      "answer": "ERR",
-      "clue": "Make a mistake",
-      "explanation": "\"To err is human\": to err means to be wrong."
-    },
-    {
-      "number": 48,
-      "direction": "ACROSS",
       "answer": "TWEE",
       "clue": "Overly cute",
       "explanation": "Twee means sweet in an excessive way."
     },
     {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "LOT",
+      "clue": "Auction item",
+      "explanation": "A lot is an item at auction; it also means a large amount."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "NAY",
+      "clue": "No, old-style",
+      "explanation": "Nay means no."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "NOW",
+      "clue": "At once",
+      "explanation": "Now means at this moment."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "EYEPIECE",
+      "clue": "Lens you look through",
+      "explanation": "An eyepiece is on a telescope."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "PET",
+      "clue": "Hamster or goldfish",
+      "explanation": "A pet is an animal kept for company."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "IPECAC",
+      "clue": "Emetic root",
+      "explanation": "Ipecac is a plant remedy."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "STEP",
+      "clue": "Stair",
+      "explanation": "A step is a single stair, or a pace."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "KEEP",
+      "clue": "Castle tower",
+      "explanation": "A keep is a castle's stronghold; to keep is to retain."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "EAST",
+      "clue": "Where the sun rises",
+      "explanation": "The sun rises in the east."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "PLEAS",
+      "clue": "Appeals",
+      "explanation": "Pleas are requests."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "RIOTED",
+      "clue": "Ran amok",
+      "explanation": "Rioted means caused disorder."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "RAGA",
+      "clue": "Indian musical mode",
+      "explanation": "A raga is a melodic framework."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "DONE",
+      "clue": "Finished",
+      "explanation": "Done means completed."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "ALOHA",
+      "clue": "Hawaiian hello",
+      "explanation": "Aloha means hello and goodbye in Hawaiian."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ONTO",
+      "clue": "Up and on top of",
+      "explanation": "Onto means moving to a position on something."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "HEEL",
+      "clue": "Back of the foot",
+      "explanation": "The heel is the back of the foot."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "COARSENED",
+      "clue": "Roughened",
+      "explanation": "Coarsened means made rough."
+    },
+    {
       "number": 48,
       "direction": "DOWN",
-      "answer": "TEAM",
-      "clue": "Side",
-      "explanation": "A team is a group."
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
     },
     {
       "number": 49,
-      "direction": "ACROSS",
-      "answer": "RUE",
-      "clue": "Regret",
-      "explanation": "To rue is to be sorry about something."
+      "direction": "DOWN",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
     },
     {
       "number": 50,
       "direction": "ACROSS",
-      "answer": "RAISE",
-      "clue": "Lift up",
-      "explanation": "To raise is to lift something higher."
+      "answer": "GET",
+      "clue": "Obtain",
+      "explanation": "To get is to receive or acquire."
     },
     {
       "number": 51,
-      "direction": "DOWN",
-      "answer": "SHE",
-      "clue": "That woman",
-      "explanation": "She is a pronoun for a female."
+      "direction": "ACROSS",
+      "answer": "ANNOTATED",
+      "clue": "With notes",
+      "explanation": "Annotated means explained in margins."
     },
     {
       "number": 52,
       "direction": "ACROSS",
-      "answer": "LACTATE",
-      "clue": "Produce milk",
-      "explanation": "To lactate is to produce milk."
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
     },
     {
       "number": 53,
-      "direction": "DOWN",
-      "answer": "COP",
-      "clue": "Police officer, informally",
-      "explanation": "Cop is a casual word for a police officer."
+      "direction": "ACROSS",
+      "answer": "CEDE",
+      "clue": "Surrender, as territory",
+      "explanation": "To cede is to give up."
     },
     {
       "number": 54,
-      "direction": "DOWN",
-      "answer": "TOE",
-      "clue": "Foot digit",
-      "explanation": "Your toes are at the end of your feet."
-    },
-    {
-      "number": 55,
       "direction": "ACROSS",
-      "answer": "ALPHA",
-      "clue": "First Greek letter",
-      "explanation": "Alpha is the first letter of the Greek alphabet."
-    },
-    {
-      "number": 56,
-      "direction": "ACROSS",
-      "answer": "DROOLED",
-      "clue": "Slobbered",
-      "explanation": "Drooled means let saliva drip."
-    },
-    {
-      "number": 57,
-      "direction": "ACROSS",
-      "answer": "DEEM",
-      "clue": "Consider or judge",
-      "explanation": "To deem is to regard something in a certain way."
-    },
-    {
-      "number": 58,
-      "direction": "ACROSS",
-      "answer": "SPEEDS",
-      "clue": "Races",
-      "explanation": "To speed is to go fast."
+      "answer": "SOL",
+      "clue": "Do-re-mi note",
+      "explanation": "Sol is the fifth note of the scale."
     }
   ]
 }

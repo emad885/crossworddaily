@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-23-easy",
+  "title": "Easy · Saturday 23 October 2027",
+  "date": "2027-10-23",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#LET#",
+    "MANIA",
+    "ORDER",
+    "OVERT",
+    "#ADS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "LARVA",
+      "clue": "Grub",
+      "explanation": "A larva is a young insect."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ENDED",
+      "clue": "Finished",
+      "explanation": "Ended is the past tense of end."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TIERS",
+      "clue": "Layers",
+      "explanation": "Tiers are levels."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "MANIA",
+      "clue": "Craze",
+      "explanation": "A mania is a wild enthusiasm."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MOO",
+      "clue": "Cow's call",
+      "explanation": "A moo is a lowing sound."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Painting or sculpture",
+      "explanation": "Art is creative work like painting, drawing or sculpture."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ORDER",
+      "clue": "Ask for a meal",
+      "explanation": "To order is to request food, or to give a command."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "OVERT",
+      "clue": "Open",
+      "explanation": "Overt means not hidden."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials, for short",
+      "explanation": "Ads is short for advertisements."
+    }
+  ]
+}

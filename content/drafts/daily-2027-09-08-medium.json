@@ -6,210 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "AIDE##OFF",
-    "IRON##BEE",
-    "MECCA#SAD",
-    "##TOTTERS",
-    "#GODLESS#",
-    "ARREARS##",
-    "VIA#SMITE",
-    "OPT##EVEN",
-    "WEE##DEAD"
+    "FEW##DEFY",
+    "IRE#MARIA",
+    "TRADEMARK",
+    "#OVENS###",
+    "#REV#END#",
+    "###IDLER#",
+    "PRECISION",
+    "RAKED#GNU",
+    "ONES##HEN"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "AIDE",
+      "answer": "FEW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "AIM",
+      "answer": "FIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "IRE",
+      "answer": "ERROR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DOCTORATE",
+      "answer": "WEAVE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DEFY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "ENCODE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 5,
-      "direction": "ACROSS",
-      "answer": "OFF",
+      "answer": "DAMSELS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "OBSESSIVE",
+      "answer": "ERA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "FEARS",
+      "answer": "FIR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "FEDS",
+      "answer": "YAK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "IRON",
+      "answer": "IRE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "BEE",
+      "answer": "MARIA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "MEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "MECCA",
+      "answer": "TRADEMARK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "ATLAS",
+      "answer": "DEVICES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "SAD",
+      "answer": "OVENS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "TOTTERS",
+      "answer": "REV",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
-      "direction": "DOWN",
-      "answer": "TERMED",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 15,
       "direction": "ACROSS",
-      "answer": "GODLESS",
+      "answer": "END",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "GRIPE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 16,
-      "direction": "ACROSS",
-      "answer": "ARREARS",
+      "answer": "NEIGH",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "AVOW",
+      "answer": "DRONE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "VIA",
+      "answer": "IDLER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
+      "direction": "DOWN",
+      "answer": "DID",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 19,
       "direction": "ACROSS",
-      "answer": "SMITE",
+      "answer": "PRECISION",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "TEA",
+      "answer": "PRO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "END",
+      "answer": "RAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "ACROSS",
-      "answer": "OPT",
+      "direction": "DOWN",
+      "answer": "EKE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
-      "direction": "ACROSS",
-      "answer": "EVEN",
+      "direction": "DOWN",
+      "answer": "NUN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "WEE",
+      "answer": "RAKED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "DEAD",
+      "answer": "GNU",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ONES",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "HEN",
       "clue": "",
       "explanation": ""
     }

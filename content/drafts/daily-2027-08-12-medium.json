@@ -6,28 +6,28 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#TEAM#SPA",
+    "#WEAR#SPA",
     "SIGNIFIED",
     "PLODDINGS",
-    "YES#WAS##",
-    "###HIT###",
-    "##OAF#SAD",
-    "APPLIANCE",
-    "GREENHORN",
-    "EON#GATE#"
+    "YES#IRK##",
+    "###ICE###",
+    "##FLU#DUO",
+    "SHELLFISH",
+    "OURSELVES",
+    "DEN#DYES#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "TEAM",
+      "answer": "WEAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "TILE",
+      "answer": "WILE",
       "clue": "",
       "explanation": ""
     },
@@ -48,7 +48,7 @@
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "MIDWIFING",
+      "answer": "RIDICULED",
       "clue": "",
       "explanation": ""
     },
@@ -62,7 +62,7 @@
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "SINS",
+      "answer": "SINK",
       "clue": "",
       "explanation": ""
     },
@@ -97,7 +97,7 @@
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "FIAT",
+      "answer": "FIRE",
       "clue": "",
       "explanation": ""
     },
@@ -118,112 +118,112 @@
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "WAS",
+      "answer": "IRK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "HIT",
+      "answer": "ICE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "DOWN",
-      "answer": "HALE",
+      "answer": "ILLS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "OAF",
+      "answer": "FLU",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "DOWN",
-      "answer": "OPEN",
+      "answer": "FERN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "SAD",
+      "answer": "DUO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "SNOT",
+      "answer": "DIVE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "ACRE",
+      "answer": "USES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "DEN",
+      "answer": "OHS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "APPLIANCE",
+      "answer": "SHELLFISH",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "AGE",
+      "answer": "SOD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "PRO",
+      "answer": "HUE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "AHA",
+      "answer": "FLY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "ACROSS",
-      "answer": "GREENHORN",
+      "answer": "OURSELVES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "EON",
+      "answer": "DEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "GATE",
+      "answer": "DYES",
       "clue": "",
       "explanation": ""
     }

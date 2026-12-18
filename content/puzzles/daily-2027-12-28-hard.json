@@ -1,0 +1,487 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-28-hard",
+  "title": "Hard · Tuesday 28 December 2027",
+  "date": "2027-12-28",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "BUG#WHO##BABY",
+    "ASH#RIP#DOGIE",
+    "NEAREST#OPENS",
+    "##SON#ICE####",
+    "RATE#SOL#FIST",
+    "OIL#PENITENCE",
+    "ASIDES#NIECES",
+    "CLEARANCE#ANT",
+    "HERD#MEH#APES",
+    "####TEA#VIA##",
+    "TOOTH#TREMBLE",
+    "UNDUE#LYE#LAY",
+    "BEEN##YEP#EWE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BUG",
+      "clue": "Annoy",
+      "explanation": "To bug is to irritate."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BAN",
+      "clue": "Forbid",
+      "explanation": "To ban is to officially prohibit."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "GHASTLIER",
+      "clue": "More dreadful",
+      "explanation": "Ghastlier means more ghastly."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "WHO",
+      "clue": "Which person?",
+      "explanation": "Who asks about a person."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "WREN",
+      "clue": "Tiny brown songbird",
+      "explanation": "The wren is a very small bird."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His is a possessive."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "OPTION",
+      "clue": "Choice",
+      "explanation": "An option is an alternative."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BABY",
+      "clue": "Infant",
+      "explanation": "A baby is newborn."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "BOP",
+      "clue": "Bebop",
+      "explanation": "Bop is a jazz style; also a light hit."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "BIN",
+      "clue": "Rubbish container",
+      "explanation": "A bin is a container for waste."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "RIP",
+      "clue": "Tear",
+      "explanation": "To rip is to tear quickly."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "DOGIE",
+      "clue": "Stray calf",
+      "explanation": "A dogie is a motherless calf."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "NEAREST",
+      "clue": "Closest",
+      "explanation": "Nearest means nighest."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "OPENS",
+      "clue": "Unlocks",
+      "explanation": "To open is to make something not closed."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "SON",
+      "clue": "Male child",
+      "explanation": "A son is someone's male child."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "CLINCH",
+      "clue": "Secure",
+      "explanation": "To clinch is to settle."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "RATE",
+      "clue": "Speed",
+      "explanation": "A rate is a pace, or a price."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "ROACH",
+      "clue": "Fish of the carp family",
+      "explanation": "A roach is a freshwater fish."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "AISLE",
+      "clue": "Gap between rows of seats",
+      "explanation": "An aisle is a passage between seats or shelves."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "SOL",
+      "clue": "Do-re-mi note",
+      "explanation": "Sol is the fifth note of the scale."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SESAME",
+      "clue": "\"Open ___!\"",
+      "explanation": "Sesame seeds; \"Open sesame\" is a magic password."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "FIST",
+      "clue": "Clenched hand",
+      "explanation": "A fist is a closed hand."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "FEE",
+      "clue": "Charge for a service",
+      "explanation": "A fee is a payment for work or entry."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "INCAPABLE",
+      "clue": "Unable",
+      "explanation": "Incapable means not able."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "SCENE",
+      "clue": "Setting",
+      "explanation": "A scene is a place, or part of a play."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "TESTS",
+      "clue": "Exams",
+      "explanation": "Tests are assessments."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "PENITENCE",
+      "clue": "Remorse",
+      "explanation": "Penitence is sorrow for wrongdoing."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ASIDES",
+      "clue": "Stage whispers",
+      "explanation": "Asides are remarks to the audience."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "DAD",
+      "clue": "Father, informally",
+      "explanation": "DAD is an everyday word for father."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "NIECES",
+      "clue": "Siblings' daughters",
+      "explanation": "Nieces are your brothers' or sisters' daughters."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "CLEARANCE",
+      "clue": "Permission",
+      "explanation": "Clearance is authorisation."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "NEATLY",
+      "clue": "Tidily",
+      "explanation": "Neatly means in an orderly way."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "ANT",
+      "clue": "Picnic pest",
+      "explanation": "Ants are small insects that often find picnics."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "HERD",
+      "clue": "Drove",
+      "explanation": "A herd is a group of animals."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "MEH",
+      "clue": "Unenthusiastic grunt",
+      "explanation": "Meh expresses indifference."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "APES",
+      "clue": "Copycats",
+      "explanation": "To ape is to imitate; apes are primates."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "VEEP",
+      "clue": "Vice president, informally",
+      "explanation": "Veep means VP."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "TOOTH",
+      "clue": "Molar",
+      "explanation": "A tooth bites."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "TUB",
+      "clue": "Bath, or ice cream container",
+      "explanation": "A tub is an open container, such as a bathtub."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "TUN",
+      "clue": "Large cask",
+      "explanation": "A tun is a barrel."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "TREMBLE",
+      "clue": "Shake",
+      "explanation": "To tremble is to quiver."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "LAW",
+      "clue": "Rule of the land",
+      "explanation": "A law is a rule made by a government."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "UNDUE",
+      "clue": "Excessive",
+      "explanation": "Undue means more than is needed or right."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "LYE",
+      "clue": "Strong alkali for soap",
+      "explanation": "Lye is a caustic solution used in soap making."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "LAY",
+      "clue": "Put down",
+      "explanation": "To lay is to place."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "BEEN",
+      "clue": "Existed",
+      "explanation": "Been is the past participle of be."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "YEP",
+      "clue": "Informal yes",
+      "explanation": "Yep is casual for yes."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "EWE",
+      "clue": "Female sheep",
+      "explanation": "A ewe is a female sheep."
+    }
+  ]
+}

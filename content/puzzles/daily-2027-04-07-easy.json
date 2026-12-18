@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-07-easy",
+  "title": "Easy · Wednesday 7 April 2027",
+  "date": "2027-04-07",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ITCH",
+    "#DELI",
+    "DEMOS",
+    "YAPS#",
+    "ELSE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ITCH",
+      "clue": "Urge to scratch",
+      "explanation": "An itch tickles the skin."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "IDEAL",
+      "clue": "Perfect",
+      "explanation": "Ideal means best possible."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TEMPS",
+      "clue": "Office stand-ins",
+      "explanation": "Temps are temporary workers."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "CLOSE",
+      "clue": "Shut",
+      "explanation": "To close is to shut."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His means of him."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "DELI",
+      "clue": "Sandwich shop",
+      "explanation": "A deli sells cold meats and cheese."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "DEMOS",
+      "clue": "Trial versions",
+      "explanation": "Demos show how something works."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "YAPS",
+      "clue": "Small dog's barks",
+      "explanation": "Yaps are shrill barks."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    }
+  ]
+}

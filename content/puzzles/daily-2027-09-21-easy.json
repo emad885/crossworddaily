@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-21-easy",
+  "title": "Easy · Tuesday 21 September 2027",
+  "date": "2027-09-21",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "NONE#",
+    "OVAL#",
+    "RESIN",
+    "#RATE",
+    "#SLEW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "NONE",
+      "clue": "Not any",
+      "explanation": "None means not one."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "Nor goes with neither."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "OVERS",
+      "clue": "Cricket sets of six",
+      "explanation": "Overs are cricket deliveries."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NASAL",
+      "clue": "Of the nose",
+      "explanation": "Nasal relates to the nose."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ELITE",
+      "clue": "The very best group",
+      "explanation": "The elite are the most skilled or powerful members of a group."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "OVAL",
+      "clue": "Egg shape",
+      "explanation": "An oval is egg-shaped."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "RESIN",
+      "clue": "Tree gum",
+      "explanation": "Resin is sticky sap."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recent."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RATE",
+      "clue": "Speed",
+      "explanation": "A rate is a pace."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SLEW",
+      "clue": "Large number",
+      "explanation": "A slew is a lot."
+    }
+  ]
+}

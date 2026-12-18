@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-15-hard",
+  "title": "Hard · Monday 15 March 2027",
+  "date": "2027-03-15",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ABASE#ARM#HAY",
+    "LOCAL#TEA#ORE",
+    "LATTE#ESCORTS",
+    "###EGG#URNS##",
+    "KID#YELLOWER#",
+    "IDES#NOT#AHEM",
+    "WISE#ETA#RATE",
+    "IOTA#RUN#DIRT",
+    "#MISCASTS#RYE",
+    "##TOOT#SUM###",
+    "COUNCIL#GOFER",
+    "HUT#ONE#ARENA",
+    "IRE#AGE#REEDY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ABASE",
+      "clue": "Humble",
+      "explanation": "To abase is to belittle."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "BOA",
+      "clue": "Feathery scarf, or a big snake",
+      "explanation": "A boa is a large constricting snake, or a fluffy scarf."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SATE",
+      "clue": "Fill to the brim",
+      "explanation": "To sate is to satisfy fully."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ELEGY",
+      "clue": "Mournful poem",
+      "explanation": "An elegy laments someone's death."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ARM",
+      "clue": "Branch of a company",
+      "explanation": "An arm is a limb or a division of an organisation."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "RESULTANTS",
+      "clue": "Outcomes",
+      "explanation": "Resultants are results."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "MACRO",
+      "clue": "Large-scale",
+      "explanation": "Macro means big; also a computer shortcut."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "HAY",
+      "clue": "Dried grass for horses",
+      "explanation": "Hay is cut and dried grass used as animal feed."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "HORSEHAIR",
+      "clue": "Bow string material",
+      "explanation": "Horsehair is used for violin bows."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "LOCAL",
+      "clue": "Nearby",
+      "explanation": "Local means from your area."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "LATTE",
+      "clue": "Milky coffee",
+      "explanation": "A latte is espresso with milk."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ESCORTS",
+      "clue": "Accompanies",
+      "explanation": "To escort is to guide."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ONWARD",
+      "clue": "Forward",
+      "explanation": "Onward means ahead."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "GENERATING",
+      "clue": "Producing",
+      "explanation": "Generating means creating."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "URNS",
+      "clue": "Tea dispensers",
+      "explanation": "Urns are large vessels."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "KID",
+      "clue": "Child",
+      "explanation": "A kid is a child, or young goat."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "KIWI",
+      "clue": "Fuzzy green fruit",
+      "explanation": "A kiwi is a fruit, and also a flightless New Zealand bird."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "IDIOM",
+      "clue": "Expression",
+      "explanation": "An idiom is a figurative phrase."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "DESTITUTE",
+      "clue": "Penniless",
+      "explanation": "Destitute means very poor."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "YELLOWER",
+      "clue": "More golden",
+      "explanation": "Yellower means more yellow."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "LOTUS",
+      "clue": "Water lily",
+      "explanation": "A lotus is sacred."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "RETRY",
+      "clue": "Try again",
+      "explanation": "To retry is to attempt again."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "IDES",
+      "clue": "March 15, in old Rome",
+      "explanation": "The Ides of March was the day Caesar was killed."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "SEASON",
+      "clue": "Add salt and pepper",
+      "explanation": "To season is to flavour; a season is a time of year."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "NOT",
+      "clue": "Negative word",
+      "explanation": "Not makes a statement negative."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "AHEM",
+      "clue": "Polite throat-clearing",
+      "explanation": "Ahem attracts attention."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "METE",
+      "clue": "Dole (out)",
+      "explanation": "To mete out is to allot."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "WISE",
+      "clue": "Sage",
+      "explanation": "Wise means knowledgeable."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "RATE",
+      "clue": "Speed",
+      "explanation": "A rate is a pace, or a price."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "IOTA",
+      "clue": "Smallest amount",
+      "explanation": "An iota is a tiny amount; also a Greek letter."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "RUN",
+      "clue": "Jog",
+      "explanation": "To run is to move fast on foot."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "DIRT",
+      "clue": "Soil",
+      "explanation": "Dirt is earth, or grime."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "MISCASTS",
+      "clue": "Picks the wrong actor",
+      "explanation": "To miscast is to cast badly."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "COCOA",
+      "clue": "Hot chocolate",
+      "explanation": "Cocoa is made from cacao beans."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "SUGAR",
+      "clue": "Sweetener",
+      "explanation": "Sugar is sweet."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "TOOT",
+      "clue": "Honk",
+      "explanation": "A toot is a short blast."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "SUM",
+      "clue": "Total",
+      "explanation": "A sum is the result of adding."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "MORE",
+      "clue": "Extra",
+      "explanation": "More means a greater amount."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "COUNCIL",
+      "clue": "Assembly",
+      "explanation": "A council governs locally."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "OUR",
+      "clue": "Belonging to us",
+      "explanation": "OUR means belonging to us."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "GOFER",
+      "clue": "Errand runner",
+      "explanation": "A gofer fetches things."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "FEE",
+      "clue": "Charge for a service",
+      "explanation": "A fee is a payment for work or entry."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 51,
+      "direction": "DOWN",
+      "answer": "RAY",
+      "clue": "Beam of light",
+      "explanation": "A ray is a narrow line of light; it is also a flat fish."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "HUT",
+      "clue": "Simple shelter",
+      "explanation": "A hut is a small, simple building."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "ARENA",
+      "clue": "Stadium for sports or concerts",
+      "explanation": "An arena is a large enclosed space for events."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 56,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 57,
+      "direction": "ACROSS",
+      "answer": "REEDY",
+      "clue": "Thin-voiced",
+      "explanation": "Reedy means high and thin."
+    }
+  ]
+}

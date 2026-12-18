@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-23-easy",
+  "title": "Easy · Friday 23 July 2027",
+  "date": "2027-07-23",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ARE",
+    "ACRID",
+    "CHILI",
+    "RESET",
+    "EWE##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARISE",
+      "clue": "Get up; come about",
+      "explanation": "To arise is to stand up, or for something to happen."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RILE",
+      "clue": "Irritate",
+      "explanation": "To rile is to anger."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EDIT",
+      "clue": "Revise a text",
+      "explanation": "To edit is to correct and improve writing."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ACRID",
+      "clue": "Bitter-smelling",
+      "explanation": "Acrid means harsh."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ACRE",
+      "clue": "Unit of farmland",
+      "explanation": "An acre is a unit of land, about 4,047 square metres."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "CHEW",
+      "clue": "Use your teeth on",
+      "explanation": "To chew is to grind food with your teeth."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "CHILI",
+      "clue": "Spicy pepper",
+      "explanation": "A chili adds heat."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "RESET",
+      "clue": "Restart a device",
+      "explanation": "To reset is to set again, often to the starting state."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EWE",
+      "clue": "Female sheep",
+      "explanation": "A ewe is a female sheep."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-23-easy",
+  "title": "Easy · Thursday 23 September 2027",
+  "date": "2027-09-23",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ARE##",
+    "CAVES",
+    "TREAT",
+    "SERVE",
+    "##YEW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RARE",
+      "clue": "Uncommon",
+      "explanation": "Rare means seldom found."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EVERY",
+      "clue": "Each and all",
+      "explanation": "Every means each one without exception."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "CAVES",
+      "clue": "Hollows in rock",
+      "explanation": "Caves are underground chambers."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "EAVE",
+      "clue": "Roof edge",
+      "explanation": "The eave overhangs a wall."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "STEW",
+      "clue": "Slow-cooked dish",
+      "explanation": "A stew simmers for hours."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TREAT",
+      "clue": "Special snack",
+      "explanation": "A treat is a pleasure."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SERVE",
+      "clue": "Start a tennis point",
+      "explanation": "In tennis, the serve begins each point."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "YEW",
+      "clue": "Evergreen tree",
+      "explanation": "A yew is a dark evergreen."
+    }
+  ]
+}

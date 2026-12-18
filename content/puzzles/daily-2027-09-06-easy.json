@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-06-easy",
+  "title": "Easy · Monday 6 September 2027",
+  "date": "2027-09-06",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#HOT#",
+    "SORRY",
+    "UNDUE",
+    "PEELS",
+    "#DRY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HOT",
+      "clue": "Scorching",
+      "explanation": "Hot means very warm."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HONED",
+      "clue": "Sharpened",
+      "explanation": "Honed means sharpened."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ORDER",
+      "clue": "Ask for a meal",
+      "explanation": "To order is to request food, or to give a command."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TRULY",
+      "clue": "Honestly",
+      "explanation": "Truly means really."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SORRY",
+      "clue": "Apologetic",
+      "explanation": "Sorry means regretful."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SUP",
+      "clue": "Have supper",
+      "explanation": "To sup is to eat supper; it also means sip."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "UNDUE",
+      "clue": "Excessive",
+      "explanation": "Undue means more than is needed or right."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PEELS",
+      "clue": "Skins",
+      "explanation": "Peels are fruit skins."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    }
+  ]
+}

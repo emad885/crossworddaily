@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-07-hard",
+  "title": "Hard · Monday 7 June 2027",
+  "date": "2027-06-07",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AGO###SATIATE",
+    "RACE##TWANGED",
+    "TITAN#YANKING",
+    "#TOTALLY##LEE",
+    "PEP#TIE#POET#",
+    "ERUPTS#SOB###",
+    "ASSAIL#CRISPS",
+    "###TEE#ATTIRE",
+    "#USER#ARE#NET",
+    "ASH##ONEROUS#",
+    "MAILING#SLOES",
+    "IGNORES##DUNK",
+    "DEEPEST###STY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GAITERS",
+      "clue": "Leg coverings",
+      "explanation": "Gaiters cover ankles."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "OCTOPUS",
+      "clue": "Eight-armed sea creature",
+      "explanation": "An octopus has tentacles."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SATIATE",
+      "clue": "Fill up",
+      "explanation": "To satiate is to satisfy fully."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "STYLE",
+      "clue": "Flair",
+      "explanation": "Style is elegance."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AWAY",
+      "clue": "Not at home",
+      "explanation": "Away means absent, or at the opponent's ground."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TAN",
+      "clue": "Brown from the sun",
+      "explanation": "A tan is skin darkened by the sun."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "INK",
+      "clue": "Squid's defence",
+      "explanation": "Ink is used for writing; squids squirt it."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "AGILE",
+      "clue": "Nimble",
+      "explanation": "Agile means able to move quickly and easily."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "TENET",
+      "clue": "Principle",
+      "explanation": "A tenet is a core belief."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "RACE",
+      "clue": "Contest of speed",
+      "explanation": "A race is a competition."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "TWANGED",
+      "clue": "Plucked, as a string",
+      "explanation": "Twanged means made a twanging sound."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TITAN",
+      "clue": "Giant",
+      "explanation": "A titan is a colossus."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "NATTIER",
+      "clue": "Smarter",
+      "explanation": "Nattier means neater."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "YANKING",
+      "clue": "Tugging",
+      "explanation": "Yanking means pulling sharply."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "TOTALLY",
+      "clue": "Completely",
+      "explanation": "Totally means entirely."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "LISLE",
+      "clue": "Fine cotton thread",
+      "explanation": "Lisle is a strong cotton thread."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "PEP",
+      "clue": "Vim",
+      "explanation": "Pep is energy."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "POET",
+      "clue": "Wordsworth, for one",
+      "explanation": "A poet writes poems."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "PORTERS",
+      "clue": "Luggage carriers",
+      "explanation": "Porters carry bags."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "OBIT",
+      "clue": "Death notice",
+      "explanation": "An obit is an obituary."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ERUPTS",
+      "clue": "Explodes",
+      "explanation": "To erupt is to burst out."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "PATE",
+      "clue": "Top of the head",
+      "explanation": "Your pate is the crown of your head."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "SOB",
+      "clue": "Cry noisily",
+      "explanation": "To sob is to cry with gulps."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "SCARE",
+      "clue": "Fright",
+      "explanation": "A scare is a sudden fear."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ASSAIL",
+      "clue": "Attack",
+      "explanation": "To assail is to assault."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "CRISPS",
+      "clue": "Packet snack",
+      "explanation": "Crisps are thin fried potato slices."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "SINUOUS",
+      "clue": "Winding",
+      "explanation": "Sinuous means curving."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "PRESENT",
+      "clue": "Gift",
+      "explanation": "A present is a gift; also now."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ATTIRE",
+      "clue": "Garb",
+      "explanation": "Attire means clothing."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "USER",
+      "clue": "Consumer",
+      "explanation": "A user uses something."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "USAGE",
+      "clue": "How something is used",
+      "explanation": "Usage is the way a word or thing is used."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "SHINE",
+      "clue": "Gleam",
+      "explanation": "To shine is to glow."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "ANGST",
+      "clue": "Anxiety",
+      "explanation": "Angst is deep unease."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "AMID",
+      "clue": "Surrounded by",
+      "explanation": "Amid means in the middle of."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ONEROUS",
+      "clue": "Burdensome",
+      "explanation": "Onerous means heavy."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ONES",
+      "clue": "Single notes",
+      "explanation": "Ones are single units."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "MAILING",
+      "clue": "Posting",
+      "explanation": "Mailing means sending."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "LOP",
+      "clue": "Cut off, as branches",
+      "explanation": "To lop is to cut off."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "SLOES",
+      "clue": "Blackthorn berries",
+      "explanation": "Sloes flavour gin."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "SKY",
+      "clue": "Where clouds float",
+      "explanation": "The sky is the space above the Earth."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "IGNORES",
+      "clue": "Disregards",
+      "explanation": "To ignore is to pay no attention."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "DUNK",
+      "clue": "Dip",
+      "explanation": "To dunk is to dip."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "DEEPEST",
+      "clue": "Most profound",
+      "explanation": "Deepest means furthest down."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    }
+  ]
+}

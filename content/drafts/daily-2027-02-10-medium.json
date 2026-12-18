@@ -6,224 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "LET###AMP",
-    "EVE#NASAL",
-    "FED#ARTSY",
-    "TRIGGER##",
-    "#YOU#NOR#",
-    "##URBANER",
-    "ISSUE#OVA",
-    "FALSE#MUM",
-    "SPY###YES"
+    "#FUN##OFF",
+    "PINEAPPLE",
+    "INITIATED",
+    "GET#RISE#",
+    "###OLD###",
+    "#CODE#SKY",
+    "SANDSTONE",
+    "PRESSURES",
+    "ADS##GEE#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "LET",
+      "answer": "FUN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "LEFT",
+      "answer": "FINE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "EVERY",
+      "answer": "UNIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "TEDIOUSLY",
+      "answer": "NET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "AMP",
+      "answer": "OFF",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "ASTRONOMY",
+      "answer": "OPTS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "MAS",
+      "answer": "FLEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "PLY",
+      "answer": "FED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "EVE",
+      "answer": "PINEAPPLE",
       "clue": "",
       "explanation": ""
     },
     {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "NASAL",
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "PIG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "NAG",
+      "answer": "AIRLESS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "ARENA",
+      "answer": "PAID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "FED",
+      "answer": "INITIATED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "ARTSY",
+      "answer": "GET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "TRIGGER",
+      "answer": "RISE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "OLD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "DOWN",
-      "answer": "GURUS",
+      "answer": "ODDS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "YOU",
+      "answer": "CODE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "CARD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
+      "direction": "DOWN",
+      "answer": "ONES",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 16,
       "direction": "ACROSS",
-      "answer": "NOR",
+      "answer": "SKY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "REVUE",
+      "answer": "SORE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
-      "direction": "ACROSS",
-      "answer": "URBANER",
+      "direction": "DOWN",
+      "answer": "KNEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "BEE",
+      "answer": "YES",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SANDSTONE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "RAMS",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 20,
-      "direction": "ACROSS",
-      "answer": "ISSUE",
+      "answer": "SPA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "IFS",
+      "answer": "TUG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "SAP",
+      "direction": "ACROSS",
+      "answer": "PRESSURES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "OVA",
+      "answer": "ADS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "FALSE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 24,
-      "direction": "ACROSS",
-      "answer": "MUM",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 25,
-      "direction": "ACROSS",
-      "answer": "SPY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "YES",
+      "answer": "GEE",
       "clue": "",
       "explanation": ""
     }

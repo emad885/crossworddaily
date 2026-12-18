@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-20-easy",
+  "title": "Easy · Saturday 20 March 2027",
+  "date": "2027-03-20",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "BUS##",
+    "AGLOW",
+    "ALIBI",
+    "SYNOD",
+    "##GEE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BUS",
+      "clue": "Vehicle with a route",
+      "explanation": "A bus carries passengers along a fixed route."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BAAS",
+      "clue": "Sheep sounds",
+      "explanation": "A baa is the sound a sheep makes."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "UGLY",
+      "clue": "Unattractive",
+      "explanation": "Ugly means unpleasant to look at."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "SLING",
+      "clue": "Arm support",
+      "explanation": "A sling holds an injured arm."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AGLOW",
+      "clue": "Shining warmly",
+      "explanation": "Aglow means glowing."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "OBOE",
+      "clue": "Woodwind with a double reed",
+      "explanation": "The oboe is a woodwind instrument."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "WIDE",
+      "clue": "Broad",
+      "explanation": "Wide means of great width."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ALIBI",
+      "clue": "Proof you were elsewhere",
+      "explanation": "An alibi shows you weren't at the scene of a crime."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SYNOD",
+      "clue": "Church council",
+      "explanation": "A synod is a church assembly."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "GEE",
+      "clue": "\"Wow!\"",
+      "explanation": "Gee expresses surprise."
+    }
+  ]
+}

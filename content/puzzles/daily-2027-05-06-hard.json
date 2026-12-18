@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-06-hard",
+  "title": "Hard · Thursday 6 May 2027",
+  "date": "2027-05-06",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "BAD##GAS##BOB",
+    "ALES#RINGSIDE",
+    "STEP#ORIENTED",
+    "SEPALS#PEA###",
+    "ORE#ASH#SKATE",
+    "##NEWLY#EIDER",
+    "THIN#YET#EVER",
+    "AUNTS#NACRE##",
+    "BEGET#AGO#NAP",
+    "###NIL#GOATEE",
+    "PASTRAMI#HURT",
+    "ADHESION#ARIA",
+    "TOE##DOG##EEL"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAD",
+      "clue": "Like a rotten apple",
+      "explanation": "Bad means poor or spoiled."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BASSO",
+      "clue": "Deep singer",
+      "explanation": "A basso sings bass."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ALTER",
+      "clue": "Take in, as a dress",
+      "explanation": "To alter is to change."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DEEPENING",
+      "clue": "Intensifying",
+      "explanation": "Deepening means getting deeper."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GAS",
+      "clue": "Oxygen or helium",
+      "explanation": "A gas is a substance that spreads to fill a space."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GROSSLY",
+      "clue": "Flagrantly",
+      "explanation": "Grossly means extremely."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SNIP",
+      "clue": "Cut with scissors",
+      "explanation": "To snip is to cut with quick small cuts."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BOB",
+      "clue": "Short haircut",
+      "explanation": "A bob is a hairstyle cut level with the chin; to bob is to move up and down."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "BIT",
+      "clue": "Small piece",
+      "explanation": "A bit is a small amount; also part of a horse's bridle."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "ALES",
+      "clue": "Pub orders",
+      "explanation": "Ales are types of beer."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "RINGSIDE",
+      "clue": "Front-row at a boxing match",
+      "explanation": "Ringside is next to the ring."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "GEESE",
+      "clue": "Honking birds in a V",
+      "explanation": "Geese are large water birds that often fly in a V shape."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "SNAKIER",
+      "clue": "More winding",
+      "explanation": "Snakier means more serpentine."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "STEP",
+      "clue": "Stair",
+      "explanation": "A step is a single stair, or a pace."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ORIENTED",
+      "clue": "Aligned",
+      "explanation": "Oriented means positioned or directed."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "SEPALS",
+      "clue": "Flower parts",
+      "explanation": "Sepals protect buds."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "LAW",
+      "clue": "Rule of the land",
+      "explanation": "A law is a rule made by a government."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "HYENA",
+      "clue": "Laughing scavenger",
+      "explanation": "A hyena is an African carnivore."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "SKATE",
+      "clue": "Glide on ice",
+      "explanation": "To skate is to glide on blades."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ADVENTURE",
+      "clue": "Escapade",
+      "explanation": "An adventure is an exciting experience."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "NEWLY",
+      "clue": "Recently",
+      "explanation": "Newly means just now."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ENTENTE",
+      "clue": "Friendly understanding between nations",
+      "explanation": "An entente is an informal alliance."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "EIDER",
+      "clue": "Down-giving duck",
+      "explanation": "The eider is a sea duck."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "THIN",
+      "clue": "Slim",
+      "explanation": "Thin means not thick or fat."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "TAB",
+      "clue": "Bill at a bar",
+      "explanation": "A tab is a bill; also a small flap or a browser page."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "HUE",
+      "clue": "Shade of colour",
+      "explanation": "A hue is a colour or tint."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "TAGGING",
+      "clue": "Labelling",
+      "explanation": "Tagging means marking."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "EVER",
+      "clue": "At any time",
+      "explanation": "Ever means at any time."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "AUNTS",
+      "clue": "Some relatives",
+      "explanation": "Aunts are the sisters of your parents."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "STIRS",
+      "clue": "Mixes with a spoon",
+      "explanation": "To stir is to mix by moving a spoon round."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "NACRE",
+      "clue": "Mother-of-pearl",
+      "explanation": "Nacre lines shells."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "COO",
+      "clue": "Pigeon's sound",
+      "explanation": "A coo is the soft call of a dove or pigeon."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "BEGET",
+      "clue": "Father",
+      "explanation": "To beget is to produce."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "NAP",
+      "clue": "Forty winks",
+      "explanation": "A nap is a short sleep."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "AERIE",
+      "clue": "Eyrie, in the US",
+      "explanation": "An aerie is an eagle's nest high up."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "PETAL",
+      "clue": "Part of a flower",
+      "explanation": "A petal is a coloured flower leaf."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "NIL",
+      "clue": "Zero, in a football score",
+      "explanation": "Nil means nothing."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "LAID",
+      "clue": "Put down",
+      "explanation": "Laid is the past of lay."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "GOATEE",
+      "clue": "Chin beard",
+      "explanation": "A goatee is a small beard."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "PASTRAMI",
+      "clue": "Deli beef",
+      "explanation": "Pastrami is smoked beef."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "PAT",
+      "clue": "Butter portion",
+      "explanation": "A pat is a gentle tap, or a small piece of butter."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    },
+    {
+      "number": 51,
+      "direction": "DOWN",
+      "answer": "MOO",
+      "clue": "Low",
+      "explanation": "A moo is a cow's sound."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "HURT",
+      "clue": "Injured",
+      "explanation": "Hurt means harmed."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "ADHESION",
+      "clue": "Stickiness",
+      "explanation": "Adhesion is sticking."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "TOE",
+      "clue": "Foot digit",
+      "explanation": "Your toes are at the end of your feet."
+    },
+    {
+      "number": 56,
+      "direction": "ACROSS",
+      "answer": "DOG",
+      "clue": "Man's best friend",
+      "explanation": "The dog is a loyal pet."
+    },
+    {
+      "number": 57,
+      "direction": "ACROSS",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    }
+  ]
+}

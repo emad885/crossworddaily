@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-04-medium",
+  "title": "Medium · Tuesday 4 May 2027",
+  "date": "2027-05-04",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "AGE##HAT#",
+    "TUX#CANOE",
+    "ENCLOSING",
+    "##EAT#MEG",
+    "#BED#MOD#",
+    "SOD#WAS##",
+    "PRIMARILY",
+    "ANNOY#TEA",
+    "#EGO##YEP"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GUN",
+      "clue": "Starting pistol at a race, say",
+      "explanation": "A starting gun signals the beginning of a race."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EXCEEDING",
+      "clue": "Surpassing",
+      "explanation": "Exceeding means going beyond."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HAT",
+      "clue": "Bowler or beret",
+      "explanation": "A hat is a covering for the head."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HAS",
+      "clue": "Owns",
+      "explanation": "Has is a form of have."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ANIMOSITY",
+      "clue": "Strong dislike",
+      "explanation": "Animosity is hostility or ill feeling."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TONED",
+      "clue": "Fit",
+      "explanation": "Toned means firm."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TUX",
+      "clue": "Dinner jacket",
+      "explanation": "A tux is a tuxedo."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "CANOE",
+      "clue": "Paddled boat",
+      "explanation": "A canoe is a light, narrow boat moved with paddles."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "COT",
+      "clue": "Baby's bed",
+      "explanation": "A cot has bars."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "ENCLOSING",
+      "clue": "Fencing in",
+      "explanation": "Enclosing means surrounding."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "LAD",
+      "clue": "Young fellow",
+      "explanation": "A lad is a boy or young man."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "MEG",
+      "clue": "Through the legs, in football slang",
+      "explanation": "A meg (nutmeg) is kicking the ball between an opponent's legs."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "BORNE",
+      "clue": "Carried",
+      "explanation": "Borne is the past participle of bear."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "MOD",
+      "clue": "1960s style fan",
+      "explanation": "A mod was a stylish follower of 1960s British fashion."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "MAR",
+      "clue": "Spoil",
+      "explanation": "To mar is to damage."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "SOD",
+      "clue": "Turf",
+      "explanation": "Sod is grass with soil attached."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Health resort",
+      "explanation": "A spa offers treatments and relaxation."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "WAS",
+      "clue": "Existed",
+      "explanation": "Was is a past form of be."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "WAY",
+      "clue": "Path",
+      "explanation": "A way is a route, or method."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "PRIMARILY",
+      "clue": "Mainly",
+      "explanation": "Primarily means mostly."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "MOO",
+      "clue": "Cow's call",
+      "explanation": "A moo is the sound a cow makes."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "YAP",
+      "clue": "Small dog's bark",
+      "explanation": "A yap is a high-pitched bark."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ANNOY",
+      "clue": "Get on someone's nerves",
+      "explanation": "To annoy is to irritate."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "YEP",
+      "clue": "Informal yes",
+      "explanation": "Yep is casual for yes."
+    }
+  ]
+}

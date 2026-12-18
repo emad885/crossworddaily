@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-29-easy",
+  "title": "Easy · Friday 29 October 2027",
+  "date": "2027-10-29",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AREA",
+    "#BEAR",
+    "HOIST",
+    "EDGE#",
+    "REND#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AREA",
+      "clue": "Region",
+      "explanation": "An area is a part of a place."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ABODE",
+      "clue": "Home",
+      "explanation": "An abode is a dwelling."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "REIGN",
+      "clue": "Rule",
+      "explanation": "To reign is to rule."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EASED",
+      "clue": "Made less painful",
+      "explanation": "Eased means made easier or less severe."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Painting or sculpture",
+      "explanation": "Art is creative work like painting, drawing or sculpture."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "BEAR",
+      "clue": "Grizzly, for one",
+      "explanation": "A bear is a large furry animal."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "HOIST",
+      "clue": "Lift",
+      "explanation": "To hoist is to raise."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her refers to a woman or girl already mentioned."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "REND",
+      "clue": "Tear apart",
+      "explanation": "To rend is to tear apart."
+    }
+  ]
+}

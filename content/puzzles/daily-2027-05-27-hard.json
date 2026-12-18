@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-27-hard",
+  "title": "Hard · Thursday 27 May 2027",
+  "date": "2027-05-27",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "FAUNA#ASSETS#",
+    "INNER#REINING",
+    "TERSE#MARABOU",
+    "#METAL##SCION",
+    "BOA##ERR#TAP#",
+    "AND#AVOIDS###",
+    "HEY#LEGGY#FRY",
+    "###DELUGE#LEE",
+    "#USE#SEE##ASP",
+    "FLOGS##DRIVE#",
+    "INGRATE#ODORS",
+    "EAGERER#SERVO",
+    "#EYEING#EASEL"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FAUNA",
+      "clue": "Wildlife",
+      "explanation": "Fauna is animal life."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FIT",
+      "clue": "In good shape",
+      "explanation": "Someone who is fit is healthy and in good physical condition."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ANEMONE",
+      "clue": "Windflower",
+      "explanation": "An anemone is a flower or sea creature."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "UNREADY",
+      "clue": "Unprepared",
+      "explanation": "Unready means not ready."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "NEST",
+      "clue": "Bird's home",
+      "explanation": "Birds build nests to lay eggs in."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ASSETS",
+      "clue": "Possessions",
+      "explanation": "Assets are valuable things."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ARM",
+      "clue": "Branch of a company",
+      "explanation": "An arm is a limb or a division of an organisation."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SIRS",
+      "clue": "Gentlemen",
+      "explanation": "Sirs are polite forms of address."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ENACTS",
+      "clue": "Makes into law",
+      "explanation": "To enact is to make law, or perform."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "TIBIA",
+      "clue": "Shinbone",
+      "explanation": "The tibia is a leg bone."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "SNOOP",
+      "clue": "Pry",
+      "explanation": "To snoop is to nose around."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "INNER",
+      "clue": "Interior",
+      "explanation": "Inner means inside."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "REINING",
+      "clue": "Checking (in)",
+      "explanation": "Reining in means controlling."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "GUN",
+      "clue": "Starting pistol at a race, say",
+      "explanation": "A starting gun signals the beginning of a race."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "TERSE",
+      "clue": "Brief and curt",
+      "explanation": "Terse means short and to the point."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "MARABOU",
+      "clue": "African stork",
+      "explanation": "The marabou is a large stork."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "METAL",
+      "clue": "Iron or tin",
+      "explanation": "A metal is a hard, shiny element."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "LEVELS",
+      "clue": "Tiers",
+      "explanation": "Levels are stages."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SCION",
+      "clue": "Heir",
+      "explanation": "A scion is a descendant."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "BOA",
+      "clue": "Feathery scarf, or a big snake",
+      "explanation": "A boa is a large constricting snake, or a fluffy scarf."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "BAH",
+      "clue": "\"Humbug!\"",
+      "explanation": "Bah expresses scorn."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ROGUE",
+      "clue": "Lovable rascal",
+      "explanation": "A rogue is a mischievous or dishonest person."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "RIGGED",
+      "clue": "Fixed",
+      "explanation": "Rigged means manipulated."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "TAP",
+      "clue": "Faucet",
+      "explanation": "A tap controls water flow; to tap is to knock lightly."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "AVOIDS",
+      "clue": "Dodges",
+      "explanation": "To avoid is to keep away from."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "HEY",
+      "clue": "\"Over here!\"",
+      "explanation": "Hey is used to get attention."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "LEGGY",
+      "clue": "Long-limbed",
+      "explanation": "Leggy means having long legs."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "FRY",
+      "clue": "Cook in hot oil",
+      "explanation": "To fry is to cook food in hot fat or oil."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "FLAVORS",
+      "clue": "Tastes, in the US",
+      "explanation": "Flavors are tastes."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "RESERVE",
+      "clue": "Book",
+      "explanation": "To reserve is to book."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "YEP",
+      "clue": "Informal yes",
+      "explanation": "Yep is casual for yes."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "DELUGE",
+      "clue": "Flood",
+      "explanation": "A deluge is a downpour."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "DEGREE",
+      "clue": "BA, e.g.",
+      "explanation": "A degree is a qualification, or a unit."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ULNAE",
+      "clue": "Forearm bones",
+      "explanation": "Ulnae is the plural of ulna."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "SOGGY",
+      "clue": "Sodden",
+      "explanation": "Soggy means wet through."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "ASP",
+      "clue": "Cleopatra's undoing",
+      "explanation": "An asp is a venomous snake; legend says one killed Cleopatra."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "FLOGS",
+      "clue": "Sells, informally",
+      "explanation": "To flog is to sell, or beat."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "FIE",
+      "clue": "\"For shame!\"",
+      "explanation": "Fie is an old cry of disapproval."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "SARI",
+      "clue": "Draped Indian garment",
+      "explanation": "A sari is a long piece of cloth worn draped around the body."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "DRIVE",
+      "clue": "Ambition",
+      "explanation": "Drive is motivation, or a journey."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ROSE",
+      "clue": "Thorny bloom",
+      "explanation": "A rose is a flower."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "INGRATE",
+      "clue": "Ungrateful person",
+      "explanation": "An ingrate lacks gratitude."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ODORS",
+      "clue": "Smells",
+      "explanation": "Odors (odours) are scents."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "SOL",
+      "clue": "Do-re-mi note",
+      "explanation": "Sol is the fifth note of the scale."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "EAGERER",
+      "clue": "More keen",
+      "explanation": "Eagerer means more eager."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "SERVO",
+      "clue": "Control motor",
+      "explanation": "A servo is a mechanism."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "EYEING",
+      "clue": "Watching",
+      "explanation": "Eyeing means looking at."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "EASEL",
+      "clue": "Painter's stand",
+      "explanation": "An easel holds a canvas while an artist paints."
+    }
+  ]
+}

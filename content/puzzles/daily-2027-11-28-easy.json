@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-28-easy",
+  "title": "Easy · Sunday 28 November 2027",
+  "date": "2027-11-28",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "AVID#",
+    "NODE#",
+    "YIELD",
+    "#DATA",
+    "#SLAY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AVID",
+      "clue": "Keen",
+      "explanation": "Avid means very eager or enthusiastic, like an avid reader."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "VOIDS",
+      "clue": "Gaps",
+      "explanation": "Voids are empty spaces."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "IDEAL",
+      "clue": "Perfect",
+      "explanation": "Ideal means best possible."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DELTA",
+      "clue": "River mouth",
+      "explanation": "A delta forms where a river spreads into the sea."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "NODE",
+      "clue": "Junction",
+      "explanation": "A node is a connecting point."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "YIELD",
+      "clue": "Give way",
+      "explanation": "To yield is to give way; also a harvest."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DAY",
+      "clue": "24 hours",
+      "explanation": "A day lasts 24 hours."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DATA",
+      "clue": "Facts and figures",
+      "explanation": "Data is information."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SLAY",
+      "clue": "Kill a dragon",
+      "explanation": "To slay is to kill, as knights did dragons."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-01-easy",
+  "title": "Easy · Tuesday 1 June 2027",
+  "date": "2027-06-01",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#HID#",
+    "MEDIA",
+    "ALERT",
+    "SPATE",
+    "#SLY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HID",
+      "clue": "Kept secret",
+      "explanation": "Hid is the past of hide."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HELPS",
+      "clue": "Assists",
+      "explanation": "To help is to aid."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IDEAL",
+      "clue": "Perfect",
+      "explanation": "Ideal means best possible."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DIRTY",
+      "clue": "Grubby",
+      "explanation": "Dirty means unclean."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "MEDIA",
+      "clue": "Press and TV",
+      "explanation": "The media are news outlets."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MAS",
+      "clue": "Mums",
+      "explanation": "Mas are mothers."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had a meal",
+      "explanation": "Ate is the past tense of eat."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ALERT",
+      "clue": "Watchful",
+      "explanation": "Alert means wide awake."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SPATE",
+      "clue": "Rush",
+      "explanation": "A spate is a sudden flood."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning",
+      "explanation": "Sly means clever in a sneaky way, like a fox."
+    }
+  ]
+}

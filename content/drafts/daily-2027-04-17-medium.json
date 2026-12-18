@@ -6,15 +6,15 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#BUS##ODE",
-    "ALTO#SPIN",
-    "CATNAPPED",
-    "THE#CORD#",
-    "##ROUTE##",
-    "#WAFT#SPA",
-    "CONFESSED",
-    "ARCS#HOED",
-    "WEE##ERR#"
+    "#BUS##ICE",
+    "TYPE#STAY",
+    "OTHERWISE",
+    "TEE#OINK#",
+    "##ADAGE##",
+    "#AVID#RIP",
+    "TRANSLATE",
+    "OILS#AREA",
+    "WAS##GYM#"
   ],
   "clues": [
     {
@@ -27,203 +27,203 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "BLAH",
+      "answer": "BYTE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "UTTERANCE",
+      "answer": "UPHEAVALS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "SON",
+      "answer": "SEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "ODE",
+      "answer": "ICE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "OPPRESSOR",
+      "answer": "ITINERARY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "DIED",
+      "answer": "CASK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "END",
+      "answer": "EYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "ALTO",
+      "answer": "TYPE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "ACT",
+      "answer": "TOT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "SPIN",
+      "answer": "STAY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "SPOT",
+      "answer": "SWIG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "CATNAPPED",
+      "answer": "OTHERWISE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "DOWN",
-      "answer": "ACUTE",
+      "answer": "ROADS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "THE",
+      "answer": "TEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "CORD",
+      "answer": "OINK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "ROUTE",
+      "answer": "ADAGE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "DOWN",
-      "answer": "OFFS",
+      "answer": "DINS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "WAFT",
+      "answer": "AVID",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "WORE",
+      "answer": "ARIA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "SPA",
+      "answer": "RIP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "PEER",
+      "answer": "ITEM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "ADD",
+      "answer": "PEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "ACROSS",
-      "answer": "CONFESSED",
+      "answer": "TRANSLATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "CAW",
+      "answer": "TOW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "SHE",
+      "answer": "LAG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "ACROSS",
-      "answer": "ARCS",
+      "answer": "OILS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "HOED",
+      "answer": "AREA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "WEE",
+      "answer": "WAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "ERR",
+      "answer": "GYM",
       "clue": "",
       "explanation": ""
     }

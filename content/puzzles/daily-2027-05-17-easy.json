@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-17-easy",
+  "title": "Easy · Monday 17 May 2027",
+  "date": "2027-05-17",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#HIS#",
+    "MAMAS",
+    "ABATE",
+    "DIGIT",
+    "#TEN#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His means of him."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "HABIT",
+      "clue": "Routine",
+      "explanation": "A habit is a regular practice."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IMAGE",
+      "clue": "Picture",
+      "explanation": "An image is a picture or likeness."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "SATIN",
+      "clue": "Shiny fabric",
+      "explanation": "Satin is glossy cloth."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "MAMAS",
+      "clue": "Mums",
+      "explanation": "Mamas are mothers."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MAD",
+      "clue": "Furious",
+      "explanation": "Mad means very angry, or crazy."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ABATE",
+      "clue": "Ease off",
+      "explanation": "To abate is to lessen."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DIGIT",
+      "clue": "Any number from 0 to 9",
+      "explanation": "A digit is a single numeral; it can also mean a finger or toe."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TEN",
+      "clue": "Number of fingers",
+      "explanation": "Most people have ten fingers."
+    }
+  ]
+}

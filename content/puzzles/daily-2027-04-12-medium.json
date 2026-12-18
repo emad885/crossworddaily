@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-12-medium",
+  "title": "Medium · Monday 12 April 2027",
+  "date": "2027-04-12",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ART##TEA",
+    "CROISSANT",
+    "RECEPTIVE",
+    "YAK#RELY#",
+    "###HIP###",
+    "#SPAN#THE",
+    "SWARTHIER",
+    "HANDSOMER",
+    "EYE##WED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROCK",
+      "clue": "Stone",
+      "explanation": "Rock is stone, or a music style."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw; also a neckwear item."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TAIL",
+      "clue": "Dog's wagger",
+      "explanation": "A tail is the part at the back of an animal."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ENVY",
+      "clue": "Jealousy",
+      "explanation": "Envy is wanting what someone else has."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "CROISSANT",
+      "clue": "Flaky pastry",
+      "explanation": "A croissant is crescent-shaped."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "CRY",
+      "clue": "Shed tears",
+      "explanation": "To cry is to weep."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SPRINTS",
+      "clue": "Dashes",
+      "explanation": "Sprints are short fast runs."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "STEP",
+      "clue": "Stair",
+      "explanation": "A step is a single stair, or a pace."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "RECEPTIVE",
+      "clue": "Open-minded",
+      "explanation": "Receptive means willing to listen."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "YAK",
+      "clue": "Shaggy Tibetan ox",
+      "explanation": "A yak is a long-haired ox of the Himalayas."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "RELY",
+      "clue": "Depend",
+      "explanation": "To rely is to trust."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "HIP",
+      "clue": "Trendy",
+      "explanation": "Hip means fashionable; also a joint."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "HARD",
+      "clue": "Not soft",
+      "explanation": "Hard means firm, or difficult."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "SPAN",
+      "clue": "Length from end to end",
+      "explanation": "A span is the full extent of something, like a bridge."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "SWAY",
+      "clue": "Rock",
+      "explanation": "To sway is to move side to side."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "PANE",
+      "clue": "Window glass",
+      "explanation": "A pane is a sheet of glass."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "TIME",
+      "clue": "Clock reading",
+      "explanation": "Time is measured in hours and minutes."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "HEED",
+      "clue": "Pay attention to",
+      "explanation": "To heed advice is to follow it."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SWARTHIER",
+      "clue": "More tanned",
+      "explanation": "Swarthier means darker-skinned."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "HOW",
+      "clue": "In what manner?",
+      "explanation": "How asks about method."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "HANDSOMER",
+      "clue": "More attractive",
+      "explanation": "Handsomer means better-looking."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "WED",
+      "clue": "Marry",
+      "explanation": "To wed is to marry."
+    }
+  ]
+}

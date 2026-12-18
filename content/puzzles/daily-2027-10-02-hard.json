@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-02-hard",
+  "title": "Hard · Saturday 2 October 2027",
+  "date": "2027-10-02",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ETHIC##BRAKE",
+    "SQUALL#ELEVEN",
+    "HURDLE#RODENT",
+    "OAK##AIRBORNE",
+    "ELEMENT##USER",
+    "##YOKES##BEDS",
+    "###LED#ALL###",
+    "RATE##ALIEN##",
+    "EPIC##PREDATE",
+    "SIMULATE##TEE",
+    "TABLED#AERIAL",
+    "ERRAND#DROOLS",
+    "DYERS##YAWNS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ETHIC",
+      "clue": "Moral principle",
+      "explanation": "An ethic is a moral code."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "EQUAL",
+      "clue": "Match",
+      "explanation": "Equal means the same."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TURKEY",
+      "clue": "Christmas bird",
+      "explanation": "A turkey is a large fowl."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "HAD",
+      "clue": "Owned",
+      "explanation": "Had is the past of have."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "CLEANED",
+      "clue": "Washed",
+      "explanation": "Cleaned means made clean."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "BRAKE",
+      "clue": "Slow down",
+      "explanation": "To brake is to stop a vehicle."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "BLOB",
+      "clue": "Dollop",
+      "explanation": "A blob is a drop."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "REDOUBLED",
+      "clue": "Intensified",
+      "explanation": "Redoubled means increased."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "AVERSE",
+      "clue": "Opposed",
+      "explanation": "Averse means reluctant."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "KENNED",
+      "clue": "Knew, in Scotland",
+      "explanation": "Kenned means knew."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ENTERS",
+      "clue": "Comes in",
+      "explanation": "To enter is to go in."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "SQUALL",
+      "clue": "Gust",
+      "explanation": "A squall is a sudden storm."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "SHOE",
+      "clue": "Footwear",
+      "explanation": "A shoe covers the foot."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ELEVEN",
+      "clue": "Football team",
+      "explanation": "A team of eleven plays football or cricket."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "HURDLE",
+      "clue": "Obstacle",
+      "explanation": "A hurdle is a barrier to jump."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "RODENT",
+      "clue": "Rat or mouse",
+      "explanation": "A rodent gnaws."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "OAK",
+      "clue": "Acorn tree",
+      "explanation": "An oak grows from an acorn."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "AIRBORNE",
+      "clue": "Aloft",
+      "explanation": "Airborne means flying."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ELEMENT",
+      "clue": "Iron or neon",
+      "explanation": "An element is a basic chemical substance."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "MOLECULAR",
+      "clue": "Relating to atom clusters",
+      "explanation": "Molecular relates to molecules."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "EKE",
+      "clue": "Make (out) a living, barely",
+      "explanation": "To eke out a living is to just about get by."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "USER",
+      "clue": "Consumer",
+      "explanation": "A user uses something."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "YOKES",
+      "clue": "Harnesses",
+      "explanation": "Yokes join oxen."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "BEDS",
+      "clue": "Garden plots",
+      "explanation": "Beds are plots for growing flowers."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ALREADY",
+      "clue": "By now",
+      "explanation": "Already means before now."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "LIE",
+      "clue": "Porky",
+      "explanation": "A lie is an untruth."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "RATE",
+      "clue": "Speed",
+      "explanation": "A rate is a pace, or a price."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "RESTED",
+      "clue": "Relaxed",
+      "explanation": "Rested means refreshed."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "APIARY",
+      "clue": "Beehive collection",
+      "explanation": "An apiary keeps bees."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "TIMBRE",
+      "clue": "Tone colour",
+      "explanation": "Timbre is quality of sound."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ALIEN",
+      "clue": "Visitor from another planet",
+      "explanation": "In science fiction, an alien is a being from another world."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "NATION",
+      "clue": "Country",
+      "explanation": "A nation is a state."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "EPIC",
+      "clue": "Heroic poem",
+      "explanation": "An epic is a long story of heroic deeds."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "PREDATE",
+      "clue": "Come before",
+      "explanation": "To predate is to precede."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "TEALS",
+      "clue": "Small ducks",
+      "explanation": "Teals are ducks; teal is blue-green."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "EELS",
+      "clue": "Snakelike swimmers",
+      "explanation": "Eels are long, slippery fish."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "SIMULATE",
+      "clue": "Imitate",
+      "explanation": "To simulate is to mimic."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "LENS",
+      "clue": "Camera glass",
+      "explanation": "A lens focuses light."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "TABLED",
+      "clue": "Proposed",
+      "explanation": "Tabled means put forward."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "AERIAL",
+      "clue": "Antenna",
+      "explanation": "An aerial receives signals; aerial also means from the air."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ROW",
+      "clue": "Line of seats, or a quarrel",
+      "explanation": "A row is a line; said differently, it's an argument."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "ERRAND",
+      "clue": "Task",
+      "explanation": "An errand is a short trip."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "DROOLS",
+      "clue": "Slavers",
+      "explanation": "To drool is to dribble."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "DYERS",
+      "clue": "Fabric colourers",
+      "explanation": "Dyers colour cloth."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "YAWNS",
+      "clue": "Gapes",
+      "explanation": "Yawns show tiredness."
+    }
+  ]
+}

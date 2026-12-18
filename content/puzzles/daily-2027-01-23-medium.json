@@ -6,226 +6,240 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#DUE##OHM",
-    "VINYL#VIA",
-    "ANTEATERS",
-    "TEE#DARE#",
-    "##NUDGE##",
-    "#BASE#AHA",
-    "LIBERATES",
-    "ALL#SPEAK",
-    "WEE##END#"
+    "##HAD#ITS",
+    "CHAIR#TEA",
+    "RENDERING",
+    "YAK#WIN##",
+    "#RED#DEW#",
+    "##ROW#RAY",
+    "ORIGINATE",
+    "ION#SORTS",
+    "LEG#TRY##"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "DUE",
-      "clue": "Owed",
-      "explanation": "Due means owed or expected at a certain time."
+      "answer": "HAD",
+      "clue": "Owned",
+      "explanation": "Had is the past of have."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "DINE",
-      "clue": "Have dinner",
-      "explanation": "To dine is to eat a meal, especially dinner."
+      "answer": "HANKERING",
+      "clue": "Yearning",
+      "explanation": "A hankering is a craving."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "UNTENABLE",
-      "clue": "Impossible to defend",
-      "explanation": "Untenable means unable to be maintained."
+      "answer": "AID",
+      "clue": "Assistance",
+      "explanation": "Aid is help."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "EYE",
-      "clue": "Organ of sight",
-      "explanation": "You see with your eyes."
+      "answer": "DREW",
+      "clue": "Sketched",
+      "explanation": "Drew is the past of draw."
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "OHM",
-      "clue": "Unit of electrical resistance",
-      "explanation": "The ohm measures electrical resistance."
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "OVEREATEN",
-      "clue": "Had too much food",
-      "explanation": "Overeaten means eaten more than you need."
+      "answer": "ITINERARY",
+      "clue": "Travel plan",
+      "explanation": "An itinerary lists a route."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "HIRE",
-      "clue": "Employ",
-      "explanation": "To hire is to give someone a job, or rent something."
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "MAS",
-      "clue": "Mums, informally",
-      "explanation": "Mas is the plural of ma."
+      "answer": "SAG",
+      "clue": "Droop",
+      "explanation": "To sag is to sink or hang down."
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "VINYL",
-      "clue": "Record material",
-      "explanation": "Vinyl is a plastic used for records and flooring."
+      "answer": "CHAIR",
+      "clue": "Seat with a back",
+      "explanation": "A chair is a seat for one person, usually with four legs and a back."
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "VAT",
-      "clue": "Large tank",
-      "explanation": "A vat holds liquids, as in brewing."
+      "answer": "CRY",
+      "clue": "Shed tears",
+      "explanation": "To cry is to weep."
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "LADDERS",
-      "clue": "They have rungs",
-      "explanation": "A ladder is a set of rungs for climbing."
+      "answer": "HEAR",
+      "clue": "Listen",
+      "explanation": "To hear is to perceive sound."
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "VIA",
-      "clue": "By way of",
-      "explanation": "Via means through."
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "ANTEATERS",
-      "clue": "Long-snouted insect eaters",
-      "explanation": "Anteaters use long, sticky tongues to eat ants and termites."
+      "answer": "RENDERING",
+      "clue": "Version",
+      "explanation": "A rendering is an interpretation."
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "TAG",
-      "clue": "Playground chasing game",
-      "explanation": "Tag is a game where one player chases the others; also a label."
+      "answer": "RID",
+      "clue": "Get ___ of (throw away)",
+      "explanation": "To get rid of something is to remove it."
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "TEE",
-      "clue": "Golf ball holder",
-      "explanation": "A tee holds a golf ball for the first shot."
+      "answer": "YAK",
+      "clue": "Shaggy Tibetan ox",
+      "explanation": "A yak is a long-haired ox of the Himalayas."
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "DARE",
-      "clue": "Challenge",
-      "explanation": "A dare is a challenge to do something brave."
+      "answer": "WIN",
+      "clue": "Come first",
+      "explanation": "To win is to be victorious."
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "NUDGE",
-      "clue": "Gentle push",
-      "explanation": "A nudge is a gentle push, often with the elbow."
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "USE",
-      "clue": "Utilise",
-      "explanation": "To use is to put to a purpose."
+      "answer": "DOG",
+      "clue": "Man's best friend",
+      "explanation": "The dog is a loyal pet."
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "BASE",
-      "clue": "Foundation",
-      "explanation": "A base is the bottom part that something rests on."
-    },
-    {
-      "number": 16,
-      "direction": "DOWN",
-      "answer": "BILE",
-      "clue": "Liver secretion",
-      "explanation": "Bile helps digest fat; it also means bitterness."
+      "answer": "DEW",
+      "clue": "Morning moisture on grass",
+      "explanation": "Dew is water droplets that form on cool surfaces overnight."
     },
     {
       "number": 17,
-      "direction": "ACROSS",
-      "answer": "AHA",
-      "clue": "\"Eureka!\"",
-      "explanation": "Aha! is what you say when you suddenly understand something."
+      "direction": "DOWN",
+      "answer": "WATT",
+      "clue": "Light bulb unit",
+      "explanation": "The watt measures power."
     },
     {
       "number": 18,
-      "direction": "DOWN",
-      "answer": "HEAD",
-      "clue": "Boss",
-      "explanation": "The head is the top of the body, or a leader."
+      "direction": "ACROSS",
+      "answer": "ROW",
+      "clue": "Line of seats, or a quarrel",
+      "explanation": "A row is a line; said differently, it's an argument."
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "ASK",
-      "clue": "Pose a question",
-      "explanation": "To ask is to request information."
+      "answer": "WIST",
+      "clue": "Knew, in old English",
+      "explanation": "Wist is an old past tense of wit."
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "LIBERATES",
-      "clue": "Sets free",
-      "explanation": "To liberate is to release from captivity."
-    },
-    {
-      "number": 20,
-      "direction": "DOWN",
-      "answer": "LAW",
-      "clue": "Rule of the land",
-      "explanation": "A law is a rule made by a government."
+      "answer": "RAY",
+      "clue": "Beam of light",
+      "explanation": "A ray is a narrow line of light; it is also a flat fish."
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "APE",
-      "clue": "Copy, or a gorilla",
-      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "ALL",
-      "clue": "Every single one",
-      "explanation": "All means the whole quantity."
+      "answer": "ORIGINATE",
+      "clue": "Begin",
+      "explanation": "To originate is to start."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
     },
     {
       "number": 23,
-      "direction": "ACROSS",
-      "answer": "SPEAK",
-      "clue": "Talk",
-      "explanation": "To speak is to say words."
+      "direction": "DOWN",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
     },
     {
       "number": 24,
-      "direction": "ACROSS",
-      "answer": "WEE",
-      "clue": "Tiny, in Scotland",
-      "explanation": "Wee means small."
+      "direction": "DOWN",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "END",
-      "clue": "Finish",
-      "explanation": "The end of something is where it finishes."
+      "answer": "ION",
+      "clue": "Charged particle",
+      "explanation": "An ion is an atom with an electric charge."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "SORTS",
+      "clue": "Kinds",
+      "explanation": "Sorts are types."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "LEG",
+      "clue": "Limb for walking",
+      "explanation": "Your legs are the limbs you walk on."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
     }
   ]
 }

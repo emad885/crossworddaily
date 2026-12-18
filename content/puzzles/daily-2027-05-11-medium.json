@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-11-medium",
+  "title": "Medium · Tuesday 11 May 2027",
+  "date": "2027-05-11",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "BIT##ELF#",
+    "ACE#ARIA#",
+    "DEMOCRACY",
+    "##PAT#BEE",
+    "BOOR#GIST",
+    "OUR#GEL##",
+    "ANATOMIES",
+    "#CRIB#TWO",
+    "#EYE##YEN"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BIT",
+      "clue": "Small piece",
+      "explanation": "A bit is a small amount; also part of a horse's bridle."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BAD",
+      "clue": "Not good",
+      "explanation": "Bad is the opposite of good."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TEMPORARY",
+      "clue": "Short-term",
+      "explanation": "Temporary means not permanent."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ELF",
+      "clue": "Santa's helper",
+      "explanation": "An elf is a small magical being."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LIABILITY",
+      "clue": "Burden",
+      "explanation": "A liability is a responsibility."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "FACES",
+      "clue": "Confronts",
+      "explanation": "To face is to meet."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "DEMOCRACY",
+      "clue": "Rule by the people",
+      "explanation": "Democracy is government by voters."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "OAR",
+      "clue": "Rowing blade",
+      "explanation": "An oar propels a rowing boat."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "PAT",
+      "clue": "Gentle tap",
+      "explanation": "A pat is a light touch."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "BEE",
+      "clue": "Honey maker",
+      "explanation": "Bees make honey."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "BOOR",
+      "clue": "Rude person",
+      "explanation": "A boor is ill-mannered."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "BOA",
+      "clue": "Feathery scarf, or a big snake",
+      "explanation": "A boa is a large constricting snake, or a fluffy scarf."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "OUNCE",
+      "clue": "Small weight",
+      "explanation": "An ounce is about 28 grams."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "GIST",
+      "clue": "Main point",
+      "explanation": "The gist is the essential meaning."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "GEM",
+      "clue": "Jewel",
+      "explanation": "A gem is a precious stone."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "OUR",
+      "clue": "Belonging to us",
+      "explanation": "Our is the possessive of we."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "GEL",
+      "clue": "Hair-styling product",
+      "explanation": "Gel is a jelly-like product used to style hair."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "GOB",
+      "clue": "Lump, or mouth (slang)",
+      "explanation": "A gob is a lump of something; it is also slang for mouth."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ANATOMIES",
+      "clue": "Body structures",
+      "explanation": "Anatomies are bodily structures."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw; also a neckwear item."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "EWE",
+      "clue": "Female sheep",
+      "explanation": "A ewe is a female sheep."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SON",
+      "clue": "Male child",
+      "explanation": "A son is someone's male child."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "CRIB",
+      "clue": "Baby's bed, in the US",
+      "explanation": "A crib is a cot."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "TWO",
+      "clue": "Pair",
+      "explanation": "Two is one plus one."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "YEN",
+      "clue": "Japanese currency",
+      "explanation": "The yen is Japan's currency; a yen is also a longing."
+    }
+  ]
+}

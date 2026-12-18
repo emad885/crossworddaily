@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-02-easy",
+  "title": "Easy · Friday 2 April 2027",
+  "date": "2027-04-02",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BAD#",
+    "CIGAR",
+    "ABATE",
+    "PLIED",
+    "#END#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAD",
+      "clue": "Not good",
+      "explanation": "Bad is the opposite of good."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BIBLE",
+      "clue": "Holy book",
+      "explanation": "The Bible is the Christian scripture; also an essential guide."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AGAIN",
+      "clue": "One more time",
+      "explanation": "Again means once more."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DATED",
+      "clue": "Old-fashioned",
+      "explanation": "Dated means no longer modern."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "CIGAR",
+      "clue": "Havana, e.g.",
+      "explanation": "A cigar is rolled tobacco leaf."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "CAP",
+      "clue": "Peaked hat",
+      "explanation": "A cap is a soft hat; also a lid."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ABATE",
+      "clue": "Ease off",
+      "explanation": "To abate is to lessen."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PLIED",
+      "clue": "Worked at, as a trade",
+      "explanation": "Plied means practised."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end is the final part of something."
+    }
+  ]
+}

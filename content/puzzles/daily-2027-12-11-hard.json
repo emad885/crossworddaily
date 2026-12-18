@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-11-hard",
+  "title": "Hard · Saturday 11 December 2027",
+  "date": "2027-12-11",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ARE#DOE#BALL#",
+    "REV#ORATORIES",
+    "TEE#OCTAGONAL",
+    "INNER##REMEDY",
+    "STIR##DRYADS#",
+    "TENET#HEM####",
+    "ERG#ABODE#SPA",
+    "####MAT#NOTED",
+    "#SAFARI##WORD",
+    "ENTIRE##OLIVE",
+    "GARNISHED#CAN",
+    "ORIENTATE#ADD",
+    "#LARD#WAS#LEA"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARTISTE",
+      "clue": "Performer",
+      "explanation": "An artiste is an entertainer."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "REENTER",
+      "clue": "Come back in",
+      "explanation": "To reenter is to enter again."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EVENING",
+      "clue": "Dusk",
+      "explanation": "Evening is the end of the day."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DOOR",
+      "clue": "Entrance",
+      "explanation": "A door opens into a room."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ORC",
+      "clue": "Tolkien brute",
+      "explanation": "An orc is a monster in fantasy."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BALL",
+      "clue": "Dance",
+      "explanation": "A ball is a formal dance, or a sphere."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "BOGEYMEN",
+      "clue": "Monsters under the bed",
+      "explanation": "Bogeymen scare children."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "AROMA",
+      "clue": "Pleasant smell",
+      "explanation": "An aroma is a pleasant smell, like fresh coffee."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "LINED",
+      "clue": "Ruled, as paper",
+      "explanation": "Lined means having lines."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "LEADS",
+      "clue": "Clues",
+      "explanation": "Leads are tips, or dog leashes."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "REV",
+      "clue": "Rouse an engine",
+      "explanation": "To rev is to speed up an engine."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ORATORIES",
+      "clue": "Small chapels",
+      "explanation": "An oratory is a small chapel for prayer."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "TARRED",
+      "clue": "Surfaced",
+      "explanation": "Tarred means coated with tar."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "OCTAGONAL",
+      "clue": "Eight-sided",
+      "explanation": "Octagonal means having eight sides."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "INNER",
+      "clue": "Interior",
+      "explanation": "Inner means inside."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "REMEDY",
+      "clue": "Cure",
+      "explanation": "A remedy fixes a problem."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "STIR",
+      "clue": "Mix",
+      "explanation": "To stir is to mix with a spoon."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "DRYADS",
+      "clue": "Wood nymphs",
+      "explanation": "Dryads live in trees."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "DHOTI",
+      "clue": "Indian loincloth",
+      "explanation": "A dhoti is a garment wrapped around the waist."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "TENET",
+      "clue": "Principle",
+      "explanation": "A tenet is a core belief."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "TAMARIND",
+      "clue": "Tropical pod",
+      "explanation": "Tamarind is a sour fruit."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "HEM",
+      "clue": "Skirt's edge",
+      "explanation": "A hem is a folded and sewn edge."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ABODE",
+      "clue": "Home",
+      "explanation": "An abode is a dwelling."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "BAREST",
+      "clue": "Most minimal",
+      "explanation": "Barest means the least possible."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "STOICAL",
+      "clue": "Patient",
+      "explanation": "Stoical means uncomplaining."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "PERVADE",
+      "clue": "Permeate",
+      "explanation": "To pervade is to spread through."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ADDENDA",
+      "clue": "Supplements at the back of a book",
+      "explanation": "Addenda is the plural of addendum, an addition to a document."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "MAT",
+      "clue": "Doormat or yoga accessory",
+      "explanation": "A mat is a small rug or pad."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "NOTED",
+      "clue": "Famous",
+      "explanation": "Noted means well known."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "OWL",
+      "clue": "Night hunter that hoots",
+      "explanation": "The owl is a nocturnal bird."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SAFARI",
+      "clue": "Wildlife trip",
+      "explanation": "A safari is an expedition."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "SNARL",
+      "clue": "Growl",
+      "explanation": "A snarl is a fierce sound; also a tangle."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ATRIA",
+      "clue": "Heart chambers",
+      "explanation": "Atria are the two upper chambers of the heart."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "FINER",
+      "clue": "Better",
+      "explanation": "Finer means of higher quality."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "WORD",
+      "clue": "Promise",
+      "explanation": "A word is a unit of speech, or a pledge."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "ENTIRE",
+      "clue": "Whole",
+      "explanation": "Entire means complete."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "OLIVE",
+      "clue": "Small fruit for oil",
+      "explanation": "Olives are pressed to make olive oil."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ODES",
+      "clue": "Keats works",
+      "explanation": "Odes are lyrical poems."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "GARNISHED",
+      "clue": "Decorated",
+      "explanation": "Garnished means trimmed."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "HAW",
+      "clue": "Hem's partner in hesitation",
+      "explanation": "To 'hem and haw' is to hesitate before deciding."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "CAN",
+      "clue": "Tin for soup",
+      "explanation": "A can is a sealed metal container."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "ORIENTATE",
+      "clue": "Get one's bearings",
+      "explanation": "To orientate is to find your position."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "LARD",
+      "clue": "Pig fat used in baking",
+      "explanation": "Lard is fat from pigs, used in cooking."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "WAS",
+      "clue": "Existed",
+      "explanation": "Was is a past form of be."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "LEA",
+      "clue": "Meadow, poetically",
+      "explanation": "A lea is open grassland."
+    }
+  ]
+}

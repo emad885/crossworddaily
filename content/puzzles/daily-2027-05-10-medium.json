@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-10-medium",
+  "title": "Medium · Monday 10 May 2027",
+  "date": "2027-05-10",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "BAN##HOP#",
+    "AGE#FADED",
+    "ROW#ERODE",
+    "##SANDMAN",
+    "#APT#EEL#",
+    "BLATANT##",
+    "UPPER#EYE",
+    "THESE#ROB",
+    "#ART##SUB"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAN",
+      "clue": "Forbid",
+      "explanation": "To ban is to officially prohibit."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BAR",
+      "clue": "Chocolate unit",
+      "explanation": "A bar is a solid block, like chocolate; it is also a pub counter."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"long ago\"."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NEWSPAPER",
+      "clue": "Daily",
+      "explanation": "A newspaper prints news."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HOP",
+      "clue": "Jump on one foot",
+      "explanation": "To hop is to jump on one leg."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HARDEN",
+      "clue": "Set",
+      "explanation": "To harden is to solidify."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ODOMETERS",
+      "clue": "Mileage counters",
+      "explanation": "Odometers measure distance travelled by a vehicle."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "PEDAL",
+      "clue": "Bike part",
+      "explanation": "A pedal is pushed by feet."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "FADED",
+      "clue": "Washed out",
+      "explanation": "Faded means paled."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "FEN",
+      "clue": "Marshy land",
+      "explanation": "A fen is low, wet land, like the Fens of eastern England."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "ROW",
+      "clue": "Line of seats, or a quarrel",
+      "explanation": "A row is a line; said differently, it's an argument."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ERODE",
+      "clue": "Wear away slowly, like a cliff",
+      "explanation": "To erode is to be gradually worn away by wind or water."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "SANDMAN",
+      "clue": "Sleep bringer of folklore",
+      "explanation": "The Sandman brings sleep."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "ATTEST",
+      "clue": "Vouch",
+      "explanation": "To attest is to confirm."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "ALPHA",
+      "clue": "First Greek letter",
+      "explanation": "Alpha is the first letter of the Greek alphabet."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "BLATANT",
+      "clue": "Flagrant",
+      "explanation": "Blatant means obvious."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "BUT",
+      "clue": "However",
+      "explanation": "But introduces a contrast."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "UPPER",
+      "clue": "Higher",
+      "explanation": "Upper means above."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "YOU",
+      "clue": "The reader",
+      "explanation": "You refers to the person being addressed."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "EBB",
+      "clue": "Outgoing tide",
+      "explanation": "An ebb tide flows away from the shore."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "THESE",
+      "clue": "Those, but closer",
+      "explanation": "These refers to things near you."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ROB",
+      "clue": "Steal from",
+      "explanation": "To rob is to take property unlawfully."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "SUB",
+      "clue": "Substitute",
+      "explanation": "A sub is a replacement player."
+    }
+  ]
+}

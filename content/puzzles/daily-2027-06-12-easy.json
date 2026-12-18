@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-12-easy",
+  "title": "Easy · Saturday 12 June 2027",
+  "date": "2027-06-12",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##ARM",
+    "SPREE",
+    "ALIAS",
+    "SEALS",
+    "HAS##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARM",
+      "clue": "Limb with an elbow",
+      "explanation": "Your arm joins your shoulder to your hand."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARIAS",
+      "clue": "Opera solos",
+      "explanation": "Arias are songs in operas."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "REAL",
+      "clue": "Genuine",
+      "explanation": "Real means true."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MESS",
+      "clue": "Untidiness",
+      "explanation": "A mess is clutter."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SPREE",
+      "clue": "Shopping binge",
+      "explanation": "A spree is a burst of activity."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SASH",
+      "clue": "Waistband",
+      "explanation": "A sash is a band of cloth."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ALIAS",
+      "clue": "False name",
+      "explanation": "An alias is a name someone uses instead of their own."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SEALS",
+      "clue": "Flipper-footed swimmers",
+      "explanation": "Seals are marine mammals."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "HAS",
+      "clue": "Owns",
+      "explanation": "Has means possesses."
+    }
+  ]
+}

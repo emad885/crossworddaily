@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-08-easy",
+  "title": "Easy · Sunday 8 August 2027",
+  "date": "2027-08-08",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "AGE##",
+    "DRAKE",
+    "DIVED",
+    "SPEED",
+    "##SPY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ADDS",
+      "clue": "Totals",
+      "explanation": "To add is to sum."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GRIP",
+      "clue": "Firm hold",
+      "explanation": "A grip is a firm hold on something."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EAVES",
+      "clue": "Roof edges",
+      "explanation": "Eaves are the edges of a roof that overhang the walls."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DRAKE",
+      "clue": "Male duck",
+      "explanation": "A drake is a male duck."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "KEEP",
+      "clue": "Hold on to",
+      "explanation": "To keep is to retain."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EDDY",
+      "clue": "Little whirlpool",
+      "explanation": "An eddy is a circular current of water."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DIVED",
+      "clue": "Plunged",
+      "explanation": "Dived means jumped head first."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SPEED",
+      "clue": "Velocity",
+      "explanation": "Speed is how fast."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secrets."
+    }
+  ]
+}

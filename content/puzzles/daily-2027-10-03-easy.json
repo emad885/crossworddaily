@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-03-easy",
+  "title": "Easy · Sunday 3 October 2027",
+  "date": "2027-10-03",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "DIE##",
+    "ATLAS",
+    "DEBUT",
+    "SMOTE",
+    "##WOW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DIE",
+      "clue": "Cube with spots, used in games",
+      "explanation": "A die (plural dice) is rolled in board games."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DADS",
+      "clue": "Fathers",
+      "explanation": "Dads are fathers."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ITEM",
+      "clue": "Thing",
+      "explanation": "An item is an article."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ELBOW",
+      "clue": "Arm joint",
+      "explanation": "The elbow bends the arm."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ATLAS",
+      "clue": "Map book",
+      "explanation": "An atlas is a book of maps."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AUTO",
+      "clue": "Car",
+      "explanation": "An auto is an automobile."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "STEW",
+      "clue": "Slow-cooked dish",
+      "explanation": "A stew simmers for hours."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DEBUT",
+      "clue": "First show",
+      "explanation": "A debut is a first appearance."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SMOTE",
+      "clue": "Struck",
+      "explanation": "Smote is the past of smite."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "WOW",
+      "clue": "Amaze",
+      "explanation": "To wow is to impress."
+    }
+  ]
+}

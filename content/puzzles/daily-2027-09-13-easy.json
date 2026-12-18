@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-13-easy",
+  "title": "Easy · Monday 13 September 2027",
+  "date": "2027-09-13",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#STAB",
+    "#HARE",
+    "RAPID",
+    "OWES#",
+    "ELSE#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "STAB",
+      "clue": "Attempt",
+      "explanation": "A stab is a try."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "SHAWL",
+      "clue": "Wrap",
+      "explanation": "A shawl covers shoulders."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TAPES",
+      "clue": "Recordings",
+      "explanation": "Tapes hold sound."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ARISE",
+      "clue": "Get up; come about",
+      "explanation": "To arise is to stand up, or for something to happen."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BED",
+      "clue": "Place to sleep",
+      "explanation": "A bed is furniture for sleeping on."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "HARE",
+      "clue": "Fast runner",
+      "explanation": "A hare is like a big rabbit."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "RAPID",
+      "clue": "Fast",
+      "explanation": "Rapid means very quick."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is fish eggs; also a deer."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "OWES",
+      "clue": "Is in the red",
+      "explanation": "To owe is to have a debt."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means other or instead, as in \"someone else\"."
+    }
+  ]
+}

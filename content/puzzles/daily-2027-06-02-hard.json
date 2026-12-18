@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-02-hard",
+  "title": "Hard · Wednesday 2 June 2027",
+  "date": "2027-06-02",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ART####BURST",
+    "TROOPS#PAROLE",
+    "ORMOLU#EDITOR",
+    "NIP#ANTS#CAWS",
+    "EVERY#HER#TEE",
+    "SERUM#ETA#ERR",
+    "###NARRATE###",
+    "ANY#TOE#INAPT",
+    "ROE#EAT#ODDLY",
+    "MILD#ROAN#DIP",
+    "ASPIRE#REFINE",
+    "DEEMED#EDICTS",
+    "ADDED####NTH#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARRIVE",
+      "clue": "Turn up",
+      "explanation": "To arrive is to reach a destination."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROMPER",
+      "clue": "Toddler's suit",
+      "explanation": "A romper is a one-piece outfit."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "BURST",
+      "clue": "Popped",
+      "explanation": "Burst means broke open suddenly."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BAD",
+      "clue": "Like a rotten apple",
+      "explanation": "Bad means poor or spoiled."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "URIC",
+      "clue": "___ acid",
+      "explanation": "Uric acid is found in the body."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ROTATE",
+      "clue": "Take turns",
+      "explanation": "To rotate is to revolve."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SLOWER",
+      "clue": "Less quick",
+      "explanation": "Slower means more slow."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "TERSER",
+      "clue": "More brief",
+      "explanation": "Terser means more concise."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "TROOPS",
+      "clue": "Soldiers",
+      "explanation": "Troops are forces."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "TONES",
+      "clue": "Musical sounds",
+      "explanation": "A tone is a musical sound."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "PLAYMATE",
+      "clue": "Childhood friend",
+      "explanation": "A playmate plays with you."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "SUN",
+      "clue": "Star at the centre of our solar system",
+      "explanation": "The Sun is the star the Earth orbits."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "PAROLE",
+      "clue": "Supervised release",
+      "explanation": "Parole is early release from prison."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "PESETA",
+      "clue": "Old Spanish currency",
+      "explanation": "The peseta was Spain's money."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ORMOLU",
+      "clue": "Gilded bronze",
+      "explanation": "Ormolu is gold-coloured metal."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "EDITOR",
+      "clue": "Newspaper boss",
+      "explanation": "An editor oversees content."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "NIP",
+      "clue": "Pinch",
+      "explanation": "A nip is a small bite or a little sip."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ANTS",
+      "clue": "Picnic pests",
+      "explanation": "Ants are small insects that live in colonies."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "THERETO",
+      "clue": "To that",
+      "explanation": "Thereto means to it."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "CAWS",
+      "clue": "Crows' calls",
+      "explanation": "A caw is the harsh cry of a crow."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "EVERY",
+      "clue": "Each and all",
+      "explanation": "EVERY means each one, without exception."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "RUN",
+      "clue": "Jog",
+      "explanation": "To run is to move fast on foot."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her is a pronoun."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "RATIONED",
+      "clue": "Shared out in limited amounts, as in wartime",
+      "explanation": "Food was rationed in wartime: each person got a fixed, small amount."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "SERUM",
+      "clue": "Antitoxin",
+      "explanation": "A serum is a fluid used in medicine or skincare."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "NARRATE",
+      "clue": "Tell",
+      "explanation": "To narrate is to relate a story."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ROARED",
+      "clue": "Bellowed",
+      "explanation": "Roared means made a loud deep sound."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ARMADA",
+      "clue": "Fleet",
+      "explanation": "An armada is a large fleet."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "NOISED",
+      "clue": "Spread (about)",
+      "explanation": "Noised about means rumoured."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "YELPED",
+      "clue": "Yapped",
+      "explanation": "Yelped means gave a short sharp cry."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "TOE",
+      "clue": "Foot digit",
+      "explanation": "Your toes are at the end of your feet."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "INAPT",
+      "clue": "Unsuitable",
+      "explanation": "Inapt means not appropriate."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ADDICT",
+      "clue": "Devotee",
+      "explanation": "An addict is dependent, or a fan."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "PLINTH",
+      "clue": "Base",
+      "explanation": "A plinth supports a statue."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "TYPES",
+      "clue": "Sorts",
+      "explanation": "Types are kinds."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ODDLY",
+      "clue": "Strangely",
+      "explanation": "Oddly means peculiarly."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "MILD",
+      "clue": "Gentle",
+      "explanation": "Mild means not harsh."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "DIME",
+      "clue": "Ten cents",
+      "explanation": "A dime is a US coin."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ROAN",
+      "clue": "Speckled horse",
+      "explanation": "A roan has mixed hairs."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "DIP",
+      "clue": "Quick swim",
+      "explanation": "A dip is a quick swim, or a sauce."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ASPIRE",
+      "clue": "Aim high",
+      "explanation": "To aspire is to hope to achieve."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "REFINE",
+      "clue": "Purify",
+      "explanation": "To refine is to improve."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "FIN",
+      "clue": "Fish's paddle",
+      "explanation": "A fin helps fish swim."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "DEEMED",
+      "clue": "Judged",
+      "explanation": "Deemed means considered."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "EDICTS",
+      "clue": "Decrees",
+      "explanation": "Edicts are orders."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "ADDED",
+      "clue": "Tacked on",
+      "explanation": "Added means put in as well."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "NTH",
+      "clue": "Utmost degree",
+      "explanation": "To the nth means to the utmost."
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-22-hard",
+  "title": "Hard · Thursday 22 April 2027",
+  "date": "2027-04-22",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "FRET###ESTER#",
+    "EITHER#LLANOS",
+    "SPHERE#LAPTOP",
+    "TEN#ADMIT#EKE",
+    "SNIPS#APE#RID",
+    "#SCREENS#USE#",
+    "###ADAGIOS###",
+    "#HEY#SISTERS#",
+    "TAX#ATE#TREKS",
+    "ORC#VERSE#MAP",
+    "EDITOR#ERRATA",
+    "DETAIL#ASIDES",
+    "#NERDY###PERM"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FRET",
+      "clue": "Worry",
+      "explanation": "To fret is to fuss."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FESTS",
+      "clue": "Celebrations",
+      "explanation": "Fests are celebrations."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RIPENS",
+      "clue": "Matures",
+      "explanation": "To ripen is to mature."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ETHNIC",
+      "clue": "Cultural",
+      "explanation": "Ethnic relates to shared heritage."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ESTER",
+      "clue": "Fruity-smelling compound",
+      "explanation": "An ester is a chemical compound, often with a fruity smell."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ELLIPSIS",
+      "clue": "Three dots",
+      "explanation": "An ellipsis shows omission."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SLATE",
+      "clue": "Roofing stone",
+      "explanation": "Slate is grey rock that splits into thin sheets."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "TAP",
+      "clue": "Faucet",
+      "explanation": "A tap controls water flow; to tap is to knock lightly."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ENTERS",
+      "clue": "Comes in",
+      "explanation": "To enter is to go in."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ROOKIE",
+      "clue": "Novice",
+      "explanation": "A rookie is a beginner."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "EITHER",
+      "clue": "One or the other",
+      "explanation": "Either means one of two."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ERASED",
+      "clue": "Deleted",
+      "explanation": "Erased means removed."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "LLANOS",
+      "clue": "Grassy plains",
+      "explanation": "Llanos are South American plains."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "SPED",
+      "clue": "Raced",
+      "explanation": "Sped is the past of speed."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "SPHERE",
+      "clue": "Ball",
+      "explanation": "A sphere is a round 3D shape."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "LAPTOP",
+      "clue": "Portable computer",
+      "explanation": "A laptop folds."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "ADMIT",
+      "clue": "Confess",
+      "explanation": "To admit is to agree something is true, or to let in."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "MANGIER",
+      "clue": "Shabbier",
+      "explanation": "Mangier means more mangy."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "EKE",
+      "clue": "Make (out) a living, barely",
+      "explanation": "To eke out a living is to just about get by."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "SNIPS",
+      "clue": "Bargains",
+      "explanation": "Snips are cheap buys; also cuts."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "PRAY",
+      "clue": "Say grace",
+      "explanation": "To pray is to speak to a god."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "RID",
+      "clue": "Free (of)",
+      "explanation": "To be rid of something is to be free of it."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "SCREENS",
+      "clue": "Monitors",
+      "explanation": "Screens display images."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "EASTERLY",
+      "clue": "From the east",
+      "explanation": "Easterly winds come from the east."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "USER",
+      "clue": "Consumer",
+      "explanation": "A user uses something."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ADAGIOS",
+      "clue": "Slow movements",
+      "explanation": "Adagios are slow pieces."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "OTTERS",
+      "clue": "River swimmers",
+      "explanation": "Otters are playful mammals."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "HEY",
+      "clue": "\"Over here!\"",
+      "explanation": "Hey is used to get attention."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "HARDEN",
+      "clue": "Set",
+      "explanation": "To harden is to solidify."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "EXCITE",
+      "clue": "Thrill",
+      "explanation": "To excite is to stir."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "SISTERS",
+      "clue": "Siblings",
+      "explanation": "Sisters are female siblings."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "REMADE",
+      "clue": "Reworked",
+      "explanation": "Remade means made again."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "SKATER",
+      "clue": "Rink user",
+      "explanation": "A skater glides on skates."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "TAX",
+      "clue": "Levy",
+      "explanation": "A tax is money paid to the government."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "TOED",
+      "clue": "___ the line (conformed)",
+      "explanation": "To toe the line is to obey the rules."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "AVOID",
+      "clue": "Steer clear of",
+      "explanation": "To avoid is to keep away from."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "TREKS",
+      "clue": "Hikes",
+      "explanation": "Treks are long journeys."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "SPASM",
+      "clue": "Muscle twitch",
+      "explanation": "A spasm is a sudden contraction."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ORC",
+      "clue": "Tolkien brute",
+      "explanation": "An orc is a monster in fantasy."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "VERSE",
+      "clue": "Poetry",
+      "explanation": "Verse is writing with rhythm."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "MAP",
+      "clue": "Atlas page",
+      "explanation": "A map shows the layout of an area."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "EDITOR",
+      "clue": "Newspaper boss",
+      "explanation": "An editor oversees content."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "TAR",
+      "clue": "Sticky black road material",
+      "explanation": "Tar is a thick, black, sticky substance used to surface roads."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ERRATA",
+      "clue": "List of corrections",
+      "explanation": "Errata is a list of errors in a printed book."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "RIP",
+      "clue": "Tear",
+      "explanation": "To rip is to tear quickly."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "DETAIL",
+      "clue": "Particular",
+      "explanation": "A detail is a small part."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ASIDES",
+      "clue": "Stage whispers",
+      "explanation": "Asides are remarks to the audience."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "NERDY",
+      "clue": "Bookish and uncool",
+      "explanation": "Nerdy means very studious or technical."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "PERM",
+      "clue": "Curly hairdo",
+      "explanation": "A perm is a permanent wave."
+    }
+  ]
+}

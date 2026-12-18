@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-16-hard",
+  "title": "Hard · Thursday 16 September 2027",
+  "date": "2027-09-16",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "DAMAGE##TARS#",
+    "ORACLES#ELECT",
+    "RESTORE#ALPHA",
+    "YAK#WIT#POLED",
+    "###USE#NOTED#",
+    "DEEP##KIT#TUB",
+    "ONUS#OIL#DELI",
+    "GAP#ADD##USED",
+    "#CHIVE#LIE###",
+    "ATONE#WIN#ATE",
+    "DIRER#ANNEXED",
+    "SNIPS#REEVING",
+    "#GATE##DRESSY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DAMAGE",
+      "clue": "Harm",
+      "explanation": "Damage is injury."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DORY",
+      "clue": "John ___ (fish)",
+      "explanation": "A dory is a fish; also a small boat."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MASK",
+      "clue": "Disguise",
+      "explanation": "A mask hides the face."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "GLOWS",
+      "clue": "Shines softly",
+      "explanation": "To glow is to give off a steady light."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EERIE",
+      "clue": "Spooky",
+      "explanation": "Eerie means strange and frightening."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TARS",
+      "clue": "Sailors",
+      "explanation": "Tars are seamen; tar is pitch."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "TEAPOT",
+      "clue": "Brewing vessel",
+      "explanation": "A teapot is for making tea."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ALLOT",
+      "clue": "Share out",
+      "explanation": "To allot is to give out portions."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "REPLETES",
+      "clue": "Restocks",
+      "explanation": "To replete is to fill."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SCHEDULE",
+      "clue": "Timetable",
+      "explanation": "A schedule is a plan."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ORACLES",
+      "clue": "Seers",
+      "explanation": "Oracles foretell."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ELECT",
+      "clue": "Vote in",
+      "explanation": "To elect is to choose by vote."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "TAD",
+      "clue": "Small amount",
+      "explanation": "A tad means a little bit."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "RESTORE",
+      "clue": "Renovate",
+      "explanation": "To restore is to repair."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ALPHA",
+      "clue": "First Greek letter",
+      "explanation": "Alpha is the first letter of the Greek alphabet."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "YAK",
+      "clue": "Shaggy Tibetan ox",
+      "explanation": "A yak is a long-haired ox of the Himalayas."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "WIT",
+      "clue": "Humour",
+      "explanation": "Wit is clever humour."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "POLED",
+      "clue": "Punted",
+      "explanation": "Poled means pushed with a pole."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "UPS",
+      "clue": "Highs",
+      "explanation": "Ups and downs are good times and bad times."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "NOTED",
+      "clue": "Famous",
+      "explanation": "Noted means well known."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "NIL",
+      "clue": "Zero, in a football score",
+      "explanation": "Nil means nothing."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "DEEP",
+      "clue": "Profound",
+      "explanation": "Deep means far down, or wise."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "DOG",
+      "clue": "Man's best friend",
+      "explanation": "The dog is a loyal pet."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ENACTING",
+      "clue": "Passing into law",
+      "explanation": "Enacting means making law."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "EUPHORIA",
+      "clue": "Elation",
+      "explanation": "Euphoria is intense happiness."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "KIT",
+      "clue": "Sports uniform",
+      "explanation": "Kit is equipment or clothing."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "KID",
+      "clue": "Child",
+      "explanation": "A kid is a child, or young goat."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "TUB",
+      "clue": "Bath, or ice cream container",
+      "explanation": "A tub is an open container, such as a bathtub."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "BID",
+      "clue": "Offer at an auction",
+      "explanation": "A bid is an offer of a price."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ONUS",
+      "clue": "Responsibility",
+      "explanation": "The onus is the burden or duty."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "DELI",
+      "clue": "Sandwich shop",
+      "explanation": "A deli sells prepared foods."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "DUE",
+      "clue": "Owed",
+      "explanation": "Due means payable or expected."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "AVERSE",
+      "clue": "Opposed",
+      "explanation": "Averse means reluctant."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "USED",
+      "clue": "Secondhand",
+      "explanation": "Used means owned before."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "CHIVE",
+      "clue": "Onion-like herb",
+      "explanation": "A chive has thin leaves."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "INEPT",
+      "clue": "Clumsy and unskilled",
+      "explanation": "Inept means lacking skill or ability."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "LIE",
+      "clue": "Porky",
+      "explanation": "A lie is an untruth."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "LINED",
+      "clue": "Ruled, as paper",
+      "explanation": "Lined means having lines."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "INNER",
+      "clue": "Interior",
+      "explanation": "Inner means inside."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "ATONE",
+      "clue": "Make up for a wrong",
+      "explanation": "To atone is to make amends for something you did wrong."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "WIN",
+      "clue": "Come first",
+      "explanation": "To win is to be victorious."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "WAR",
+      "clue": "Conflict",
+      "explanation": "War is armed fighting."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "AXIS",
+      "clue": "Pivot line",
+      "explanation": "An axis is a line of rotation."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "TENS",
+      "clue": "Some notes in a wallet",
+      "explanation": "Ten-pound notes and ten-dollar bills are both called tens."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "EDGY",
+      "clue": "Nervous",
+      "explanation": "Edgy means tense, or daring."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "DIRER",
+      "clue": "More dreadful",
+      "explanation": "Direr means more desperate."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "ANNEXED",
+      "clue": "Took over",
+      "explanation": "Annexed means seized territory."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "EVE",
+      "clue": "Night before a holiday",
+      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "SNIPS",
+      "clue": "Bargains",
+      "explanation": "Snips are cheap buys; also cuts."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "REEVING",
+      "clue": "Threading a rope",
+      "explanation": "Reeving is passing rope through."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "GATE",
+      "clue": "Entrance",
+      "explanation": "A gate is an opening in a fence."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "DRESSY",
+      "clue": "Formal",
+      "explanation": "Dressy means smart."
+    }
+  ]
+}

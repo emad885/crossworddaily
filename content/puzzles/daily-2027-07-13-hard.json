@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-13-hard",
+  "title": "Hard · Tuesday 13 July 2027",
+  "date": "2027-07-13",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "BED#TAP##ALSO",
+    "ERASERS##GEAR",
+    "TRUANTS#TRACE",
+    "##GNU#TRUE###",
+    "ETHER##EXEMPT",
+    "RETREATS#SARI",
+    "ONE#DUETS#NIL",
+    "DORY#GASOLINE",
+    "ENSURE##LOFTS",
+    "###PORE#AGE##",
+    "SHAPE#AEROSOL",
+    "KIWI##SAINTLY",
+    "ISLE##ERA#ODE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BET",
+      "clue": "Wager",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DAUGHTERS",
+      "clue": "Girls",
+      "explanation": "Daughters are female children."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "TAP",
+      "clue": "Faucet",
+      "explanation": "A tap controls water flow; to tap is to knock lightly."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TENURED",
+      "clue": "Permanent, as a professor",
+      "explanation": "Tenured means with a permanent post."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "PSST",
+      "clue": "\"Over here, quietly!\"",
+      "explanation": "Psst is used to get attention discreetly."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ALSO",
+      "clue": "In addition",
+      "explanation": "Also means as well."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "AGREES",
+      "clue": "Sees eye to eye",
+      "explanation": "To agree is to have the same opinion."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "LEA",
+      "clue": "Meadow, poetically",
+      "explanation": "A lea is open grassland."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SAC",
+      "clue": "Pouch in a plant or animal",
+      "explanation": "A sac is a small bag-like part of a living thing."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ERASERS",
+      "clue": "Rubbers, in the US",
+      "explanation": "Erasers remove pencil marks."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "SANER",
+      "clue": "More sensible",
+      "explanation": "Saner means more reasonable."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "GEAR",
+      "clue": "Equipment",
+      "explanation": "Gear is kit; also a toothed wheel."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TRUANTS",
+      "clue": "School skippers",
+      "explanation": "Truants are absent."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "TRACE",
+      "clue": "Hint",
+      "explanation": "A trace is a tiny amount."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "TUX",
+      "clue": "Black-tie wear",
+      "explanation": "A tux is a tuxedo."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "GNU",
+      "clue": "Wildebeest",
+      "explanation": "A gnu is an African antelope."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "TRUE",
+      "clue": "Correct",
+      "explanation": "True means in line with the facts."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "RESTS",
+      "clue": "Pauses",
+      "explanation": "Rests are breaks."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ETHER",
+      "clue": "Upper sky, poetically",
+      "explanation": "Ether is the clear sky; also an old anaesthetic."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "ERODE",
+      "clue": "Wear away slowly, like a cliff",
+      "explanation": "To erode is to be gradually worn away by wind or water."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TENON",
+      "clue": "Joint tongue",
+      "explanation": "A tenon fits a mortise."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "EXEMPT",
+      "clue": "Excused",
+      "explanation": "Exempt means free from."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "MANIFESTO",
+      "clue": "Party platform",
+      "explanation": "A manifesto declares policies."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "PRINT",
+      "clue": "Publish",
+      "explanation": "To print is to produce text."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "TILES",
+      "clue": "Roof slabs",
+      "explanation": "Tiles cover roofs and floors."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "RETREATS",
+      "clue": "Withdraws",
+      "explanation": "To retreat is to pull back."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "AUGER",
+      "clue": "Boring tool",
+      "explanation": "An auger drills holes."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "SARI",
+      "clue": "Draped Indian garment",
+      "explanation": "A sari is a long piece of cloth worn draped around the body."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "DUETS",
+      "clue": "Pairs of singers",
+      "explanation": "Duets are pieces for two."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "SOLARIA",
+      "clue": "Sunrooms",
+      "explanation": "Solaria are sun lounges."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "NIL",
+      "clue": "Zero, in a football score",
+      "explanation": "Nil means nothing."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "DORY",
+      "clue": "John ___ (fish)",
+      "explanation": "A dory is a fish; also a small boat."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "YUPPIE",
+      "clue": "Young urban professional",
+      "explanation": "A yuppie is a young professional."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "GASOLINE",
+      "clue": "Fuel, in the US",
+      "explanation": "Gasoline is petrol."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "LOGON",
+      "clue": "Sign-in",
+      "explanation": "A logon is a login."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ENSURE",
+      "clue": "Make certain",
+      "explanation": "To ensure is to guarantee."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "LOFTS",
+      "clue": "Attics",
+      "explanation": "Lofts are upper rooms."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "PORE",
+      "clue": "Study closely (over)",
+      "explanation": "To pore over is to read intently."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "EASE",
+      "clue": "Comfort",
+      "explanation": "Ease is freedom from difficulty."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "SHAPE",
+      "clue": "Form",
+      "explanation": "A shape is an outline."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "SKI",
+      "clue": "Slalom need",
+      "explanation": "A ski glides over snow."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His is a possessive."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "AWL",
+      "clue": "Leatherworker's piercer",
+      "explanation": "An awl is a pointed tool for making holes."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "AEROSOL",
+      "clue": "Spray can",
+      "explanation": "An aerosol sprays a fine mist from a pressurised can."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "EAR",
+      "clue": "Hearing organ",
+      "explanation": "You hear with your ears."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "LYE",
+      "clue": "Strong alkali for soap",
+      "explanation": "Lye is a caustic solution used in soap making."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "KIWI",
+      "clue": "Fuzzy green fruit",
+      "explanation": "A kiwi is a fruit, and also a flightless New Zealand bird."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "SAINTLY",
+      "clue": "Pious",
+      "explanation": "Saintly means very good."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "ISLE",
+      "clue": "Small island",
+      "explanation": "An isle is an island, usually a small one."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    }
+  ]
+}

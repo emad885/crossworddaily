@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-30-medium",
+  "title": "Medium · Saturday 30 October 2027",
+  "date": "2027-10-30",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "BETS#BAD#",
+    "IRREGULAR",
+    "GRAVITATE",
+    "##PER#SAD",
+    "###NAP###",
+    "ACT#FUN##",
+    "PROOFREAD",
+    "TEMPERATE",
+    "#WET#STEW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BETS",
+      "clue": "Wagers",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BIG",
+      "clue": "Large",
+      "explanation": "Big means great in size."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TRAP",
+      "clue": "Snare",
+      "explanation": "A trap catches."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SEVEN",
+      "clue": "Days in a week",
+      "explanation": "There are seven days in a week."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "BAD",
+      "clue": "Not good",
+      "explanation": "Bad is the opposite of good."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "BUT",
+      "clue": "However",
+      "explanation": "But introduces a contrast."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ALAS",
+      "clue": "\"Sadly...\"",
+      "explanation": "Alas expresses sorrow."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DATA",
+      "clue": "Facts and figures",
+      "explanation": "Data is information, especially numbers."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "IRREGULAR",
+      "clue": "Uneven",
+      "explanation": "Irregular means not regular."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "GIRAFFE",
+      "clue": "Tallest animal",
+      "explanation": "The giraffe is the tallest land animal."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "GRAVITATE",
+      "clue": "Be drawn",
+      "explanation": "To gravitate is to move towards."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "SAD",
+      "clue": "Unhappy",
+      "explanation": "Sad means feeling sorrow."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "NAP",
+      "clue": "Snooze",
+      "explanation": "A nap is a short sleep."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "PURRS",
+      "clue": "Contented cat sounds",
+      "explanation": "Purrs show pleasure."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "CREW",
+      "clue": "Rowing team",
+      "explanation": "A crew rows a boat or staffs a ship."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "TOME",
+      "clue": "Big book",
+      "explanation": "A tome is a large, heavy book."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "FUN",
+      "clue": "Enjoyment",
+      "explanation": "Fun is amusement."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "NEAT",
+      "clue": "Tidy",
+      "explanation": "Neat means orderly."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "PROOFREAD",
+      "clue": "Check for errors",
+      "explanation": "To proofread is to check text."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "OPT",
+      "clue": "Choose",
+      "explanation": "To opt is to make a choice."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "DEW",
+      "clue": "Morning moisture on grass",
+      "explanation": "Dew is water droplets that form on cool surfaces overnight."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "TEMPERATE",
+      "clue": "Mild",
+      "explanation": "Temperate means moderate."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "WET",
+      "clue": "Soaked",
+      "explanation": "Wet means covered in water."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "STEW",
+      "clue": "Slow-cooked dish",
+      "explanation": "A stew simmers for hours."
+    }
+  ]
+}

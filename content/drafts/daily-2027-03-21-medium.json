@@ -6,15 +6,15 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#BET#DID#",
-    "BLAH#ARIA",
-    "OUTERMOST",
-    "YES#HENCE",
-    "###HIS###",
-    "TOKEN#AHA",
-    "UNIFORMED",
-    "BELT#AMID",
-    "#SLY#NOR#"
+    "#BET#OWN#",
+    "YEAH#THAT",
+    "ELSEWHERE",
+    "SLY#HENCE",
+    "###PER###",
+    "APPLE#GNU",
+    "ROYALTIES",
+    "MORN#OBOE",
+    "#LET#PEN#"
   ],
   "clues": [
     {
@@ -27,14 +27,14 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "BLUE",
+      "answer": "BELL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "EATS",
+      "answer": "EASY",
       "clue": "",
       "explanation": ""
     },
@@ -48,77 +48,77 @@
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "DID",
+      "answer": "OWN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "DAMES",
+      "answer": "OTHER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "IRON",
+      "answer": "WHEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "DISC",
+      "answer": "NARC",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "BLAH",
+      "answer": "YEAH",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "BOY",
+      "answer": "YES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "ARIA",
+      "answer": "THAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "ATE",
+      "answer": "TEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "OUTERMOST",
+      "answer": "ELSEWHERE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "DOWN",
-      "answer": "RHINO",
+      "answer": "WHEEL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "YES",
+      "answer": "SLY",
       "clue": "",
       "explanation": ""
     },
@@ -132,112 +132,112 @@
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "HIS",
+      "answer": "PER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "DOWN",
-      "answer": "HEFTY",
+      "answer": "PLANT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "TOKEN",
+      "answer": "APPLE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "TUB",
+      "answer": "ARM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "ONES",
+      "answer": "POOL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "KILL",
+      "answer": "PYRE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "AHA",
+      "answer": "GNU",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "AMMO",
+      "answer": "GIBE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "HEIR",
+      "answer": "NEON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "ADD",
+      "answer": "USE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "ACROSS",
-      "answer": "UNIFORMED",
+      "answer": "ROYALTIES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "RAN",
+      "answer": "TOP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "BELT",
+      "answer": "MORN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "AMID",
+      "answer": "OBOE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "SLY",
+      "answer": "LET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "NOR",
+      "answer": "PEN",
       "clue": "",
       "explanation": ""
     }

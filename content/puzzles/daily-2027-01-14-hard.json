@@ -6,440 +6,454 @@
   "difficulty": "HARD",
   "author": "Crossword Daily",
   "grid": [
-    "AGE#ORE##SARI",
-    "HALFWAY#BISON",
-    "ASKANCE#UNPIN",
-    "###TEES#ICES#",
-    "#AWARD#ALERTS",
-    "EVILS#FIT#SEE",
-    "RUN##HIM##IRE",
-    "ANT#MIX#BOOED",
-    "SCENES#GRAND#",
-    "#UREA#GEES###",
-    "ALIEN#UNAIDED",
-    "LANDS#LISSOME",
-    "ERGS##LET#NOW"
+    "BUNCH#SHE#SAG",
+    "ISOLATION#ILL",
+    "GENERATED#ETA",
+    "##CADGED#AGES",
+    "AGONY##OWNERS",
+    "HAM###AWAY###",
+    "ADS#TURNS#COO",
+    "###COME###URN",
+    "SCHOOL##SPICE",
+    "LAIN#ABATES##",
+    "INN#QUOTIDIAN",
+    "MOD#UTTERANCE",
+    "YES#ASH#SLEET"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "AGE",
-      "clue": "Bronze or Iron, say",
-      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+      "answer": "BUNCH",
+      "clue": "Bouquet",
+      "explanation": "A bunch is a cluster."
     },
     {
       "number": 1,
+      "direction": "DOWN",
+      "answer": "BIG",
+      "clue": "Large",
+      "explanation": "Big means large in size."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NONCOMS",
+      "clue": "Sergeants",
+      "explanation": "Noncoms are NCOs."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "CLEAN",
+      "clue": "Spotless",
+      "explanation": "Clean means free of dirt."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HARDY",
+      "clue": "Tough and strong",
+      "explanation": "Hardy means able to survive difficult conditions."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SITE",
+      "clue": "Location",
+      "explanation": "A site is a place."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "HOEDOWN",
+      "clue": "Barn dance",
+      "explanation": "A hoedown is a lively dance."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SAG",
+      "clue": "Droop",
+      "explanation": "To sag is to sink or hang down."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SIEGE",
+      "clue": "Blockade",
+      "explanation": "A siege surrounds a place."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ALTER",
+      "clue": "Take in, as a dress",
+      "explanation": "To alter is to change."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "GLASS",
+      "clue": "Window material",
+      "explanation": "Glass is transparent and brittle."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ISOLATION",
+      "clue": "Solitude",
+      "explanation": "Isolation is separation."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "TAG",
+      "clue": "Playground chasing game",
+      "explanation": "Tag is a game where one player chases the others; also a label."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "GENERATED",
+      "clue": "Produced",
+      "explanation": "Generated means created."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "CADGED",
+      "clue": "Scrounged",
+      "explanation": "Cadged means begged."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "AGES",
+      "clue": "A very long time, informally",
+      "explanation": "\"It took ages\" means it took a very long time."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "AGONY",
+      "clue": "Great pain",
+      "explanation": "Agony is severe suffering."
+    },
+    {
+      "number": 19,
       "direction": "DOWN",
       "answer": "AHA",
       "clue": "\"Eureka!\"",
       "explanation": "Aha! is what you say when you suddenly understand something."
     },
     {
-      "number": 2,
+      "number": 20,
       "direction": "DOWN",
-      "answer": "GAS",
-      "clue": "Oxygen or helium",
-      "explanation": "A gas is a substance that spreads to fill a space."
+      "answer": "GAD",
+      "clue": "Gallivant",
+      "explanation": "To gad is to roam."
     },
     {
-      "number": 3,
-      "direction": "DOWN",
-      "answer": "ELK",
-      "clue": "Large deer",
-      "explanation": "The elk is a big deer."
-    },
-    {
-      "number": 4,
+      "number": 21,
       "direction": "ACROSS",
-      "answer": "ORE",
-      "clue": "Rock containing metal",
-      "explanation": "Ore is mined for the metal it contains."
-    },
-    {
-      "number": 4,
-      "direction": "DOWN",
       "answer": "OWNERS",
       "clue": "Proprietors",
       "explanation": "Owners possess something."
     },
     {
-      "number": 5,
+      "number": 22,
       "direction": "DOWN",
-      "answer": "RACED",
-      "clue": "Sped",
-      "explanation": "Raced means moved fast."
+      "answer": "WAS",
+      "clue": "Existed",
+      "explanation": "Was is a past form of be."
     },
     {
-      "number": 6,
-      "direction": "DOWN",
-      "answer": "EYES",
-      "clue": "Potato spots",
-      "explanation": "Eyes are the buds on a potato; also organs of sight."
-    },
-    {
-      "number": 7,
+      "number": 23,
       "direction": "ACROSS",
-      "answer": "SARI",
-      "clue": "Draped Indian garment",
-      "explanation": "A sari is a long piece of cloth worn draped around the body."
+      "answer": "HAM",
+      "clue": "Cured pork",
+      "explanation": "Ham is meat from a pig's leg."
     },
     {
-      "number": 7,
-      "direction": "DOWN",
-      "answer": "SINCE",
-      "clue": "Because",
-      "explanation": "Since means from then until now, or because."
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "AWAY",
+      "clue": "Not at home",
+      "explanation": "Away means absent, or at the opponent's ground."
     },
     {
-      "number": 8,
+      "number": 24,
       "direction": "DOWN",
-      "answer": "ASPERSION",
-      "clue": "Damaging remark (\"cast an ___\")",
-      "explanation": "To cast aspersions is to make critical or damaging remarks."
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
     },
     {
-      "number": 9,
-      "direction": "DOWN",
-      "answer": "ROISTERED",
-      "clue": "Revelled noisily",
-      "explanation": "Roistered means celebrated boisterously."
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
     },
     {
-      "number": 10,
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "TURNS",
+      "clue": "Rotates",
+      "explanation": "To turn is to rotate or change direction."
+    },
+    {
+      "number": 26,
       "direction": "DOWN",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "UMLAUTS",
+      "clue": "Two dots over vowels",
+      "explanation": "Umlauts are diacritics."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "COO",
+      "clue": "Pigeon's sound",
+      "explanation": "A coo is the soft call of a dove or pigeon."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "CUISINE",
+      "clue": "Style of cooking",
+      "explanation": "Cuisine is a style of cooking."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "ORC",
+      "clue": "Tolkien brute",
+      "explanation": "An orc is a monster in fantasy."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "COME",
+      "clue": "Arrive",
+      "explanation": "To come is to move towards or arrive."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "CON",
+      "clue": "Swindle",
+      "explanation": "A con is a trick; also a disadvantage."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "URN",
+      "clue": "Tea dispenser",
+      "explanation": "An urn is a large container for hot drinks or ashes."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "SCHOOL",
+      "clue": "Academy",
+      "explanation": "A school teaches; also fish group."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "SLIMY",
+      "clue": "Slippery",
+      "explanation": "Slimy means oozy."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "CANOE",
+      "clue": "Paddled boat",
+      "explanation": "A canoe is a light, narrow boat moved with paddles."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "HINDS",
+      "clue": "Female deer",
+      "explanation": "Hinds are does."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "SPICE",
+      "clue": "Seasoning",
+      "explanation": "A spice adds flavour."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "STIRS",
+      "clue": "Mixes with a spoon",
+      "explanation": "To stir is to mix by moving a spoon round."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "PEDAL",
+      "clue": "Bike lever",
+      "explanation": "A pedal is pushed by the foot."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "LAIN",
+      "clue": "Reclined",
+      "explanation": "Lain is the past participle of lie."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ABATES",
+      "clue": "Subsides",
+      "explanation": "To abate is to lessen."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "BOTH",
+      "clue": "The two",
+      "explanation": "Both means the pair."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
       "answer": "INN",
       "clue": "Country pub with rooms",
       "explanation": "An inn offers food, drink and lodging."
     },
     {
-      "number": 11,
+      "number": 43,
       "direction": "ACROSS",
-      "answer": "HALFWAY",
-      "clue": "At the midpoint",
-      "explanation": "Halfway means in the middle."
-    },
-    {
-      "number": 12,
-      "direction": "DOWN",
-      "answer": "FATAL",
-      "clue": "Deadly",
-      "explanation": "Fatal means causing death or disaster."
-    },
-    {
-      "number": 13,
-      "direction": "ACROSS",
-      "answer": "BISON",
-      "clue": "American buffalo",
-      "explanation": "A bison is a large wild ox of North America and Europe."
-    },
-    {
-      "number": 13,
-      "direction": "DOWN",
-      "answer": "BUILT",
-      "clue": "Constructed",
-      "explanation": "Built is the past of build."
-    },
-    {
-      "number": 14,
-      "direction": "ACROSS",
-      "answer": "ASKANCE",
-      "clue": "Sideways, with suspicion",
-      "explanation": "To look askance is to view with distrust."
-    },
-    {
-      "number": 15,
-      "direction": "ACROSS",
-      "answer": "UNPIN",
-      "clue": "Detach",
-      "explanation": "To unpin is to remove pins."
-    },
-    {
-      "number": 16,
-      "direction": "ACROSS",
-      "answer": "TEES",
-      "clue": "Golf pegs",
-      "explanation": "Tees hold golf balls."
-    },
-    {
-      "number": 17,
-      "direction": "ACROSS",
-      "answer": "ICES",
-      "clue": "Frosts, as a cake",
-      "explanation": "To ice is to cover with icing."
-    },
-    {
-      "number": 18,
-      "direction": "ACROSS",
-      "answer": "AWARD",
-      "clue": "Prize",
-      "explanation": "An award is given for achievement."
-    },
-    {
-      "number": 18,
-      "direction": "DOWN",
-      "answer": "AVUNCULAR",
-      "clue": "Kindly, like an uncle",
-      "explanation": "Avuncular means friendly and helpful, like an uncle."
-    },
-    {
-      "number": 19,
-      "direction": "DOWN",
-      "answer": "WINTERING",
-      "clue": "Spending the cold months",
-      "explanation": "Wintering means staying somewhere for winter."
-    },
-    {
-      "number": 20,
-      "direction": "ACROSS",
-      "answer": "ALERTS",
-      "clue": "Notifications",
-      "explanation": "Alerts are warnings or signals."
-    },
-    {
-      "number": 20,
-      "direction": "DOWN",
-      "answer": "AIM",
-      "clue": "Target",
-      "explanation": "An aim is a goal; to aim is to point at a target."
-    },
-    {
-      "number": 21,
-      "direction": "DOWN",
-      "answer": "SEED",
-      "clue": "Ranked player",
-      "explanation": "A seed is a ranked competitor; also what plants grow from."
-    },
-    {
-      "number": 22,
-      "direction": "ACROSS",
-      "answer": "EVILS",
-      "clue": "Wicked deeds",
-      "explanation": "Evils are very bad or harmful things."
-    },
-    {
-      "number": 22,
-      "direction": "DOWN",
-      "answer": "ERAS",
-      "clue": "Historical periods",
-      "explanation": "An era is a period of history."
-    },
-    {
-      "number": 23,
-      "direction": "ACROSS",
-      "answer": "FIT",
-      "clue": "In good shape",
-      "explanation": "Someone who is fit is healthy and in good physical condition."
-    },
-    {
-      "number": 23,
-      "direction": "DOWN",
-      "answer": "FIX",
-      "clue": "Predicament",
-      "explanation": "A fix is a difficult situation; to fix is to repair."
-    },
-    {
-      "number": 24,
-      "direction": "ACROSS",
-      "answer": "SEE",
-      "clue": "Look at",
-      "explanation": "To see is to notice with your eyes."
-    },
-    {
-      "number": 25,
-      "direction": "ACROSS",
-      "answer": "RUN",
-      "clue": "Jog",
-      "explanation": "To run is to move fast on foot."
-    },
-    {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "HIM",
-      "clue": "That man",
-      "explanation": "Him refers to a male person."
-    },
-    {
-      "number": 26,
-      "direction": "DOWN",
-      "answer": "HIS",
-      "clue": "Belonging to him",
-      "explanation": "His is a possessive."
-    },
-    {
-      "number": 27,
-      "direction": "ACROSS",
-      "answer": "IRE",
-      "clue": "Anger",
-      "explanation": "Ire is wrath."
-    },
-    {
-      "number": 28,
-      "direction": "ACROSS",
-      "answer": "ANT",
-      "clue": "Picnic pest",
-      "explanation": "Ants are small insects that often find picnics."
-    },
-    {
-      "number": 29,
-      "direction": "ACROSS",
-      "answer": "MIX",
-      "clue": "Blend",
-      "explanation": "To mix is to combine."
-    },
-    {
-      "number": 29,
-      "direction": "DOWN",
-      "answer": "MEANS",
-      "clue": "Wherewithal",
-      "explanation": "Means are resources or methods."
-    },
-    {
-      "number": 30,
-      "direction": "ACROSS",
-      "answer": "BOOED",
-      "clue": "Jeered",
-      "explanation": "Booed means shouted disapproval."
-    },
-    {
-      "number": 30,
-      "direction": "DOWN",
-      "answer": "BREAST",
-      "clue": "Chicken cut",
-      "explanation": "A breast is a cut of poultry from the chest."
-    },
-    {
-      "number": 31,
-      "direction": "DOWN",
-      "answer": "OASIS",
-      "clue": "Desert haven",
-      "explanation": "An oasis is a fertile spot in a desert."
-    },
-    {
-      "number": 32,
-      "direction": "ACROSS",
-      "answer": "SCENES",
-      "clue": "Tantrums",
-      "explanation": "Scenes are parts of a play, or public displays of emotion."
-    },
-    {
-      "number": 33,
-      "direction": "DOWN",
-      "answer": "NEEDS",
-      "clue": "Requirements",
-      "explanation": "Needs are things you must have."
-    },
-    {
-      "number": 34,
-      "direction": "ACROSS",
-      "answer": "GRAND",
-      "clue": "Magnificent",
-      "explanation": "Grand means splendid; a grand is also a thousand."
-    },
-    {
-      "number": 34,
-      "direction": "DOWN",
-      "answer": "GENIE",
-      "clue": "Granter of three wishes",
-      "explanation": "A genie is a spirit, often from a lamp, who grants wishes."
-    },
-    {
-      "number": 35,
-      "direction": "ACROSS",
-      "answer": "UREA",
-      "clue": "Fertiliser compound",
-      "explanation": "Urea is a nitrogen compound used in fertilisers."
-    },
-    {
-      "number": 36,
-      "direction": "ACROSS",
-      "answer": "GEES",
-      "clue": "Exclamations of surprise",
-      "explanation": "Gees are mild exclamations."
-    },
-    {
-      "number": 36,
-      "direction": "DOWN",
-      "answer": "GULL",
-      "clue": "Seaside scavenger",
-      "explanation": "A gull is a seabird."
-    },
-    {
-      "number": 37,
-      "direction": "ACROSS",
-      "answer": "ALIEN",
-      "clue": "Visitor from another planet",
-      "explanation": "In science fiction, an alien is a being from another world."
-    },
-    {
-      "number": 37,
-      "direction": "DOWN",
-      "answer": "ALE",
-      "clue": "Pub pint",
-      "explanation": "Ale is a type of beer."
-    },
-    {
-      "number": 38,
-      "direction": "ACROSS",
-      "answer": "UNAIDED",
-      "clue": "Single-handed",
-      "explanation": "Unaided means without help."
-    },
-    {
-      "number": 39,
-      "direction": "DOWN",
-      "answer": "DON",
-      "clue": "Put on, as clothes",
-      "explanation": "To don is to put on."
-    },
-    {
-      "number": 40,
-      "direction": "DOWN",
-      "answer": "EMO",
-      "clue": "Angsty music genre",
-      "explanation": "Emo is an emotional style of rock."
-    },
-    {
-      "number": 41,
-      "direction": "DOWN",
-      "answer": "DEW",
-      "clue": "Morning moisture",
-      "explanation": "Dew forms on grass overnight."
-    },
-    {
-      "number": 42,
-      "direction": "ACROSS",
-      "answer": "LANDS",
-      "clue": "Touches down",
-      "explanation": "To land is to come down to the ground."
+      "answer": "QUOTIDIAN",
+      "clue": "Everyday",
+      "explanation": "Quotidian means daily."
     },
     {
       "number": 43,
-      "direction": "ACROSS",
-      "answer": "LISSOME",
-      "clue": "Lithe",
-      "explanation": "Lissome means slim and supple."
+      "direction": "DOWN",
+      "answer": "QUA",
+      "clue": "In the capacity of",
+      "explanation": "Qua means as."
     },
     {
       "number": 44,
-      "direction": "ACROSS",
-      "answer": "ERGS",
-      "clue": "Units of work",
-      "explanation": "An erg is a small unit of energy."
+      "direction": "DOWN",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
     },
     {
       "number": 45,
-      "direction": "ACROSS",
-      "answer": "LET",
-      "clue": "Allow",
-      "explanation": "To let is to permit."
+      "direction": "DOWN",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
     },
     {
       "number": 46,
       "direction": "ACROSS",
-      "answer": "NOW",
-      "clue": "At once",
-      "explanation": "Now means at this moment."
+      "answer": "MOD",
+      "clue": "1960s style fan",
+      "explanation": "A mod was a stylish follower of 1960s British fashion."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "UTTERANCE",
+      "clue": "Spoken word",
+      "explanation": "An utterance is something said."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "SLEET",
+      "clue": "Icy rain",
+      "explanation": "Sleet is half-frozen rain."
     }
   ]
 }

@@ -6,454 +6,426 @@
   "difficulty": "HARD",
   "author": "Crossword Daily",
   "grid": [
-    "IDEA#LEA##BAY",
-    "FERRYING#FINE",
-    "FLAMENCO#IDES",
-    "YES#PEA#ITEMS",
-    "#TEA#ASPS#TIE",
-    "#ERR#MEAL#SAD",
-    "###TOE#NET###",
-    "ALL#UNTO#AMP#",
-    "BOO#STAR#NOR#",
-    "SAINT#LAM#RIB",
-    "ONTO#LEMONADE",
-    "REED#ENAMELED",
-    "BRR##ITS#WEDS"
+    "AUDIO#BAA#AWE",
+    "ISINGLASS#MAR",
+    "MEGALITHS#BIG",
+    "###NINE#EWES#",
+    "ASCEND##TORT#",
+    "CHARGES##OGLE",
+    "TOP##NOR##RIG",
+    "SETS##NAPPING",
+    "#SAID##CLOSES",
+    "#HIRE#SKIT###",
+    "SIN#ABNEGATES",
+    "ONE#LOATHSOME",
+    "BED#TAG#THROE"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "IDEA",
-      "clue": "Bright thought",
-      "explanation": "An idea is a plan or thought."
+      "answer": "AUDIO",
+      "clue": "Sound track",
+      "explanation": "Audio means sound, especially recorded sound."
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "IFFY",
-      "clue": "Doubtful",
-      "explanation": "Iffy means uncertain."
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "DELETE",
-      "clue": "Remove, as a file",
-      "explanation": "To delete is to remove."
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "ERASER",
-      "clue": "Pencil's partner",
-      "explanation": "An eraser rubs out pencil marks."
+      "answer": "DIG",
+      "clue": "Archaeological site",
+      "explanation": "A dig is an excavation; also a sly insult."
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "ARM",
-      "clue": "Branch of a company",
-      "explanation": "An arm is a limb or a division of an organisation."
-    },
-    {
-      "number": 5,
-      "direction": "ACROSS",
-      "answer": "LEA",
-      "clue": "Meadow, poetically",
-      "explanation": "A lea is open grassland."
+      "answer": "INANER",
+      "clue": "Sillier",
+      "explanation": "Inaner means more inane."
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "LINEAMENT",
-      "clue": "Feature, as of a face",
-      "explanation": "A lineament is a distinctive feature."
+      "answer": "OGLING",
+      "clue": "Staring at",
+      "explanation": "Ogling means looking at greedily."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "BAA",
+      "clue": "Sheep's call",
+      "explanation": "Baa is the sound a sheep makes."
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "ENCASE",
-      "clue": "Enclose fully",
-      "explanation": "To encase is to surround."
+      "answer": "BATE",
+      "clue": "With ___ breath",
+      "explanation": "With bated breath means in suspense."
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "AGO",
-      "clue": "Back in time",
-      "explanation": "AGO means before now, as in 'two years ago'."
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "BAY",
-      "clue": "Coastal inlet",
-      "explanation": "A bay is a curve of coast; also a horse colour."
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "BIDETS",
-      "clue": "Bathroom basins",
-      "explanation": "Bidets are low basins for washing."
+      "answer": "ASSET",
+      "clue": "Valuable resource",
+      "explanation": "An asset is something useful or valuable."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "AWE",
+      "clue": "Wonder mixed with respect",
+      "explanation": "Awe is a feeling of amazement."
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "ANEMIA",
-      "clue": "Iron-deficiency condition, in the US",
-      "explanation": "Anemia (anaemia) is a shortage of red blood cells."
+      "answer": "AMBERGRIS",
+      "clue": "Perfume ingredient from whales",
+      "explanation": "Ambergris is a waxy substance."
     },
     {
       "number": 10,
       "direction": "DOWN",
-      "answer": "YESSED",
-      "clue": "Agreed with obsequiously",
-      "explanation": "Yessed means said yes to."
+      "answer": "WAISTLINE",
+      "clue": "Middle",
+      "explanation": "The waistline is around the waist."
     },
     {
       "number": 11,
-      "direction": "ACROSS",
-      "answer": "FERRYING",
-      "clue": "Shuttling",
-      "explanation": "Ferrying means transporting back and forth."
+      "direction": "DOWN",
+      "answer": "ERG",
+      "clue": "Tiny unit of work",
+      "explanation": "An erg is a very small unit of energy or work in physics."
     },
     {
       "number": 12,
-      "direction": "DOWN",
-      "answer": "YEP",
-      "clue": "Informal yes",
-      "explanation": "Yep is casual for yes."
-    },
-    {
-      "number": 13,
       "direction": "ACROSS",
-      "answer": "FINE",
-      "clue": "Penalty payment",
-      "explanation": "A fine is a payment for breaking rules; fine also means good."
+      "answer": "ISINGLASS",
+      "clue": "Fish gelatin",
+      "explanation": "Isinglass clarifies beer."
     },
     {
       "number": 13,
       "direction": "DOWN",
-      "answer": "FIT",
-      "clue": "In good shape",
-      "explanation": "Someone who is fit is healthy and in good physical condition."
+      "answer": "LINDEN",
+      "clue": "Lime tree",
+      "explanation": "A linden is a shade tree."
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "FLAMENCO",
-      "clue": "Spanish dance",
-      "explanation": "Flamenco is a passionate Spanish dance."
+      "answer": "MAR",
+      "clue": "Spoil",
+      "explanation": "To mar is to damage."
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "IDES",
-      "clue": "March 15, in old Rome",
-      "explanation": "The Ides of March was the day Caesar was killed."
+      "answer": "MEGALITHS",
+      "clue": "Standing stones",
+      "explanation": "Megaliths are huge stones."
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "YES",
-      "clue": "Opposite of no",
-      "explanation": "Yes means agreement."
+      "answer": "BIG",
+      "clue": "Large",
+      "explanation": "Big means large in size."
     },
     {
       "number": 17,
       "direction": "ACROSS",
-      "answer": "PEA",
-      "clue": "Pod resident",
-      "explanation": "Peas grow in pods."
+      "answer": "NINE",
+      "clue": "Square of three",
+      "explanation": "Nine is 9."
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "ITEMS",
-      "clue": "Things on a list",
-      "explanation": "Each thing on a list is an item."
-    },
-    {
-      "number": 18,
-      "direction": "DOWN",
-      "answer": "ISLE",
-      "clue": "Small island",
-      "explanation": "An isle is an island, usually a small one."
+      "answer": "EWES",
+      "clue": "Female sheep",
+      "explanation": "Ewes are mother sheep."
     },
     {
       "number": 19,
+      "direction": "DOWN",
+      "answer": "WOO",
+      "clue": "Court",
+      "explanation": "To woo is to try to win someone's love."
+    },
+    {
+      "number": 20,
       "direction": "ACROSS",
-      "answer": "TEA",
-      "clue": "Afternoon brew",
-      "explanation": "Tea is a drink made from leaves."
+      "answer": "ASCEND",
+      "clue": "Climb",
+      "explanation": "To ascend is to go up."
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "ART",
-      "clue": "Gallery display",
-      "explanation": "Art is painting, sculpture and other creative work."
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
     },
     {
       "number": 21,
-      "direction": "ACROSS",
-      "answer": "ASPS",
-      "clue": "Nile serpents",
-      "explanation": "Asps are small venomous snakes."
+      "direction": "DOWN",
+      "answer": "SHOESHINE",
+      "clue": "Polish job",
+      "explanation": "A shoeshine buffs shoes."
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "PANORAMAS",
-      "clue": "Wide views",
-      "explanation": "Panoramas are broad views."
+      "answer": "CAPTAINED",
+      "clue": "Led",
+      "explanation": "Captained means skippered."
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "TIE",
-      "clue": "Draw",
-      "explanation": "A tie is a draw, or a neckpiece."
+      "answer": "TORT",
+      "clue": "Civil wrong",
+      "explanation": "A tort is a legal wrong."
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "ERR",
-      "clue": "Make a mistake",
-      "explanation": "\"To err is human\": to err means to be wrong."
+      "answer": "CHARGES",
+      "clue": "Fees",
+      "explanation": "Charges are prices; to charge is to rush."
     },
     {
       "number": 25,
-      "direction": "ACROSS",
-      "answer": "MEAL",
-      "clue": "Repast",
-      "explanation": "A meal is food eaten at one time."
+      "direction": "DOWN",
+      "answer": "SON",
+      "clue": "Male child",
+      "explanation": "A son is someone's male child."
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "SAD",
-      "clue": "Blue",
-      "explanation": "Sad means unhappy."
+      "answer": "OGLE",
+      "clue": "Stare at",
+      "explanation": "To ogle is to stare at rudely."
     },
     {
       "number": 27,
-      "direction": "ACROSS",
-      "answer": "TOE",
-      "clue": "Foot digit",
-      "explanation": "Your toes are at the end of your feet."
+      "direction": "DOWN",
+      "answer": "EGGS",
+      "clue": "Breakfast items",
+      "explanation": "Eggs are laid by birds."
     },
     {
       "number": 28,
-      "direction": "DOWN",
-      "answer": "OUST",
-      "clue": "Expel",
-      "explanation": "To oust is to drive out."
+      "direction": "ACROSS",
+      "answer": "TOP",
+      "clue": "Best",
+      "explanation": "At the top means the best."
     },
     {
       "number": 29,
-      "direction": "ACROSS",
-      "answer": "NET",
-      "clue": "Goal's back, or after-tax pay",
-      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
-    },
-    {
-      "number": 30,
-      "direction": "DOWN",
-      "answer": "TAN",
-      "clue": "Brown from the sun",
-      "explanation": "A tan is skin darkened by the sun."
-    },
-    {
-      "number": 31,
-      "direction": "ACROSS",
-      "answer": "ALL",
-      "clue": "Every single one",
-      "explanation": "All means the whole quantity."
-    },
-    {
-      "number": 31,
-      "direction": "DOWN",
-      "answer": "ABSORB",
-      "clue": "Soak up",
-      "explanation": "To absorb is to take in liquid or information."
-    },
-    {
-      "number": 32,
-      "direction": "DOWN",
-      "answer": "LOANER",
-      "clue": "Temporary replacement car",
-      "explanation": "A loaner is lent while yours is repaired."
-    },
-    {
-      "number": 33,
-      "direction": "DOWN",
-      "answer": "LOITER",
-      "clue": "Linger",
-      "explanation": "To loiter is to hang about."
-    },
-    {
-      "number": 34,
-      "direction": "ACROSS",
-      "answer": "UNTO",
-      "clue": "\"Do ___ others...\"",
-      "explanation": "Unto is an old word for \"to\"."
-    },
-    {
-      "number": 35,
-      "direction": "DOWN",
-      "answer": "TALENT",
-      "clue": "Gift",
-      "explanation": "Talent is natural ability."
-    },
-    {
-      "number": 36,
-      "direction": "ACROSS",
-      "answer": "AMP",
-      "clue": "Electric current unit",
-      "explanation": "The amp (ampere) measures current."
-    },
-    {
-      "number": 37,
-      "direction": "DOWN",
-      "answer": "MORALE",
-      "clue": "Team spirit",
-      "explanation": "Morale is confidence and enthusiasm."
-    },
-    {
-      "number": 38,
-      "direction": "DOWN",
-      "answer": "PRIDED",
-      "clue": "Took satisfaction (in)",
-      "explanation": "Prided means was proud of."
-    },
-    {
-      "number": 39,
-      "direction": "ACROSS",
-      "answer": "BOO",
-      "clue": "Jeer",
-      "explanation": "Boo is a sound of disapproval."
-    },
-    {
-      "number": 40,
-      "direction": "ACROSS",
-      "answer": "STAR",
-      "clue": "Headliner",
-      "explanation": "A star is a celebrity or a sun."
-    },
-    {
-      "number": 41,
       "direction": "ACROSS",
       "answer": "NOR",
       "clue": "Neither's partner",
       "explanation": "\"Neither ... nor\" joins two negatives."
     },
     {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "RACKET",
+      "clue": "Din",
+      "explanation": "A racket is noise; also a tennis bat."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "RIG",
+      "clue": "Fix",
+      "explanation": "To rig is to manipulate."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "SETS",
+      "clue": "Hardens, as concrete",
+      "explanation": "Sets are groups; sets also means solidifies."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "SIR",
+      "clue": "Knight's title",
+      "explanation": "Sir is the title of a knight."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "NAPPING",
+      "clue": "Dozing",
+      "explanation": "Napping means sleeping briefly."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "PLIGHT",
+      "clue": "Predicament",
+      "explanation": "A plight is a bad situation."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "POTASH",
+      "clue": "Fertiliser salt",
+      "explanation": "Potash contains potassium."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "SAID",
+      "clue": "Spoke",
+      "explanation": "Said is the past tense of say."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "DEALT",
+      "clue": "Handed out",
+      "explanation": "Dealt is the past of deal."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "CLOSES",
+      "clue": "Shuts",
+      "explanation": "To close is to shut."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "HIRE",
+      "clue": "Employ",
+      "explanation": "To hire is to give someone a job, or rent something."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "SKIT",
+      "clue": "Sketch",
+      "explanation": "A skit is a short comic play."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "SNAG",
+      "clue": "Hitch",
+      "explanation": "A snag is a problem."
+    },
+    {
       "number": 42,
       "direction": "ACROSS",
-      "answer": "SAINT",
-      "clue": "Holy person",
-      "explanation": "A saint is a very good or holy person."
+      "answer": "SIN",
+      "clue": "Wrongdoing",
+      "explanation": "A sin is a moral wrong."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "SOB",
+      "clue": "Cry noisily",
+      "explanation": "To sob is to cry with gulps."
     },
     {
       "number": 43,
-      "direction": "DOWN",
-      "answer": "NOD",
-      "clue": "Say yes without words",
-      "explanation": "To nod is to move your head up and down to agree."
+      "direction": "ACROSS",
+      "answer": "ABNEGATES",
+      "clue": "Renounces",
+      "explanation": "To abnegate is to give up."
     },
     {
       "number": 44,
-      "direction": "ACROSS",
-      "answer": "LAM",
-      "clue": "On the ___ (fleeing)",
-      "explanation": "On the lam means escaping."
+      "direction": "DOWN",
+      "answer": "BOA",
+      "clue": "Feathery scarf, or a big snake",
+      "explanation": "A boa is a large constricting snake, or a fluffy scarf."
     },
     {
       "number": 45,
       "direction": "DOWN",
-      "answer": "MOM",
-      "clue": "Mum, in America",
-      "explanation": "Mom is the American word for mum."
+      "answer": "TOR",
+      "clue": "Rocky hilltop",
+      "explanation": "A tor is a rocky peak, especially on Dartmoor."
     },
     {
       "number": 46,
-      "direction": "ACROSS",
-      "answer": "RIB",
-      "clue": "Tease",
-      "explanation": "To rib is to tease."
+      "direction": "DOWN",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
     },
     {
       "number": 47,
       "direction": "DOWN",
-      "answer": "BEDS",
-      "clue": "Garden plots",
-      "explanation": "Beds are plots for growing flowers."
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
     },
     {
       "number": 48,
       "direction": "ACROSS",
-      "answer": "ONTO",
-      "clue": "Up and on top of",
-      "explanation": "Onto means moving to a position on something."
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
     },
     {
       "number": 49,
       "direction": "ACROSS",
-      "answer": "LEMONADE",
-      "clue": "Citrus drink",
-      "explanation": "Lemonade is a lemon drink."
-    },
-    {
-      "number": 49,
-      "direction": "DOWN",
-      "answer": "LEI",
-      "clue": "Hawaiian garland",
-      "explanation": "A lei is a flower necklace."
+      "answer": "LOATHSOME",
+      "clue": "Hateful",
+      "explanation": "Loathsome means repulsive."
     },
     {
       "number": 50,
-      "direction": "DOWN",
-      "answer": "NEW",
-      "clue": "Fresh",
-      "explanation": "New means recently made."
+      "direction": "ACROSS",
+      "answer": "BED",
+      "clue": "Garden plot for flowers",
+      "explanation": "A bed can be for sleeping or for planting flowers."
     },
     {
       "number": 51,
       "direction": "ACROSS",
-      "answer": "REED",
-      "clue": "Clarinet part",
-      "explanation": "A reed vibrates to make sound in a woodwind instrument."
+      "answer": "TAG",
+      "clue": "Playground chasing game",
+      "explanation": "Tag is a game where one player chases the others; also a label."
     },
     {
       "number": 52,
       "direction": "ACROSS",
-      "answer": "ENAMELED",
-      "clue": "Glazed, in the US",
-      "explanation": "Enameled means coated with enamel."
-    },
-    {
-      "number": 53,
-      "direction": "ACROSS",
-      "answer": "BRR",
-      "clue": "\"It's freezing!\"",
-      "explanation": "Brr expresses feeling cold."
-    },
-    {
-      "number": 54,
-      "direction": "ACROSS",
-      "answer": "ITS",
-      "clue": "Belonging to it",
-      "explanation": "Its (no apostrophe) means belonging to it."
-    },
-    {
-      "number": 55,
-      "direction": "ACROSS",
-      "answer": "WEDS",
-      "clue": "Marries",
-      "explanation": "To wed is to marry."
+      "answer": "THROE",
+      "clue": "Spasm",
+      "explanation": "A throe is a violent pang."
     }
   ]
 }

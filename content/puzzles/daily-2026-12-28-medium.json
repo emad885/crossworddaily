@@ -6,240 +6,226 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#RID##RAW",
-    "LIMIT#EGO",
-    "ASPERSION",
-    "WEE#YET##",
-    "#SAT#EEL#",
-    "##COO#RAY",
-    "DEHYDRATE",
-    "AYE#DATES",
-    "BED##PER#"
+    "#AGO##ERA",
+    "CELL#OVER",
+    "ARID#ROPE",
+    "ROT#EACH#",
+    "#STELLAR#",
+    "#PEAK#TAP",
+    "PART#RISE",
+    "ACES#EVER",
+    "LED##FED#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "RID",
-      "clue": "Get ___ of (throw away)",
-      "explanation": "To get rid of something is to remove it."
-    },
-    {
-      "number": 1,
-      "direction": "DOWN",
-      "answer": "RISES",
-      "clue": "Goes up",
-      "explanation": "Rises is a form of rise."
-    },
-    {
-      "number": 2,
-      "direction": "DOWN",
-      "answer": "IMPEACHED",
-      "clue": "Charged, as a president",
-      "explanation": "To be impeached is to be charged with misconduct in office."
-    },
-    {
-      "number": 3,
-      "direction": "DOWN",
-      "answer": "DIE",
-      "clue": "Cube with spots, used in games",
-      "explanation": "A die (plural dice) is rolled in board games."
-    },
-    {
-      "number": 4,
-      "direction": "ACROSS",
-      "answer": "RAW",
-      "clue": "Uncooked",
-      "explanation": "Raw means not cooked."
-    },
-    {
-      "number": 4,
-      "direction": "DOWN",
-      "answer": "REITERATE",
-      "clue": "Say again",
-      "explanation": "To reiterate is to repeat."
-    },
-    {
-      "number": 5,
-      "direction": "DOWN",
       "answer": "AGO",
       "clue": "In the past",
       "explanation": "Ago means before now, as in \"long ago\"."
     },
     {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AEROSPACE",
+      "clue": "Industry building planes and rockets",
+      "explanation": "Aerospace covers aircraft and spacecraft and the science behind them."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GLITTERED",
+      "clue": "Sparkled",
+      "explanation": "Glittered means shone."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "EVOCATIVE",
+      "clue": "Suggestive",
+      "explanation": "Evocative means bringing to mind."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "REPHRASED",
+      "clue": "Reworded",
+      "explanation": "Rephrased means put differently."
+    },
+    {
       "number": 6,
       "direction": "DOWN",
-      "answer": "WON",
-      "clue": "Came first",
-      "explanation": "Won is the past tense of win."
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "LIMIT",
-      "clue": "Speed ___",
-      "explanation": "A limit is the maximum allowed."
+      "answer": "CELL",
+      "clue": "Mobile phone",
+      "explanation": "A cell is a phone, or a room."
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "LAW",
-      "clue": "Rule of the land",
-      "explanation": "A law is a rule made by a government."
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a road vehicle."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "OVER",
+      "clue": "Finished",
+      "explanation": "Over means ended; in cricket, it's six balls."
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "TRY",
-      "clue": "Have a go",
-      "explanation": "To have a go at something is to try it."
+      "answer": "ORAL",
+      "clue": "Spoken rather than written",
+      "explanation": "An oral exam is spoken, not written."
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "EGO",
-      "clue": "Sense of self-importance",
-      "explanation": "Your ego is your opinion of yourself."
+      "answer": "ARID",
+      "clue": "Very dry",
+      "explanation": "Arid means having little or no rain."
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "ASPERSION",
-      "clue": "Damaging remark (\"cast an ___\")",
-      "explanation": "To cast aspersions is to make critical or damaging remarks."
+      "answer": "ROPE",
+      "clue": "Cord",
+      "explanation": "Rope is thick string."
     },
     {
       "number": 11,
-      "direction": "DOWN",
-      "answer": "SEE",
-      "clue": "Look at",
-      "explanation": "To see is to notice with your eyes."
+      "direction": "ACROSS",
+      "answer": "ROT",
+      "clue": "Decay",
+      "explanation": "To rot is to decompose."
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "WEE",
-      "clue": "Tiny, in Scotland",
-      "explanation": "Wee means small."
+      "answer": "EACH",
+      "clue": "Apiece",
+      "explanation": "Each means every one."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ELK",
+      "clue": "Large deer",
+      "explanation": "The elk is a big deer."
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "YET",
-      "clue": "So far",
-      "explanation": "Yet means up until now."
+      "answer": "STELLAR",
+      "clue": "Outstanding",
+      "explanation": "Stellar means starry, or excellent."
     },
     {
       "number": 14,
-      "direction": "ACROSS",
-      "answer": "SAT",
-      "clue": "Took a seat",
-      "explanation": "SAT is the past tense of 'sit'."
+      "direction": "DOWN",
+      "answer": "EATS",
+      "clue": "Has a meal",
+      "explanation": "To eat is to take in food."
     },
     {
       "number": 15,
-      "direction": "DOWN",
-      "answer": "TOY",
-      "clue": "Plaything",
-      "explanation": "A toy is something children play with."
+      "direction": "ACROSS",
+      "answer": "PEAK",
+      "clue": "Mountain top",
+      "explanation": "A peak is the pointed top of a mountain."
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "EEL",
-      "clue": "Slippery fish",
-      "explanation": "An eel is a long, snake-like fish."
+      "answer": "TAP",
+      "clue": "Faucet",
+      "explanation": "A tap controls water flow; to tap is to knock lightly."
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "LATER",
-      "clue": "Afterwards",
-      "explanation": "Later means at a future time."
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "COO",
-      "clue": "Pigeon's sound",
-      "explanation": "A coo is the soft call of a dove or pigeon."
+      "answer": "PART",
+      "clue": "Portion",
+      "explanation": "A part is a piece; also a role."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "PAL",
+      "clue": "Mate",
+      "explanation": "A pal is a friend."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "RISE",
+      "clue": "Go up",
+      "explanation": "To rise is to move upward."
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "ODD",
-      "clue": "Strange, or like 3 or 5",
-      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+      "answer": "REF",
+      "clue": "Match official, for short",
+      "explanation": "A ref is a referee."
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "RAY",
-      "clue": "Beam of light",
-      "explanation": "A ray is a narrow line of light; it is also a flat fish."
+      "answer": "ACES",
+      "clue": "Top cards in a deck",
+      "explanation": "Aces are the highest-ranking cards in many card games."
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "YES",
-      "clue": "Opposite of no",
-      "explanation": "Yes means agreement."
+      "direction": "ACROSS",
+      "answer": "EVER",
+      "clue": "At any time",
+      "explanation": "Ever means at any time."
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "DEHYDRATE",
-      "clue": "Remove water from",
-      "explanation": "To dehydrate is to dry out."
-    },
-    {
-      "number": 22,
-      "direction": "DOWN",
-      "answer": "DAB",
-      "clue": "Light touch",
-      "explanation": "A dab is a quick, light touch, like a dab of paint."
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
     },
     {
       "number": 23,
-      "direction": "DOWN",
-      "answer": "EYE",
-      "clue": "Organ of sight",
-      "explanation": "You see with your eyes."
-    },
-    {
-      "number": 24,
-      "direction": "DOWN",
-      "answer": "RAP",
-      "clue": "Rhythmic spoken music",
-      "explanation": "Rap is a style of music; a rap is also a sharp knock."
-    },
-    {
-      "number": 25,
       "direction": "ACROSS",
-      "answer": "AYE",
-      "clue": "Yes, in a vote",
-      "explanation": "Aye is an old word for yes, used in parliaments."
-    },
-    {
-      "number": 26,
-      "direction": "ACROSS",
-      "answer": "DATES",
-      "clue": "Calendar entries, or sweet fruits",
-      "explanation": "Dates are days on a calendar, and also the fruit of the date palm."
-    },
-    {
-      "number": 27,
-      "direction": "ACROSS",
-      "answer": "BED",
-      "clue": "Garden plot for flowers",
-      "explanation": "A bed can be for sleeping or for planting flowers."
-    },
-    {
-      "number": 28,
-      "direction": "ACROSS",
-      "answer": "PER",
-      "clue": "For each",
-      "explanation": "Per means for every, as in per hour."
+      "answer": "FED",
+      "clue": "Gave a meal to",
+      "explanation": "FED is the past tense of 'feed'."
     }
   ]
 }

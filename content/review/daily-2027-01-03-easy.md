@@ -17,7 +17,7 @@ B O N E D
 | 1 | BAN | Forbid | To ban is to officially forbid something. |
 | 4 | DETER | Put off | To deter is to discourage someone from doing something. |
 | 6 | ABOVE | Overhead | Above means higher than or over something. |
-| 7 | BONED | Like fish fillets with no bones | Boned fish has had its bones removed. |
+| 7 | BONED | Like fillets ready to cook | Boned fish has had its bones removed. |
 | 8 | PER | For each | Per means for every. |
 
 ## Down

@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-19-hard",
+  "title": "Hard · Monday 19 July 2027",
+  "date": "2027-07-19",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ART#ALAS#BAA",
+    "#NOR#NONUSERS",
+    "LACY#COGNATES",
+    "ILK#CITE#TONE",
+    "ROE#REELS#OAT",
+    "AGROUND#ASK##",
+    "###FIT#ATE###",
+    "##IFS#ALIENED",
+    "CAN#EATER#ERR",
+    "HITS#BORE#ARE",
+    "IRRITANT#DRAW",
+    "NEONATAL#YET#",
+    "ADS#RELY#ERA#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ANALOG",
+      "clue": "Not digital, in the US",
+      "explanation": "Analog (analogue) uses continuous signals, like a dial watch."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROCKER",
+      "clue": "Chair that tips back and forth",
+      "explanation": "A rocker rocks; also a fan of rock."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ALAS",
+      "clue": "\"Sadly...\"",
+      "explanation": "Alas expresses sorrow."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ANCIENT",
+      "clue": "Of long ago",
+      "explanation": "Ancient means very old."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LOOTED",
+      "clue": "Plundered",
+      "explanation": "Looted means stolen during disorder."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ANGEL",
+      "clue": "Heavenly messenger",
+      "explanation": "An angel is a spiritual being; also a very kind person."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SUN",
+      "clue": "Star at the centre of our solar system",
+      "explanation": "The Sun is the star the Earth orbits."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "BAA",
+      "clue": "Sheep's call",
+      "explanation": "Baa is the sound a sheep makes."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "BETOOK",
+      "clue": "Went",
+      "explanation": "Betook means took oneself."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ARENA",
+      "clue": "Stadium for sports or concerts",
+      "explanation": "An arena is a large enclosed space for events."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ASSET",
+      "clue": "Valuable resource",
+      "explanation": "An asset is something useful or valuable."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "NONUSERS",
+      "clue": "Abstainers",
+      "explanation": "Nonusers don't use something."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "LACY",
+      "clue": "Delicate",
+      "explanation": "Lacy means like lace."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "LIRA",
+      "clue": "Turkish currency",
+      "explanation": "The lira is the currency of Turkey."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "COGNATES",
+      "clue": "Related words",
+      "explanation": "Cognates share an origin."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ILK",
+      "clue": "Kind or type",
+      "explanation": "Ilk means sort, as in \"people of that ilk\"."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "CITE",
+      "clue": "Quote",
+      "explanation": "To cite is to mention as evidence."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "CRUISE",
+      "clue": "Voyage",
+      "explanation": "A cruise is a sea holiday."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "TONE",
+      "clue": "Pitch or mood",
+      "explanation": "Tone is the quality of a sound or attitude."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "REELS",
+      "clue": "Spools",
+      "explanation": "Reels are spindles; also dances."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "SATIRE",
+      "clue": "Spoof",
+      "explanation": "Satire mocks through humour."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "OAT",
+      "clue": "Porridge grain",
+      "explanation": "Oats are used for porridge."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "AGROUND",
+      "clue": "Beached",
+      "explanation": "Aground means stuck on the bottom."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "OFF",
+      "clue": "Not on",
+      "explanation": "Off means not switched on."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "FIT",
+      "clue": "In good shape",
+      "explanation": "Someone who is fit is healthy and in good physical condition."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ALERTLY",
+      "clue": "Watchfully",
+      "explanation": "Alertly means attentively."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "IFS",
+      "clue": "Conditions",
+      "explanation": "Ifs are uncertainties."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "INTROS",
+      "clue": "Openings",
+      "explanation": "Intros are introductions."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ALIENED",
+      "clue": "Transferred, legally",
+      "explanation": "To alien is an old word for alienate."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ATONAL",
+      "clue": "Keyless, in music",
+      "explanation": "Atonal music has no key."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "NEARER",
+      "clue": "Closer",
+      "explanation": "Nearer means less far."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ERRATA",
+      "clue": "List of corrections",
+      "explanation": "Errata is a list of errors in a printed book."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "DREW",
+      "clue": "Sketched",
+      "explanation": "Drew is the past of draw."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "CAN",
+      "clue": "Tin for soup",
+      "explanation": "A can is a sealed metal container."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "CHINA",
+      "clue": "Porcelain",
+      "explanation": "China is fine pottery."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "AIRED",
+      "clue": "Broadcast",
+      "explanation": "Aired means shown on TV, or ventilated."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "EATER",
+      "clue": "Diner",
+      "explanation": "An eater consumes food."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "ABATE",
+      "clue": "Die down",
+      "explanation": "To abate is to become less intense."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "HITS",
+      "clue": "Chart successes",
+      "explanation": "Hits are popular songs; also blows."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "SIN",
+      "clue": "Wrongdoing",
+      "explanation": "A sin is a moral wrong."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "BORE",
+      "clue": "Dull person",
+      "explanation": "A bore is someone dull; to bore is also to drill."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "IRRITANT",
+      "clue": "Annoyance",
+      "explanation": "An irritant irritates."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "TAR",
+      "clue": "Sticky black road material",
+      "explanation": "Tar is a thick, black, sticky substance used to surface roads."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "DRAW",
+      "clue": "Tie, or sketch",
+      "explanation": "A draw is a tied game; to draw is to sketch."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "NEONATAL",
+      "clue": "Of newborns",
+      "explanation": "Neonatal relates to newborns."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "RELY",
+      "clue": "Count (on)",
+      "explanation": "To rely on someone is to count on them."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    }
+  ]
+}

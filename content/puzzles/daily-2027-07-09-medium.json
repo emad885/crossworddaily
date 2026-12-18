@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-09-medium",
+  "title": "Medium · Friday 9 July 2027",
+  "date": "2027-07-09",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "AGE###CHI",
+    "DOS##SHOO",
+    "MUTT#TEEN",
+    "IGUANAS##",
+    "TEAKETTLE",
+    "##RETINAS",
+    "HAIR#CUBS",
+    "EYES##TEA",
+    "YES###SLY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ADMIT",
+      "clue": "Confess",
+      "explanation": "To admit is to agree something is true, or to let in."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GOUGE",
+      "clue": "Scoop out",
+      "explanation": "To gouge is to dig out."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ESTUARIES",
+      "clue": "River mouths",
+      "explanation": "Estuaries meet the sea."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "CHESTNUTS",
+      "clue": "Roasting nuts",
+      "explanation": "Chestnuts are nuts; also old jokes."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HOE",
+      "clue": "Garden tool",
+      "explanation": "A hoe is used for weeding."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ION",
+      "clue": "Charged particle",
+      "explanation": "An ion is an atom with an electric charge."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DOS",
+      "clue": "Parties",
+      "explanation": "Dos are social events."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SHOO",
+      "clue": "Go away!",
+      "explanation": "Shoo! drives off an animal."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "STATIC",
+      "clue": "Unchanging",
+      "explanation": "Static means still; also crackle."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "MUTT",
+      "clue": "Mongrel",
+      "explanation": "A mutt is a mixed-breed dog."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "TAKERS",
+      "clue": "Interested parties",
+      "explanation": "Takers accept offers."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "TEEN",
+      "clue": "Adolescent",
+      "explanation": "A teen is aged 13 to 19."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "IGUANAS",
+      "clue": "Big lizards",
+      "explanation": "Iguanas are tropical reptiles."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TEAKETTLE",
+      "clue": "Whistling pot",
+      "explanation": "A teakettle boils water."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "LABEL",
+      "clue": "Tag",
+      "explanation": "A label identifies."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "ESSAY",
+      "clue": "School composition",
+      "explanation": "An essay is a short piece of writing."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "RETINAS",
+      "clue": "Eye linings",
+      "explanation": "Retinas sense light."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "HAIR",
+      "clue": "Tresses",
+      "explanation": "Hair grows on the head."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "HEY",
+      "clue": "\"Over here!\"",
+      "explanation": "Hey is used to get attention."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "AYE",
+      "clue": "Yes, in a vote",
+      "explanation": "Aye is an old word for yes, used in parliaments."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "CUBS",
+      "clue": "Young bears",
+      "explanation": "Cubs are young animals."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "EYES",
+      "clue": "Looks at",
+      "explanation": "To eye is to look at."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    }
+  ]
+}

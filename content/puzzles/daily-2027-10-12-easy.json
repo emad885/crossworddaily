@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-12-easy",
+  "title": "Easy · Tuesday 12 October 2027",
+  "date": "2027-10-12",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#CAR#",
+    "BOGUS",
+    "ABASH",
+    "TRITE",
+    "#ANY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a motor vehicle for carrying people."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "COBRA",
+      "clue": "Hooded snake",
+      "explanation": "A cobra is venomous."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AGAIN",
+      "clue": "One more time",
+      "explanation": "Again means once more."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RUSTY",
+      "clue": "Out of practice",
+      "explanation": "Rusty means corroded, or unpractised."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "BOGUS",
+      "clue": "Fake",
+      "explanation": "Bogus means false."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BAT",
+      "clue": "Cricket club",
+      "explanation": "A bat hits the ball; it's also a flying mammal."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SHE",
+      "clue": "Her",
+      "explanation": "She is a female pronoun."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ABASH",
+      "clue": "Embarrass",
+      "explanation": "To abash is to make someone feel embarrassed."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TRITE",
+      "clue": "Hackneyed",
+      "explanation": "Trite means overused."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some."
+    }
+  ]
+}

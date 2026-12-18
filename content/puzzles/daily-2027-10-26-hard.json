@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-26-hard",
+  "title": "Hard · Tuesday 26 October 2027",
+  "date": "2027-10-26",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "OKRAS##ASIDE#",
+    "PIECE##VISORS",
+    "INSTEP#ADMIRE",
+    "ODE##APSE#NAG",
+    "ILL##NETS#GNU",
+    "DELETED#TASTE",
+    "###RELATES###",
+    "URBAN#NAPKINS",
+    "TOE#EATS##MET",
+    "TAR#MUSK##PAR",
+    "ERASER#SECURE",
+    "RETINA##GARBS",
+    "#DENTS##OBEYS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "OKRAS",
+      "clue": "Gumbo pods",
+      "explanation": "Okra is a green pod vegetable."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "OPIOID",
+      "clue": "Morphine, e.g.",
+      "explanation": "An opioid is a painkilling drug."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "KINDLE",
+      "clue": "Ignite",
+      "explanation": "To kindle is to light."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RESELL",
+      "clue": "Sell on",
+      "explanation": "To resell is to sell again."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ASIDE",
+      "clue": "Remark to the audience",
+      "explanation": "An aside is a comment not meant for everyone."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "AVAST",
+      "clue": "\"Stop!\" at sea",
+      "explanation": "Avast is a nautical command to stop."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SIDESTEP",
+      "clue": "Avoid",
+      "explanation": "To sidestep is to dodge."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ISM",
+      "clue": "Doctrine",
+      "explanation": "An ism is a belief system."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "DOINGS",
+      "clue": "Activities",
+      "explanation": "Doings are goings-on."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ERRANT",
+      "clue": "Wayward",
+      "explanation": "Errant means straying."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "PIECE",
+      "clue": "Slice or portion",
+      "explanation": "A piece is part of something."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "VISORS",
+      "clue": "Peaks",
+      "explanation": "Visors shield eyes."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "SEGUE",
+      "clue": "Transition",
+      "explanation": "A segue is a smooth change."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "INSTEP",
+      "clue": "Arch of the foot",
+      "explanation": "The instep is the top of the foot."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "PANEL",
+      "clue": "Board of experts",
+      "explanation": "A panel is a group, or a flat section."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ADMIRE",
+      "clue": "Respect",
+      "explanation": "To admire is to look up to."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "APSE",
+      "clue": "Church recess",
+      "explanation": "An apse is a semicircular recess, often behind the altar."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "PEDANTS",
+      "clue": "Nitpickers",
+      "explanation": "Pedants fuss over details."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "NAG",
+      "clue": "Keep on at someone",
+      "explanation": "To nag is to keep complaining; a nag is also an old horse."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "NETS",
+      "clue": "Earns, after deductions",
+      "explanation": "Nets are meshes, or clear profit."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "GNU",
+      "clue": "Wildebeest",
+      "explanation": "A gnu is an African antelope."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "DELETED",
+      "clue": "Erased",
+      "explanation": "Deleted means removed."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "TENEMENT",
+      "clue": "Apartment block",
+      "explanation": "A tenement is a large building of flats."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "TASTE",
+      "clue": "Flavour",
+      "explanation": "Taste is the sense of flavour; also style."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "RELATES",
+      "clue": "Recounts",
+      "explanation": "To relate is to tell, or connect."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "TASKS",
+      "clue": "Chores",
+      "explanation": "Tasks are jobs."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "URBAN",
+      "clue": "Of the city",
+      "explanation": "Urban means city-related."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "UTTER",
+      "clue": "Total",
+      "explanation": "Utter means complete; to utter is to say."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ROARED",
+      "clue": "Bellowed",
+      "explanation": "Roared means made a loud deep sound."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "BERATE",
+      "clue": "Scold",
+      "explanation": "To berate is to tell off."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "NAPKINS",
+      "clue": "Serviettes",
+      "explanation": "Napkins wipe mouths."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "IMPURE",
+      "clue": "Adulterated",
+      "explanation": "Impure means mixed with something else."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "NEARBY",
+      "clue": "Within reach",
+      "explanation": "Nearby means close."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "STRESS",
+      "clue": "Emphasis",
+      "explanation": "Stress is pressure, or emphasis."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "TOE",
+      "clue": "Foot digit",
+      "explanation": "Your toes are at the end of your feet."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "EATS",
+      "clue": "Grub",
+      "explanation": "Eats is slang for food."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "AURAS",
+      "clue": "Distinctive atmospheres",
+      "explanation": "An aura is a special feeling or quality around a person or place."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "MET",
+      "clue": "Came across",
+      "explanation": "Met is the past tense of meet."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "TAR",
+      "clue": "Sticky black road material",
+      "explanation": "Tar is a thick, black, sticky substance used to surface roads."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "MUSK",
+      "clue": "Perfume base",
+      "explanation": "Musk is a scent."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "PAR",
+      "clue": "Golf standard",
+      "explanation": "Par is the expected number of strokes for a golf hole."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ERASER",
+      "clue": "Pencil's partner",
+      "explanation": "An eraser rubs out pencil marks."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "SIN",
+      "clue": "Wrongdoing",
+      "explanation": "A sin is a moral wrong."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "SECURE",
+      "clue": "Safe",
+      "explanation": "Secure means protected."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "CAB",
+      "clue": "Taxi",
+      "explanation": "A cab is a taxi."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "RETINA",
+      "clue": "Eye's light-sensitive layer",
+      "explanation": "The retina lines the back of the eye."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "GARBS",
+      "clue": "Clothes",
+      "explanation": "Garbs are outfits."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "DENTS",
+      "clue": "Hollows in a car",
+      "explanation": "Dents are small hollows from impacts."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "OBEYS",
+      "clue": "Follows orders",
+      "explanation": "To obey is to comply."
+    }
+  ]
+}

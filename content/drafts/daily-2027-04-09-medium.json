@@ -6,224 +6,238 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "#OWE##TOP",
-    "#LAY#WAIL",
-    "LITERALLY",
-    "EVE#ARK##",
-    "GERMINATE",
-    "##MAS#TOG",
-    "CRATERING",
-    "HARE#OVA#",
-    "INK##EEL#"
+    "EAT##ACT#",
+    "DIRT#POUR",
+    "IDEA#TUNA",
+    "TEAMS#NET",
+    "##DEALT##",
+    "HAM#TARPS",
+    "ARIA#DIAL",
+    "DELI#YETI",
+    "#ALL##SET"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "OWE",
+      "answer": "EAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "OLIVE",
+      "answer": "EDIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "WATERMARK",
+      "answer": "AIDE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "EYE",
+      "answer": "TREADMILL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "TOP",
+      "answer": "ACT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "TALKATIVE",
+      "answer": "APT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "OIL",
+      "answer": "COUNTRIES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "PLY",
+      "answer": "TUNE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "LAY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 8,
-      "direction": "ACROSS",
-      "answer": "WAIL",
+      "answer": "DIRT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "WARN",
+      "answer": "TAME",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "LITERALLY",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 9,
-      "direction": "DOWN",
-      "answer": "LEG",
+      "answer": "POUR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "DOWN",
-      "answer": "RAISE",
+      "answer": "RAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "EVE",
+      "answer": "IDEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "ARK",
+      "answer": "TUNA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "GERMINATE",
+      "answer": "TEAMS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "DOWN",
-      "answer": "MATE",
+      "answer": "SAT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
-      "direction": "DOWN",
-      "answer": "TONAL",
+      "direction": "ACROSS",
+      "answer": "NET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
-      "direction": "DOWN",
-      "answer": "EGG",
+      "direction": "ACROSS",
+      "answer": "DEALT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
-      "direction": "ACROSS",
-      "answer": "MAS",
+      "direction": "DOWN",
+      "answer": "LADY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "TOG",
+      "answer": "HAM",
       "clue": "",
       "explanation": ""
     },
     {
-      "number": 19,
-      "direction": "ACROSS",
-      "answer": "CRATERING",
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "HAD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "CHI",
+      "answer": "AREA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "DOWN",
-      "answer": "RAN",
+      "direction": "ACROSS",
+      "answer": "TARPS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "ROE",
+      "answer": "PATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
-      "direction": "ACROSS",
-      "answer": "HARE",
+      "direction": "DOWN",
+      "answer": "SLIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "OVA",
+      "answer": "ARIA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
-      "direction": "ACROSS",
-      "answer": "INK",
+      "direction": "DOWN",
+      "answer": "AIL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "EEL",
+      "answer": "DIAL",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "DELI",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "YETI",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "SET",
       "clue": "",
       "explanation": ""
     }

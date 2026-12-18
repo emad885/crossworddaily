@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-19-hard",
+  "title": "Hard · Friday 19 March 2027",
+  "date": "2027-03-19",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "LOCAL###FORES",
+    "APOGEE#TAMALE",
+    "DENOTE#ORIGIN",
+    "END##LAW#TATS",
+    "DEUCE#TEN#SEE",
+    "#RILE#ERAS###",
+    "#STORE#SMART#",
+    "###GIST#EVER#",
+    "SAT#ETA#SEWED",
+    "ARID#EBB##RAY",
+    "REFUTE#INVITE",
+    "INFORM#GOITER",
+    "SASSY###WEEDS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "LOCAL",
+      "clue": "Nearby",
+      "explanation": "Local means from your area."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "LADED",
+      "clue": "Loaded",
+      "explanation": "Laded means loaded with cargo."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "OPENERS",
+      "clue": "First acts",
+      "explanation": "Openers start things; also tin openers."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "CONDUIT",
+      "clue": "Channel",
+      "explanation": "A conduit carries water or cables."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "FORES",
+      "clue": "Front parts",
+      "explanation": "Fores are fronts; \"fore!\" warns golfers."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "FAR",
+      "clue": "Distant",
+      "explanation": "Far means a long way away."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "OMIT",
+      "clue": "Leave out",
+      "explanation": "To omit is to exclude."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "RAGAS",
+      "clue": "Indian melodies",
+      "explanation": "Ragas are melodic frameworks."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ELITE",
+      "clue": "The very best group",
+      "explanation": "The elite are the most skilled or powerful members of a group."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SENSE",
+      "clue": "Sight or touch",
+      "explanation": "The senses are sight, hearing, smell, taste and touch."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "APOGEE",
+      "clue": "High point",
+      "explanation": "The apogee is the farthest point of an orbit."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "TAMALE",
+      "clue": "Corn-husk dish",
+      "explanation": "A tamale is a Mexican food."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "TOWERS",
+      "clue": "Looms",
+      "explanation": "Towers means rises high."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "DENOTE",
+      "clue": "Signify",
+      "explanation": "To denote is to indicate."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ORIGIN",
+      "clue": "Source",
+      "explanation": "The origin is where something began."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "LAW",
+      "clue": "Rule of the land",
+      "explanation": "A law is a rule made by a government."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "TATS",
+      "clue": "Tattoos, informally",
+      "explanation": "Tats is slang for tattoos."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "DEUCE",
+      "clue": "Forty-all",
+      "explanation": "Deuce is a tied score in tennis."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "CLOG",
+      "clue": "Wooden shoe",
+      "explanation": "A clog is a wooden shoe; to clog is to block."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "EERIE",
+      "clue": "Spooky",
+      "explanation": "Eerie means strange and frightening."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "NAMES",
+      "clue": "Calls",
+      "explanation": "Names are what people are called."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "RILE",
+      "clue": "Irk",
+      "explanation": "To rile is to annoy."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ERAS",
+      "clue": "Historical periods",
+      "explanation": "An era is a period of history."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "SAVE",
+      "clue": "Rescue",
+      "explanation": "To save is to rescue, or keep money."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "STORE",
+      "clue": "Shop",
+      "explanation": "A store is a shop or a supply."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ESTEEM",
+      "clue": "Regard highly",
+      "explanation": "Esteem is respect."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "SMART",
+      "clue": "Clever",
+      "explanation": "Smart means intelligent, or well-dressed."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "REWRITE",
+      "clue": "Redraft",
+      "explanation": "To rewrite is to write again."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "TREATED",
+      "clue": "Paid for",
+      "explanation": "Treated means bought for someone, or cared for."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "GIST",
+      "clue": "Main point",
+      "explanation": "The gist is the essential meaning."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "TAB",
+      "clue": "Bill at a bar",
+      "explanation": "A tab is a bill; also a small flap or a browser page."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "EVER",
+      "clue": "At any time",
+      "explanation": "Ever means at any time."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "SARIS",
+      "clue": "Indian wraps",
+      "explanation": "Saris are long cloth garments worn in South Asia."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ARENA",
+      "clue": "Stadium for sports or concerts",
+      "explanation": "An arena is a large enclosed space for events."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "TIFFS",
+      "clue": "Squabbles",
+      "explanation": "Tiffs are petty quarrels."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "SEWED",
+      "clue": "Stitched",
+      "explanation": "Sewed means used a needle and thread."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "DYERS",
+      "clue": "Fabric colourers",
+      "explanation": "Dyers colour cloth."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ARID",
+      "clue": "Very dry",
+      "explanation": "Arid means having little or no rain."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "DUOS",
+      "clue": "Pairs",
+      "explanation": "Duos are twosomes."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "EBB",
+      "clue": "Recede",
+      "explanation": "The ebb tide flows out."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "BIG",
+      "clue": "Large",
+      "explanation": "Big means large in size."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "RAY",
+      "clue": "Beam of light",
+      "explanation": "A ray is a narrow line of light; it is also a flat fish."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "REFUTE",
+      "clue": "Disprove",
+      "explanation": "To refute is to prove wrong."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "INVITE",
+      "clue": "Ask over",
+      "explanation": "To invite is to request someone's presence."
+    },
+    {
+      "number": 51,
+      "direction": "DOWN",
+      "answer": "NOW",
+      "clue": "At once",
+      "explanation": "Now means at this moment."
+    },
+    {
+      "number": 52,
+      "direction": "DOWN",
+      "answer": "VIE",
+      "clue": "Compete",
+      "explanation": "To vie is to contend."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "INFORM",
+      "clue": "Tell",
+      "explanation": "To inform is to notify."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "GOITER",
+      "clue": "Thyroid swelling",
+      "explanation": "A goiter is an enlarged thyroid gland."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "SASSY",
+      "clue": "Cheeky",
+      "explanation": "Sassy means bold and lively."
+    },
+    {
+      "number": 56,
+      "direction": "ACROSS",
+      "answer": "WEEDS",
+      "clue": "Garden pests",
+      "explanation": "Weeds are unwanted plants."
+    }
+  ]
+}

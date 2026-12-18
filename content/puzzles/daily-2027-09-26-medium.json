@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-26-medium",
+  "title": "Medium · Sunday 26 September 2027",
+  "date": "2027-09-26",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "AGE###WHO",
+    "DENS#CHAR",
+    "STUN#LITE",
+    "##MUTATES",
+    "#REGIMES#",
+    "SURGEON##",
+    "ORAL#RIDE",
+    "DATE#SNOW",
+    "ALE###GEE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "How old you are",
+      "explanation": "Your age is the number of years you have lived."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GET",
+      "clue": "Obtain",
+      "explanation": "To get is to receive or acquire."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ENUMERATE",
+      "clue": "List one by one",
+      "explanation": "To enumerate is to name things in order."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "WHO",
+      "clue": "Which person?",
+      "explanation": "Who asks about a person."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "WHITENING",
+      "clue": "Bleaching",
+      "explanation": "Whitening means making white."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HATES",
+      "clue": "Detests",
+      "explanation": "To hate is to loathe."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ORES",
+      "clue": "Mined rocks",
+      "explanation": "Ores contain metals."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DENS",
+      "clue": "Studies",
+      "explanation": "Dens are lairs, or cosy rooms."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SNUGGLE",
+      "clue": "Cuddle",
+      "explanation": "To snuggle is to nestle."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "CHAR",
+      "clue": "Scorch",
+      "explanation": "To char is to blacken by burning."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "CLAMORS",
+      "clue": "Outcries",
+      "explanation": "Clamors are loud demands."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "STUN",
+      "clue": "Amaze",
+      "explanation": "To stun is to shock."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "LITE",
+      "clue": "Low-calorie",
+      "explanation": "Lite means light."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "MUTATES",
+      "clue": "Changes",
+      "explanation": "To mutate is to alter."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw; also a neckwear item."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "REGIMES",
+      "clue": "Governments",
+      "explanation": "A regime is a government, or a system of rules."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "RURAL",
+      "clue": "Country",
+      "explanation": "Rural means of the countryside."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "SURGEON",
+      "clue": "Operating doctor",
+      "explanation": "A surgeon operates."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "SODA",
+      "clue": "Fizzy drink",
+      "explanation": "Soda is a carbonated drink."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ORAL",
+      "clue": "Spoken rather than written",
+      "explanation": "An oral exam is spoken, not written."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "RIDE",
+      "clue": "Trip on a bike",
+      "explanation": "A ride is a journey on a bike, horse or in a vehicle."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "EWE",
+      "clue": "Female sheep",
+      "explanation": "A ewe is a female sheep."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "DATE",
+      "clue": "Appointment",
+      "explanation": "A date is a meeting, or a fruit."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "SNOW",
+      "clue": "Winter flakes",
+      "explanation": "Snow is frozen water falling as flakes."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    }
+  ]
+}

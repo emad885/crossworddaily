@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-21-hard",
+  "title": "Hard · Wednesday 21 April 2027",
+  "date": "2027-04-21",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "BAR#AYE##SPAR",
+    "ABANDON#LARGE",
+    "TEDIOUS#IDEAS",
+    "HAIL##USE#VIE",
+    "EMO#AWRY#CANT",
+    "####DEEM#HISS",
+    "#PANDA#BUILT#",
+    "SAVE#SHOP####",
+    "CROW#EELS#AIR",
+    "ROW#OLD##GURU",
+    "ALIBI#GENERAL",
+    "PENAL#EMULATE",
+    "EDGY##SUN#LED"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAR",
+      "clue": "Chocolate unit",
+      "explanation": "A bar is a solid block, like chocolate; it is also a pub counter."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BATHE",
+      "clue": "Swim",
+      "explanation": "To bathe is to wash, or swim."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ABEAM",
+      "clue": "At right angles to a ship",
+      "explanation": "Abeam means level with the middle of a ship."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RADIO",
+      "clue": "Wireless",
+      "explanation": "A radio receives broadcasts."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AYE",
+      "clue": "Yes, in a vote",
+      "explanation": "Aye is an old word for yes, used in parliaments."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "YOU",
+      "clue": "The reader",
+      "explanation": "You refers to the person being addressed."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ENSURE",
+      "clue": "Make certain",
+      "explanation": "To ensure is to guarantee."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SPAR",
+      "clue": "Practise boxing",
+      "explanation": "To spar is to box for practice."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SAD",
+      "clue": "Blue",
+      "explanation": "Sad means unhappy."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "PREVAIL",
+      "clue": "Win out",
+      "explanation": "To prevail is to triumph."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "AGAINST",
+      "clue": "Opposed to",
+      "explanation": "Against means in opposition."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "RESETS",
+      "clue": "Restarts",
+      "explanation": "To reset is to set again."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ABANDON",
+      "clue": "Wild enthusiasm",
+      "explanation": "Abandon is lack of restraint; to abandon is to desert."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "NIL",
+      "clue": "Zero, in a football score",
+      "explanation": "Nil means nothing."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "LARGE",
+      "clue": "Big",
+      "explanation": "Large means sizeable."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "LIE",
+      "clue": "Porky",
+      "explanation": "A lie is an untruth."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TEDIOUS",
+      "clue": "Boring",
+      "explanation": "Tedious means dull."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "IDEAS",
+      "clue": "Brainwaves",
+      "explanation": "Ideas are thoughts."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "HAIL",
+      "clue": "Greet",
+      "explanation": "To hail is to call to; hail is frozen rain."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "SYMBOL",
+      "clue": "Emblem",
+      "explanation": "A symbol stands for something."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "VIE",
+      "clue": "Compete",
+      "explanation": "To vie is to contend."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "AWRY",
+      "clue": "Amiss",
+      "explanation": "Awry means wrong or off course."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "WEASEL",
+      "clue": "Sly sort",
+      "explanation": "A weasel is an animal, or a sneaky person."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "CANT",
+      "clue": "Hypocritical talk",
+      "explanation": "Cant is insincere moral talk, or jargon."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "DEEM",
+      "clue": "Consider or judge",
+      "explanation": "To deem is to regard something in a certain way."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "HISS",
+      "clue": "Snake's sound",
+      "explanation": "A hiss is a sibilant noise."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "PANDA",
+      "clue": "Bamboo eater",
+      "explanation": "A panda is a black-and-white bear."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "PAROLED",
+      "clue": "Released early",
+      "explanation": "Paroled means freed on condition."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "AVOWING",
+      "clue": "Declaring",
+      "explanation": "Avowing means stating openly."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "BUILT",
+      "clue": "Constructed",
+      "explanation": "Built is the past of build."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "UPS",
+      "clue": "Highs",
+      "explanation": "Ups and downs are good times and bad times."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "SAVE",
+      "clue": "Rescue",
+      "explanation": "To save is to rescue, or keep money."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "SCRAPE",
+      "clue": "Predicament",
+      "explanation": "A scrape is a tight spot, or a graze."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "SHOP",
+      "clue": "Store",
+      "explanation": "A shop sells goods."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "HEDGES",
+      "clue": "Leafy boundaries",
+      "explanation": "Hedges are bushy boundaries; to hedge is to dodge."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "CROW",
+      "clue": "Black bird",
+      "explanation": "A crow is a bird; to crow is to boast."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "EELS",
+      "clue": "Snakelike swimmers",
+      "explanation": "Eels are long, slippery fish."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "AURAL",
+      "clue": "Relating to the ear",
+      "explanation": "Aural means to do with hearing."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "IRATE",
+      "clue": "Very angry",
+      "explanation": "Irate means furious."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "RULED",
+      "clue": "Governed",
+      "explanation": "Ruled means controlled, or lined."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ROW",
+      "clue": "Line of seats, or a quarrel",
+      "explanation": "A row is a line; said differently, it's an argument."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "GURU",
+      "clue": "Wise teacher",
+      "explanation": "A guru is a spiritual teacher, or any respected expert."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "GEL",
+      "clue": "Hair-styling product",
+      "explanation": "Gel is a jelly-like product used to style hair."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "ALIBI",
+      "clue": "Proof you were elsewhere",
+      "explanation": "An alibi shows you weren't at the scene of a crime."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "BAY",
+      "clue": "Coastal inlet",
+      "explanation": "A bay is a curve of coast; also a horse colour."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "GENERAL",
+      "clue": "Army chief",
+      "explanation": "A general is a senior officer; general also means broad."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "EMU",
+      "clue": "Big flightless bird",
+      "explanation": "The emu is a large Australian bird."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "NUN",
+      "clue": "Convent resident",
+      "explanation": "A nun is a member of a religious order of women."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "PENAL",
+      "clue": "Of punishment",
+      "explanation": "Penal relates to punishment, as in penal code."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "EMULATE",
+      "clue": "Copy in admiration",
+      "explanation": "To emulate is to imitate to equal."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "EDGY",
+      "clue": "Nervous",
+      "explanation": "Edgy means tense, or daring."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "SUN",
+      "clue": "Star at the centre of our solar system",
+      "explanation": "The Sun is the star the Earth orbits."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-18-hard",
+  "title": "Hard · Thursday 18 March 2027",
+  "date": "2027-03-18",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AIR##LATTICES",
+    "GNU##OVERTURE",
+    "ACT##POLESTAR",
+    "TOTAL#ILK#USE",
+    "EMERALDS##PER",
+    "#EDDIES#PASS#",
+    "###ORE#KEN###",
+    "#OURS#SINGLE#",
+    "GUN##FIDDLING",
+    "NTH#SUM#SENSE",
+    "ORATORIO##NUN",
+    "MANIFOLD##ERR",
+    "ENDEARED##TEE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AGATE",
+      "clue": "Banded stone",
+      "explanation": "Agate is a striped gemstone."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INCOME",
+      "clue": "Earnings",
+      "explanation": "Income is money received."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RUTTED",
+      "clue": "Furrowed",
+      "explanation": "Rutted means grooved."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "LATTICES",
+      "clue": "Trellises",
+      "explanation": "Lattices are crisscross frames."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "LOP",
+      "clue": "Cut off, as branches",
+      "explanation": "To lop is to cut off."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AVOIDS",
+      "clue": "Dodges",
+      "explanation": "To avoid is to keep away from."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TELLS",
+      "clue": "Says",
+      "explanation": "To tell is to inform."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "TREK",
+      "clue": "Long hike",
+      "explanation": "A trek is a journey."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "CUTUPS",
+      "clue": "Clowns",
+      "explanation": "Cutups are jokers."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ERASES",
+      "clue": "Wipes",
+      "explanation": "To erase is to rub out."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "SERER",
+      "clue": "Drier",
+      "explanation": "Serer means more withered."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "GNU",
+      "clue": "Wildebeest",
+      "explanation": "A gnu is an African antelope."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "OVERTURE",
+      "clue": "Opening piece",
+      "explanation": "An overture introduces an opera."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "POLESTAR",
+      "clue": "Guiding light",
+      "explanation": "The polestar is the North Star."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "TOTAL",
+      "clue": "Sum",
+      "explanation": "A total is the whole amount."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ARDOR",
+      "clue": "Great enthusiasm or passion",
+      "explanation": "Ardor (ardour in British spelling) means strong feeling or eagerness."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "LAIRS",
+      "clue": "Hideouts",
+      "explanation": "Lairs are dens or hiding places."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ILK",
+      "clue": "Kind or type",
+      "explanation": "Ilk means sort, as in \"people of that ilk\"."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "EMERALDS",
+      "clue": "Green gems",
+      "explanation": "Emeralds are precious."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "EDDIES",
+      "clue": "Whirlpools",
+      "explanation": "Eddies are swirls."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "PASS",
+      "clue": "Succeed in an exam",
+      "explanation": "To pass a test is to succeed in it."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "PENDS",
+      "clue": "Awaits decision",
+      "explanation": "To pend is to remain undecided."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ANGLE",
+      "clue": "Corner measured in degrees",
+      "explanation": "An angle is the space between two meeting lines."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "KEN",
+      "clue": "Range of knowledge",
+      "explanation": "Beyond your ken means outside what you know."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "KID",
+      "clue": "Child",
+      "explanation": "A kid is a child, or young goat."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "OURS",
+      "clue": "Belonging to us",
+      "explanation": "Ours means the thing that belongs to us."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "OUTRAN",
+      "clue": "Outpaced",
+      "explanation": "Outran means ran faster than."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "UNHAND",
+      "clue": "Let go of",
+      "explanation": "Unhand means release."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "SINGLE",
+      "clue": "Hit record",
+      "explanation": "A single is one song release."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "SIMILE",
+      "clue": "\"As busy as a bee,\" e.g.",
+      "explanation": "A simile compares."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "LINNET",
+      "clue": "Finch",
+      "explanation": "A linnet is a songbird."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ENSURE",
+      "clue": "Make certain",
+      "explanation": "To ensure is to guarantee."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "GUN",
+      "clue": "Starting pistol at a race, say",
+      "explanation": "A starting gun signals the beginning of a race."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "GNOME",
+      "clue": "Garden ornament",
+      "explanation": "A gnome is a small figure."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "FIDDLING",
+      "clue": "Fidgeting",
+      "explanation": "Fiddling means tinkering."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "FUROR",
+      "clue": "Uproar",
+      "explanation": "A furor is an outcry."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "GENRE",
+      "clue": "Category of art",
+      "explanation": "A genre is a style, like horror or jazz."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "NTH",
+      "clue": "Utmost degree",
+      "explanation": "To the nth means to the utmost."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "SUM",
+      "clue": "Total",
+      "explanation": "A sum is the result of adding."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "SOFA",
+      "clue": "Couch",
+      "explanation": "A sofa seats several people."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "SENSE",
+      "clue": "Sight or touch",
+      "explanation": "The senses are sight, hearing, smell, taste and touch."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ORATORIO",
+      "clue": "Choral work",
+      "explanation": "An oratorio is a sacred piece."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "NUN",
+      "clue": "Convent resident",
+      "explanation": "A nun is a member of a religious order of women."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "MANIFOLD",
+      "clue": "Many",
+      "explanation": "Manifold means numerous; also an engine pipe."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ENDEARED",
+      "clue": "Made beloved",
+      "explanation": "Endeared means made liked."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    }
+  ]
+}

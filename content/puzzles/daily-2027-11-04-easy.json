@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-04-easy",
+  "title": "Easy · Thursday 4 November 2027",
+  "date": "2027-11-04",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ALL#",
+    "ALLAY",
+    "SLAKE",
+    "HOMES",
+    "#WAS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Everything",
+      "explanation": "All means the whole amount."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALLOW",
+      "clue": "Let",
+      "explanation": "To allow is to permit."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LLAMA",
+      "clue": "Woolly South American animal",
+      "explanation": "A llama is a woolly animal from the Andes, related to the camel."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LAKES",
+      "clue": "Lochs",
+      "explanation": "Lakes are big ponds."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ALLAY",
+      "clue": "Calm",
+      "explanation": "To allay is to ease fears."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "SLAKE",
+      "clue": "Quench",
+      "explanation": "To slake is to satisfy thirst."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "HOMES",
+      "clue": "Places where people live",
+      "explanation": "A home is the house or flat where someone lives."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "WAS",
+      "clue": "Existed",
+      "explanation": "Was is past of is."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-30-easy",
+  "title": "Easy · Tuesday 30 November 2027",
+  "date": "2027-11-30",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ALL#",
+    "FLOOR",
+    "ELOPE",
+    "DOSED",
+    "#WED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Everything",
+      "explanation": "All means the whole amount."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALLOW",
+      "clue": "Let",
+      "explanation": "To allow is to permit."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LOOSE",
+      "clue": "Slack",
+      "explanation": "Loose means not tight."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LOPED",
+      "clue": "Bounded",
+      "explanation": "Loped means ran easily."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "FLOOR",
+      "clue": "Ground",
+      "explanation": "A floor is underfoot."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "FED",
+      "clue": "Gave food to",
+      "explanation": "Fed is the past tense of feed."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ELOPE",
+      "clue": "Run off to wed",
+      "explanation": "To elope is to marry secretly."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "DOSED",
+      "clue": "Given medicine",
+      "explanation": "To be dosed is to be given a measured amount of medicine."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "WED",
+      "clue": "Marry",
+      "explanation": "To wed is to marry."
+    }
+  ]
+}

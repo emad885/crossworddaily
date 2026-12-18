@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-27-hard",
+  "title": "Hard · Saturday 27 November 2027",
+  "date": "2027-11-27",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "BISECT#AVOW##",
+    "UNTRUE#NICHES",
+    "GNARLS#NATIVE",
+    "##TATTOO#ANEW",
+    "SHINS#RUBLES#",
+    "LOOT#PINE####",
+    "YEN#ERECT#BOA",
+    "####GONE#GRID",
+    "#EFFORT#SOILS",
+    "PLEA#ASKING##",
+    "ASSIST#NEGATE",
+    "SETTEE#EVENER",
+    "##SHES#WEDDER"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BISECT",
+      "clue": "Halve",
+      "explanation": "To bisect is to cut in two."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BUG",
+      "clue": "Annoy",
+      "explanation": "To bug is to irritate."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INN",
+      "clue": "Country pub with rooms",
+      "explanation": "An inn offers food, drink and lodging."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "STATION",
+      "clue": "Depot",
+      "explanation": "A station is a stop."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ERRANT",
+      "clue": "Wayward",
+      "explanation": "Errant means straying."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "CULTS",
+      "clue": "Devoted followings, like those for certain films",
+      "explanation": "A cult can be a small religious group or a devoted fan following."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TEST",
+      "clue": "Exam",
+      "explanation": "A test, like an exam, checks what you know."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AVOW",
+      "clue": "Declare openly",
+      "explanation": "To avow is to state openly."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ANNOUNCE",
+      "clue": "Declare",
+      "explanation": "To announce is to proclaim."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "OCTAL",
+      "clue": "Base-eight",
+      "explanation": "Octal is a number system using eight digits."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "WHINE",
+      "clue": "Moan",
+      "explanation": "To whine is to complain."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "UNTRUE",
+      "clue": "False",
+      "explanation": "Untrue means wrong."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "NICHES",
+      "clue": "Alcoves",
+      "explanation": "Niches are recesses."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "EVES",
+      "clue": "Nights before",
+      "explanation": "Eves are evenings before holidays."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "SEW",
+      "clue": "Stitch",
+      "explanation": "To sew is to join fabric with a needle and thread."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "GNARLS",
+      "clue": "Knots",
+      "explanation": "Gnarls are knots in wood."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "NATIVE",
+      "clue": "Indigenous",
+      "explanation": "Native means born in a place."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "TATTOO",
+      "clue": "Military display, or body art",
+      "explanation": "A tattoo is a design on skin, or a drum signal."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ORIENTS",
+      "clue": "Aligns",
+      "explanation": "To orient is to position."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ANEW",
+      "clue": "Once more, from the start",
+      "explanation": "Anew means afresh, in a new way."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "SHINS",
+      "clue": "Climbs (up), as a tree",
+      "explanation": "To shin up is to climb; shins are lower legs."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "HOE",
+      "clue": "Garden tool",
+      "explanation": "A hoe is used for weeding."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "RUBLES",
+      "clue": "Russian money",
+      "explanation": "Rubles are currency."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "BET",
+      "clue": "Wager",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "LOOT",
+      "clue": "Plunder",
+      "explanation": "Loot is stolen goods."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "PINE",
+      "clue": "Evergreen tree",
+      "explanation": "A pine is a tree with needles; to pine is to long for."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "PRORATES",
+      "clue": "Shares out",
+      "explanation": "To prorate is to divide proportionally."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "YEN",
+      "clue": "Japanese currency",
+      "explanation": "The yen is Japan's currency; a yen is also a longing."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ERECT",
+      "clue": "Put up",
+      "explanation": "To erect is to build."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "BOA",
+      "clue": "Feathery scarf, or a big snake",
+      "explanation": "A boa is a large constricting snake, or a fluffy scarf."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "BRIGAND",
+      "clue": "Bandit",
+      "explanation": "A brigand is a robber."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "GONE",
+      "clue": "Departed",
+      "explanation": "Gone means left."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "GRID",
+      "clue": "Crossword pattern",
+      "explanation": "A grid is a pattern of squares."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "GONGED",
+      "clue": "Struck a big cymbal-like disc",
+      "explanation": "Gonged means struck a gong."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "EFFORT",
+      "clue": "Exertion",
+      "explanation": "Effort is hard work."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "FESTS",
+      "clue": "Celebrations",
+      "explanation": "Fests are celebrations."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "FAITH",
+      "clue": "Trust",
+      "explanation": "Faith is belief."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "SOILS",
+      "clue": "Dirties",
+      "explanation": "To soil is to make dirty."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "SIEVE",
+      "clue": "Strainer",
+      "explanation": "A sieve separates solids."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "PAS",
+      "clue": "Ballet step",
+      "explanation": "A pas is a step in ballet, as in pas de deux."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "ASKING",
+      "clue": "Price before haggling?",
+      "explanation": "The 'asking price' is what a seller requests before any bargaining."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "KNEW",
+      "clue": "Was aware",
+      "explanation": "Knew is the past of know."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ASSIST",
+      "clue": "Help",
+      "explanation": "To assist is to aid."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "NEGATE",
+      "clue": "Nullify",
+      "explanation": "To negate is to cancel."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "SETTEE",
+      "clue": "Sofa",
+      "explanation": "A settee is a couch."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "EVENER",
+      "clue": "Smoother",
+      "explanation": "Evener means more even."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "SHES",
+      "clue": "Female animals",
+      "explanation": "She is the female pronoun."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "WEDDER",
+      "clue": "One who marries",
+      "explanation": "A wedder weds."
+    }
+  ]
+}

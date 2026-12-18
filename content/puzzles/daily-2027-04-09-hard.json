@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-09-hard",
+  "title": "Hard · Friday 9 April 2027",
+  "date": "2027-04-09",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "GAP#PEA#BORON",
+    "UNLEARN#LLANO",
+    "YIELDED#ADMEN",
+    "#MALL##PREP##",
+    "BASSO#DIES###",
+    "ETA#CARE#TOSS",
+    "TON#KNOCK#CUE",
+    "ARTS#OPEN#APT",
+    "###OWNS#OGRES",
+    "##SUES##WEIR#",
+    "STONE#ALIENED",
+    "PENDS#LINKAGE",
+    "ANGST#LEG#SON"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "GUY",
+      "clue": "Fellow",
+      "explanation": "A guy is a man; also a tent rope."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ANIMATOR",
+      "clue": "Cartoon maker",
+      "explanation": "An animator brings drawings to life."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "PLEASANT",
+      "clue": "Nice",
+      "explanation": "Pleasant means agreeable."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PADLOCK",
+      "clue": "Lock with a shackle",
+      "explanation": "A padlock is a portable lock."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BORON",
+      "clue": "Element number 5",
+      "explanation": "Boron is a chemical element."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "BLARE",
+      "clue": "Blast",
+      "explanation": "To blare is to sound loudly."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "OLDEST",
+      "clue": "Most senior",
+      "explanation": "Oldest means of the greatest age."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "RAMP",
+      "clue": "Incline",
+      "explanation": "A ramp is a slope."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "NON",
+      "clue": "Not, as a prefix",
+      "explanation": "Non- means not, as in nonsense."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "UNLEARN",
+      "clue": "Forget deliberately",
+      "explanation": "To unlearn is to discard knowledge."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "ELLS",
+      "clue": "Old cloth measures",
+      "explanation": "An ell was a unit of length for cloth."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "LLANO",
+      "clue": "South American plain",
+      "explanation": "A llano is a grassy plain."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "YIELDED",
+      "clue": "Gave way",
+      "explanation": "Yielded means surrendered."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ADMEN",
+      "clue": "Copywriters",
+      "explanation": "Admen work in advertising."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "MALL",
+      "clue": "Shopping centre",
+      "explanation": "A mall has many shops."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "PREP",
+      "clue": "Get ready",
+      "explanation": "To prep is to prepare."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "PIECE",
+      "clue": "Slice or portion",
+      "explanation": "A piece is part of something."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "BASSO",
+      "clue": "Deep singer",
+      "explanation": "A basso sings bass."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "BETA",
+      "clue": "Second Greek letter",
+      "explanation": "Beta follows alpha; a beta version is a test release."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "DIES",
+      "clue": "Metal-stamping tools",
+      "explanation": "Dies are tools used to cut or shape metal; to die is also to stop living."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "DROPS",
+      "clue": "Sweets",
+      "explanation": "Drops are lozenges, or falls."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "CARE",
+      "clue": "Mind",
+      "explanation": "Care is attention or concern."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ANONS",
+      "clue": "Unnamed authors, for short",
+      "explanation": "Anons are anonymous people."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "TOSS",
+      "clue": "Flip",
+      "explanation": "To toss is to throw lightly."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "OCARINAS",
+      "clue": "Sweet potato flutes",
+      "explanation": "Ocarinas are small wind instruments."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "SUPEREGO",
+      "clue": "Freudian conscience",
+      "explanation": "The superego is the moral self."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "SETS",
+      "clue": "Hardens, as concrete",
+      "explanation": "Sets are groups; sets also means solidifies."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "TON",
+      "clue": "Heavy weight",
+      "explanation": "A ton is a large unit of weight."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "KNOCK",
+      "clue": "Rap on a door",
+      "explanation": "A knock is a sharp blow."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "KNOWING",
+      "clue": "Shrewd",
+      "explanation": "Knowing means aware."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "CUE",
+      "clue": "Snooker stick",
+      "explanation": "A cue is a stick in snooker, or a signal."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "ARTS",
+      "clue": "Humanities",
+      "explanation": "The arts include painting, music and literature."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "SOUNDS",
+      "clue": "Seems",
+      "explanation": "To sound is to seem; sounds are also noises."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "OPEN",
+      "clue": "Candid",
+      "explanation": "Open means not shut, or frank."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "OWNS",
+      "clue": "Possesses",
+      "explanation": "Owns is a form of own."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "WEEST",
+      "clue": "Smallest, in Scotland",
+      "explanation": "Weest means tiniest."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "OGRES",
+      "clue": "Fairy-tale brutes",
+      "explanation": "Ogres are giants that eat people in stories."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "GEEK",
+      "clue": "Nerd",
+      "explanation": "A geek is an enthusiast."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "SUES",
+      "clue": "Takes to court",
+      "explanation": "To sue is to take legal action."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "SONG",
+      "clue": "Ditty",
+      "explanation": "A song is sung."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "WEIR",
+      "clue": "River dam",
+      "explanation": "A weir is a low dam across a river."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "STONE",
+      "clue": "Fourteen pounds",
+      "explanation": "A stone is a unit of weight, or a rock."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "ALIENED",
+      "clue": "Transferred, legally",
+      "explanation": "To alien is an old word for alienate."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "LIE",
+      "clue": "Porky",
+      "explanation": "A lie is an untruth."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "PENDS",
+      "clue": "Awaits decision",
+      "explanation": "To pend is to remain undecided."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "LINKAGE",
+      "clue": "Connection",
+      "explanation": "Linkage is a link."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ANGST",
+      "clue": "Anxiety",
+      "explanation": "Angst is deep unease."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "LEG",
+      "clue": "Limb for walking",
+      "explanation": "Your legs are the limbs you walk on."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "SON",
+      "clue": "Male child",
+      "explanation": "A son is someone's male child."
+    }
+  ]
+}

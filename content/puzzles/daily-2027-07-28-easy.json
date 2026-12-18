@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-28-easy",
+  "title": "Easy · Wednesday 28 July 2027",
+  "date": "2027-07-28",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##BAD",
+    "ALIBI",
+    "LADLE",
+    "GREED",
+    "ADS##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAD",
+      "clue": "Not good",
+      "explanation": "Bad is the opposite of good."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BIDES",
+      "clue": "Waits (one's time)",
+      "explanation": "To bide is to wait."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ABLE",
+      "clue": "Capable",
+      "explanation": "Able means having the skill to do something."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DIED",
+      "clue": "Passed away",
+      "explanation": "Died means stopped living."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ALIBI",
+      "clue": "Proof you were elsewhere",
+      "explanation": "An alibi shows you weren't at the scene of a crime."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ALGA",
+      "clue": "Pond plant",
+      "explanation": "An alga is a simple water plant."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LARD",
+      "clue": "Cooking fat",
+      "explanation": "Lard is pig fat."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "LADLE",
+      "clue": "Soup spoon",
+      "explanation": "A ladle serves soup."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "GREED",
+      "clue": "Avarice",
+      "explanation": "Greed is wanting too much."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials, for short",
+      "explanation": "Ads is short for advertisements."
+    }
+  ]
+}

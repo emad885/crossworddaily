@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-15-easy",
+  "title": "Easy · Monday 15 November 2027",
+  "date": "2027-11-15",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#NEW#",
+    "BELIE",
+    "IVORY",
+    "TEPEE",
+    "#RED#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recent."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "NEVER",
+      "clue": "Not ever",
+      "explanation": "Never means at no time."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ELOPE",
+      "clue": "Run off to wed",
+      "explanation": "To elope is to marry secretly."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "WIRED",
+      "clue": "Jittery",
+      "explanation": "Wired means wound up, or connected."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "BELIE",
+      "clue": "Contradict",
+      "explanation": "To belie is to give a false idea of."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BIT",
+      "clue": "Small piece",
+      "explanation": "A bit is a little."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Window to the soul",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "IVORY",
+      "clue": "Creamy white colour",
+      "explanation": "Ivory is an off-white colour, named after elephant tusks."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TEPEE",
+      "clue": "Cone-shaped tent",
+      "explanation": "A tepee is a cone-shaped tent of the Plains peoples."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    }
+  ]
+}

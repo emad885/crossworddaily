@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-20-easy",
+  "title": "Easy · Sunday 20 June 2027",
+  "date": "2027-06-20",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "DEFT#",
+    "OVER#",
+    "GATES",
+    "#DIAL",
+    "#EDDY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DEFT",
+      "clue": "Skilful",
+      "explanation": "Deft means nimble."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DOG",
+      "clue": "Pet that barks",
+      "explanation": "A dog is a pet known for barking and loyalty."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EVADE",
+      "clue": "Dodge",
+      "explanation": "To evade is to avoid."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "FETID",
+      "clue": "Smelly",
+      "explanation": "Fetid means stinking."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TREAD",
+      "clue": "Step",
+      "explanation": "To tread is to walk."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "OVER",
+      "clue": "Finished",
+      "explanation": "Over means ended, or above."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "GATES",
+      "clue": "Garden entrances",
+      "explanation": "Gates open in fences."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning",
+      "explanation": "Sly means clever in a sneaky way, like a fox."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DIAL",
+      "clue": "Clock face",
+      "explanation": "A dial shows numbers."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "EDDY",
+      "clue": "Little whirlpool",
+      "explanation": "An eddy is a circular current of water."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-19-medium",
+  "title": "Medium · Monday 19 July 2027",
+  "date": "2027-07-19",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "FRY##OFF#",
+    "AYE#SARI#",
+    "RESULTANT",
+    "##TRY#TEA",
+    "THEN#VERB",
+    "HER#AIR##",
+    "ENDURANCE",
+    "#CASE#AHA",
+    "#EYE##LIT"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FRY",
+      "clue": "Cook in hot oil",
+      "explanation": "To fry is to cook food in hot fat or oil."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FAR",
+      "clue": "Distant",
+      "explanation": "Far means a long way away."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YESTERDAY",
+      "clue": "The day before today",
+      "explanation": "Yesterday was the day before today."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "OFF",
+      "clue": "Not on",
+      "explanation": "Off means not switched on."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "OAT",
+      "clue": "Porridge grain",
+      "explanation": "Oats are used for porridge."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "FRATERNAL",
+      "clue": "Brotherly",
+      "explanation": "Fraternal means like brothers."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "FINER",
+      "clue": "Better",
+      "explanation": "Finer means of higher quality."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AYE",
+      "clue": "Yes, in a vote",
+      "explanation": "Aye is an old word for yes, used in parliaments."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SARI",
+      "clue": "Indian wrap-around dress",
+      "explanation": "A sari is a long cloth draped as a dress, worn in South Asia."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "RESULTANT",
+      "clue": "Ensuing",
+      "explanation": "Resultant means following as a result."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "URN",
+      "clue": "Tea dispenser",
+      "explanation": "An urn is a large container for hot drinks or ashes."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "TAB",
+      "clue": "Bill at a bar",
+      "explanation": "A tab is a bill; also a small flap or a browser page."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "THEN",
+      "clue": "Next",
+      "explanation": "Then means after that."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "HENCE",
+      "clue": "Therefore",
+      "explanation": "Hence means for this reason."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "VERB",
+      "clue": "Action word",
+      "explanation": "A verb describes an action."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her refers to a woman or girl already mentioned."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ENDURANCE",
+      "clue": "Stamina",
+      "explanation": "Endurance is staying power."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "USE",
+      "clue": "Utilise",
+      "explanation": "To use is to put to a purpose."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "CASE",
+      "clue": "Suitcase",
+      "explanation": "A case is a container, or an instance."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "LIT",
+      "clue": "Set alight",
+      "explanation": "Lit is the past tense of light."
+    }
+  ]
+}

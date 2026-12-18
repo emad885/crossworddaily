@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-29-hard",
+  "title": "Hard · Saturday 29 May 2027",
+  "date": "2027-05-29",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ATRIA#APE#HOP",
+    "ROUND#SLY#EVE",
+    "MUSED#LEERIER",
+    "#REP#SEA#ERR#",
+    "###TAKES#ALTO",
+    "DEB#TYPE#COOP",
+    "USAGE###STONE",
+    "ECRU#CAME#MEN",
+    "TATS#OSIER###",
+    "#PET#SIX#ALL#",
+    "CAROTID#SPOOL",
+    "ODE#ONE#HINGE",
+    "WED#YES#EDGED"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ATRIA",
+      "clue": "Heart chambers",
+      "explanation": "Atria are the two upper chambers of the heart."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARM",
+      "clue": "Branch of a company",
+      "explanation": "An arm is a limb or a division of an organisation."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TOUR",
+      "clue": "Trip",
+      "explanation": "A tour is a journey."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RUSE",
+      "clue": "Trick",
+      "explanation": "A ruse is a ploy."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "INEPT",
+      "clue": "Clumsy and unskilled",
+      "explanation": "Inept means lacking skill or ability."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ASLEEP",
+      "clue": "Out like a light",
+      "explanation": "Asleep means sleeping."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "PLEASE",
+      "clue": "Delight",
+      "explanation": "To please is to give pleasure."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "HOP",
+      "clue": "Jump on one foot",
+      "explanation": "To hop is to jump on one leg."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "HEIRLOOM",
+      "clue": "Family treasure",
+      "explanation": "An heirloom is passed down."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "OVERTONE",
+      "clue": "Implication",
+      "explanation": "An overtone is a hint."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ROUND",
+      "clue": "Circular",
+      "explanation": "Round means shaped like a circle or ball."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "EVE",
+      "clue": "Night before a holiday",
+      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "MUSED",
+      "clue": "Pondered",
+      "explanation": "Mused means reflected."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "LEERIER",
+      "clue": "More wary",
+      "explanation": "Leerier means more suspicious."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "REACT",
+      "clue": "Respond",
+      "explanation": "To react is to respond."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "REP",
+      "clue": "Sales person, for short",
+      "explanation": "A rep is a representative."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SEA",
+      "clue": "Big body of salt water",
+      "explanation": "The sea covers much of the Earth."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "SKY",
+      "clue": "Where clouds float",
+      "explanation": "The sky is the space above the Earth."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "TAKES",
+      "clue": "Grabs",
+      "explanation": "To take is to seize."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ALTO",
+      "clue": "Low female singing voice",
+      "explanation": "An alto sings the lower part for women's voices."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "OPEN",
+      "clue": "Candid",
+      "explanation": "Open means not shut, or frank."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "DEB",
+      "clue": "Society girl, for short",
+      "explanation": "A deb is a debutante."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "DUET",
+      "clue": "Twosome",
+      "explanation": "A duet is for two performers."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ESCAPADE",
+      "clue": "Adventure",
+      "explanation": "An escapade is a daring exploit."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "BARTERED",
+      "clue": "Traded",
+      "explanation": "Bartered means swapped."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "TYPE",
+      "clue": "Kind or sort",
+      "explanation": "A type is a category; to type is to use a keyboard."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "COOP",
+      "clue": "Hen house",
+      "explanation": "A coop houses chickens."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "USAGE",
+      "clue": "How something is used",
+      "explanation": "Usage is the way a word or thing is used."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "GUSTO",
+      "clue": "Relish",
+      "explanation": "Gusto is enthusiasm."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "STONE",
+      "clue": "Fourteen pounds",
+      "explanation": "A stone is a unit of weight, or a rock."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ECRU",
+      "clue": "Beige",
+      "explanation": "Ecru is unbleached colour."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "CAME",
+      "clue": "Arrived",
+      "explanation": "Came is the past of come."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "COSINE",
+      "clue": "Trig function",
+      "explanation": "Cosine relates angles and sides."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ASIDES",
+      "clue": "Stage whispers",
+      "explanation": "Asides are remarks to the audience."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "MIX",
+      "clue": "Blend",
+      "explanation": "To mix is to combine."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "MEN",
+      "clue": "Gentlemen",
+      "explanation": "Men is the plural of man."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "TATS",
+      "clue": "Tattoos, informally",
+      "explanation": "Tats is slang for tattoos."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "OSIER",
+      "clue": "Willow for baskets",
+      "explanation": "An osier is a willow used in basketry."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "RAPID",
+      "clue": "Swift",
+      "explanation": "Rapid means fast."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "PET",
+      "clue": "Hamster or goldfish",
+      "explanation": "A pet is an animal kept for company."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "SIX",
+      "clue": "Half a dozen",
+      "explanation": "Six is 6."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "LONG",
+      "clue": "Lengthy",
+      "explanation": "Long means of great length."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "LOGE",
+      "clue": "Theatre box",
+      "explanation": "A loge is a private box."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "CAROTID",
+      "clue": "Neck artery",
+      "explanation": "The carotid supplies the head."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "COW",
+      "clue": "Milk producer",
+      "explanation": "A cow is a female cattle animal."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "TOY",
+      "clue": "Plaything",
+      "explanation": "A toy is something children play with."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "SPOOL",
+      "clue": "Reel",
+      "explanation": "A spool holds thread."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "HINGE",
+      "clue": "Door pivot",
+      "explanation": "A hinge lets a door swing."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "WED",
+      "clue": "Tie the knot",
+      "explanation": "To wed is to marry."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "EDGED",
+      "clue": "Moved gradually",
+      "explanation": "To edge is to move slowly and carefully."
+    }
+  ]
+}

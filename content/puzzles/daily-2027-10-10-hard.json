@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-10-hard",
+  "title": "Hard · Sunday 10 October 2027",
+  "date": "2027-10-10",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AGE#OFFS#CELL",
+    "ROW#WAIT#OLEO",
+    "ETERNITY#LEES",
+    "##SEERS#ROCKS",
+    "###DRY#AUNT##",
+    "AWL#SLOBBERED",
+    "RHEA#ADD#LIRA",
+    "COMMANDOS#CRY",
+    "##MAID#MOD###",
+    "PRISM#SILOS##",
+    "EONS#RENEGADE",
+    "EDGE#HEAL#ION",
+    "LESS#ONLY#LED"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GOT",
+      "clue": "Received",
+      "explanation": "Got is the past tense of get."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EWES",
+      "clue": "Female sheep",
+      "explanation": "Ewes are mother sheep."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "OFFS",
+      "clue": "Leaves, in slang",
+      "explanation": "To off is slang for to go away."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "OWNERS",
+      "clue": "Proprietors",
+      "explanation": "Owners possess something."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "FAIRYLAND",
+      "clue": "Enchanted realm",
+      "explanation": "Fairyland is a magical place."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "FITS",
+      "clue": "Suits",
+      "explanation": "To fit is to suit; fits are seizures."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "CELL",
+      "clue": "Battery unit",
+      "explanation": "A cell is a battery, or a room."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "COLONEL",
+      "clue": "Army officer",
+      "explanation": "A colonel is above a major."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ELECTRIC",
+      "clue": "Thrilling",
+      "explanation": "Electric means exciting, or powered."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "LEEK",
+      "clue": "Welsh emblem vegetable",
+      "explanation": "The leek is a national symbol of Wales."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "LOSS",
+      "clue": "Defeat",
+      "explanation": "A loss is a deficit."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ROW",
+      "clue": "Line of seats, or a quarrel",
+      "explanation": "A row is a line; said differently, it's an argument."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "WAIT",
+      "clue": "Hold on",
+      "explanation": "To wait is to stay until."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "OLEO",
+      "clue": "Margarine, in old US slang",
+      "explanation": "Oleo is short for oleomargarine."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ETERNITY",
+      "clue": "Forever",
+      "explanation": "Eternity is endless time."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "LEES",
+      "clue": "Dregs",
+      "explanation": "Lees are wine sediment."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SEERS",
+      "clue": "Clairvoyants",
+      "explanation": "Seers predict the future."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ROCKS",
+      "clue": "Stones",
+      "explanation": "Rocks are boulders."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "RUB",
+      "clue": "Massage",
+      "explanation": "To rub is to move a hand back and forth on something."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "AUNT",
+      "clue": "Parent's sister",
+      "explanation": "Your aunt is your mother's or father's sister."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ABDOMINAL",
+      "clue": "Of the belly",
+      "explanation": "Abdominal relates to the abdomen."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "AWL",
+      "clue": "Leatherworker's piercer",
+      "explanation": "An awl is a pointed tool for making holes."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ARC",
+      "clue": "Curved line",
+      "explanation": "An arc is part of the curve of a circle."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "WHO",
+      "clue": "Which person?",
+      "explanation": "Who asks about a person."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "LEMMINGS",
+      "clue": "Arctic rodents",
+      "explanation": "Lemmings are small rodents."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "SLOBBERED",
+      "clue": "Drooled",
+      "explanation": "Slobbered means dribbled."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "DAY",
+      "clue": "Twenty-four hours",
+      "explanation": "A day is 24 hours."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "RHEA",
+      "clue": "Flightless bird",
+      "explanation": "A rhea is a South American bird."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "AMASSES",
+      "clue": "Collects",
+      "explanation": "To amass is to accumulate."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "LIRA",
+      "clue": "Turkish currency",
+      "explanation": "The lira is the currency of Turkey."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "COMMANDOS",
+      "clue": "Special forces",
+      "explanation": "Commandos are elite troops."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "SOLELY",
+      "clue": "Only",
+      "explanation": "Solely means exclusively."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "CRY",
+      "clue": "Shed tears",
+      "explanation": "To cry is to weep."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "MAID",
+      "clue": "Housekeeper",
+      "explanation": "A maid is a servant, or girl."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "MOD",
+      "clue": "1960s style fan",
+      "explanation": "A mod was a stylish follower of 1960s British fashion."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "DOG",
+      "clue": "Man's best friend",
+      "explanation": "The dog is a loyal pet."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "PRISM",
+      "clue": "Rainbow maker",
+      "explanation": "A prism splits light."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "PEEL",
+      "clue": "Skin",
+      "explanation": "Peel is fruit skin."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "RODE",
+      "clue": "Went by horse",
+      "explanation": "Rode is the past of ride."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "SILOS",
+      "clue": "Grain towers",
+      "explanation": "Silos store grain."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "SEEN",
+      "clue": "Observed",
+      "explanation": "Seen is the past participle of see."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "SAIL",
+      "clue": "Boat's canvas",
+      "explanation": "A sail catches the wind to move a boat."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "EONS",
+      "clue": "Ages and ages",
+      "explanation": "An eon is an extremely long period of time."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "RENEGADE",
+      "clue": "Rebel or deserter",
+      "explanation": "A renegade betrays or abandons a cause."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "RHO",
+      "clue": "Greek letter after pi",
+      "explanation": "Rho is the 17th letter of the Greek alphabet."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "HEAL",
+      "clue": "Mend",
+      "explanation": "To heal is to cure."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ION",
+      "clue": "Charged particle",
+      "explanation": "An ion is an atom with an electric charge."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "LESS",
+      "clue": "Fewer",
+      "explanation": "Less means a smaller amount."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "ONLY",
+      "clue": "Sole",
+      "explanation": "Only means alone."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "LED",
+      "clue": "Was in front",
+      "explanation": "Led is the past tense of lead."
+    }
+  ]
+}

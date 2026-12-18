@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-04-hard",
+  "title": "Hard · Monday 4 October 2027",
+  "date": "2027-10-04",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ANY#HAD#TOPAZ",
+    "PEONAGE#AWARE",
+    "ABDOMEN#NERDS",
+    "CUED#NIL##SET",
+    "ELL##TEA#YENS",
+    "#ASKS#DIRECT#",
+    "###ITS#NET###",
+    "#CANYON#VISA#",
+    "SAID#OAK##ASH",
+    "END##NUN#ABLY",
+    "DOILY#SEAWEED",
+    "GENIE#EAGERER",
+    "EDGES#ADO#SPA"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "APACE",
+      "clue": "Swiftly",
+      "explanation": "Apace means quickly."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NEBULA",
+      "clue": "Cloud in space",
+      "explanation": "A nebula is a cloud of gas and dust."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YODELS",
+      "clue": "Alpine songs",
+      "explanation": "Yodels alternate voices."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HAD",
+      "clue": "Owned",
+      "explanation": "Had is the past of have."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HAM",
+      "clue": "Cured pork",
+      "explanation": "Ham is meat from a pig's leg."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AGENT",
+      "clue": "Spy, or someone who finds actors work",
+      "explanation": "An agent can be a secret spy or a person who represents an actor or writer."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "DENIED",
+      "clue": "Refused",
+      "explanation": "Denied means rejected."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TOPAZ",
+      "clue": "Golden gem",
+      "explanation": "Topaz is a gemstone."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "TAN",
+      "clue": "Brown from the sun",
+      "explanation": "A tan is skin darkened by the sun."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "OWE",
+      "clue": "Be in debt",
+      "explanation": "To owe is to have to pay."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "PARSEC",
+      "clue": "About 3.26 light years",
+      "explanation": "A parsec is a unit of astronomical distance."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ARDENT",
+      "clue": "Passionate",
+      "explanation": "Ardent means fervent."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ZESTS",
+      "clue": "Citrus peels",
+      "explanation": "Zests are peel shavings."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "PEONAGE",
+      "clue": "Servitude",
+      "explanation": "Peonage is forced labour."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "NOD",
+      "clue": "Say yes without words",
+      "explanation": "To nod is to move your head up and down to agree."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "AWARE",
+      "clue": "Conscious (of)",
+      "explanation": "Aware means knowing about something."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ABDOMEN",
+      "clue": "Belly",
+      "explanation": "The abdomen is the stomach area."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "NERDS",
+      "clue": "Brainy types",
+      "explanation": "Nerds are people very interested in academic or technical things."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "CUED",
+      "clue": "Prompted",
+      "explanation": "Cued means signalled."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "NIL",
+      "clue": "Zero, in a football score",
+      "explanation": "Nil means nothing."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "LAIN",
+      "clue": "Reclined",
+      "explanation": "Lain is the past participle of lie."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ELL",
+      "clue": "Building wing at a right angle",
+      "explanation": "An ell is an extension at right angles; also an old length."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "YENS",
+      "clue": "Yearnings",
+      "explanation": "Yens are longings."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "YETI",
+      "clue": "Abominable Snowman",
+      "explanation": "The yeti is a legendary creature of the Himalayas."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ASKS",
+      "clue": "Questions",
+      "explanation": "To ask is to put a question to someone."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "KIND",
+      "clue": "Caring",
+      "explanation": "Kind means considerate."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "DIRECT",
+      "clue": "Straight",
+      "explanation": "Direct means straightforward."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "REV",
+      "clue": "Rouse an engine",
+      "explanation": "To rev is to speed up an engine."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "SOON",
+      "clue": "Before long",
+      "explanation": "Soon means shortly."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "CANYON",
+      "clue": "Gorge",
+      "explanation": "A canyon is a deep valley with steep sides."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "CANOED",
+      "clue": "Paddled",
+      "explanation": "Canoed means travelled by canoe."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "AIDING",
+      "clue": "Abetting",
+      "explanation": "Aiding means helping."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "NAUSEA",
+      "clue": "Queasiness",
+      "explanation": "Nausea is feeling sick."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "VISA",
+      "clue": "Entry permit",
+      "explanation": "A visa allows travel."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "SABERS",
+      "clue": "Cavalry swords",
+      "explanation": "Sabers are curved swords."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "ASLEEP",
+      "clue": "Out like a light",
+      "explanation": "Asleep means sleeping."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "SAID",
+      "clue": "Spoke",
+      "explanation": "Said is the past tense of say."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "SEDGE",
+      "clue": "Grassy marsh plant",
+      "explanation": "Sedge grows in wet places."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "OAK",
+      "clue": "Acorn tree",
+      "explanation": "An oak grows from an acorn."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "KNEAD",
+      "clue": "Work dough",
+      "explanation": "To knead is to press and fold dough."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "HYDRA",
+      "clue": "Many-headed monster",
+      "explanation": "The Hydra grew new heads."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "NUN",
+      "clue": "Convent resident",
+      "explanation": "A nun is a member of a religious order of women."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ABLY",
+      "clue": "Competently",
+      "explanation": "Ably means skilfully."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "AWE",
+      "clue": "Wonder mixed with respect",
+      "explanation": "Awe is a feeling of amazement."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "DOILY",
+      "clue": "Lacy mat",
+      "explanation": "A doily is a decorative paper or lace mat."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "LIE",
+      "clue": "Porky",
+      "explanation": "A lie is an untruth."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "SEAWEED",
+      "clue": "Kelp",
+      "explanation": "Seaweed grows in the sea."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "GENIE",
+      "clue": "Granter of three wishes",
+      "explanation": "A genie is a spirit, often from a lamp, who grants wishes."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "EAGERER",
+      "clue": "More keen",
+      "explanation": "Eagerer means more eager."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "EDGES",
+      "clue": "Borders",
+      "explanation": "Edges are outer limits."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    }
+  ]
+}

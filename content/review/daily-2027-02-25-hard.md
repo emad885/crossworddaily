@@ -42,9 +42,9 @@ R E D █ A D S █ █ █ D A D
 | 33 | VALUE | Worth | Value is importance or price. |
 | 34 | RAVAGE | Devastate | To ravage is to cause great damage. |
 | 37 | ANON | Soon, poetically | Anon means shortly; it's also short for anonymous. |
-| 38 | BASEMEN | First-base players, e.g. | Basemen guard bases in baseball. |
+| 38 | BASEMEN | Diamond fielders | Basemen guard bases in baseball. |
 | 39 | TAP | Faucet | A tap controls water flow; to tap is to knock lightly. |
-| 40 | SOUTHERNS | Southern dialects | Southerns are things of the south. |
+| 40 | SOUTHERNS | Dialects of the Deep South | Southerns are things of the south. |
 | 42 | AGE | Bronze or Iron, say | The Bronze Age and the Iron Age are periods of prehistory. |
 | 43 | EDGE | Rim or border | An edge is the outside limit of something. |
 | 44 | RODE | Went by horse | Rode is the past of ride. |
@@ -64,9 +64,9 @@ R E D █ A D S █ █ █ D A D
 | 6 | YES | Opposite of no | Yes means agreement. |
 | 7 | MERINO | Fine-wooled sheep | Merino sheep give soft wool. |
 | 8 | ERASER | Pencil's partner | An eraser rubs out pencil marks. |
-| 9 | GAMETE | Sex cell | A gamete is an egg or sperm cell. |
+| 9 | GAMETE | Reproductive cell | A gamete is a reproductive cell. |
 | 11 | MANY | Numerous | Many means a large number. |
-| 12 | SENSORY | Of the senses | Sensory relates to sight, hearing and the others. |
+| 12 | SENSORY | Relating to sight, touch and taste | Sensory relates to sight, hearing and the others. |
 | 15 | REP | Sales person, for short | A rep is a representative. |
 | 18 | REVS | Engine speeds | Revs are engine revolutions per minute. |
 | 20 | TIN | Can | Tin is a metal and a food container. |

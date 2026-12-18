@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-28-easy",
+  "title": "Easy · Saturday 28 August 2027",
+  "date": "2027-08-28",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "END##",
+    "AORTA",
+    "TRIAL",
+    "SMELL",
+    "##SKY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end is the final part of something."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "EATS",
+      "clue": "Has a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "NORM",
+      "clue": "Standard",
+      "explanation": "A norm is the usual."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DRIES",
+      "clue": "Towels off",
+      "explanation": "To dry is to remove water."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AORTA",
+      "clue": "Main artery from the heart",
+      "explanation": "The aorta is the body's largest artery, carrying blood from the heart."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TALK",
+      "clue": "Chat",
+      "explanation": "To talk is to speak."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ALLY",
+      "clue": "Friend in a fight",
+      "explanation": "An ally is on your side."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TRIAL",
+      "clue": "Court case",
+      "explanation": "A trial is a court hearing, or a test."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SMELL",
+      "clue": "Odour",
+      "explanation": "A smell is a scent."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SKY",
+      "clue": "Blue overhead",
+      "explanation": "The sky is above us."
+    }
+  ]
+}

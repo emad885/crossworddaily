@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-05-easy",
+  "title": "Easy · Thursday 5 August 2027",
+  "date": "2027-08-05",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "EAT##",
+    "ARISE",
+    "SCALY",
+    "THREE",
+    "##ADS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Dine",
+      "explanation": "To eat is to have food."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "EAST",
+      "clue": "Where the sun rises",
+      "explanation": "The sun rises in the east."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ARCH",
+      "clue": "Curved doorway shape",
+      "explanation": "An arch is a curved structure, often over a doorway."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TIARA",
+      "clue": "Princess's crown",
+      "explanation": "A tiara is a jewelled band worn on the head."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ARISE",
+      "clue": "Get up; come about",
+      "explanation": "To arise is to stand up, or for something to happen."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SLED",
+      "clue": "Snow rider",
+      "explanation": "A sled slides on snow."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EYES",
+      "clue": "Organs of sight",
+      "explanation": "Eyes let you see."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SCALY",
+      "clue": "Like a fish",
+      "explanation": "Scaly means having scales."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "THREE",
+      "clue": "Trio",
+      "explanation": "Three is 3."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials, for short",
+      "explanation": "Ads is short for advertisements."
+    }
+  ]
+}

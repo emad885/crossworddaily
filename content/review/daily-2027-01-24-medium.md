@@ -3,51 +3,55 @@
 `daily-2027-01-24-medium` · MEDIUM · 9×9
 
 ```
-C A N █ █ █ A S K
-A G E D █ █ S K I
-R O G U E █ S U N
-█ █ O P E R A N D
-A S T E R I S K S
-R A I S I N S █ █
-O V A █ E D I T S
-M E T █ █ S N I P
-A R E █ █ █ S E A
+D A T A █ █ H U M
+I N A N E █ A R E
+R E C Y C L I N G
+T W O █ O A R S █
+█ █ █ F L Y █ █ █
+█ T R I O █ F L U
+W R O N G D O E R
+H E W █ Y O U N G
+Y E S █ █ E L S E
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | CAN | Tin for soup | A can is a sealed metal container. |
-| 4 | ASK | Pose a question | To ask is to request information. |
-| 7 | AGED | Grew older | To have aged is to have become older. |
-| 9 | SKI | Glide on snow | To ski is to slide over snow on skis. |
-| 10 | ROGUE | Lovable rascal | A rogue is a mischievous or dishonest person. |
-| 12 | SUN | Star at the centre of our solar system | The Sun is the star the Earth orbits. |
-| 13 | OPERAND | Number in a sum | An operand is a value acted on in maths, like the 3 in 3 + 4. |
-| 15 | ASTERISKS | Star-shaped symbols | An asterisk (*) marks a note or footnote. |
-| 17 | RAISINS | Dried grapes | Raisins are dried grapes. |
-| 18 | OVA | Eggs, scientifically | Ova is the plural of ovum, an egg cell. |
-| 19 | EDITS | Revises | To edit is to correct and improve text. |
-| 22 | MET | Came across | Met is the past tense of meet. |
-| 23 | SNIP | Cut with scissors | To snip is to cut with quick small cuts. |
-| 24 | ARE | "You ___ here" (map sign) | Are is a form of the verb "to be". |
-| 25 | SEA | Big body of salt water | The sea covers much of the Earth. |
+| 1 | DATA | Facts and figures | Data is information, especially numbers. |
+| 5 | HUM | Drone | A hum is a low sound. |
+| 8 | INANE | Silly | Inane means pointless. |
+| 10 | ARE | "You ___ here" (map sign) | Are is a form of the verb "to be". |
+| 11 | RECYCLING | Reusing waste | Recycling turns waste into new materials. |
+| 13 | TWO | Pair | Two is one plus one. |
+| 14 | OARS | Rowing poles | Oars propel a boat. |
+| 15 | FLY | Buzzing insect | A fly is an insect. |
+| 16 | TRIO | Three musicians | A trio is a group of three. |
+| 18 | FLU | Winter illness | Flu (influenza) is a viral infection. |
+| 21 | WRONGDOER | Offender | A wrongdoer does wrong. |
+| 23 | HEW | Chop | To hew is to cut. |
+| 24 | YOUNG | Not old | Young means at an early stage of life. |
+| 25 | YES | Opposite of no | Yes means agreement. |
+| 26 | ELSE | Otherwise | Else means in addition or instead. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | CAR | Vehicle with four wheels | A car is a road vehicle. |
-| 2 | AGO | In the past | Ago means before now, as in "long ago". |
-| 3 | NEGOTIATE | Bargain | To negotiate is to discuss terms to reach an agreement. |
-| 4 | ASSASSINS | Hired killers in thrillers | Assassins murder important people, usually for political reasons. |
-| 5 | SKUNK | Smelly black-and-white animal | A skunk sprays a foul smell when threatened. |
-| 6 | KINDS | Sorts | Kinds are types or categories. |
-| 8 | DUPES | Fools | To dupe is to trick someone. |
-| 11 | EERIE | Spooky | Eerie means strange and frightening. |
-| 14 | RINDS | Peels | A rind is the tough outer layer of fruit or cheese. |
-| 15 | AROMA | Pleasant smell | An aroma is a pleasant smell, like fresh coffee. |
-| 16 | SAVER | Thrifty person | A saver puts money aside. |
-| 20 | TIE | Draw | A tie is a draw; also a neckwear item. |
-| 21 | SPA | Health resort | A spa offers treatments and relaxation. |
+| 1 | DIRT | Soil | Dirt is earth, or grime. |
+| 2 | ANEW | Once more, from the start | Anew means afresh, in a new way. |
+| 3 | TACO | Mexican folded snack | A taco is a folded tortilla with a filling. |
+| 4 | ANY | Whichever | Any means one or some, no matter which. |
+| 5 | HAIR | Tresses | Hair grows on the head. |
+| 6 | URNS | Vases | Urns are tall containers. |
+| 7 | MEG | Through the legs, in football slang | A meg (nutmeg) is kicking the ball between an opponent's legs. |
+| 9 | ECOLOGY | Environmental science | Ecology studies habitats. |
+| 12 | LAY | Put down | To lay is to place. |
+| 15 | FIN | Shark's feature | A fin helps fish swim. |
+| 16 | TREE | Oak or elm | A tree is a large woody plant. |
+| 17 | ROWS | Quarrels | Rows are arguments, or lines. |
+| 18 | FOUL | Rule-break | A foul is an infringement. |
+| 19 | LENS | Spectacle glass | A lens focuses light. |
+| 20 | URGE | Impulse | An urge is a strong desire. |
+| 21 | WHY | For what reason? | Why asks for a reason. |
+| 22 | DOE | Female deer | A doe is a female deer or rabbit. |

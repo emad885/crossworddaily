@@ -1,0 +1,487 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-10-hard",
+  "title": "Hard · Saturday 10 July 2027",
+  "date": "2027-07-10",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALAS#SIS#AFAR",
+    "RAGA#ERE#FREE",
+    "EYES#MONITORS",
+    "###SAINTS#SIT",
+    "STAYS##ELITES",
+    "POI#KERNEL###",
+    "YORE#SIC#LEAP",
+    "###NAPPED#OWE",
+    "DREDGE##OWNER",
+    "RAN#ACUTER###",
+    "ENSHRINE#ONTO",
+    "AGUE#ADS#NOEL",
+    "DEEM#LOT#GRAD"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALAS",
+      "clue": "\"Sadly...\"",
+      "explanation": "Alas expresses sorrow."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LAY",
+      "clue": "Put down",
+      "explanation": "To lay is to place."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SASSY",
+      "clue": "Cheeky",
+      "explanation": "Sassy means bold and lively."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "SIS",
+      "clue": "Bro's sibling",
+      "explanation": "Sis is short for sister."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SEMI",
+      "clue": "Kind of detached house",
+      "explanation": "A semi is a semi-detached house, or a semi-final."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "IRON",
+      "clue": "Metal, or press clothes",
+      "explanation": "Iron is a metal; an iron smooths clothes."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SENTENCE",
+      "clue": "Prison term",
+      "explanation": "A sentence is a punishment, or words."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "AFAR",
+      "clue": "From a distance",
+      "explanation": "Afar means far away."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "AFT",
+      "clue": "Towards the back of a boat",
+      "explanation": "Aft means at the stern."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "FROST",
+      "clue": "Ice crystals",
+      "explanation": "Frost forms on cold nights."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "AERIE",
+      "clue": "Eyrie, in the US",
+      "explanation": "An aerie is an eagle's nest high up."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "RESTS",
+      "clue": "Pauses",
+      "explanation": "Rests are breaks."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "RAGA",
+      "clue": "Indian musical mode",
+      "explanation": "A raga is a melodic framework."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "FREE",
+      "clue": "On the house",
+      "explanation": "Free means without charge."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "EYES",
+      "clue": "Potato spots",
+      "explanation": "Eyes are the buds on a potato; also organs of sight."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "MONITORS",
+      "clue": "Screens",
+      "explanation": "Monitors display images; also watch."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ISLE",
+      "clue": "Small island",
+      "explanation": "An isle is an island, usually a small one."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SAINTS",
+      "clue": "Holy people",
+      "explanation": "Saints are canonised."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "SIT",
+      "clue": "Pose",
+      "explanation": "To sit is to be seated, or model."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "STAYS",
+      "clue": "Corset supports",
+      "explanation": "Stays are corset stiffeners; to stay is to remain."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secret information."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ELITES",
+      "clue": "Upper crusts",
+      "explanation": "Elites are top groups."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "POI",
+      "clue": "Hawaiian taro paste",
+      "explanation": "Poi is a Hawaiian food made from taro root."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "KERNEL",
+      "clue": "Seed",
+      "explanation": "A kernel is the core of a nut."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ESPECIAL",
+      "clue": "Particular",
+      "explanation": "Especial means special."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "RIP",
+      "clue": "Tear",
+      "explanation": "To rip is to tear quickly."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "YORE",
+      "clue": "Days of old",
+      "explanation": "Yore means long ago."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "SIC",
+      "clue": "Thus, in a quote",
+      "explanation": "Sic marks an error copied exactly."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "LEAP",
+      "clue": "Jump",
+      "explanation": "To leap is to jump high or far."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "EON",
+      "clue": "Very long time",
+      "explanation": "An eon (or aeon) is an immensely long period."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "AWE",
+      "clue": "Wonder mixed with respect",
+      "explanation": "Awe is a feeling of amazement."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "NAPPED",
+      "clue": "Dozed",
+      "explanation": "Napped means slept briefly."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "AGAR",
+      "clue": "Lab jelly",
+      "explanation": "Agar is a gel used to grow bacteria."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "OWE",
+      "clue": "Be in debt",
+      "explanation": "To owe is to have to pay."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "DREDGE",
+      "clue": "Clear a river bed",
+      "explanation": "To dredge is to scoop mud and debris from the bottom of a waterway."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "DREAD",
+      "clue": "Fear greatly",
+      "explanation": "Dread is great apprehension."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "RANGE",
+      "clue": "Mountain chain",
+      "explanation": "A range is a line of mountains, or a span."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ENSUE",
+      "clue": "Follow as a result",
+      "explanation": "To ensue is to happen afterwards."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "OWNER",
+      "clue": "Proprietor",
+      "explanation": "An owner possesses."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "WRONG",
+      "clue": "Incorrect",
+      "explanation": "Wrong means mistaken."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "RAN",
+      "clue": "Sprinted",
+      "explanation": "Ran is the past tense of run."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ACUTER",
+      "clue": "More pointed",
+      "explanation": "Acuter means more acute, or sharper."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "UNDO",
+      "clue": "Reverse",
+      "explanation": "To undo is to unfasten or cancel."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "TEST",
+      "clue": "Exam",
+      "explanation": "A test, like an exam, checks what you know."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ENSHRINE",
+      "clue": "Preserve",
+      "explanation": "To enshrine is to hold sacred."
+    },
+    {
+      "number": 51,
+      "direction": "DOWN",
+      "answer": "HEM",
+      "clue": "Skirt's edge",
+      "explanation": "A hem is a folded and sewn edge."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "ONTO",
+      "clue": "Up and on top of",
+      "explanation": "Onto means moving to a position on something."
+    },
+    {
+      "number": 53,
+      "direction": "DOWN",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 54,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 55,
+      "direction": "DOWN",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 56,
+      "direction": "ACROSS",
+      "answer": "AGUE",
+      "clue": "Fever with shivers",
+      "explanation": "Ague is a fever."
+    },
+    {
+      "number": 57,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 58,
+      "direction": "ACROSS",
+      "answer": "NOEL",
+      "clue": "Christmas carol",
+      "explanation": "Noel means Christmas."
+    },
+    {
+      "number": 59,
+      "direction": "ACROSS",
+      "answer": "DEEM",
+      "clue": "Consider or judge",
+      "explanation": "To deem is to regard something in a certain way."
+    },
+    {
+      "number": 60,
+      "direction": "ACROSS",
+      "answer": "LOT",
+      "clue": "Auction item",
+      "explanation": "A lot is an item at auction; it also means a large amount."
+    },
+    {
+      "number": 61,
+      "direction": "ACROSS",
+      "answer": "GRAD",
+      "clue": "Recent alumnus",
+      "explanation": "A grad is a graduate."
+    }
+  ]
+}

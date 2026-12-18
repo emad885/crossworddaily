@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-29-medium",
+  "title": "Medium · Thursday 29 April 2027",
+  "date": "2027-04-29",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "ADD##CLUB",
+    "RYE#SHARE",
+    "MEASURING",
+    "#DRAGONS#",
+    "###DAM###",
+    "#ADDRESS#",
+    "WHOLESOME",
+    "OOZED#FOG",
+    "EYES##AGO"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARM",
+      "clue": "Limb with an elbow",
+      "explanation": "Your arm runs from shoulder to hand."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DYED",
+      "clue": "Coloured, as hair",
+      "explanation": "Dyed means changed in colour with a dye."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DEAR",
+      "clue": "Expensive",
+      "explanation": "Dear means loved, or costly."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "CLUB",
+      "clue": "Society",
+      "explanation": "A club is a group, or a golf stick."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "CHROMES",
+      "clue": "Plates with shiny metal",
+      "explanation": "To chrome is to plate with chromium."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LAIN",
+      "clue": "Rested",
+      "explanation": "Lain is the past participle of lie."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "URNS",
+      "clue": "Vases",
+      "explanation": "Urns are tall containers."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "BEG",
+      "clue": "Plead, like a dog for treats",
+      "explanation": "To beg is to ask for something earnestly."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SHARE",
+      "clue": "Portion",
+      "explanation": "A share is a part."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SUGARED",
+      "clue": "Sweetened",
+      "explanation": "Sugared means with sugar added."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "MEASURING",
+      "clue": "Sizing up",
+      "explanation": "Measuring means finding the size."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "SADDLES",
+      "clue": "Riders' seats",
+      "explanation": "Saddles go on horses."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "DRAGONS",
+      "clue": "Fire-breathers",
+      "explanation": "Dragons are mythical beasts."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "DAM",
+      "clue": "Beaver's barrier",
+      "explanation": "A dam holds back water."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ADDRESS",
+      "clue": "Speech",
+      "explanation": "An address is a speech, or where you live."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "AHOY",
+      "clue": "Sailor's greeting",
+      "explanation": "\"Ahoy!\" is a call used by sailors to hail a ship."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "DOZE",
+      "clue": "Nap",
+      "explanation": "To doze is to sleep lightly."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "SOFA",
+      "clue": "Couch",
+      "explanation": "A sofa seats several people."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "SMOG",
+      "clue": "Polluted haze",
+      "explanation": "Smog is smoky fog."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "WHOLESOME",
+      "clue": "Healthy",
+      "explanation": "Wholesome means good for you."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "WOE",
+      "clue": "Sorrow",
+      "explanation": "Woe is great sadness."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "OOZED",
+      "clue": "Seeped",
+      "explanation": "Oozed means leaked slowly."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "FOG",
+      "clue": "Mist",
+      "explanation": "Fog is thick cloud near the ground."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "EYES",
+      "clue": "Looks at",
+      "explanation": "To eye is to look at."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"long ago\"."
+    }
+  ]
+}

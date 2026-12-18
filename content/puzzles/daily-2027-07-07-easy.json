@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-07-easy",
+  "title": "Easy · Wednesday 7 July 2027",
+  "date": "2027-07-07",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "AGO##",
+    "SARIS",
+    "KIDDO",
+    "SNEER",
+    "##RAT"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"two days ago\"."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ASKS",
+      "clue": "Enquires",
+      "explanation": "To ask is to question."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "GAIN",
+      "clue": "Profit",
+      "explanation": "Gain is an increase."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ORDER",
+      "clue": "Ask for a meal",
+      "explanation": "To order is to request food, or to give a command."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SARIS",
+      "clue": "Indian dresses",
+      "explanation": "Saris are draped garments."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Thought or plan",
+      "explanation": "An idea is a thought or suggestion."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SORT",
+      "clue": "Kind",
+      "explanation": "A sort is a type."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "KIDDO",
+      "clue": "Youngster",
+      "explanation": "Kiddo is a pet name for a child."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SNEER",
+      "clue": "Scornful smile",
+      "explanation": "A sneer is a mocking expression."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "RAT",
+      "clue": "Large rodent",
+      "explanation": "A rat is a long-tailed rodent."
+    }
+  ]
+}

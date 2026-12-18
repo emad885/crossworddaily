@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-04-medium",
+  "title": "Medium · Wednesday 4 August 2027",
+  "date": "2027-08-04",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "BEEF##BIB",
+    "EAVE##ROE",
+    "TROWELING",
+    "ALL#MOMS#",
+    "##UNITS##",
+    "#STIR#TOP",
+    "HAILSTONE",
+    "AGO##INTO",
+    "MAN##NEON"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BEEF",
+      "clue": "Gripe",
+      "explanation": "Beef is a complaint; also meat."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BETA",
+      "clue": "Second Greek letter",
+      "explanation": "Beta follows alpha; a beta version is a test release."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EARL",
+      "clue": "British noble",
+      "explanation": "An earl is a British nobleman."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EVOLUTION",
+      "clue": "Development",
+      "explanation": "Evolution is gradual change."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "FEW",
+      "clue": "Not many",
+      "explanation": "Few means a small number."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "BIB",
+      "clue": "Baby's mealtime cover",
+      "explanation": "A bib protects a baby's clothes while eating."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "BRIMSTONE",
+      "clue": "Sulphur",
+      "explanation": "Brimstone is an old name for sulphur."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "IONS",
+      "clue": "Charged atoms",
+      "explanation": "Ions are atoms that have gained or lost electrons."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "BEG",
+      "clue": "Plead, like a dog for treats",
+      "explanation": "To beg is to ask for something earnestly."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "EAVE",
+      "clue": "Overhanging roof edge",
+      "explanation": "An eave is the edge of a roof that sticks out."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "TROWELING",
+      "clue": "Smoothing plaster",
+      "explanation": "Troweling means using a trowel."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "EMIRS",
+      "clue": "Gulf rulers",
+      "explanation": "Emirs are Arab princes."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "LOT",
+      "clue": "Auction item",
+      "explanation": "A lot is an item at auction; it also means a large amount."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "MOMS",
+      "clue": "Mothers, in the US",
+      "explanation": "Moms are mums."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "UNITS",
+      "clue": "Measures",
+      "explanation": "Units are standard amounts."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "NIL",
+      "clue": "Zero, in a football score",
+      "explanation": "Nil means nothing."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "STIR",
+      "clue": "Mix",
+      "explanation": "To stir is to mix with a spoon."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "SAGA",
+      "clue": "Long story",
+      "explanation": "A saga is a long tale of heroic deeds."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "TOP",
+      "clue": "Highest point",
+      "explanation": "The top is the uppermost part."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "ONTO",
+      "clue": "Up and on top of",
+      "explanation": "Onto means moving to a position on something."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "PEON",
+      "clue": "Drudge",
+      "explanation": "A peon is a lowly worker."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "HAILSTONE",
+      "clue": "Ice pellet",
+      "explanation": "A hailstone falls in storms."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "HAM",
+      "clue": "Cured pork",
+      "explanation": "Ham is meat from a pig's leg."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "TIN",
+      "clue": "Can",
+      "explanation": "Tin is a metal and a food container."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "In the past",
+      "explanation": "Ago means before now, as in \"long ago\"."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "MAN",
+      "clue": "Adult male",
+      "explanation": "A man is an adult male."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "NEON",
+      "clue": "Glowing sign gas",
+      "explanation": "Neon gas glows red in signs."
+    }
+  ]
+}

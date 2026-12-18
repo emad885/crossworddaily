@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-10-28-easy",
+  "title": "Easy · Thursday 28 October 2027",
+  "date": "2027-10-28",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##BAN",
+    "SMOKE",
+    "EERIE",
+    "AMEND",
+    "ROD##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BAN",
+      "clue": "Forbid",
+      "explanation": "To ban is to officially forbid something."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BORED",
+      "clue": "Fed up",
+      "explanation": "Bored means uninterested."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "AKIN",
+      "clue": "Similar",
+      "explanation": "Akin means related."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "NEED",
+      "clue": "Require",
+      "explanation": "To need is to require."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SMOKE",
+      "clue": "Fire's sign",
+      "explanation": "Smoke rises from fire."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SEAR",
+      "clue": "Scorch",
+      "explanation": "To sear is to burn."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "MEMO",
+      "clue": "Office note",
+      "explanation": "A memo is a short written message at work."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "EERIE",
+      "clue": "Spooky",
+      "explanation": "Eerie means strange and frightening."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AMEND",
+      "clue": "Correct or improve",
+      "explanation": "To amend is to make changes to improve something, like a law."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ROD",
+      "clue": "Fishing pole",
+      "explanation": "A rod is a thin stick."
+    }
+  ]
+}

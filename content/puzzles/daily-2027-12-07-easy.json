@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-07-easy",
+  "title": "Easy · Tuesday 7 December 2027",
+  "date": "2027-12-07",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#VIAL",
+    "#INTO",
+    "ALLOW",
+    "SLAM#",
+    "HAYS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "VIAL",
+      "clue": "Small bottle",
+      "explanation": "A vial holds liquid."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "VILLA",
+      "clue": "Holiday house",
+      "explanation": "A villa is a country house."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INLAY",
+      "clue": "Filling",
+      "explanation": "An inlay is set in."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ATOMS",
+      "clue": "Tiny building blocks of matter",
+      "explanation": "Atoms are the basic units that all matter is made from."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "LOW",
+      "clue": "Moo",
+      "explanation": "Low means not high; also a cow's sound."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ALLOW",
+      "clue": "Let",
+      "explanation": "To allow is to permit."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SLAM",
+      "clue": "Bang",
+      "explanation": "To slam is to shut hard."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "HAYS",
+      "clue": "Dried grasses",
+      "explanation": "Hays are fodder."
+    }
+  ]
+}

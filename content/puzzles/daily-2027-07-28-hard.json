@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-28-hard",
+  "title": "Hard · Wednesday 28 July 2027",
+  "date": "2027-07-28",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ERR#ARC##APES",
+    "NAY#LEA#TULLE",
+    "DWELLER#ADULT",
+    "###AID#UNIT##",
+    "SARCASMS#TOPS",
+    "PREEN#EEL#CRY",
+    "OIL#CREDO#RUN",
+    "USE#EAT#LLANO",
+    "TEAR#ISOLATED",
+    "##SEEN#MID###",
+    "DOILY#REPEATS",
+    "ULNAE#AGO#NIP",
+    "EDGY##MAP#YEA"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RAW",
+      "clue": "Uncooked",
+      "explanation": "Raw means not cooked."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ARC",
+      "clue": "Curved line",
+      "explanation": "An arc is part of the curve of a circle."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ALLIANCE",
+      "clue": "Pact between nations",
+      "explanation": "An alliance is a union for mutual benefit."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "REEDS",
+      "clue": "Bulrushes",
+      "explanation": "Reeds grow by water."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a road vehicle."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "APES",
+      "clue": "Copycats",
+      "explanation": "To ape is to imitate; apes are primates."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "AUDIT",
+      "clue": "Inspect accounts",
+      "explanation": "An audit checks books."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "PLUTOCRAT",
+      "clue": "Wealthy ruler",
+      "explanation": "A plutocrat rules by wealth."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ELL",
+      "clue": "Building wing at a right angle",
+      "explanation": "An ell is an extension at right angles; also an old length."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "NAY",
+      "clue": "No, old-style",
+      "explanation": "Nay means no."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "LEA",
+      "clue": "Meadow, poetically",
+      "explanation": "A lea is open grassland."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "TULLE",
+      "clue": "Veil fabric",
+      "explanation": "Tulle is fine netting."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "TAN",
+      "clue": "Brown from the sun",
+      "explanation": "A tan is skin darkened by the sun."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "DWELLER",
+      "clue": "Resident",
+      "explanation": "A dweller lives somewhere."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "LACE",
+      "clue": "Shoe tie",
+      "explanation": "Lace is delicate fabric, or a shoelace."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ADULT",
+      "clue": "Grown-up",
+      "explanation": "An adult is a fully grown person."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "AID",
+      "clue": "Relief",
+      "explanation": "Aid is help, especially for people in need."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "UNIT",
+      "clue": "Module",
+      "explanation": "A unit is a single thing or measure."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "USED",
+      "clue": "Secondhand",
+      "explanation": "Used means owned before."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SARCASMS",
+      "clue": "Barbs",
+      "explanation": "Sarcasms are mocking remarks."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "SPOUT",
+      "clue": "Nozzle",
+      "explanation": "A spout pours."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "ARISE",
+      "clue": "Get up; come about",
+      "explanation": "To arise is to stand up, or for something to happen."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "RELEASING",
+      "clue": "Letting go",
+      "explanation": "Releasing means freeing."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "MEETS",
+      "clue": "Comes together with",
+      "explanation": "Meets means comes together with someone."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "TOPS",
+      "clue": "Lids",
+      "explanation": "Tops cover; also beats."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "PRUNE",
+      "clue": "Trim",
+      "explanation": "To prune is to cut back; a prune is a dried plum."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "SYNOD",
+      "clue": "Church council",
+      "explanation": "A synod is a church assembly."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "PREEN",
+      "clue": "Tidy feathers",
+      "explanation": "Birds preen to clean and arrange their feathers."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "LOLLIPOP",
+      "clue": "Sweet on a stick",
+      "explanation": "A lollipop is a lolly."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "CRY",
+      "clue": "Shed tears",
+      "explanation": "To cry is to weep."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "OIL",
+      "clue": "Olive product",
+      "explanation": "Oil is pressed from olives and seeds."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "CREDO",
+      "clue": "Belief",
+      "explanation": "A credo is a creed."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "RAIN",
+      "clue": "Shower from clouds",
+      "explanation": "Rain is water falling from the sky."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "RUN",
+      "clue": "Jog",
+      "explanation": "To run is to move fast on foot."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "EAT",
+      "clue": "Have a meal",
+      "explanation": "To eat is to consume food."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "LLANO",
+      "clue": "South American plain",
+      "explanation": "A llano is a grassy plain."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "LADE",
+      "clue": "Load",
+      "explanation": "To lade is to load cargo."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "TEAR",
+      "clue": "Rip, or a drop from the eye",
+      "explanation": "A tear can be a rip or a drop of crying."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "RELAY",
+      "clue": "Baton race",
+      "explanation": "In a relay, team members run in turn."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ISOLATED",
+      "clue": "Remote",
+      "explanation": "Isolated means far from others."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "OMEGA",
+      "clue": "The end",
+      "explanation": "Omega is the last Greek letter."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "SEEN",
+      "clue": "Observed",
+      "explanation": "Seen is the past participle of see."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "EYE",
+      "clue": "Organ of sight",
+      "explanation": "You see with your eyes."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "MID",
+      "clue": "Middle",
+      "explanation": "Mid means in the middle."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "DOILY",
+      "clue": "Lacy mat",
+      "explanation": "A doily is a decorative paper or lace mat."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "DUE",
+      "clue": "Owed",
+      "explanation": "Due means payable or expected."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "REPEATS",
+      "clue": "Reruns",
+      "explanation": "Repeats are rebroadcasts."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "RAM",
+      "clue": "Male sheep",
+      "explanation": "A ram is a male sheep; a female is a ewe."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ULNAE",
+      "clue": "Forearm bones",
+      "explanation": "Ulnae is the plural of ulna."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "NIP",
+      "clue": "Pinch",
+      "explanation": "A nip is a small bite or a little sip."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "EDGY",
+      "clue": "Nervous",
+      "explanation": "Edgy means tense, or daring."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "MAP",
+      "clue": "Atlas page",
+      "explanation": "A map shows the layout of an area."
+    },
+    {
+      "number": 56,
+      "direction": "ACROSS",
+      "answer": "YEA",
+      "clue": "Yes vote",
+      "explanation": "Yea is an old word for yes."
+    }
+  ]
+}

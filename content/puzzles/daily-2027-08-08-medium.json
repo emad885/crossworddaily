@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-08-medium",
+  "title": "Medium · Sunday 8 August 2027",
+  "date": "2027-08-08",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#BIT##CAP",
+    "PORED#ODE",
+    "ARRAY#NOR",
+    "SNIPERS##",
+    "#EGO#HOW#",
+    "##ATTIRED",
+    "TOT#ENTER",
+    "OWE#NOISY",
+    "OLD##SAT#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "BIT",
+      "clue": "Small piece",
+      "explanation": "A bit is a small amount; also part of a horse's bridle."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "BORNE",
+      "clue": "Carried",
+      "explanation": "Borne is the past participle of bear."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IRRIGATED",
+      "clue": "Watered",
+      "explanation": "Irrigated means supplied with water."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TEAPOT",
+      "clue": "Brewing vessel",
+      "explanation": "A teapot makes tea."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "CAP",
+      "clue": "Peaked hat",
+      "explanation": "A cap is a soft hat; also a lid."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "CONSORTIA",
+      "clue": "Business alliances",
+      "explanation": "Consortia are groups of companies."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PORED",
+      "clue": "Studied (over)",
+      "explanation": "Pored means read intently."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "PAS",
+      "clue": "Ballet step",
+      "explanation": "A pas is a step in ballet, as in pas de deux."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "ARRAY",
+      "clue": "Impressive range or display",
+      "explanation": "An array is an ordered arrangement or a wide selection."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "SNIPERS",
+      "clue": "Marksmen",
+      "explanation": "Snipers shoot from hiding."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "RHINOS",
+      "clue": "Horned beasts",
+      "explanation": "Rhinos are thick-skinned."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "HOW",
+      "clue": "In what manner?",
+      "explanation": "How asks about method."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "WEEST",
+      "clue": "Tiniest",
+      "explanation": "Weest means smallest."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ATTIRED",
+      "clue": "Dressed",
+      "explanation": "Attired means clothed."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "TEN",
+      "clue": "Number of toes",
+      "explanation": "Ten is one more than nine."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "TOT",
+      "clue": "Small child",
+      "explanation": "A tot is a toddler; also a small drink."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "OWL",
+      "clue": "Night hunter that hoots",
+      "explanation": "The owl is a nocturnal bird."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ENTER",
+      "clue": "Go in",
+      "explanation": "To enter is to come or go into a place."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "OWE",
+      "clue": "Be in debt",
+      "explanation": "To owe is to have to pay."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "NOISY",
+      "clue": "Loud",
+      "explanation": "Noisy means making a lot of noise."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "SAT",
+      "clue": "Took a seat",
+      "explanation": "SAT is the past tense of 'sit'."
+    }
+  ]
+}

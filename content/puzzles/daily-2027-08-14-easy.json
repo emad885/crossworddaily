@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-14-easy",
+  "title": "Easy · Saturday 14 August 2027",
+  "date": "2027-08-14",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#PLEA",
+    "#LAIR",
+    "RANGE",
+    "INCH#",
+    "MEET#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "PLANE",
+      "clue": "Jet, for example",
+      "explanation": "A plane is a flying vehicle with wings."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LANCE",
+      "clue": "Knight's long spear",
+      "explanation": "A lance is a long spear used by knights on horseback."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EIGHT",
+      "clue": "Octet number",
+      "explanation": "Eight is 8."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "LAIR",
+      "clue": "Den",
+      "explanation": "A lair is an animal's home."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "RANGE",
+      "clue": "Cooker",
+      "explanation": "A range is a stove, or a span."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "RIM",
+      "clue": "Edge",
+      "explanation": "A rim is a border."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "INCH",
+      "clue": "Small length",
+      "explanation": "An inch is 2.54 cm."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "MEET",
+      "clue": "Encounter",
+      "explanation": "To meet is to come together."
+    }
+  ]
+}

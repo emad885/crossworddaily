@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-12-16-hard",
+  "title": "Hard · Thursday 16 December 2027",
+  "date": "2027-12-16",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "DROP#DISC#SPA",
+    "ROPE#ODOR#WET",
+    "YEAR#TOFU#ORE",
+    "#SLIP#LASSOS#",
+    "###LAW#STUPOR",
+    "NOT#SHE#AMINO",
+    "ERR#SONIC#NAB",
+    "ANISE#DOE#GEE",
+    "REMIND#NAY###",
+    "#RANGED#NOSY#",
+    "FIR#EVER#UPON",
+    "LEA#RILE#NUKE",
+    "URN#SLID#GREW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DROP",
+      "clue": "Fall",
+      "explanation": "A drop is a fall, or a small amount of liquid."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROES",
+      "clue": "Fish eggs",
+      "explanation": "Roes are masses of fish eggs; also small deer."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "OPAL",
+      "clue": "Iridescent gem",
+      "explanation": "An opal is a gemstone with shifting colours."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PERIL",
+      "clue": "Danger",
+      "explanation": "Peril is serious danger."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "DISC",
+      "clue": "Record",
+      "explanation": "A disc is a flat circle."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DOT",
+      "clue": "Full stop",
+      "explanation": "A dot is a small round mark."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "IDOL",
+      "clue": "Pop star",
+      "explanation": "An idol is someone greatly admired."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SOFAS",
+      "clue": "Settees",
+      "explanation": "Sofas are long upholstered seats."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "CRUSTACEAN",
+      "clue": "Lobster, e.g.",
+      "explanation": "A crustacean has a shell."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SWOOPING",
+      "clue": "Diving",
+      "explanation": "Swooping means descending fast."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "PERSONAE",
+      "clue": "Characters",
+      "explanation": "Personae are roles."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ROPE",
+      "clue": "Cord",
+      "explanation": "Rope is thick string."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ODOR",
+      "clue": "Scent, in American spelling",
+      "explanation": "ODOR is the American spelling of 'odour'."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "WET",
+      "clue": "Damp",
+      "explanation": "Wet means covered in liquid."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "YEAR",
+      "clue": "365 days",
+      "explanation": "A year has 365 days (366 in a leap year)."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "TOFU",
+      "clue": "Bean curd",
+      "explanation": "Tofu is made from soy."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SLIP",
+      "clue": "Small mistake",
+      "explanation": "A slip is a small error; to slip is to slide."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "PASSENGERS",
+      "clue": "Travellers",
+      "explanation": "Passengers ride."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "LASSOS",
+      "clue": "Rodeo ropes",
+      "explanation": "A lasso is a rope with a loop for catching animals."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "SUM",
+      "clue": "Total",
+      "explanation": "A sum is the result of adding."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "LAW",
+      "clue": "Rule of the land",
+      "explanation": "A law is a rule made by a government."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "WHO",
+      "clue": "Which person?",
+      "explanation": "Who asks about a person."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "STUPOR",
+      "clue": "Daze",
+      "explanation": "A stupor is a state of near-unconsciousness."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ROBE",
+      "clue": "Judge's garb",
+      "explanation": "A robe is a long loose garment."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "NOT",
+      "clue": "Negative word",
+      "explanation": "Not makes a statement negative."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "NEAR",
+      "clue": "Close",
+      "explanation": "Near means not far."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "ORNERIER",
+      "clue": "Grumpier",
+      "explanation": "Ornerier means more cantankerous."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "TRIMARAN",
+      "clue": "Three-hulled boat",
+      "explanation": "A trimaran is a sailboat."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "AMINO",
+      "clue": "___ acid (protein building block)",
+      "explanation": "Amino acids combine to form proteins."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "SONIC",
+      "clue": "Of sound",
+      "explanation": "Sonic relates to sound."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "ION",
+      "clue": "Charged particle",
+      "explanation": "An ion is an atom with an electric charge."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "NAB",
+      "clue": "Catch",
+      "explanation": "To nab is to grab."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ANISE",
+      "clue": "Liquorice flavour",
+      "explanation": "Anise is a spice."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "SIN",
+      "clue": "Wrongdoing",
+      "explanation": "A sin is a moral wrong."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "REMIND",
+      "clue": "Prompt",
+      "explanation": "To remind is to jog memory."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "DEVIL",
+      "clue": "Imp",
+      "explanation": "A devil is a demon; also a rascal."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "NAY",
+      "clue": "No, old-style",
+      "explanation": "Nay means no."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "YOUNG",
+      "clue": "Not old",
+      "explanation": "Young means at an early stage of life."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "RANGED",
+      "clue": "Varied",
+      "explanation": "Ranged means extended."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "DELI",
+      "clue": "Sandwich shop",
+      "explanation": "A deli sells prepared foods."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "NOSY",
+      "clue": "Prying",
+      "explanation": "Nosy means inquisitive."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "SPUR",
+      "clue": "Incentive",
+      "explanation": "A spur is a goad."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "YOKE",
+      "clue": "Oxen harness",
+      "explanation": "A yoke joins two animals to pull a load."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "FIR",
+      "clue": "Christmas tree",
+      "explanation": "A fir is an evergreen tree."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "FLU",
+      "clue": "Winter illness",
+      "explanation": "Flu (influenza) is a viral infection."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "EVER",
+      "clue": "At any time",
+      "explanation": "Ever means at any time."
+    },
+    {
+      "number": 51,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "UPON",
+      "clue": "On top of",
+      "explanation": "Upon means on."
+    },
+    {
+      "number": 53,
+      "direction": "DOWN",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "LEA",
+      "clue": "Meadow, poetically",
+      "explanation": "A lea is open grassland."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "RILE",
+      "clue": "Irk",
+      "explanation": "To rile is to annoy."
+    },
+    {
+      "number": 56,
+      "direction": "ACROSS",
+      "answer": "NUKE",
+      "clue": "Microwave, informally",
+      "explanation": "To nuke is to zap."
+    },
+    {
+      "number": 57,
+      "direction": "ACROSS",
+      "answer": "URN",
+      "clue": "Tea dispenser",
+      "explanation": "An urn is a large container for hot drinks or ashes."
+    },
+    {
+      "number": 58,
+      "direction": "ACROSS",
+      "answer": "SLID",
+      "clue": "Glided",
+      "explanation": "Slid is the past of slide."
+    },
+    {
+      "number": 59,
+      "direction": "ACROSS",
+      "answer": "GREW",
+      "clue": "Increased",
+      "explanation": "Grew is the past of grow."
+    }
+  ]
+}

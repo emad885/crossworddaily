@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-27-hard",
+  "title": "Hard · Friday 27 August 2027",
+  "date": "2027-08-27",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ATTACK#COBBLE",
+    "LIABLE#OCULAR",
+    "LEGION#PERUSE",
+    "###DUN#SALES#",
+    "#SUEDE##NAP##",
+    "ILL#ELSE#PRAM",
+    "TOT#DEEMS#ICE",
+    "SWIM#DEEP#NTH",
+    "##MAP##RAFTS#",
+    "#SANER#GNU###",
+    "BOTTLE#INGOTS",
+    "ADULTS#NEURAL",
+    "GAMEST#GREEDY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ATTACK",
+      "clue": "Go on the offensive",
+      "explanation": "An attack is an assault."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TAG",
+      "clue": "Playground chasing game",
+      "explanation": "Tag is a game where one player chases the others; also a label."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ABIDE",
+      "clue": "Put up with",
+      "explanation": "To abide something is to tolerate it."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "CLOUDED",
+      "clue": "Murky",
+      "explanation": "Clouded means obscured."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "KENNELED",
+      "clue": "Boarded, as a dog",
+      "explanation": "Kenneled means kept in a kennel."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "COBBLE",
+      "clue": "Patch together",
+      "explanation": "To cobble is to assemble roughly."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "COPS",
+      "clue": "Police",
+      "explanation": "Cops are officers."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "OCEAN",
+      "clue": "Atlantic or Pacific",
+      "explanation": "An ocean is a vast sea."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "BURLAP",
+      "clue": "Hessian",
+      "explanation": "Burlap is coarse cloth."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "BLUEPRINT",
+      "clue": "Plan",
+      "explanation": "A blueprint is a technical drawing."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "LASS",
+      "clue": "Girl",
+      "explanation": "A lass is a young woman."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "LIABLE",
+      "clue": "Responsible",
+      "explanation": "Liable means legally answerable."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "OCULAR",
+      "clue": "Of the eye",
+      "explanation": "Ocular relates to eyes."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "LEGION",
+      "clue": "Roman army unit",
+      "explanation": "A legion is a large military unit."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "PERUSE",
+      "clue": "Read through",
+      "explanation": "To peruse is to read carefully, or scan."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "DUN",
+      "clue": "Greyish brown",
+      "explanation": "Dun is a dull brown colour; to dun is to demand payment."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SALES",
+      "clue": "Bargain events",
+      "explanation": "Sales offer discounts."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SUEDE",
+      "clue": "Soft brushed leather",
+      "explanation": "Suede is leather with a napped finish."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "SLOW",
+      "clue": "Sluggish",
+      "explanation": "Slow means not fast."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "ULTIMATUM",
+      "clue": "Final demand",
+      "explanation": "An ultimatum is a last warning."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "NAP",
+      "clue": "Forty winks",
+      "explanation": "A nap is a short sleep."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "EMERGING",
+      "clue": "Arising",
+      "explanation": "Emerging means coming out."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "PRAM",
+      "clue": "Baby carriage",
+      "explanation": "A pram is a wheeled carriage for a baby."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "MEH",
+      "clue": "Unenthusiastic grunt",
+      "explanation": "Meh expresses indifference."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "TOT",
+      "clue": "Small child",
+      "explanation": "A tot is a toddler; also a small drink."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "DEEMS",
+      "clue": "Considers",
+      "explanation": "To deem is to judge."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "SPANNER",
+      "clue": "Wrench",
+      "explanation": "A spanner turns nuts."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "SWIM",
+      "clue": "Do the breaststroke",
+      "explanation": "To swim is to move in water."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "MANTLE",
+      "clue": "Cloak",
+      "explanation": "A mantle is a cape, or a role."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "DEEP",
+      "clue": "Profound",
+      "explanation": "Deep means far down, or wise."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "NTH",
+      "clue": "Utmost degree",
+      "explanation": "To the nth means to the utmost."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "MAP",
+      "clue": "Atlas page",
+      "explanation": "A map shows the layout of an area."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "PELTS",
+      "clue": "Furs",
+      "explanation": "Pelts are skins; to pelt is to pound."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "RAFTS",
+      "clue": "Flat floating craft",
+      "explanation": "Rafts are flat platforms that float."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "FUGUE",
+      "clue": "Bach composition",
+      "explanation": "A fugue has interweaving voices."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "SANER",
+      "clue": "More sensible",
+      "explanation": "Saner means more reasonable."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "SODA",
+      "clue": "Fizzy drink",
+      "explanation": "Soda is a carbonated drink."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "REST",
+      "clue": "Take a break",
+      "explanation": "To rest is to relax or stop working."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "GNU",
+      "clue": "Wildebeest",
+      "explanation": "A gnu is an African antelope."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "BOTTLE",
+      "clue": "Nerve",
+      "explanation": "Bottle is courage; also a container."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "BAG",
+      "clue": "Sack",
+      "explanation": "A bag holds things; to bag is to catch."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "INGOTS",
+      "clue": "Gold bars",
+      "explanation": "Ingots are metal blocks."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "ORE",
+      "clue": "Rock containing metal",
+      "explanation": "Ore is mined for the metal it contains."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "TAD",
+      "clue": "Small amount",
+      "explanation": "A tad means a little bit."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "ADULTS",
+      "clue": "Grown-ups",
+      "explanation": "Adults are fully grown."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "NEURAL",
+      "clue": "Of nerves",
+      "explanation": "Neural relates to the nervous system."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "GAMEST",
+      "clue": "Most willing",
+      "explanation": "Gamest means pluckiest."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "GREEDY",
+      "clue": "Grasping",
+      "explanation": "Greedy means wanting too much."
+    }
+  ]
+}

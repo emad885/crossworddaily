@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-05-hard",
+  "title": "Hard · Monday 5 April 2027",
+  "date": "2027-04-05",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AID#SIEGE#LAG",
+    "ODE#UNTIL#EMO",
+    "REAPPEARS#AND",
+    "TALLER#LEAVE#",
+    "ASSERTS##GIST",
+    "###ABLE##ONTO",
+    "ION##YES##GYM",
+    "CROW##PUTT###",
+    "YETI##SCRATCH",
+    "#GIZMO#CUPOLA",
+    "SAC#OBSESSION",
+    "ONE#ROAST#LAD",
+    "POD#NEWSY#SKY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AID",
+      "clue": "Relief",
+      "explanation": "Aid is help, especially for people in need."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AORTA",
+      "clue": "Main artery from the heart",
+      "explanation": "The aorta is the body's largest artery, carrying blood from the heart."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IDEAS",
+      "clue": "Brainwaves",
+      "explanation": "Ideas are thoughts."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DEALS",
+      "clue": "Hands out cards",
+      "explanation": "Deals are bargains, or distributes cards."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SIEGE",
+      "clue": "Blockade",
+      "explanation": "A siege surrounds a place."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "SUPERB",
+      "clue": "Excellent",
+      "explanation": "Superb means splendid."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "INERTLY",
+      "clue": "Sluggishly",
+      "explanation": "Inertly means without moving."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "GIRL",
+      "clue": "Lass",
+      "explanation": "A girl is a young female."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "LAG",
+      "clue": "Fall behind",
+      "explanation": "To lag is to fall behind; jet lag is tiredness after a flight."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "LEAVING",
+      "clue": "Departing",
+      "explanation": "Leaving means going away."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "AMNESTY",
+      "clue": "General pardon",
+      "explanation": "An amnesty forgives offences."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "GOD",
+      "clue": "Zeus, for one",
+      "explanation": "Zeus was the king of the Greek gods."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "UNTIL",
+      "clue": "Up to",
+      "explanation": "Until means up to the time of."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "REAPPEARS",
+      "clue": "Returns",
+      "explanation": "To reappear is to show up again."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "AND",
+      "clue": "Plus",
+      "explanation": "And joins words or ideas together."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "TALLER",
+      "clue": "Higher",
+      "explanation": "Taller means of greater height."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "LEAVE",
+      "clue": "Depart",
+      "explanation": "To leave is to go away; leave is also time off work."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ASSERTS",
+      "clue": "Maintains",
+      "explanation": "To assert is to state firmly."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SEEPS",
+      "clue": "Oozes",
+      "explanation": "Seeps means leaks slowly."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "GIST",
+      "clue": "Main point",
+      "explanation": "The gist is the essential meaning."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "TOM",
+      "clue": "Male cat",
+      "explanation": "A tom is a male cat."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ABLE",
+      "clue": "Competent",
+      "explanation": "Able means having the skill or power to do something."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ONTO",
+      "clue": "Up and on top of",
+      "explanation": "Onto means moving to a position on something."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "ION",
+      "clue": "Charged particle",
+      "explanation": "An ion is an atom with an electric charge."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "ICY",
+      "clue": "Frosty",
+      "explanation": "Icy means very cold."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "OREGANO",
+      "clue": "Pizza herb",
+      "explanation": "Oregano is a herb."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "NOTICED",
+      "clue": "Spotted",
+      "explanation": "Noticed means saw."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "SUCCESS",
+      "clue": "Triumph",
+      "explanation": "Success is achievement."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "GYM",
+      "clue": "Place to work out",
+      "explanation": "A gym is a room with exercise equipment."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "CROW",
+      "clue": "Black bird",
+      "explanation": "A crow is a bird; to crow is to boast."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "WIZ",
+      "clue": "Expert, informally",
+      "explanation": "A wiz is a whizz, someone very skilled."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "PUTT",
+      "clue": "Green shot",
+      "explanation": "A putt is a gentle golf stroke."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "TRUSTY",
+      "clue": "Reliable",
+      "explanation": "Trusty means dependable."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "TAPS",
+      "clue": "Faucets",
+      "explanation": "Taps release water."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "YETI",
+      "clue": "Abominable Snowman",
+      "explanation": "The yeti is a legendary creature of the Himalayas."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "SCRATCH",
+      "clue": "Score a line",
+      "explanation": "To scratch is to scrape."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "TOILS",
+      "clue": "Labours",
+      "explanation": "To toil is to work hard."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "CLOAK",
+      "clue": "Cape",
+      "explanation": "A cloak is a sleeveless coat."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "HANDY",
+      "clue": "Useful",
+      "explanation": "Handy means convenient."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "GIZMO",
+      "clue": "Gadget",
+      "explanation": "A gizmo is a device."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "MORN",
+      "clue": "Dawn, poetically",
+      "explanation": "Morn means morning."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "OBOE",
+      "clue": "Woodwind with a double reed",
+      "explanation": "The oboe is a woodwind instrument."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "CUPOLA",
+      "clue": "Small dome",
+      "explanation": "A cupola is a rounded roof."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "SAC",
+      "clue": "Pouch in a plant or animal",
+      "explanation": "A sac is a small bag-like part of a living thing."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "SOP",
+      "clue": "Bribe to keep someone happy",
+      "explanation": "A sop is a small concession to pacify someone."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "OBSESSION",
+      "clue": "Fixation",
+      "explanation": "An obsession dominates thoughts."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "SAW",
+      "clue": "Carpenter's cutter",
+      "explanation": "A saw cuts wood; saw is also the past of see."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ROAST",
+      "clue": "Sunday joint",
+      "explanation": "A roast is meat cooked in an oven."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "LAD",
+      "clue": "Young fellow",
+      "explanation": "A lad is a boy."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "POD",
+      "clue": "Pea case",
+      "explanation": "A pod is a seed case; also a group of whales."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "NEWSY",
+      "clue": "Full of gossip",
+      "explanation": "Newsy means chatty."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "SKY",
+      "clue": "Where clouds float",
+      "explanation": "The sky is the space above the Earth."
+    }
+  ]
+}

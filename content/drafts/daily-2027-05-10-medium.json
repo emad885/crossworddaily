@@ -6,15 +6,15 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "BAN##MOD#",
-    "EGO#HERON",
-    "TON#UNDUE",
-    "##EDGIEST",
-    "#ONE#ARE#",
-    "PITFALL##",
-    "ALIAS#ICE",
-    "RETCH#EON",
-    "#DYE##SOD"
+    "BAN##HOP#",
+    "AGE#FADED",
+    "ROW#ERODE",
+    "##SANDMAN",
+    "#APT#EEL#",
+    "BLATANT##",
+    "UPPER#EYE",
+    "THESE#ROB",
+    "#ART##SUB"
   ],
   "clues": [
     {
@@ -27,7 +27,7 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "BET",
+      "answer": "BAR",
       "clue": "",
       "explanation": ""
     },
@@ -41,189 +41,189 @@
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "NONENTITY",
+      "answer": "NEWSPAPER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "MOD",
+      "answer": "HOP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "MENIAL",
+      "answer": "HARDEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "ORDERLIES",
+      "answer": "ODOMETERS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "DOUSE",
+      "answer": "PEDAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "EGO",
+      "answer": "AGE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "HERON",
+      "answer": "FADED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "HUG",
+      "answer": "FEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "DOWN",
-      "answer": "NET",
+      "answer": "DEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "TON",
+      "answer": "ROW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "UNDUE",
+      "answer": "ERODE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "EDGIEST",
+      "answer": "SANDMAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "DOWN",
-      "answer": "DEFACE",
+      "answer": "ATTEST",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "ONE",
+      "answer": "APT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "DOWN",
-      "answer": "OILED",
+      "answer": "ALPHA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "ARE",
+      "answer": "EEL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "PITFALL",
+      "answer": "BLATANT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "PAR",
+      "answer": "BUT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "ASH",
+      "answer": "ARE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "ALIAS",
+      "answer": "UPPER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "ACROSS",
-      "answer": "ICE",
+      "answer": "EYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "DOWN",
-      "answer": "COO",
+      "answer": "YOU",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "END",
+      "answer": "EBB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "RETCH",
+      "answer": "THESE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "EON",
+      "answer": "ROB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "DYE",
+      "answer": "ART",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "SOD",
+      "answer": "SUB",
       "clue": "",
       "explanation": ""
     }

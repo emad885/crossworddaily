@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-07-06-easy",
+  "title": "Easy · Tuesday 6 July 2027",
+  "date": "2027-07-06",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ACT#",
+    "AWAIT",
+    "MAMMA",
+    "PREEN",
+    "#DOS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AWARD",
+      "clue": "Prize",
+      "explanation": "An award is a prize for achievement."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CAMEO",
+      "clue": "Walk-on role",
+      "explanation": "A cameo is a small part."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TIMES",
+      "clue": "Multiplied by",
+      "explanation": "Times means multiplied by, as in two times three."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AWAIT",
+      "clue": "Wait for",
+      "explanation": "To await is to wait for something."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "AMP",
+      "clue": "Guitar speaker",
+      "explanation": "An amp is an amplifier."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "TAN",
+      "clue": "Brown from the sun",
+      "explanation": "A tan is skin darkened by the sun."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "MAMMA",
+      "clue": "Mum",
+      "explanation": "Mamma means mother."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "PREEN",
+      "clue": "Tidy feathers",
+      "explanation": "Birds preen to clean and arrange their feathers."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "DOS",
+      "clue": "Parties",
+      "explanation": "Dos are social events."
+    }
+  ]
+}

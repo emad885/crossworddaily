@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-09-29-hard",
+  "title": "Hard · Wednesday 29 September 2027",
+  "date": "2027-09-29",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ARE###HARASS",
+    "PLEA##CADUCEI",
+    "LILT##ANOTHER",
+    "ABASHING#HID#",
+    "NIX#ONES#LEIS",
+    "###ARTS#BEVEL",
+    "ALBINO#MISERY",
+    "LEERS#BEGS###",
+    "LAMB#OLEO#TEA",
+    "#COO#PUTTYING",
+    "SHARPER##EAVE",
+    "PENNANT##PROS",
+    "ASSESS###SAY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALIBI",
+      "clue": "Proof you were elsewhere",
+      "explanation": "An alibi shows you weren't at the scene of a crime."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RELAX",
+      "clue": "Unwind",
+      "explanation": "To relax is to rest."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EATS",
+      "clue": "Grub",
+      "explanation": "Eats is slang for food."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HARASS",
+      "clue": "Pester",
+      "explanation": "To harass is to bother."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HANGS",
+      "clue": "Dangles",
+      "explanation": "To hang is to suspend."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "RUTHLESS",
+      "clue": "Merciless",
+      "explanation": "Ruthless means pitiless."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ACHIEVE",
+      "clue": "Attain",
+      "explanation": "To achieve is to accomplish."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SEEDIER",
+      "clue": "More run-down",
+      "explanation": "Seedier means shabbier."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SIR",
+      "clue": "Knight's title",
+      "explanation": "Sir is the title of a knight."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "PLEA",
+      "clue": "Desperate request",
+      "explanation": "A plea is an urgent, emotional appeal for something."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "PLAN",
+      "clue": "Scheme",
+      "explanation": "A plan is a set of steps to achieve something."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "CADUCEI",
+      "clue": "Hermes' staffs",
+      "explanation": "Caducei are winged wands."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "CANES",
+      "clue": "Walking sticks",
+      "explanation": "Canes help people walk."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "LILT",
+      "clue": "Cadence",
+      "explanation": "A lilt is a rise and fall of voice."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ANOTHER",
+      "clue": "One more",
+      "explanation": "Another means an additional."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ABASHING",
+      "clue": "Embarrassing",
+      "explanation": "Abashing means making ashamed."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "HORNS",
+      "clue": "Antlers",
+      "explanation": "Horns grow on heads; also what drivers sound."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "HID",
+      "clue": "Concealed",
+      "explanation": "Hid is the past of hide."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "NIX",
+      "clue": "Veto",
+      "explanation": "To nix is to cancel."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ONES",
+      "clue": "Single notes",
+      "explanation": "Ones are single units."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "LEIS",
+      "clue": "Hawaiian garlands",
+      "explanation": "Leis are flower necklaces."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ARTS",
+      "clue": "Humanities",
+      "explanation": "The arts include painting, music and literature."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "AIRBORNE",
+      "clue": "Aloft",
+      "explanation": "Airborne means flying."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "BEVEL",
+      "clue": "Slanted edge",
+      "explanation": "A bevel is an angled edge."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "BIGOT",
+      "clue": "Zealot",
+      "explanation": "A bigot is intolerant."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ALBINO",
+      "clue": "One lacking pigment",
+      "explanation": "An albino person or animal has no natural colouring in skin, hair or eyes."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "LEACHES",
+      "clue": "Drains away",
+      "explanation": "To leach is to seep out."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "BEMOANS",
+      "clue": "Laments",
+      "explanation": "To bemoan is to complain."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "MISERY",
+      "clue": "Great unhappiness",
+      "explanation": "Misery is great suffering."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "MEET",
+      "clue": "Get together",
+      "explanation": "To meet is to come together."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "LEERS",
+      "clue": "Unpleasant looks",
+      "explanation": "Leers are sly or nasty looks."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "BEGS",
+      "clue": "Pleads",
+      "explanation": "To beg is to ask for something earnestly."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "BLURT",
+      "clue": "Say without thinking",
+      "explanation": "To blurt is to speak suddenly."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "LAMB",
+      "clue": "Young sheep",
+      "explanation": "A lamb is a baby sheep."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "OLEO",
+      "clue": "Margarine, in old US slang",
+      "explanation": "Oleo is short for oleomargarine."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "OPENS",
+      "clue": "Unlocks",
+      "explanation": "To open is to make something not closed."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "TIARA",
+      "clue": "Jewelled headband",
+      "explanation": "A tiara is a small crown."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ENVOY",
+      "clue": "Diplomatic messenger",
+      "explanation": "An envoy is someone sent to represent a government."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "AGES",
+      "clue": "A very long time, informally",
+      "explanation": "\"It took ages\" means it took a very long time."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "COO",
+      "clue": "Pigeon's sound",
+      "explanation": "A coo is the soft call of a dove or pigeon."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "PUTTYING",
+      "clue": "Filling cracks",
+      "explanation": "Puttying means applying putty."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "YEPS",
+      "clue": "Casual yeses",
+      "explanation": "Yeps are informal agreements."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "SHARPER",
+      "clue": "Keener",
+      "explanation": "Sharper means more pointed."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "PAS",
+      "clue": "Ballet step",
+      "explanation": "A pas is a step in ballet, as in pas de deux."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "EAVE",
+      "clue": "Overhanging roof edge",
+      "explanation": "An eave is the edge of a roof that sticks out."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "PENNANT",
+      "clue": "Flag",
+      "explanation": "A pennant is a long narrow flag."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "PROS",
+      "clue": "Advantages",
+      "explanation": "Pros are points in favour."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ASSESS",
+      "clue": "Evaluate",
+      "explanation": "To assess is to judge."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "SAY",
+      "clue": "Speak",
+      "explanation": "To say is to utter words."
+    }
+  ]
+}

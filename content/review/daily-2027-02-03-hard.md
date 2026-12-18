@@ -3,83 +3,85 @@
 `daily-2027-02-03-hard` · HARD · 13×13
 
 ```
-O D E S █ A B R O A D █ █
-F I S H █ T R A I N E D █
-F A T E █ H E M L I N E █
-A R E █ S E A █ █ M I N E
-L Y R I C I S T █ E A T S
-█ █ █ C A S T E █ █ L A P
-A S S E N T █ M E A S L Y
-L A W █ █ I M P E L █ █ █
-A V E R █ C O L L E C T S
-S I R E █ █ H A S █ R A P
-█ O V E R E A T █ L I K E
-█ R E V E R I E █ O M E N
-█ █ S E V E R S █ T E N D
+E P I C █ █ █ C A S S I A
+A U R A █ █ S O I L I N G
+S P A R E █ A B R I D G E
+E A T █ V A N █ █ P E R █
+D E E P E N E D █ █ B A R
+█ █ █ A N T █ E S T A T E
+Z E N I T H █ T O U R E D
+A V E R S E █ O R B █ █ █
+P A T █ █ R H U B A R B S
+█ S T Y █ █ I R E █ O A T
+P I L O T E D █ T R U C E
+O V E R A T E █ █ A T O M
+P E S E T A █ █ █ W E N S
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | ODES | Keats works | Odes are lyrical poems. |
-| 5 | ABROAD | Overseas | Abroad means in a foreign country. |
-| 11 | FISH | Salmon or trout | Salmon and trout are both kinds of fish. |
-| 12 | TRAINED | Coached | Trained means taught skills. |
-| 14 | FATE | Destiny | Fate is what is meant to happen. |
-| 15 | HEMLINE | Skirt length | A hemline is the bottom edge of a garment. |
-| 16 | ARE | Exist | 'We are' means 'we exist'; ARE is a form of 'to be'. |
-| 17 | SEA | Big body of salt water | The sea covers much of the Earth. |
-| 18 | MINE | Coal source | A mine is a pit; mine also means belonging to me. |
-| 20 | LYRICIST | Songwriter | A lyricist writes song words. |
-| 23 | EATS | Grub | Eats is slang for food. |
-| 24 | CASTE | Social class | A caste is a hereditary social class. |
-| 25 | LAP | Once around the track | A lap is one circuit of a course. |
-| 26 | ASSENT | Agreement | Assent is approval. |
-| 29 | MEASLY | Paltry | Measly means very small. |
-| 32 | LAW | Rule of the land | A law is a rule made by a government. |
-| 33 | IMPEL | Drive forward | To impel is to force or urge. |
-| 35 | AVER | Assert | To aver is to state firmly. |
-| 37 | COLLECTS | Gathers | To collect is to gather. |
-| 41 | SIRE | Father of a horse | A sire is an animal's male parent; also "Sire" to a king. |
-| 42 | HAS | Owns | Has is a form of have. |
-| 43 | RAP | Rhythmic spoken music | Rap is a style of music; a rap is also a sharp knock. |
-| 44 | OVEREAT | Gorge | To overeat is to eat too much. |
-| 47 | LIKE | Similar to | Like means similar; to like is to enjoy. |
-| 48 | REVERIE | Daydream | A reverie is a pleasant daydream. |
-| 49 | OMEN | Sign of things to come | An omen is a sign of good or bad luck to come. |
-| 50 | SEVERS | Cuts off | To sever is to cut through. |
-| 51 | TEND | Look after | To tend is to care for, or incline. |
+| 1 | EPIC | Heroic poem | An epic is a long story of heroic deeds. |
+| 5 | CASSIA | Cinnamon-like spice | Cassia is bark spice. |
+| 11 | AURA | Distinctive air | An aura is a subtle atmosphere around someone. |
+| 12 | SOILING | Dirtying | Soiling means staining. |
+| 13 | SPARE | Extra | Spare means additional. |
+| 15 | ABRIDGE | Shorten | To abridge is to condense. |
+| 16 | EAT | Have a meal | To eat is to consume food. |
+| 17 | VAN | Delivery vehicle | A van carries goods. |
+| 19 | PER | For each | Per means for every, as in per hour. |
+| 20 | DEEPENED | Intensified | Deepened means made deeper. |
+| 23 | BAR | Chocolate unit | A bar is a solid block, like chocolate; it is also a pub counter. |
+| 25 | ANT | Picnic pest | Ants are small insects that often find picnics. |
+| 26 | ESTATE | Inheritance | An estate is property left after death, or a large property. |
+| 29 | ZENITH | Peak | The zenith is the highest point. |
+| 32 | TOURED | Went round | Toured means travelled around. |
+| 33 | AVERSE | Opposed | Averse means reluctant. |
+| 34 | ORB | Sphere | An orb is a globe. |
+| 35 | PAT | Butter portion | A pat is a gentle tap, or a small piece of butter. |
+| 36 | RHUBARBS | Squabbles | Rhubarbs are rows; also plants. |
+| 41 | STY | Pig pen | A sty houses pigs. |
+| 43 | IRE | Anger | Ire is wrath. |
+| 44 | OAT | Porridge grain | Oats are used for porridge. |
+| 45 | PILOTED | Steered | Piloted means flew or guided. |
+| 48 | TRUCE | Ceasefire | A truce is an agreement to stop fighting. |
+| 50 | OVERATE | Gorged | Overate means ate too much. |
+| 51 | ATOM | Smallest unit of an element | An atom is the smallest particle of an element. |
+| 52 | PESETA | Old Spanish currency | The peseta was Spain's money. |
+| 53 | WENS | Cysts | Wens are skin growths. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | OFFAL | Liver and kidneys, as food | Offal is the internal organs of animals used as food. |
-| 2 | DIARY | Daily journal | A diary records daily events. |
-| 3 | ESTER | Fruity-smelling compound | An ester is a chemical compound, often with a fruity smell. |
-| 4 | SHE | That woman | She is a pronoun for a female. |
-| 5 | ATHEISTIC | Godless | Atheistic means not believing in God. |
-| 6 | BREAST | Chicken cut | A breast is a cut of poultry from the chest. |
-| 7 | RAM | Male sheep | A ram is a male sheep; a female is a ewe. |
-| 8 | OIL | Olive product | Oil is pressed from olives and seeds. |
-| 9 | ANIME | Japanese cartoon style | Anime is Japanese animation. |
-| 10 | DENIALS | Refusals | Denials are statements that something is untrue. |
-| 13 | DENTAL | Of the teeth | Dental relates to teeth. |
-| 17 | SCAN | Look over quickly | To scan is to glance through, or to make a digital image. |
-| 19 | ESPY | Catch sight of | To espy is to spot. |
-| 21 | ICE | Frozen water | Ice is water that has frozen solid. |
-| 22 | TEMPLATES | Patterns | Templates are models to copy. |
-| 26 | ALAS | "Sadly..." | Alas expresses sorrow. |
-| 27 | SAVIOR | Rescuer, in the US | Savior is the American spelling of saviour. |
-| 28 | SWERVES | Veers | To swerve is to change direction suddenly. |
-| 30 | EELS | Snakelike swimmers | Eels are long, slippery fish. |
-| 31 | ALE | Pub pint | Ale is a type of beer. |
-| 34 | MOHAIR | Angora goat yarn | Mohair comes from angora goats. |
-| 36 | REEVE | Old local official | A reeve was a medieval official. |
-| 38 | CRIME | Offence | A crime is an illegal act. |
-| 39 | TAKEN | Occupied | Taken means seized or booked. |
-| 40 | SPEND | Pay out | To spend is to use money. |
-| 45 | REV | Rouse an engine | To rev is to speed up an engine. |
-| 46 | ERE | Before, poetically | Ere means before. |
-| 47 | LOT | Auction item | A lot is an item at auction; it also means a large amount. |
+| 1 | EASED | Relieved | Eased means made less severe. |
+| 2 | PUPAE | Chrysalises | Pupae are insects in transition. |
+| 3 | IRATE | Very angry | Irate means furious. |
+| 4 | CAR | Vehicle with four wheels | A car is a road vehicle. |
+| 5 | COB | Corn centre, or male swan | A cob is the core of an ear of corn, and also a male swan. |
+| 6 | AIR | What we breathe | Air is the mixture of gases around the Earth. |
+| 7 | SLIP | Small mistake | A slip is a small error; to slip is to slide. |
+| 8 | SIDEBAR | Boxed text beside an article | A sidebar is extra text. |
+| 9 | INGRATE | Ungrateful person | An ingrate lacks gratitude. |
+| 10 | AGE | Bronze or Iron, say | The Bronze Age and the Iron Age are periods of prehistory. |
+| 12 | SANE | Rational | Sane means of sound mind. |
+| 14 | EVENTS | Occasions | Events are happenings. |
+| 18 | ANTHER | Pollen holder | An anther is part of a stamen. |
+| 21 | PAIR | Couple | A pair is two of something. |
+| 22 | DETOUR | Diversion | A detour is a roundabout route. |
+| 24 | RED | Colour of a strawberry | Red is the colour of ripe strawberries. |
+| 27 | SORBET | Water ice | Sorbet is frozen fruit. |
+| 28 | TUBA | Big brass | A tuba is a deep horn. |
+| 29 | ZAP | Destroy with a ray | To zap is to hit quickly, as with a laser. |
+| 30 | EVASIVE | Shifty | Evasive means avoiding directness. |
+| 31 | NETTLES | Stinging plants | Nettles sting; to nettle is to irritate. |
+| 37 | HIDE | Keep out of sight | To hide is to put or keep something out of view. |
+| 38 | ROUTE | Itinerary | A route is a way. |
+| 39 | BACON | Rashers | Bacon is cured pork. |
+| 40 | STEMS | Stalks | Stems hold leaves. |
+| 42 | YORE | Days of old | Yore means long ago. |
+| 45 | POP | Fizzy drink, or burst | Pop is a soft drink, a music style, or a burst. |
+| 46 | TAT | Rubbish ornaments | Tat is tasteless junk. |
+| 47 | ETA | Greek H | Eta is a Greek letter; ETA is also estimated time of arrival. |
+| 49 | RAW | Uncooked | Raw means not cooked. |

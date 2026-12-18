@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-07-easy",
+  "title": "Easy · Sunday 7 November 2027",
+  "date": "2027-11-07",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AIR#",
+    "PURER",
+    "ERASE",
+    "RATED",
+    "#LET#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AURAL",
+      "clue": "Of hearing",
+      "explanation": "Aural relates to the ear."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IRATE",
+      "clue": "Very angry",
+      "explanation": "Irate means furious."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RESET",
+      "clue": "Restart a device",
+      "explanation": "To reset is to set again, often to the starting state."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PURER",
+      "clue": "Cleaner",
+      "explanation": "Purer means more pure."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ERASE",
+      "clue": "Rub out",
+      "explanation": "To erase is to remove completely."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "RATED",
+      "clue": "Graded",
+      "explanation": "Rated means judged on a scale."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    }
+  ]
+}

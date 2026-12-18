@@ -6,238 +6,224 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "AIMS#UPS#",
-    "GOAT#SEAT",
-    "ONLY#ERGO",
-    "##FLU#PAP",
-    "#COERCES#",
-    "OAR#NET##",
-    "AMMO#LUTE",
-    "FEEL#LAIN",
-    "#ODD#SLED"
+    "ACT###SHE",
+    "DRAWN#KEG",
+    "DETAILING",
+    "SETTLE###",
+    "#DYE#AGO#",
+    "###RIDERS",
+    "CRESCENDO",
+    "OAK#ERRED",
+    "ONE###ERA"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "AIMS",
+      "answer": "ACT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "AGO",
+      "answer": "ADDS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ION",
+      "answer": "CREED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "MALFORMED",
+      "answer": "TATTY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "SHE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "STYLE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 5,
-      "direction": "ACROSS",
-      "answer": "UPS",
+      "answer": "SKI",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "USE",
+      "answer": "HEN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "PERPETUAL",
+      "answer": "EGG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
-      "direction": "DOWN",
-      "answer": "SAGAS",
+      "direction": "ACROSS",
+      "answer": "DRAWN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
-      "direction": "ACROSS",
-      "answer": "GOAT",
+      "direction": "DOWN",
+      "answer": "WATERS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "ACROSS",
-      "answer": "SEAT",
+      "direction": "DOWN",
+      "answer": "NIL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
-      "direction": "DOWN",
-      "answer": "TOP",
+      "direction": "ACROSS",
+      "answer": "KEG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "ONLY",
+      "answer": "DETAILING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
-      "direction": "ACROSS",
-      "answer": "ERGO",
+      "direction": "DOWN",
+      "answer": "LEADER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "FLU",
+      "answer": "SETTLE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
-      "direction": "DOWN",
-      "answer": "URN",
+      "direction": "ACROSS",
+      "answer": "DYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "ACROSS",
-      "answer": "PAP",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 16,
-      "direction": "ACROSS",
-      "answer": "COERCES",
+      "answer": "AGO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "DOWN",
-      "answer": "CAMEO",
+      "answer": "GENRE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "CELLS",
+      "answer": "ORDER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "OAR",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 18,
-      "direction": "DOWN",
-      "answer": "OAF",
+      "answer": "RIDERS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
-      "direction": "ACROSS",
-      "answer": "NET",
+      "direction": "DOWN",
+      "answer": "ICE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
+      "direction": "DOWN",
+      "answer": "SODA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 21,
       "direction": "ACROSS",
-      "answer": "AMMO",
+      "answer": "CRESCENDO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "OLD",
+      "answer": "COO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
-      "direction": "ACROSS",
-      "answer": "LUTE",
+      "direction": "DOWN",
+      "answer": "RAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "DOWN",
-      "answer": "TIE",
+      "answer": "EKE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
-      "direction": "DOWN",
-      "answer": "END",
+      "direction": "ACROSS",
+      "answer": "OAK",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "FEEL",
+      "answer": "ERRED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "LAIN",
+      "answer": "ONE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 27,
       "direction": "ACROSS",
-      "answer": "ODD",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 28,
-      "direction": "ACROSS",
-      "answer": "SLED",
+      "answer": "ERA",
       "clue": "",
       "explanation": ""
     }

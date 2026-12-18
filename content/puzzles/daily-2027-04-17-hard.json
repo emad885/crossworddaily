@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-17-hard",
+  "title": "Hard · Saturday 17 April 2027",
+  "date": "2027-04-17",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ADD#GROW##ASP",
+    "PEA#OASIS#NIL",
+    "PANTOMIME#GNU",
+    "EDGE#REPTILES",
+    "ALLEGORY#NEW#",
+    "RYE#ADS##CRY#",
+    "###UPS#HUH###",
+    "#HAS##BUS#RED",
+    "#ONE#RENEGADE",
+    "SMARTEST#EVIL",
+    "PAL#ORIENTATE",
+    "AGO#PADRE#GOT",
+    "MEG##NEST#ERE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "APPEAR",
+      "clue": "Show up",
+      "explanation": "To appear is to come into view."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DEADLY",
+      "clue": "Lethal",
+      "explanation": "Deadly means fatal."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "DANGLE",
+      "clue": "Hang",
+      "explanation": "To dangle is to swing loosely."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "GROW",
+      "clue": "Get bigger",
+      "explanation": "To grow is to increase in size."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "GOO",
+      "clue": "Sticky stuff",
+      "explanation": "Goo is a sticky substance."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RAMRODS",
+      "clue": "Musket rods",
+      "explanation": "Ramrods pack charges."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "OSIERS",
+      "clue": "Basket willows",
+      "explanation": "Osiers are willows used in basketry."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "WIMPY",
+      "clue": "Feeble",
+      "explanation": "Wimpy means weak."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ASP",
+      "clue": "Cleopatra's undoing",
+      "explanation": "An asp is a venomous snake; legend says one killed Cleopatra."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ANGLER",
+      "clue": "Fisher",
+      "explanation": "An angler fishes with a rod."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SINEWY",
+      "clue": "Wiry",
+      "explanation": "Sinewy means muscular."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "PLUS",
+      "clue": "Advantage",
+      "explanation": "A plus is a benefit."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "OASIS",
+      "clue": "Desert haven",
+      "explanation": "An oasis is a fertile spot in a desert."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "NIL",
+      "clue": "Zero, in a football score",
+      "explanation": "Nil means nothing."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "PANTOMIME",
+      "clue": "Christmas show",
+      "explanation": "A pantomime is a festive play."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "GNU",
+      "clue": "Wildebeest",
+      "explanation": "A gnu is an African antelope."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "EDGE",
+      "clue": "Rim or border",
+      "explanation": "An edge is the outside limit of something."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "REPTILES",
+      "clue": "Cold-blooded animals",
+      "explanation": "Reptiles include snakes."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "INCH",
+      "clue": "Creep forward",
+      "explanation": "To inch is to move slowly; an inch is about 2.5 cm."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ALLEGORY",
+      "clue": "Parable",
+      "explanation": "An allegory has a hidden meaning."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "NEW",
+      "clue": "Fresh",
+      "explanation": "New means recently made."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "CRY",
+      "clue": "Shed tears",
+      "explanation": "To cry is to weep."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "UPS",
+      "clue": "Highs",
+      "explanation": "Ups and downs are good times and bad times."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "USER",
+      "clue": "Consumer",
+      "explanation": "A user uses something."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "HUH",
+      "clue": "\"Pardon?\"",
+      "explanation": "Huh expresses confusion or surprise."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "HUNTERS",
+      "clue": "Stalkers",
+      "explanation": "Hunters pursue prey."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "HAS",
+      "clue": "Owns",
+      "explanation": "Has is a form of have."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "HOMAGE",
+      "clue": "Tribute",
+      "explanation": "Homage is respect."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "ANALOG",
+      "clue": "Not digital, in the US",
+      "explanation": "Analog (analogue) uses continuous signals, like a dial watch."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "BUS",
+      "clue": "Double-decker, for one",
+      "explanation": "A bus is a large road vehicle for passengers."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "BESIDE",
+      "clue": "Next to",
+      "explanation": "Beside means alongside."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "RAVAGE",
+      "clue": "Devastate",
+      "explanation": "To ravage is to cause great damage."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "EDITOR",
+      "clue": "Newspaper boss",
+      "explanation": "An editor oversees content."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "DELETE",
+      "clue": "Remove, as a file",
+      "explanation": "To delete is to remove."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "RENEGADE",
+      "clue": "Rebel or deserter",
+      "explanation": "A renegade betrays or abandons a cause."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "RERAN",
+      "clue": "Repeated",
+      "explanation": "Reran means showed again."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "GET",
+      "clue": "Obtain",
+      "explanation": "To get is to receive or acquire."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "SMARTEST",
+      "clue": "Cleverest",
+      "explanation": "Smartest means brightest."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "SPAM",
+      "clue": "Junk mail",
+      "explanation": "Spam is unwanted email."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "TOP",
+      "clue": "Best",
+      "explanation": "At the top means the best."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "EVIL",
+      "clue": "Wickedness",
+      "explanation": "Evil is profound wrongness."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "PAL",
+      "clue": "Mate",
+      "explanation": "A pal is a friend."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ORIENTATE",
+      "clue": "Get one's bearings",
+      "explanation": "To orientate is to find your position."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "PADRE",
+      "clue": "Army chaplain",
+      "explanation": "A padre is a priest."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "GOT",
+      "clue": "Received",
+      "explanation": "Got is the past tense of get."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "MEG",
+      "clue": "Through the legs, in football slang",
+      "explanation": "A meg (nutmeg) is kicking the ball between an opponent's legs."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "NEST",
+      "clue": "Bird's home",
+      "explanation": "Birds build nests to lay eggs in."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-08-05-medium",
+  "title": "Medium · Thursday 5 August 2027",
+  "date": "2027-08-05",
+  "difficulty": "MEDIUM",
+  "author": "Crossword Daily",
+  "grid": [
+    "#AIR##THE",
+    "TUNAS#RUG",
+    "ENTWINING",
+    "ATE#NECK#",
+    "##ROUTE##",
+    "#PEPS#PRO",
+    "HOSTESSED",
+    "ART#SPEED",
+    "YES##ASK#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AUNT",
+      "clue": "Parent's sister",
+      "explanation": "Your aunt is your mother's or father's sister."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INTERESTS",
+      "clue": "Hobbies",
+      "explanation": "Interests are things you enjoy; interest is also money earned on savings."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "RAW",
+      "clue": "Uncooked",
+      "explanation": "Raw means not cooked."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "THE",
+      "clue": "Most common English word",
+      "explanation": "The is the most frequently used word in English."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TRICEPSES",
+      "clue": "Arm muscles",
+      "explanation": "Tricepses are upper-arm muscles."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HUNK",
+      "clue": "Chunk",
+      "explanation": "A hunk is a large piece."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EGG",
+      "clue": "Omelette ingredient",
+      "explanation": "Eggs are beaten to make an omelette."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "TUNAS",
+      "clue": "Big fish",
+      "explanation": "Tunas are ocean fish."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SINUSES",
+      "clue": "Nasal cavities",
+      "explanation": "Sinuses are air spaces."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "RUG",
+      "clue": "Mat",
+      "explanation": "A rug covers a floor."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "ENTWINING",
+      "clue": "Interlacing",
+      "explanation": "Entwining means twisting together."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "NECK",
+      "clue": "Scruff",
+      "explanation": "The neck joins head and body."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ROUTE",
+      "clue": "Way to go",
+      "explanation": "A route is a path."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "OPT",
+      "clue": "Choose",
+      "explanation": "To opt is to make a choice."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "PEPS",
+      "clue": "Perks (up)",
+      "explanation": "To pep up is to liven."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "PORE",
+      "clue": "Study (over)",
+      "explanation": "To pore over is to read closely."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "PRO",
+      "clue": "Expert",
+      "explanation": "A pro is a professional; pro also means in favour of."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "REEK",
+      "clue": "Stink",
+      "explanation": "To reek is to smell bad."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "HOSTESSED",
+      "clue": "Entertained",
+      "explanation": "Hostessed means acted as host."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "HAY",
+      "clue": "Dried grass for horses",
+      "explanation": "Hay is cut and dried grass used as animal feed."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Health resort",
+      "explanation": "A spa offers treatments and relaxation."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "SPEED",
+      "clue": "Velocity",
+      "explanation": "Speed is how fast."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-29-hard",
+  "title": "Hard · Thursday 29 April 2027",
+  "date": "2027-04-29",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "#EDGER#ERRATA",
+    "SLEEVE#LEADER",
+    "TOOTED#SUNDAE",
+    "END###DESK###",
+    "AGO#ATE#ELMS#",
+    "MAR#DATA#EATS",
+    "ETA#OMEGA#COT",
+    "DENY#SCAN#HIE",
+    "#STEP#TRY#ICE",
+    "###LETS###NAP",
+    "FEELER#UPHILL",
+    "ORMOLU#MEASLY",
+    "BROWSE#PASTY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "EDGER",
+      "clue": "Lawn trimmer",
+      "explanation": "An edger trims lawn borders."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ELONGATES",
+      "clue": "Lengthens",
+      "explanation": "To elongate is to stretch."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "DEODORANT",
+      "clue": "Underarm spray",
+      "explanation": "Deodorant masks smells."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "GET",
+      "clue": "Obtain",
+      "explanation": "To get is to receive or acquire."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "EVE",
+      "clue": "Night before a holiday",
+      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "ERRATA",
+      "clue": "List of corrections",
+      "explanation": "Errata is a list of errors in a printed book."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "REUSE",
+      "clue": "Recycle",
+      "explanation": "To reuse is to use again."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "RANKLE",
+      "clue": "Fester",
+      "explanation": "To rankle is to cause resentment."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "SLEEVE",
+      "clue": "Record cover",
+      "explanation": "A sleeve covers an arm, or holds a record."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "STEAMED",
+      "clue": "Cooked over water",
+      "explanation": "Steamed means cooked by steam."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "LEADER",
+      "clue": "Head",
+      "explanation": "A leader guides others."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TOOTED",
+      "clue": "Honked",
+      "explanation": "Tooted means sounded a horn."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "SUNDAE",
+      "clue": "Ice cream treat",
+      "explanation": "A sundae has toppings."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "DESK",
+      "clue": "Writing table",
+      "explanation": "A desk is for work."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "DETECTS",
+      "clue": "Discovers",
+      "explanation": "To detect is to notice or find."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "ADO",
+      "clue": "Fuss, as in \"Much ___ About Nothing\"",
+      "explanation": "Ado means fuss or bother; Shakespeare used it in a comedy title."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TAMS",
+      "clue": "Scottish caps",
+      "explanation": "Tams are tam-o'-shanters."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "ELMS",
+      "clue": "Shade trees",
+      "explanation": "Elms are tall trees."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "MACHINIST",
+      "clue": "Lathe operator",
+      "explanation": "A machinist works machines."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "STOICALLY",
+      "clue": "Uncomplainingly",
+      "explanation": "Stoically means patiently."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "MAR",
+      "clue": "Spoil",
+      "explanation": "To mar is to damage."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "DATA",
+      "clue": "Figures to analyse",
+      "explanation": "Data are facts and statistics."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "AGAR",
+      "clue": "Lab jelly",
+      "explanation": "Agar is a gel used to grow bacteria."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "EATS",
+      "clue": "Grub",
+      "explanation": "Eats is slang for food."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "STEEPLY",
+      "clue": "At a sharp incline",
+      "explanation": "Steeply means rising or falling sharply."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "OMEGA",
+      "clue": "The end",
+      "explanation": "Omega is the last Greek letter."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "COT",
+      "clue": "Baby's bed, in Britain",
+      "explanation": "A cot is a baby's bed."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "DENY",
+      "clue": "Refuse to admit",
+      "explanation": "To deny is to declare untrue."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "YELLOW",
+      "clue": "Cowardly, colour-wise",
+      "explanation": "Yellow is a colour; also slang for cowardly."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "SCAN",
+      "clue": "Look over quickly",
+      "explanation": "To scan is to glance through, or to make a digital image."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "HIE",
+      "clue": "Hasten",
+      "explanation": "To hie is to hurry."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "STEP",
+      "clue": "Stair",
+      "explanation": "A step is a single stair, or a pace."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "PEELS",
+      "clue": "Skins",
+      "explanation": "Peels are fruit skins."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "LETS",
+      "clue": "Permits",
+      "explanation": "To let is to allow; also to rent out."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "TRUE",
+      "clue": "Correct",
+      "explanation": "True means in line with the facts."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "NAP",
+      "clue": "Forty winks",
+      "explanation": "A nap is a short sleep."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "FEELER",
+      "clue": "Antenna",
+      "explanation": "A feeler is an insect's antenna; also a tentative approach."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "FOB",
+      "clue": "Key ring tag",
+      "explanation": "A fob is a chain or tag."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "EMO",
+      "clue": "Angsty music genre",
+      "explanation": "Emo is an emotional style of rock."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "UPHILL",
+      "clue": "Arduous",
+      "explanation": "Uphill means difficult."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "UMP",
+      "clue": "Referee, informally",
+      "explanation": "Ump is short for umpire."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "HAS",
+      "clue": "Owns",
+      "explanation": "Has is a form of have."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ORMOLU",
+      "clue": "Gilded bronze",
+      "explanation": "Ormolu is gold-coloured metal."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "MEASLY",
+      "clue": "Paltry",
+      "explanation": "Measly means very small."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "BROWSE",
+      "clue": "Window-shop",
+      "explanation": "To browse is to look casually."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "PASTY",
+      "clue": "Pale, or a pie",
+      "explanation": "Pasty means pale; a pasty is a pie."
+    }
+  ]
+}

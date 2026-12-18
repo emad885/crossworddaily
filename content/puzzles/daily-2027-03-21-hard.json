@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-03-21-hard",
+  "title": "Hard · Sunday 21 March 2027",
+  "date": "2027-03-21",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "ALL#ALTAR#BAT",
+    "COASTLINE#EGO",
+    "EGGPLANTS#GIN",
+    "###YAM##USING",
+    "AMP#SAMPLING#",
+    "PEEP##OATEN##",
+    "THRU#ANY#VIED",
+    "##IMAGE##ENVY",
+    "#EMPLOYEE#GEE",
+    "CREST##LAW###",
+    "ART#ENVISAGED",
+    "ROE#REITERATE",
+    "ERR#STEEL#PAN"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LOG",
+      "clue": "Captain's record",
+      "explanation": "A log is a record; also a piece of a tree."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LAG",
+      "clue": "Fall behind",
+      "explanation": "To lag is to fall behind; jet lag is tiredness after a flight."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ALTAR",
+      "clue": "Church table",
+      "explanation": "An altar is a table used in religious ceremonies."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ATLAS",
+      "clue": "Book of maps",
+      "explanation": "An atlas is a collection of maps."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LLAMA",
+      "clue": "Woolly South American animal",
+      "explanation": "A llama is a woolly animal from the Andes, related to the camel."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TIN",
+      "clue": "Can",
+      "explanation": "Tin is a metal and a food container."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ANT",
+      "clue": "Picnic pest",
+      "explanation": "Ants are small insects that often find picnics."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "RESULT",
+      "clue": "Outcome",
+      "explanation": "A result is a consequence."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "BAT",
+      "clue": "Cricket club",
+      "explanation": "A bat hits the ball; it's also a flying mammal."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "BEGINNING",
+      "clue": "Start",
+      "explanation": "A beginning is an outset."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "AGING",
+      "clue": "Maturing, as cheese, in the US",
+      "explanation": "Aging (ageing) means growing older."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "TONG",
+      "clue": "Chinese secret society",
+      "explanation": "A tong is an association."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "COASTLINE",
+      "clue": "Shore",
+      "explanation": "A coastline is the edge of land."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secret information."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Sense of self-importance",
+      "explanation": "Your ego is your opinion of yourself."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "EGGPLANTS",
+      "clue": "Aubergines",
+      "explanation": "Eggplants are purple vegetables."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "GIN",
+      "clue": "Juniper spirit",
+      "explanation": "Gin is a spirit flavoured with juniper berries."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "YAM",
+      "clue": "Sweet potato-like tuber",
+      "explanation": "A yam is a starchy root vegetable."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "USING",
+      "clue": "Employing",
+      "explanation": "Using means making use of."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "SIEVE",
+      "clue": "Strainer",
+      "explanation": "A sieve separates solids."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "AMP",
+      "clue": "Electric current unit",
+      "explanation": "The amp (ampere) measures current."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "MEH",
+      "clue": "Unenthusiastic grunt",
+      "explanation": "Meh expresses indifference."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "PERIMETER",
+      "clue": "Boundary",
+      "explanation": "A perimeter is an outer edge."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "SAMPLING",
+      "clue": "Tasting",
+      "explanation": "Sampling means trying."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "MONEY",
+      "clue": "Cash",
+      "explanation": "Money is what you use to buy things."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "PAY",
+      "clue": "Wages",
+      "explanation": "Pay is earnings."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "PEEP",
+      "clue": "Quick look",
+      "explanation": "A peep is a glance; also a chirp."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "PUMPS",
+      "clue": "Plimsolls",
+      "explanation": "Pumps are shoes, or machines."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "OATEN",
+      "clue": "Made of oats",
+      "explanation": "Oaten means of oats."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "THRU",
+      "clue": "Through, informally",
+      "explanation": "Thru is a shortened spelling."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "ANY",
+      "clue": "Whichever",
+      "explanation": "Any means one or some, no matter which."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "VIED",
+      "clue": "Competed",
+      "explanation": "Vied means contended."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "EVE",
+      "clue": "Night before a holiday",
+      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "DYE",
+      "clue": "Colour for fabric or hair",
+      "explanation": "Dye is a substance used to change the colour of something."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "IMAGE",
+      "clue": "Picture",
+      "explanation": "An image is a picture or likeness."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "ALTERS",
+      "clue": "Changes",
+      "explanation": "To alter is to modify."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "ENVY",
+      "clue": "Jealousy",
+      "explanation": "Envy is wanting what someone else has."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "EMPLOYEE",
+      "clue": "Worker",
+      "explanation": "An employee is staff."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "ERROR",
+      "clue": "Mistake",
+      "explanation": "An error is something done wrongly."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ELITE",
+      "clue": "The very best group",
+      "explanation": "The elite are the most skilled or powerful members of a group."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "EASEL",
+      "clue": "Painter's stand",
+      "explanation": "An easel holds a canvas while an artist paints."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "CREST",
+      "clue": "Summit",
+      "explanation": "A crest is a peak, or a coat of arms."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "CARE",
+      "clue": "Mind",
+      "explanation": "Care is attention or concern."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "LAW",
+      "clue": "Rule of the land",
+      "explanation": "A law is a rule made by a government."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "WAR",
+      "clue": "Conflict",
+      "explanation": "War is armed fighting."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ENVISAGED",
+      "clue": "Pictured",
+      "explanation": "Envisaged means imagined."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "NET",
+      "clue": "Goal's back, or after-tax pay",
+      "explanation": "A goal has a net behind it; net pay is what's left after deductions."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "VIE",
+      "clue": "Compete",
+      "explanation": "To vie is to contend."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "GAP",
+      "clue": "Space between two things",
+      "explanation": "A gap is an opening or break."
+    },
+    {
+      "number": 49,
+      "direction": "DOWN",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "REITERATE",
+      "clue": "Say again",
+      "explanation": "To reiterate is to repeat."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "ERR",
+      "clue": "Make a mistake",
+      "explanation": "\"To err is human\": to err means to be wrong."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "STEEL",
+      "clue": "Strong metal",
+      "explanation": "Steel is iron alloy."
+    },
+    {
+      "number": 55,
+      "direction": "ACROSS",
+      "answer": "PAN",
+      "clue": "Frying ___",
+      "explanation": "A pan is a cooking vessel."
+    }
+  ]
+}

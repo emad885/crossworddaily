@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-06-19-easy",
+  "title": "Easy · Saturday 19 June 2027",
+  "date": "2027-06-19",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "ASK##",
+    "ROOST",
+    "ELATE",
+    "SOLAR",
+    "##ARM"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ASK",
+      "clue": "Enquire",
+      "explanation": "To ask is to put a question."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARES",
+      "clue": "Greek god of war",
+      "explanation": "Ares was the Greek god of war (Roman Mars)."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "SOLO",
+      "clue": "Done alone",
+      "explanation": "A solo is a performance by one person."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "KOALA",
+      "clue": "Eucalyptus eater",
+      "explanation": "A koala is an Australian marsupial."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ROOST",
+      "clue": "Perch",
+      "explanation": "A roost is where birds rest."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "STAR",
+      "clue": "Celebrity",
+      "explanation": "A star is a famous person or a sun."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TERM",
+      "clue": "School period",
+      "explanation": "A term is part of the school year."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ELATE",
+      "clue": "Delight",
+      "explanation": "To elate is to make very happy."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SOLAR",
+      "clue": "Sun-powered",
+      "explanation": "Solar relates to the sun."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "ARM",
+      "clue": "Limb with an elbow",
+      "explanation": "Your arm joins your shoulder to your hand."
+    }
+  ]
+}

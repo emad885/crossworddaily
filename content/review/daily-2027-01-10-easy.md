@@ -4,10 +4,10 @@
 
 ```
 █ G U N █
-B E L O W
-U N T I E
-T E R S E
-█ S A Y █
+P E N A L
+A R T S Y
+S M I T E
+█ S L Y █
 ```
 
 ## Across
@@ -15,17 +15,17 @@ T E R S E
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
 | 1 | GUN | Starter's pistol, for one | A starting gun signals the beginning of a race. |
-| 4 | BELOW | Underneath | Below means lower than or under. |
-| 6 | UNTIE | Undo, as a knot | To untie is to loosen a knot or bow. |
-| 7 | TERSE | Brief and curt | Terse means short and to the point. |
-| 8 | SAY | Speak | To say is to speak words. |
+| 4 | PENAL | Of punishment | Penal relates to punishment, as in penal code. |
+| 6 | ARTSY | Arty, in the US | Artsy means interested in the arts. |
+| 7 | SMITE | Strike hard | To smite is to hit hard. |
+| 8 | SLY | Cunning | Sly means clever in a sneaky way, like a fox. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | GENES | Units of heredity | Genes are passed from parents to children and shape how we look. |
-| 2 | ULTRA | Extreme | Ultra means extremely; an ultra is also an extreme supporter. |
-| 3 | NOISY | Loud | Noisy means making a lot of noise. |
-| 4 | BUT | However | But joins two contrasting ideas. |
-| 5 | WEE | Tiny, in Scotland | Wee means very small, especially in Scotland. |
+| 1 | GERMS | Bugs | Germs cause illness. |
+| 2 | UNTIL | Till | Until means up to. |
+| 3 | NASTY | Mean | Nasty means unpleasant. |
+| 4 | PAS | Ballet step | A pas is a step in ballet, as in pas de deux. |
+| 5 | LYE | Soap chemical | Lye is caustic soda. |

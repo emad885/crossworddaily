@@ -6,15 +6,15 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "##BED#ERA",
-    "AWARE#VET",
-    "NARRATIVE",
-    "DIN#RED##",
-    "#TAB#NET#",
-    "##COW#NEW",
-    "POLYESTER",
-    "EVE#BALMY",
-    "WAS#SPY##"
+    "##BED#ONE",
+    "INANE#RUG",
+    "MANDATING",
+    "PIT#LEG##",
+    "#LED#NIL#",
+    "##ROW#NET",
+    "WHITEWASH",
+    "EON#ARTSY",
+    "BEG#RYE##"
   ],
   "clues": [
     {
@@ -27,84 +27,84 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "BARNACLES",
+      "answer": "BANTERING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "ERR",
+      "answer": "END",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "DEAR",
+      "answer": "DEAL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "ERA",
+      "answer": "ONE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "EVIDENTLY",
+      "answer": "ORIGINATE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "REV",
+      "answer": "NUN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "ATE",
+      "answer": "EGG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "ACROSS",
-      "answer": "AWARE",
+      "answer": "INANE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "AND",
+      "answer": "IMP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "DOWN",
-      "answer": "WAIT",
+      "answer": "NAIL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
       "direction": "ACROSS",
-      "answer": "VET",
+      "answer": "RUG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "NARRATIVE",
+      "answer": "MANDATING",
       "clue": "",
       "explanation": ""
     },
@@ -118,126 +118,126 @@
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "DIN",
+      "answer": "PIT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
       "direction": "ACROSS",
-      "answer": "RED",
+      "answer": "LEG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "TAB",
+      "answer": "LED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "BOY",
+      "answer": "DOT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
       "direction": "ACROSS",
-      "answer": "NET",
+      "answer": "NIL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "TEEM",
+      "answer": "LESS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "COW",
+      "answer": "ROW",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "WEBS",
+      "answer": "WEAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "NEW",
+      "answer": "NET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
       "direction": "DOWN",
-      "answer": "WRY",
+      "answer": "THY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "POLYESTER",
+      "answer": "WHITEWASH",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "DOWN",
-      "answer": "PEW",
+      "answer": "WEB",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "DOWN",
-      "answer": "OVA",
+      "answer": "HOE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "DOWN",
-      "answer": "SAP",
+      "answer": "WRY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 25,
       "direction": "ACROSS",
-      "answer": "EVE",
+      "answer": "EON",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 26,
       "direction": "ACROSS",
-      "answer": "BALMY",
+      "answer": "ARTSY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 27,
       "direction": "ACROSS",
-      "answer": "WAS",
+      "answer": "BEG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 28,
       "direction": "ACROSS",
-      "answer": "SPY",
+      "answer": "RYE",
       "clue": "",
       "explanation": ""
     }

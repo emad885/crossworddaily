@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-23-easy",
+  "title": "Easy · Friday 23 April 2027",
+  "date": "2027-04-23",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ATE#",
+    "AURAS",
+    "STORK",
+    "HOLLY",
+    "#SLY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had a meal",
+      "explanation": "Ate is the past tense of eat."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AUTOS",
+      "clue": "Cars",
+      "explanation": "Autos is short for automobiles."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "TROLL",
+      "clue": "Bridge-dwelling monster",
+      "explanation": "A troll lives under a bridge in tales."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EARLY",
+      "clue": "Before the expected time",
+      "explanation": "Early means ahead of time."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "AURAS",
+      "clue": "Glows around people",
+      "explanation": "Auras are distinctive atmospheres."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ASH",
+      "clue": "Grey remains of a fire",
+      "explanation": "Ash is the powder left after something burns."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "SKY",
+      "clue": "Blue overhead",
+      "explanation": "The sky is above us."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "STORK",
+      "clue": "Long-legged bird",
+      "explanation": "A stork is a large wading bird."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "HOLLY",
+      "clue": "Prickly Christmas plant",
+      "explanation": "Holly has red berries."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SLY",
+      "clue": "Cunning",
+      "explanation": "Sly means clever in a sneaky way, like a fox."
+    }
+  ]
+}

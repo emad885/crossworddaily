@@ -6,15 +6,15 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "ASK##TRAY",
-    "GLASSWARE",
-    "EARPHONES",
-    "#MARE####",
-    "#STYLISH#",
-    "####LOPE#",
-    "COMPETENT",
-    "AVOIDANCE",
-    "MADE##DEN"
+    "ASK##SMOG",
+    "FAN##TORE",
+    "AGO#CAMEL",
+    "REWRITE##",
+    "#SLATING#",
+    "##ERECTED",
+    "ENDED#ONE",
+    "LOGS##URN",
+    "FRET##SET"
   ],
   "clues": [
     {
@@ -27,189 +27,189 @@
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "AGE",
+      "answer": "AFAR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "SLAMS",
+      "answer": "SAGES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "KARAT",
+      "answer": "KNOWLEDGE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "TRAY",
+      "answer": "SMOG",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "TWO",
+      "answer": "STATIC",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "RAN",
+      "answer": "MOMENTOUS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "ARE",
+      "answer": "ORE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "YES",
+      "answer": "GEL",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
       "direction": "ACROSS",
-      "answer": "GLASSWARE",
+      "answer": "FAN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 9,
-      "direction": "DOWN",
-      "answer": "SPRY",
+      "direction": "ACROSS",
+      "answer": "TORE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
-      "direction": "DOWN",
-      "answer": "SHELLED",
+      "direction": "ACROSS",
+      "answer": "AGO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
       "direction": "ACROSS",
-      "answer": "EARPHONES",
+      "answer": "CAMEL",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "CITED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "MARE",
+      "answer": "REWRITE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
-      "direction": "ACROSS",
-      "answer": "STYLISH",
+      "direction": "DOWN",
+      "answer": "RAREST",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
-      "direction": "DOWN",
-      "answer": "IOTA",
+      "direction": "ACROSS",
+      "answer": "SLATING",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
       "direction": "DOWN",
-      "answer": "SPEND",
+      "answer": "GENRE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
-      "direction": "DOWN",
-      "answer": "HENCE",
+      "direction": "ACROSS",
+      "answer": "ERECTED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
-      "direction": "ACROSS",
-      "answer": "LOPE",
+      "direction": "DOWN",
+      "answer": "DENT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "COMPETENT",
+      "answer": "ENDED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "DOWN",
-      "answer": "CAM",
+      "answer": "ELF",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "OVA",
+      "answer": "NOR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
-      "direction": "DOWN",
-      "answer": "MOD",
+      "direction": "ACROSS",
+      "answer": "ONE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "DOWN",
-      "answer": "PIE",
+      "direction": "ACROSS",
+      "answer": "LOGS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
-      "direction": "DOWN",
-      "answer": "TEN",
+      "direction": "ACROSS",
+      "answer": "URN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
       "direction": "ACROSS",
-      "answer": "AVOIDANCE",
+      "answer": "FRET",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
       "direction": "ACROSS",
-      "answer": "MADE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 25,
-      "direction": "ACROSS",
-      "answer": "DEN",
+      "answer": "SET",
       "clue": "",
       "explanation": ""
     }

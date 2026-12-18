@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-04-10-easy",
+  "title": "Easy · Saturday 10 April 2027",
+  "date": "2027-04-10",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ALL#",
+    "PLAIN",
+    "LINGO",
+    "YACHT",
+    "#SET#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ALL",
+      "clue": "Everything",
+      "explanation": "All means the whole amount."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALIAS",
+      "clue": "False name",
+      "explanation": "An alias is a name someone uses instead of their own."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "LANCE",
+      "clue": "Knight's long spear",
+      "explanation": "A lance is a long spear used by knights on horseback."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "LIGHT",
+      "clue": "Not heavy",
+      "explanation": "Light means not heavy; it also means brightness."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "PLAIN",
+      "clue": "Simple",
+      "explanation": "Plain means simple, with no decoration."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PLY",
+      "clue": "Layer of tissue or wood",
+      "explanation": "Ply is a layer; three-ply tissue has three layers."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "NOT",
+      "clue": "Word of refusal",
+      "explanation": "Not makes a statement negative."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "LINGO",
+      "clue": "Jargon",
+      "explanation": "Lingo is informal for a language or special vocabulary."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "YACHT",
+      "clue": "Sailing boat for pleasure",
+      "explanation": "A yacht is a boat used for racing or leisure."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    }
+  ]
+}

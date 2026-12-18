@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-25-hard",
+  "title": "Hard · Thursday 25 November 2027",
+  "date": "2027-11-25",
+  "difficulty": "HARD",
+  "author": "Crossword Daily",
+  "grid": [
+    "AROMA###GENES",
+    "RAPID##ALLURE",
+    "ENTRAP#COMBAT",
+    "###AGENTS####",
+    "SPICINESS#QUA",
+    "PROLONG#YOURS",
+    "RITE#YAP#BOGS",
+    "AMASS#TRUSTEE",
+    "YES#CREEPIEST",
+    "####YESSED###",
+    "CARATS#SNIVEL",
+    "ALIGHT##DAILY",
+    "TEPEE###SNAKE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AROMA",
+      "clue": "Pleasant smell",
+      "explanation": "An aroma is a pleasant smell, like fresh coffee."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "RAN",
+      "clue": "Sprinted",
+      "explanation": "Ran is the past tense of run."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "OPT",
+      "clue": "Choose",
+      "explanation": "To opt is to make a choice."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "MIRACLES",
+      "clue": "Wonders",
+      "explanation": "Miracles are marvels."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ADAGIO",
+      "clue": "Slow movement, musically",
+      "explanation": "Adagio is a musical direction meaning slowly."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "GENES",
+      "clue": "Units of heredity",
+      "explanation": "Genes are passed from parents to children and shape how we look."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "GLOSSY",
+      "clue": "Shiny, as a magazine",
+      "explanation": "Glossy means smooth and shiny."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ELM",
+      "clue": "Shade tree",
+      "explanation": "The elm is a tall tree with saw-edged leaves."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "NUB",
+      "clue": "Crux",
+      "explanation": "The nub is the core."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Historical period",
+      "explanation": "An era is a long period of history, like the Victorian era."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "RAPID",
+      "clue": "Swift",
+      "explanation": "Rapid means fast."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ALLURE",
+      "clue": "Charm",
+      "explanation": "Allure is attractiveness."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ENTRAP",
+      "clue": "Ensnare",
+      "explanation": "To entrap is to catch."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "PENNY",
+      "clue": "Small coin",
+      "explanation": "A penny is a coin."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "COMBAT",
+      "clue": "Battle",
+      "explanation": "Combat is fighting."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "AGENTS",
+      "clue": "Spies",
+      "explanation": "Agents act for others; secret agents are spies."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "NEGATES",
+      "clue": "Cancels",
+      "explanation": "To negate is to nullify."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SPICINESS",
+      "clue": "Heat",
+      "explanation": "Spiciness is pungency."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "SPRAY",
+      "clue": "Mist",
+      "explanation": "A spray is fine drops."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "PRIME",
+      "clue": "Best",
+      "explanation": "Prime means top quality."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "IOTAS",
+      "clue": "Jots",
+      "explanation": "Iotas are tiny amounts."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "QUA",
+      "clue": "In the capacity of",
+      "explanation": "Qua means as."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "QUOTE",
+      "clue": "Cite",
+      "explanation": "To quote is to repeat words."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "URGES",
+      "clue": "Impulses",
+      "explanation": "Urges are strong desires."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ASSET",
+      "clue": "Valuable resource",
+      "explanation": "An asset is something useful or valuable."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "PROLONG",
+      "clue": "Extend",
+      "explanation": "To prolong is to lengthen."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "YOURS",
+      "clue": "Belonging to you",
+      "explanation": "Yours is a possessive."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "OBSIDIAN",
+      "clue": "Volcanic glass",
+      "explanation": "Obsidian is black glassy rock."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "RITE",
+      "clue": "Ceremony",
+      "explanation": "A rite is a religious or solemn ceremony."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "YAP",
+      "clue": "Small dog's bark",
+      "explanation": "A yap is a high-pitched bark."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "PRESS",
+      "clue": "Media",
+      "explanation": "The press is journalism."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "BOGS",
+      "clue": "Gets stuck (down)",
+      "explanation": "To bog down is to be slowed; bogs are wetlands."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "AMASS",
+      "clue": "Pile up",
+      "explanation": "To amass is to gather a large quantity."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "SCYTHE",
+      "clue": "Long-handled blade",
+      "explanation": "A scythe cuts grass."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "TRUSTEE",
+      "clue": "Custodian",
+      "explanation": "A trustee manages assets."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "UPENDS",
+      "clue": "Overturns",
+      "explanation": "To upend is to turn upside down."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "CREEPIEST",
+      "clue": "Most eerie",
+      "explanation": "Creepiest means scariest."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "REST",
+      "clue": "Take a break",
+      "explanation": "To rest is to relax or stop working."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "YESSED",
+      "clue": "Agreed with obsequiously",
+      "explanation": "Yessed means said yes to."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "CARATS",
+      "clue": "Gem weights",
+      "explanation": "Carats measure diamonds."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "CAT",
+      "clue": "Purring pet",
+      "explanation": "A cat is a small furry pet."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ALE",
+      "clue": "Pub pint",
+      "explanation": "Ale is a type of beer."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "RIP",
+      "clue": "Tear",
+      "explanation": "To rip is to tear quickly."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Bronze or Iron, say",
+      "explanation": "The Bronze Age and the Iron Age are periods of prehistory."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "SNIVEL",
+      "clue": "Whimper",
+      "explanation": "To snivel is to cry pathetically."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ELK",
+      "clue": "Large deer",
+      "explanation": "The elk is a big deer."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "LYE",
+      "clue": "Strong alkali for soap",
+      "explanation": "Lye is a caustic solution used in soap making."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ALIGHT",
+      "clue": "Get off",
+      "explanation": "To alight is to dismount; also burning."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "DAILY",
+      "clue": "Newspaper",
+      "explanation": "A daily is published every day."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "TEPEE",
+      "clue": "Conical tent",
+      "explanation": "A tepee is a Native American tent."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "SNAKE",
+      "clue": "Serpent",
+      "explanation": "A snake slithers."
+    }
+  ]
+}

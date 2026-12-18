@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-05-easy",
+  "title": "Easy · Wednesday 5 May 2027",
+  "date": "2027-05-05",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#KEY#",
+    "YODEL",
+    "EAGLE",
+    "SLEPT",
+    "#ADS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "KEY",
+      "clue": "Lock opener",
+      "explanation": "A key opens a lock."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "KOALA",
+      "clue": "Eucalyptus eater",
+      "explanation": "A koala is an Australian marsupial."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "EDGED",
+      "clue": "Inched",
+      "explanation": "Edged means moved gradually."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YELPS",
+      "clue": "Puppy cries",
+      "explanation": "Yelps are short sharp cries."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "YODEL",
+      "clue": "Alpine singing",
+      "explanation": "To yodel is to sing with breaks."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LET",
+      "clue": "Allow",
+      "explanation": "To let is to permit."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "EAGLE",
+      "clue": "Bird of prey",
+      "explanation": "The eagle is a large hunting bird."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "SLEPT",
+      "clue": "Snoozed",
+      "explanation": "Slept means was asleep."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials, for short",
+      "explanation": "Ads is short for advertisements."
+    }
+  ]
+}

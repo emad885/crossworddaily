@@ -3,87 +3,87 @@
 `daily-2027-02-05-hard` · HARD · 13×13
 
 ```
-C A S E █ M A D █ E G O █
-A I M S █ O L I G A R C H
-T R O T █ M E D I T A T E
-█ F L E W █ █ █ G I V E N
-M A D R I G A L █ N E T █
-E R E █ D O P I N G █ █ █
-H E R █ E R A S E █ C H I
-█ █ █ E R E C T S █ H A T
-█ G U N █ D E S T R O Y S
-P U N T S █ █ █ S E C S █
-R A D I A T E D █ E K E D
-O V E R T I M E █ V E E R
-█ A R E █ N O W █ E D D Y
+█ E C H O █ █ █ P O M P █
+P S H A W █ U T O P I A S
+A S I D E █ N O S T R I L
+Y A M █ █ T I E S █ A R E
+E Y E █ E A T █ E G G E D
+E S S E N C E S █ R E D S
+█ █ █ A D O █ T E A █ █ █
+S H E S █ S P R A Y I N G
+H O L E D █ O A R █ M O O
+E R A █ E A S Y █ █ P R O
+A S P H A L T █ B L A M E
+R E S E L L S █ R E L A Y
+█ S E N T █ █ █ R E E L █
 ```
 
 ## Across
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | CASE | Lawsuit | A case is a container, or a matter for a court. |
-| 5 | MAD | Angry, informally | Mad means insane, or angry. |
-| 8 | EGO | Sense of self-importance | Your ego is your opinion of yourself. |
-| 11 | AIMS | Points, as a camera | To aim is to direct at a target. |
-| 12 | OLIGARCH | Member of a ruling few | An oligarch is one of a small powerful group. |
-| 15 | TROT | Jog | To trot is to move at a jog. |
-| 16 | MEDITATE | Contemplate | To meditate is to reflect calmly. |
-| 17 | FLEW | Winged it | Flew is the past of fly. |
-| 19 | GIVEN | Presented as a gift | Given is the past participle of give. |
-| 20 | MADRIGAL | Part-song | A madrigal is a song for several voices. |
-| 24 | NET | Goal's back, or after-tax pay | A goal has a net behind it; net pay is what's left after deductions. |
-| 25 | ERE | Before, poetically | Ere means before. |
-| 26 | DOPING | Drug cheating in sport | Doping is using banned performance-enhancing drugs. |
-| 28 | HER | That woman | Her is a pronoun. |
-| 29 | ERASE | Rub out | To erase is to remove. |
-| 30 | CHI | Greek letter that looks like X | Chi is the 22nd letter of the Greek alphabet. |
-| 33 | ERECTS | Puts up | To erect is to build. |
-| 34 | HAT | Bowler or beret | A hat is a covering for the head. |
-| 35 | GUN | Starting pistol at a race, say | A starting gun signals the beginning of a race. |
-| 37 | DESTROYS | Wrecks | To destroy is to ruin. |
-| 39 | PUNTS | Flat-bottomed boats | Punts are boats pushed with a pole. |
-| 41 | SECS | Moments, briefly | Secs is short for seconds. |
-| 42 | RADIATED | Gave off | Radiated means spread out from a centre. |
-| 46 | EKED | Scraped (out) | To eke out is to make last. |
-| 48 | OVERTIME | Extra hours | Overtime is work beyond normal hours. |
-| 49 | VEER | Swerve | To veer is to change direction suddenly. |
-| 50 | ARE | Exist | 'We are' means 'we exist'; ARE is a form of 'to be'. |
-| 51 | NOW | At once | Now means at this moment. |
-| 52 | EDDY | Little whirlpool | An eddy is a circular current of water. |
+| 1 | ECHO | Repeated sound in a canyon | An echo is a reflected sound. |
+| 5 | POMP | Pageantry | Pomp is ceremony. |
+| 9 | PSHAW | "Nonsense!" | Pshaw expresses contempt. |
+| 10 | UTOPIAS | Paradises | Utopias are ideal places. |
+| 13 | ASIDE | Remark to the audience | An aside is a comment not meant for everyone. |
+| 14 | NOSTRIL | Nose opening | A nostril breathes. |
+| 15 | YAM | Sweet potato-like tuber | A yam is a starchy root vegetable. |
+| 16 | TIES | Bonds | Ties are links; also neckwear. |
+| 17 | ARE | Exist | 'We are' means 'we exist'; ARE is a form of 'to be'. |
+| 18 | EYE | Organ of sight | You see with your eyes. |
+| 19 | EAT | Have a meal | To eat is to consume food. |
+| 20 | EGGED | ___ on (urged) | To egg someone on is to encourage them. |
+| 22 | ESSENCES | Extracts | Essences are concentrated flavours or core qualities. |
+| 25 | REDS | Wines like claret | Reds are red wines. |
+| 26 | ADO | Fuss, as in "Much ___ About Nothing" | Ado means fuss or bother; Shakespeare used it in a comedy title. |
+| 27 | TEA | Afternoon brew | Tea is a drink made from leaves. |
+| 29 | SHES | Female animals | She is the female pronoun. |
+| 32 | SPRAYING | Misting | Spraying means scattering drops. |
+| 37 | HOLED | Putted in | Holed means sunk, as a golf ball. |
+| 39 | OAR | Rowing blade | An oar propels a rowing boat. |
+| 40 | MOO | Low | A moo is a cow's sound. |
+| 41 | ERA | Historical period | An era is a long period of history, like the Victorian era. |
+| 42 | EASY | Not difficult | Easy means simple to do, like this puzzle! |
+| 44 | PRO | Expert | A pro is a professional. |
+| 45 | ASPHALT | Tarmac | Asphalt surfaces roads. |
+| 47 | BLAME | Fault | Blame is responsibility. |
+| 49 | RESELLS | Sells on | To resell is to sell again. |
+| 50 | RELAY | Baton race | In a relay, team members run in turn. |
+| 51 | SENT | Dispatched | Sent is the past of send. |
+| 52 | REEL | Fishing spool | A reel winds line; also a dance. |
 
 ## Down
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | CAT | Purring pet | A cat is a small furry pet. |
-| 2 | AIRFARE | Ticket price for a flight | Airfare is the cost of a plane ticket. |
-| 3 | SMOLDER | Burn without flame, in the US | To smolder is to burn slowly. |
-| 4 | ESTER | Fruity-smelling compound | An ester is a chemical compound, often with a fruity smell. |
-| 5 | MOM | Mum, in America | Mom is the American word for mum. |
-| 6 | ALE | Pub pint | Ale is a type of beer. |
-| 7 | DID | Performed | Did is the past tense of do. |
-| 8 | EATING | Dining | Eating means having food. |
-| 9 | GRAVE | Serious | Grave means solemn; also a burial place. |
-| 10 | OCTET | Group of eight | An octet is eight musicians or eight bits. |
-| 13 | GIG | Concert | A gig is a live music performance. |
-| 14 | HEN | Female chicken | A hen is a female bird, especially a chicken. |
-| 18 | WIDER | Broader | Wider means broader. |
-| 20 | MEH | Unenthusiastic grunt | Meh expresses indifference. |
-| 21 | GORED | Pierced with a horn | Gored means stabbed by a horn. |
-| 22 | APACE | Swiftly | Apace means quickly. |
-| 23 | LISTS | Rosters | Lists are written series of items. |
-| 27 | NESTS | Fits one inside another | To nest is to fit inside; nests are birds' homes. |
-| 30 | CHOCKED | Wedged, as wheels | Chocked means blocked with a wedge. |
-| 31 | HAYSEED | Bumpkin | A hayseed is an unsophisticated country person. |
-| 32 | ITS | Belonging to it | Its (no apostrophe) means belonging to it. |
-| 33 | ENTIRE | Whole | Entire means complete. |
-| 35 | GUAVA | Tropical fruit | A guava is a tropical fruit. |
-| 36 | UNDER | Below | Under means beneath. |
-| 38 | REEVE | Old local official | A reeve was a medieval official. |
-| 39 | PRO | Expert | A pro is a professional. |
-| 40 | SAT | Took a seat | SAT is the past tense of 'sit'. |
-| 43 | TIN | Can | Tin is a metal and a food container. |
-| 44 | EMO | Angsty music genre | Emo is an emotional style of rock. |
-| 45 | DEW | Morning moisture | Dew forms on grass overnight. |
-| 47 | DRY | Not wet | Dry means free from moisture. |
+| 1 | ESSAYS | Attempts, or school papers | An essay is a short piece of writing; to essay is to try. |
+| 2 | CHIMES | Rings | Chimes are bells. |
+| 3 | HAD | Owned | Had is the past of have. |
+| 4 | OWE | Be in debt | To owe is to have to pay. |
+| 5 | POSSE | Gang | A posse is a group. |
+| 6 | OPT | Choose | To opt is to make a choice. |
+| 7 | MIRAGE | Illusion | A mirage is an optical illusion. |
+| 8 | PAIRED | Matched | Paired means coupled. |
+| 9 | PAYEE | Recipient | A payee is paid. |
+| 10 | UNITE | Join forces | To unite is to come together. |
+| 11 | TOE | Foot digit | Your toes are at the end of your feet. |
+| 12 | SLEDS | Toboggans | Sleds slide on snow. |
+| 16 | TACOS | Mexican shells | Tacos are filled tortillas. |
+| 19 | END | Finish | The end of something is where it finishes. |
+| 21 | GRAY | Ashen, in the US | Gray (grey) is between black and white. |
+| 23 | EASE | Comfort | Ease is freedom from difficulty. |
+| 24 | STRAY | Wander | To stray is to roam. |
+| 28 | EAR | Hearing organ | You hear with your ears. |
+| 29 | SHEAR | Clip | To shear is to cut wool. |
+| 30 | HORSES | Ponies' big cousins | Horses are large hoofed animals. |
+| 31 | ELAPSE | Pass, as time | To elapse is to go by. |
+| 33 | POSTS | Mails | To post is to send. |
+| 34 | IMPALE | Skewer | To impale is to pierce with a sharp object. |
+| 35 | NORMAL | Standard | Normal means usual. |
+| 36 | GOOEY | Sticky and soft | Gooey means soft and sticky. |
+| 38 | DEALT | Handed out | Dealt is the past of deal. |
+| 43 | ALL | Every single one | All means the whole quantity. |
+| 46 | HEN | Female chicken | A hen is a female bird, especially a chicken. |
+| 47 | BRR | "It's freezing!" | Brr expresses feeling cold. |
+| 48 | LEE | Sheltered side | The lee is the side away from the wind. |

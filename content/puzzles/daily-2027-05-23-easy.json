@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-05-23-easy",
+  "title": "Easy · Sunday 23 May 2027",
+  "date": "2027-05-23",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "##AIR",
+    "WHINE",
+    "HOSTS",
+    "ALLOT",
+    "TEE##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AIR",
+      "clue": "What we breathe",
+      "explanation": "Air is the mixture of gases around the Earth."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AISLE",
+      "clue": "Gap between rows of seats",
+      "explanation": "An aisle is a passage between seats or shelves."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "INTO",
+      "clue": "Very keen on, informally",
+      "explanation": "If you're into something, you really like it, as in \"I'm into jazz\"."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "REST",
+      "clue": "Take a break",
+      "explanation": "To rest is to relax or stop working."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "WHINE",
+      "clue": "Moan",
+      "explanation": "To whine is to complain."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "WHAT",
+      "clue": "Pardon?",
+      "explanation": "What asks for information."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "HOLE",
+      "clue": "Gap",
+      "explanation": "A hole is an opening."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "HOSTS",
+      "clue": "Party givers",
+      "explanation": "Hosts receive guests."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ALLOT",
+      "clue": "Share out",
+      "explanation": "To allot is to give out portions."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "TEE",
+      "clue": "Golf ball holder",
+      "explanation": "A tee holds a golf ball for the first shot."
+    }
+  ]
+}

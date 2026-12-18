@@ -6,210 +6,238 @@
   "difficulty": "MEDIUM",
   "author": "Crossword Daily",
   "grid": [
-    "ACT##CHEW",
-    "BOA#ALONE",
-    "LOT#TILDE",
-    "ESTATES##",
-    "##EVENT##",
-    "##RENTERS",
-    "THIRD#RAP",
-    "AUNTS#ERA",
-    "BEGS##DEN"
+    "#ADD##OFF",
+    "ALERT#SEA",
+    "POLYESTER",
+    "THE#AIR##",
+    "#AGE#PAS#",
+    "##AYE#CHI",
+    "ATTENTION",
+    "ROE#DOZEN",
+    "MOD##YES#"
   ],
   "clues": [
     {
       "number": 1,
       "direction": "ACROSS",
-      "answer": "ACT",
+      "answer": "ADD",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 1,
       "direction": "DOWN",
-      "answer": "ABLE",
+      "answer": "ALOHA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 2,
       "direction": "DOWN",
-      "answer": "COOS",
+      "answer": "DELEGATED",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 3,
       "direction": "DOWN",
-      "answer": "TATTERING",
+      "answer": "DRY",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "ACROSS",
-      "answer": "CHEW",
+      "answer": "OFF",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 4,
       "direction": "DOWN",
-      "answer": "CLIENT",
+      "answer": "OSTRACIZE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 5,
       "direction": "DOWN",
-      "answer": "HOLSTERED",
+      "answer": "FEE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 6,
       "direction": "DOWN",
-      "answer": "END",
+      "answer": "FAR",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ALERT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 7,
       "direction": "DOWN",
-      "answer": "WEE",
+      "answer": "APT",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 8,
-      "direction": "ACROSS",
-      "answer": "BOA",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 9,
-      "direction": "ACROSS",
-      "answer": "ALONE",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 9,
       "direction": "DOWN",
-      "answer": "ATTENDS",
+      "answer": "TEA",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SEA",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 10,
       "direction": "ACROSS",
-      "answer": "LOT",
+      "answer": "POLYESTER",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 11,
-      "direction": "ACROSS",
-      "answer": "TILDE",
+      "direction": "DOWN",
+      "answer": "SIP",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 12,
       "direction": "ACROSS",
-      "answer": "ESTATES",
+      "answer": "THE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 13,
-      "direction": "DOWN",
-      "answer": "AVERTS",
+      "direction": "ACROSS",
+      "answer": "AIR",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 14,
       "direction": "ACROSS",
-      "answer": "EVENT",
+      "answer": "AGE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 15,
-      "direction": "ACROSS",
-      "answer": "RENTERS",
+      "direction": "DOWN",
+      "answer": "EYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 16,
-      "direction": "DOWN",
-      "answer": "RARE",
+      "direction": "ACROSS",
+      "answer": "PAS",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 17,
       "direction": "DOWN",
-      "answer": "SPAN",
+      "answer": "SHOES",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 18,
       "direction": "ACROSS",
-      "answer": "THIRD",
-      "clue": "",
-      "explanation": ""
-    },
-    {
-      "number": 18,
-      "direction": "DOWN",
-      "answer": "TAB",
+      "answer": "AYE",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 19,
       "direction": "DOWN",
-      "answer": "HUE",
+      "answer": "END",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 20,
       "direction": "ACROSS",
-      "answer": "RAP",
+      "answer": "CHI",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 21,
-      "direction": "ACROSS",
-      "answer": "AUNTS",
+      "direction": "DOWN",
+      "answer": "INN",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 22,
       "direction": "ACROSS",
-      "answer": "ERA",
+      "answer": "ATTENTION",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ARM",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 23,
-      "direction": "ACROSS",
-      "answer": "BEGS",
+      "direction": "DOWN",
+      "answer": "TOO",
       "clue": "",
       "explanation": ""
     },
     {
       "number": 24,
+      "direction": "DOWN",
+      "answer": "TOY",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 25,
       "direction": "ACROSS",
-      "answer": "DEN",
+      "answer": "ROE",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "DOZEN",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "MOD",
+      "clue": "",
+      "explanation": ""
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "YES",
       "clue": "",
       "explanation": ""
     }

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-11-10-easy",
+  "title": "Easy · Wednesday 10 November 2027",
+  "date": "2027-11-10",
+  "difficulty": "EASY",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ACT#",
+    "ALOUD",
+    "RABBI",
+    "ERRED",
+    "#MAD#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ALARM",
+      "clue": "Wake-up bell",
+      "explanation": "An alarm is a warning sound."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "COBRA",
+      "clue": "Hooded snake",
+      "explanation": "A cobra is venomous."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TUBED",
+      "clue": "Piped",
+      "explanation": "Tubed means put in a tube."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ALOUD",
+      "clue": "Out loud",
+      "explanation": "Aloud means so others can hear."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DID",
+      "clue": "Carried out",
+      "explanation": "Did is the past of do."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "RABBI",
+      "clue": "Jewish leader",
+      "explanation": "A rabbi teaches."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ERRED",
+      "clue": "Made a mistake",
+      "explanation": "Erred means made an error."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "MAD",
+      "clue": "Furious",
+      "explanation": "Mad means very angry, or crazy."
+    }
+  ]
+}
