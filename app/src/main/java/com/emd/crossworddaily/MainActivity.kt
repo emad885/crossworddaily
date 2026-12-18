@@ -2,6 +2,7 @@ package com.emd.crossworddaily
 
 import android.content.Intent
 import android.os.Bundle
+import android.os.SystemClock
 import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -46,8 +47,23 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         // Keep the splash screen up until settings have loaded (theme, onboarding state),
-        // so the first frame is already the right screen in the right colours.
-        installSplashScreen().setKeepOnScreenCondition { viewModel.settings.value == null }
+        // so the first frame is already the right screen in the right colours. On a fresh
+        // launch it also stays for a short minimum so the "from EmdByteForge" mark can be
+        // read, then fades out rather than cutting.
+        val splashShownAt = SystemClock.uptimeMillis()
+        val minSplashMillis = if (savedInstanceState == null) MIN_SPLASH_MILLIS else 0L
+        installSplashScreen().apply {
+            setKeepOnScreenCondition {
+                viewModel.settings.value == null || SystemClock.uptimeMillis() - splashShownAt < minSplashMillis
+            }
+            setOnExitAnimationListener { splash ->
+                splash.view.animate()
+                    .alpha(0f)
+                    .setDuration(SPLASH_FADE_MILLIS)
+                    .withEndAction { splash.remove() }
+                    .start()
+            }
+        }
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
 
@@ -123,5 +139,11 @@ class MainActivity : ComponentActivity() {
 
     private fun openPrivacyPolicy() {
         startActivity(Intent(Intent.ACTION_VIEW, BuildConfig.PRIVACY_POLICY_URL.toUri()))
+    }
+
+    private companion object {
+        /** Long enough to read the studio name on the splash; short enough not to feel slow. */
+        const val MIN_SPLASH_MILLIS = 800L
+        const val SPLASH_FADE_MILLIS = 250L
     }
 }

@@ -1,0 +1,10 @@
+<resources>
+    <!-- Android 12+: the system splash can also show a branding image near the bottom,
+         used for the "from EmdByteForge" studio mark. Older versions show the icon only. -->
+    <style name="Theme.CrosswordDaily.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="android:windowSplashScreenBrandingImage">@drawable/splash_branding</item>
+        <item name="postSplashScreenTheme">@style/Theme.CrosswordDaily</item>
+    </style>
+</resources>

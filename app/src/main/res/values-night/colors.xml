@@ -1,4 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="splash_background">#14120F</color>
+
+    <!-- Splash branding in dark mode: light ink, brighter gold. -->
+    <color name="brand_ink">#F3ECDF</color>
+    <color name="brand_accent">#E7B65A</color>
+    <color name="brand_muted">#A89D8B</color>
+    <color name="brand_rule">#4A4339</color>
 </resources>
