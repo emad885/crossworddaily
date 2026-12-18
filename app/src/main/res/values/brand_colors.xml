@@ -5,4 +5,11 @@
     <color name="brand_accent">#A8711B</color>
     <color name="brand_muted">#8A8172</color>
     <color name="brand_rule">#CFC5B3</color>
+
+    <!-- Splash logo (drawable/splash_logo*.xml): grid tiles, and the gold square where
+         CROSSWORD and DAILY cross. -->
+    <color name="logo_tile">#1E1B16</color>
+    <color name="logo_letter">#FFFDF8</color>
+    <color name="logo_cross_tile">#E2A93B</color>
+    <color name="logo_cross_letter">#1E1B16</color>
 </resources>

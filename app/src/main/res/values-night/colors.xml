@@ -7,4 +7,10 @@
     <color name="brand_accent">#E7B65A</color>
     <color name="brand_muted">#A89D8B</color>
     <color name="brand_rule">#4A4339</color>
+
+    <!-- Splash logo in dark mode: cream tiles with ink letters. -->
+    <color name="logo_tile">#F3ECDF</color>
+    <color name="logo_letter">#1E1B16</color>
+    <color name="logo_cross_tile">#E7B65A</color>
+    <color name="logo_cross_letter">#1E1B16</color>
 </resources>

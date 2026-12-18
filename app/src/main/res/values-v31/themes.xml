@@ -1,9 +1,10 @@
 <resources>
-    <!-- Android 12+: the system splash can also show a branding image near the bottom,
-         used for the "from EmdByteForge" studio mark. Older versions show the icon only. -->
+    <!-- Android 12+: the grid logo's tiles pop in one by one, and a branding image near the
+         bottom shows the "from EmdByteForge" studio mark. Older versions get the still logo. -->
     <style name="Theme.CrosswordDaily.Starting" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">@color/splash_background</item>
-        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_logo_animated</item>
+        <item name="windowSplashScreenAnimationDuration">800</item>
         <item name="android:windowSplashScreenBrandingImage">@drawable/splash_branding</item>
         <item name="postSplashScreenTheme">@style/Theme.CrosswordDaily</item>
     </style>

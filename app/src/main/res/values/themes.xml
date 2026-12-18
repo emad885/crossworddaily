@@ -1,9 +1,9 @@
 <resources>
-    <!-- Shown while the app starts (androidx.core splashscreen): icon on the app's background
-         colour, then MainActivity switches to the real theme. -->
+    <!-- Shown while the app starts (androidx.core splashscreen): the CROSSWORD / DAILY grid
+         logo on the app's background colour, then MainActivity switches to the real theme. -->
     <style name="Theme.CrosswordDaily.Starting" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">@color/splash_background</item>
-        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_logo</item>
         <item name="postSplashScreenTheme">@style/Theme.CrosswordDaily</item>
     </style>
 
