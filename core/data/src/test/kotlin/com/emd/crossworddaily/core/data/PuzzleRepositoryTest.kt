@@ -60,6 +60,21 @@ class PuzzleRepositoryTest {
     }
 
     @Test
+    fun `future dailies are imported too, after the ones playable now`() = runTest {
+        importer.today = { LocalDate.of(2026, 12, 18) }
+        source.files["daily-2026-12-18-easy.json"] = samplePuzzleJson("daily-2026-12-18-easy", "2026-12-18", "EASY")
+        source.files["daily-2027-06-01-hard.json"] = samplePuzzleJson("daily-2027-06-01-hard", "2027-06-01", "HARD")
+        bundle("animals-easy-1", null)
+
+        importer.importIfNeeded()
+
+        assertThat(repository.getPuzzle("daily-2026-12-18-easy")).isNotNull()
+        assertThat(repository.getPuzzle("animals-easy-1")).isNotNull()
+        assertThat(repository.getPuzzle("daily-2027-06-01-hard")).isNotNull()
+        assertThat(versions.version).isEqualTo("v1")
+    }
+
+    @Test
     fun `a broken bundled puzzle is skipped, not fatal`() = runTest {
         bundle("good", "2026-12-18")
         source.files["broken.json"] = "{ not json"

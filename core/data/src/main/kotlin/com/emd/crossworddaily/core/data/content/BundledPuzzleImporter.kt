@@ -6,10 +6,13 @@ import com.emd.crossworddaily.core.data.db.PuzzleDao
 import com.emd.crossworddaily.core.data.db.PuzzleEntity
 import com.emd.crossworddaily.core.puzzle.PuzzleFormatException
 import com.emd.crossworddaily.core.puzzle.PuzzleParser
+import java.time.LocalDate
 import javax.inject.Inject
 import javax.inject.Singleton
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withContext
 
 /** Reads the puzzles packaged in the app (assets/puzzles/, written by the bundlePuzzles build task). */
 interface BundledPuzzleSource {
@@ -53,23 +56,47 @@ class BundledPuzzleImporter @Inject constructor(
     private val puzzleDao: PuzzleDao,
     private val versionStore: ContentVersionStore,
 ) {
+    /** Today's date; a property so tests could pin it. */
+    internal var today: () -> LocalDate = { LocalDate.now() }
+
     private val mutex = Mutex()
 
     @Volatile
     private var checked = false
 
-    /** Safe to call often and from many places: after the first call it returns immediately. */
+    /**
+     * Safe to call often and from many places: after the first call it returns immediately.
+     * The import itself (reading and parsing every bundled file) runs off the main thread, so
+     * the first screen stays smooth while a new puzzle bundle is copied in.
+     */
     suspend fun importIfNeeded() {
         if (checked) return
+        withContext(Dispatchers.IO) { importLocked() }
+    }
+
+    private suspend fun importLocked() {
         mutex.withLock {
             if (checked) return
             val manifest = source.manifest()
-            if (manifest != null && manifest.version != versionStore.importedBundleVersion()) {
-                puzzleDao.upsert(manifest.files.mapNotNull(::parse))
-                versionStore.setImportedBundleVersion(manifest.version)
+            if (manifest == null || manifest.version == versionStore.importedBundleVersion()) {
+                checked = true
+                return
             }
+            // Puzzles that can be shown now (packs, past and current dailies) go in first, so
+            // the screens waiting on this call open quickly. Future dailies follow straight
+            // after; the screens' queries pick them up when they land.
+            val (later, now) = manifest.files.partition { isFutureDaily(it) }
+            puzzleDao.upsert(now.mapNotNull(::parse))
             checked = true
+            puzzleDao.upsert(later.mapNotNull(::parse))
+            versionStore.setImportedBundleVersion(manifest.version)
         }
+    }
+
+    /** True for a daily puzzle file dated after tomorrow, e.g. daily-2027-03-01-hard.json. */
+    private fun isFutureDaily(fileName: String): Boolean {
+        val date = DAILY_DATE.find(fileName)?.groupValues?.get(1) ?: return false
+        return runCatching { LocalDate.parse(date) }.getOrNull()?.isAfter(today().plusDays(1)) == true
     }
 
     private fun parse(fileName: String): PuzzleEntity? {
@@ -93,5 +120,6 @@ class BundledPuzzleImporter @Inject constructor(
 
     private companion object {
         const val TAG = "BundledPuzzleImporter"
+        val DAILY_DATE = Regex("""^daily-(\d{4}-\d{2}-\d{2})-""")
     }
 }
