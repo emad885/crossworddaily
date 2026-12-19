@@ -109,6 +109,15 @@ hasn't used yet. Ids are `<id>-<difficulty>-<n>` with `"category": "<id>"`, whic
 uses for the Archive's packs (titles and emoji are in `core/data/.../model/Category.kt`).
 Higher `--min-theme` values give more themed grids but can take much longer to fill.
 
+Every pack has the same shape: **2 Easy, 2 Medium and 2 Hard** (five packs: animals, food,
+science, sports, music). A themed 13×13 Hard grid can take 15-60 minutes to fill; if the
+default `--min-theme 6` gives up, rerun with `--min-theme 5` or `4` and a new `--seed`, and
+make up for it with themed clues. Long theme words (6-11 letters) help the big grids most.
+
+To drop a pack, delete its theme list, drafts and puzzles, remove it from `Category.kt`, and
+add its id to `BundledPuzzleImporter.RETIRED_CATEGORIES` so phones that already have it
+remove it on their next update (Geography was dropped this way).
+
 ## Drafting clues quickly
 
 Write lines `DIFFICULTY|ANSWER|Clue|Explanation` (for example in
@@ -126,7 +135,9 @@ whole puzzle on theme, give fill words a themed clue with a fifth field, the pac
     EASY|SCAR|Lion King villain|Scar is Simba's uncle in The Lion King...|animals
 
 `assemble` prefers a themed clue in that pack's puzzles and falls back to the general clue
-otherwise; daily puzzles never use themed clues. Keep the theme natural: a plain clue is
+otherwise; daily puzzles never use themed clues. **Don't forget the fifth field**: without it
+the line becomes a general clue and can show up in the daily puzzles. `assemble` never
+rewrites a daily that has already been released, even if the clue bank changes. Keep the theme natural: a plain clue is
 better than a forced one. Existing themed clues: `content/clues/drafted/themed-1.txt`.
 `fill` and `category` give a small bonus to words that already have clues, so the bank
 grows more slowly over time.

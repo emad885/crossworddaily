@@ -75,6 +75,24 @@ class PuzzleRepositoryTest {
     }
 
     @Test
+    fun `retired packs are removed, with their progress, when a new bundle arrives`() = runTest {
+        source.files["geography-easy-1.json"] = samplePuzzleJson("geography-easy-1", null, "EASY")
+            .replace("\"category\": null", "\"category\": \"geography\"")
+        bundle("animals-easy-1", null)
+        repository.observeAll().first()
+        val old = repository.getPuzzle("geography-easy-1")!!
+        progress.save(PlayState.start(old).type('T'), elapsedMillis = 1_000)
+
+        source.version = "v2"
+        source.files.remove("geography-easy-1.json")
+        BundledPuzzleImporter(source, db.puzzleDao(), versions).importIfNeeded()
+
+        assertThat(repository.getPuzzle("geography-easy-1")).isNull()
+        assertThat(progress.load(old)).isNull()
+        assertThat(repository.getPuzzle("animals-easy-1")).isNotNull()
+    }
+
+    @Test
     fun `a broken bundled puzzle is skipped, not fatal`() = runTest {
         bundle("good", "2026-12-18")
         source.files["broken.json"] = "{ not json"

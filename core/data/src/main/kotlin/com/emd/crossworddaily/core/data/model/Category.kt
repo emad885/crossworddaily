@@ -10,7 +10,6 @@ data class Category(val id: String, val title: String, val emoji: String, val de
             Category("animals", "Animals", "🦊", "Creatures great and small"),
             Category("food", "Food & Drink", "🍋", "From the kitchen and the market"),
             Category("science", "Science", "🔬", "Atoms, planets and everything between"),
-            Category("geography", "Geography", "🌍", "Places, landscapes and the natural world"),
             Category("sports", "Sports & Games", "⚽", "On the pitch and round the table"),
             Category("music", "Music & Arts", "🎵", "Instruments, art and performance"),
         )

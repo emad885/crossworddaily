@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "sports-hard-2",
+  "title": "Sports · Hard 2",
+  "difficulty": "HARD",
+  "category": "sports",
+  "author": "Crossword Daily",
+  "grid": [
+    "GYM#HARSH#ALB",
+    "REANIMATE#CAR",
+    "ULTIMATUM#AYE",
+    "FLUX#SIM##COW",
+    "FOR##SOPS#IFS",
+    "#WEDGES#LEAF#",
+    "###RID#HEN###",
+    "#KEYS#WEDDED#",
+    "PAL#TEAM##RIM",
+    "ERA##NIL#MOVE",
+    "RAP#ATTITUDES",
+    "ITS#TEENAGERS",
+    "LEE#ERRED#STY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "GYM",
+      "clue": "Place to work out",
+      "explanation": "A gym is a room with exercise equipment."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "GRUFF",
+      "clue": "Rough-voiced and short-tempered",
+      "explanation": "A gruff voice is low and rough; a gruff person seems unfriendly."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "YELLOW",
+      "clue": "Card for a caution",
+      "explanation": "In football, a yellow card is a caution; two mean a red."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "MATURE",
+      "clue": "Grown-up, like a veteran player",
+      "explanation": "Mature means fully grown or developed."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "HARSH",
+      "clue": "Severe",
+      "explanation": "Harsh means cruel or rough."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HIM",
+      "clue": "That man",
+      "explanation": "Him refers to a male person."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "AMASSED",
+      "clue": "Gathered",
+      "explanation": "Amassed means accumulated."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "RATIOS",
+      "clue": "Gear settings on a racing bike",
+      "explanation": "Bike gears have different ratios for climbing or speed."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "STUMP",
+      "clue": "One of three in a wicket",
+      "explanation": "The stumps are the three upright posts of a cricket wicket."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "HEM",
+      "clue": "Skirt's edge",
+      "explanation": "A hem is a folded and sewn edge."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "ALB",
+      "clue": "White vestment",
+      "explanation": "An alb is a priest's robe."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ACACIA",
+      "clue": "Wattle tree",
+      "explanation": "An acacia is a thorny tree."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "LAYOFF",
+      "clue": "Injury break for a player",
+      "explanation": "A lay-off is a period when a player can't play, often through injury."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "BREWS",
+      "clue": "Makes tea, or beer",
+      "explanation": "To brew is to make tea or beer by soaking and fermenting."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "REANIMATE",
+      "clue": "Bring back to life",
+      "explanation": "To reanimate is to revive."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "NIX",
+      "clue": "Veto",
+      "explanation": "To nix is to cancel."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "CAR",
+      "clue": "Formula One machine",
+      "explanation": "Formula One drivers race single-seater cars."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ULTIMATUM",
+      "clue": "Final demand",
+      "explanation": "An ultimatum is a last warning."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "AYE",
+      "clue": "Yes, in a vote",
+      "explanation": "Aye is an old word for yes, used in parliaments."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "FLUX",
+      "clue": "Constant change",
+      "explanation": "Flux is continuous change or flow."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "SIM",
+      "clue": "Phone card",
+      "explanation": "A SIM card identifies a mobile phone."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "COW",
+      "clue": "Milk producer",
+      "explanation": "A cow is a female cattle animal."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "FOR",
+      "clue": "In favour of",
+      "explanation": "If you're for an idea, you support it."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "SOPS",
+      "clue": "Bribes",
+      "explanation": "Sops are concessions."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SLED",
+      "clue": "Toboggan",
+      "explanation": "A sled slides over snow."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "IFS",
+      "clue": "Conditions",
+      "explanation": "Ifs are uncertainties."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "WEDGES",
+      "clue": "Doorstops",
+      "explanation": "Wedges are tapered blocks."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not wet",
+      "explanation": "Dry means free from moisture."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "GIST",
+      "clue": "Main point",
+      "explanation": "The gist is the essential meaning."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "LEAF",
+      "clue": "Green part of a plant",
+      "explanation": "A leaf is a flat green part growing from a stem."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "END",
+      "clue": "Teams change these at half-time",
+      "explanation": "Teams swap ends at half-time in many sports."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "RID",
+      "clue": "Free (of)",
+      "explanation": "To be rid of something is to be free of it."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "HEN",
+      "clue": "Female chicken",
+      "explanation": "A hen is a female bird, especially a chicken."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "HEMLINE",
+      "clue": "Skirt length",
+      "explanation": "A hemline is the bottom edge of a garment."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "KEYS",
+      "clue": "Piano parts",
+      "explanation": "Keys are the levers you press on a piano; also door openers."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "KARATE",
+      "clue": "Martial art with belts",
+      "explanation": "Karate is a Japanese martial art."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "ELAPSE",
+      "clue": "Pass, as time",
+      "explanation": "To elapse is to go by."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "WEDDED",
+      "clue": "Married",
+      "explanation": "Wedded means joined in marriage."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "WAITER",
+      "clue": "Restaurant server",
+      "explanation": "A waiter takes orders and serves food in a restaurant."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "ERODES",
+      "clue": "Wears away",
+      "explanation": "To erode is to eat away."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "DIVERT",
+      "clue": "Deflect, as a shot",
+      "explanation": "To divert is to change the direction of something."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "PAL",
+      "clue": "Teammate, informally",
+      "explanation": "A pal is a friend."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "PERIL",
+      "clue": "Danger",
+      "explanation": "Peril is serious danger."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "TEAM",
+      "clue": "Side",
+      "explanation": "A team is a group."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ENTER",
+      "clue": "Sign up for a race",
+      "explanation": "To enter a race is to put your name down to compete."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "RIM",
+      "clue": "Edge of a basketball hoop",
+      "explanation": "The rim is the metal ring of a basketball hoop."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "MESSY",
+      "clue": "Like a muddy rugby kit",
+      "explanation": "Messy means dirty or untidy."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "ERA",
+      "clue": "Golden age of a team",
+      "explanation": "An era is a period of time, like a club's glory years."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "NIL",
+      "clue": "Nothing, on the scoreboard",
+      "explanation": "Nil means zero, as in a 2-0 (two-nil) win."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "MOVE",
+      "clue": "Chess turn",
+      "explanation": "A move is one turn in a game like chess."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "MUG",
+      "clue": "Hot drink holder",
+      "explanation": "A mug is a large cup with a handle."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "RAP",
+      "clue": "Rhythmic spoken music",
+      "explanation": "Rap is a style of music; a rap is also a sharp knock."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "ATTITUDES",
+      "clue": "Winning mindsets",
+      "explanation": "An attitude is a way of thinking or feeling."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "TAD",
+      "clue": "Small amount",
+      "explanation": "A tad means a little bit."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "TEENAGERS",
+      "clue": "Adolescents",
+      "explanation": "Teenagers are 13 to 19."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "ERRED",
+      "clue": "Fumbled the catch",
+      "explanation": "To err is to make a mistake."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "STY",
+      "clue": "Pig pen",
+      "explanation": "A sty houses pigs."
+    }
+  ]
+}

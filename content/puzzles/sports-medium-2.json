@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "sports-medium-2",
+  "title": "Sports · Medium 2",
+  "difficulty": "MEDIUM",
+  "category": "sports",
+  "author": "Crossword Daily",
+  "grid": [
+    "AFAR##BET",
+    "GURU#SEER",
+    "EMINENTLY",
+    "SEA#BOAS#",
+    "###ROW###",
+    "#SPIN#YOU",
+    "ANONYMOUS",
+    "WALK#OGRE",
+    "EGO##PASS"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "AFAR",
+      "clue": "From a distance",
+      "explanation": "Afar means far away."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AGES",
+      "clue": "Under-12s and under-14s, in youth sport",
+      "explanation": "Youth sport is grouped by ages, like under-12s."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "FUME",
+      "clue": "Be very angry",
+      "explanation": "To fume is to be very angry; fumes are also smoky gases."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "RUN",
+      "clue": "Cricket score",
+      "explanation": "In cricket, a run is scored by running between the wickets."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "BET",
+      "clue": "Wager on a horse race",
+      "explanation": "A bet is money risked on the result of a race or match."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "BETA",
+      "clue": "Second Greek letter",
+      "explanation": "Beta follows alpha; a beta version is a test release."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "EELS",
+      "clue": "Snakelike swimmers",
+      "explanation": "Eels are long, slippery fish."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "TRY",
+      "clue": "Rugby touchdown",
+      "explanation": "A try, worth five points, is scored by grounding the ball over the line."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "GURU",
+      "clue": "Fitness expert, informally",
+      "explanation": "A guru is an expert or teacher."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "SEER",
+      "clue": "Fortune teller",
+      "explanation": "A seer sees the future."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SNOW",
+      "clue": "Skiers need it",
+      "explanation": "Snow is frozen flakes; ski slopes need plenty of it."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "EMINENTLY",
+      "clue": "Highly, as in \"___ sensible\"",
+      "explanation": "Eminently means to a notable degree."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "EBONY",
+      "clue": "Black wood",
+      "explanation": "Ebony is dark hardwood."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "SEA",
+      "clue": "Where surfers ride the waves",
+      "explanation": "Surfers ride the waves of the sea."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "BOAS",
+      "clue": "Feathery scarves, or big snakes",
+      "explanation": "A boa is a long fluffy scarf, and also a large snake that squeezes its prey."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ROW",
+      "clue": "Pull oars, in a boat race",
+      "explanation": "To row is to move a boat with oars; the Boat Race is a famous rowing race."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "RINK",
+      "clue": "Ice hockey arena",
+      "explanation": "A rink is a sheet of ice for skating and ice hockey."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "SPIN",
+      "clue": "What a bowler puts on the ball",
+      "explanation": "Spin bowlers make the ball turn when it bounces."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "SNAG",
+      "clue": "Unexpected problem",
+      "explanation": "A snag is a hidden difficulty or catch."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "POLO",
+      "clue": "Sport played on horseback with mallets",
+      "explanation": "Polo is played by riders on horseback, hitting a ball with long mallets."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "YOU",
+      "clue": "The reader",
+      "explanation": "You refers to the person being addressed."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "YOGA",
+      "clue": "Stretching practice on a mat",
+      "explanation": "Yoga is a practice of stretches, poses and breathing."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "OURS",
+      "clue": "Belonging to us",
+      "explanation": "Ours means the thing that belongs to us."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "USES",
+      "clue": "Puts to work",
+      "explanation": "To use is to employ for a purpose."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ANONYMOUS",
+      "clue": "Without a name",
+      "explanation": "Anonymous means of unknown name, like an unsigned letter."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "AWE",
+      "clue": "Wonder mixed with respect",
+      "explanation": "Awe is a feeling of amazement."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "MOP",
+      "clue": "Floor cleaner",
+      "explanation": "A mop is a stick with absorbent strands for cleaning floors."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "WALK",
+      "clue": "Race on foot without running",
+      "explanation": "Race walkers must keep one foot on the ground at all times."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "OGRE",
+      "clue": "Fairy-tale brute",
+      "explanation": "An ogre is a man-eating giant in stories."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "EGO",
+      "clue": "Big-headed striker's trait",
+      "explanation": "An ego is a sense of self-importance."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "PASS",
+      "clue": "Kick to a teammate",
+      "explanation": "A pass is when a player sends the ball to a teammate."
+    }
+  ]
+}

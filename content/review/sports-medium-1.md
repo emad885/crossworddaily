@@ -18,7 +18,7 @@ A P E █ E N D █ █
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | ROW | Line of seats, or a quarrel | A row is a line; said differently, it's an argument. |
+| 1 | ROW | Pull oars, in a boat race | To row is to move a boat with oars; the Boat Race is a famous rowing race. |
 | 4 | UGH | Reaction to an own goal | Ugh expresses disgust or frustration. |
 | 7 | SWEAR | Take an oath, as Olympic athletes do | To swear is to make a solemn promise. |
 | 9 | PEA | Pod resident | Peas grow in pods. |

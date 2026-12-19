@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "animals-medium-2",
+  "title": "Animals · Medium 2",
+  "difficulty": "MEDIUM",
+  "category": "animals",
+  "author": "Crossword Daily",
+  "grid": [
+    "#DOG#ALSO",
+    "SIGNIFIED",
+    "UNRUFFLED",
+    "BEE#FIT##",
+    "###MIX###",
+    "##TIE#NAY",
+    "HAILSTONE",
+    "APPETITES",
+    "MESS#NEW#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "DOG",
+      "clue": "Man's best friend",
+      "explanation": "The dog is a loyal pet."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "DINE",
+      "clue": "Eat, as a lion after a hunt",
+      "explanation": "To dine is to eat a meal."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "OGRE",
+      "clue": "Fairy-tale brute",
+      "explanation": "An ogre is a man-eating giant in stories."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "GNU",
+      "clue": "Wildebeest",
+      "explanation": "A gnu is a large African antelope."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "ALSO",
+      "clue": "In addition",
+      "explanation": "Also means as well."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "AFFIX",
+      "clue": "Attach, as a ring to a bird's leg",
+      "explanation": "To affix is to fasten; scientists affix small rings to birds' legs to track them."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "LILT",
+      "clue": "Gentle rise and fall in a voice",
+      "explanation": "A lilt is a pleasant, sing-song rise and fall in speech or music."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SIGNIFIED",
+      "clue": "Meant",
+      "explanation": "Signified means indicated."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SUB",
+      "clue": "Substitute",
+      "explanation": "A sub is a replacement player."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "IFFIEST",
+      "clue": "Most doubtful, informally",
+      "explanation": "Iffy means doubtful or uncertain; iffiest is the most doubtful."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "UNRUFFLED",
+      "clue": "Calm, like a duck's smoothed feathers",
+      "explanation": "Unruffled means calm; it literally describes feathers lying smooth, not ruffled up."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "BEE",
+      "clue": "Honey maker",
+      "explanation": "Bees make honey."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "FIT",
+      "clue": "In good shape",
+      "explanation": "Someone who is fit is healthy and in good physical condition."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "MIX",
+      "clue": "Blend",
+      "explanation": "To mix is to combine."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "MILES",
+      "clue": "Distances flown by migrating geese",
+      "explanation": "Migrating geese can fly thousands of miles between summer and winter homes."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw; also a neckwear item."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "TIPS",
+      "clue": "Helpful hints",
+      "explanation": "Tips are small pieces of useful advice."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "NAY",
+      "clue": "No, old-style",
+      "explanation": "Nay means no."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "NOTE",
+      "clue": "Single sound in a blackbird's song",
+      "explanation": "A note is a single musical sound; songbirds sing strings of them."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "ANEW",
+      "clue": "Once more, from the start",
+      "explanation": "Anew means afresh, in a new way."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "HAILSTONE",
+      "clue": "Ice pellet",
+      "explanation": "A hailstone falls in storms."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "HAM",
+      "clue": "Meat from a pig's leg",
+      "explanation": "Ham is cured meat from the back leg of a pig."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "APE",
+      "clue": "Copy, or a gorilla",
+      "explanation": "To ape is to imitate; an ape is a primate such as a gorilla."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TIN",
+      "clue": "Can",
+      "explanation": "Tin is a metal and a food container."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "APPETITES",
+      "clue": "What hungry lions have",
+      "explanation": "Appetites are desires for food; a lion can eat a huge meal after a hunt."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "MESS",
+      "clue": "What a puppy makes of a slipper",
+      "explanation": "A mess is an untidy or damaged state; puppies love chewing slippers."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "NEW",
+      "clue": "Just born, like a spring lamb",
+      "explanation": "New means only just made or born."
+    }
+  ]
+}

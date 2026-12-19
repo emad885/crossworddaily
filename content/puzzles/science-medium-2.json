@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "science-medium-2",
+  "title": "Science · Medium 2",
+  "difficulty": "MEDIUM",
+  "category": "science",
+  "author": "Crossword Daily",
+  "grid": [
+    "RAY##OMIT",
+    "ORE##HIDE",
+    "DISMISSES",
+    "#ATOM#PAT",
+    "##EMAIL##",
+    "CAR#GOAL#",
+    "AUDIENCES",
+    "BRAT##EVE",
+    "SAYS##DYE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "RAY",
+      "clue": "Beam of light",
+      "explanation": "A ray is a narrow beam of light or other energy."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ROD",
+      "clue": "Light-sensing cell in the eye",
+      "explanation": "Rods are cells in the retina that help us see in dim light."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "YESTERDAY",
+      "clue": "The day before today",
+      "explanation": "Yesterday was the day before today."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "OMIT",
+      "clue": "Leave out",
+      "explanation": "To omit is to exclude."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "OHS",
+      "clue": "Sounds of surprise",
+      "explanation": "Ohs are exclamations."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "MISPLACED",
+      "clue": "Wrongly put, as a decimal point",
+      "explanation": "A misplaced decimal point can make a calculation ten times wrong."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "A hypothesis starts as one",
+      "explanation": "An idea is a thought; a hypothesis is an idea to be tested."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "TEST",
+      "clue": "Experiment in the lab",
+      "explanation": "A test is a trial to find something out."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "ORE",
+      "clue": "Rock mined for metal",
+      "explanation": "Ore is rock containing a metal worth extracting, like iron ore."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "HIDE",
+      "clue": "Keep out of sight",
+      "explanation": "To hide is to put or keep something out of view."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "DISMISSES",
+      "clue": "Sends away",
+      "explanation": "To dismiss someone is to send them away, or let them go."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "MOM",
+      "clue": "Mum, in America",
+      "explanation": "Mom is the American word for mum."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "IMAGE",
+      "clue": "Picture from a telescope",
+      "explanation": "An image is a picture, like a photo taken by a space telescope."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ATOM",
+      "clue": "Smallest unit of an element",
+      "explanation": "An atom is the smallest particle of an element."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "PAT",
+      "clue": "Gentle tap",
+      "explanation": "A pat is a light touch."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "EMAIL",
+      "clue": "Inbox message",
+      "explanation": "An email is an electronic message."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "ION",
+      "clue": "Charged atom",
+      "explanation": "An ion is an atom or molecule with an electric charge."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "CAR",
+      "clue": "Vehicle with four wheels",
+      "explanation": "A car is a road vehicle."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "CABS",
+      "clue": "Taxis",
+      "explanation": "A cab is a taxi; the word comes from cabriolet, a horse-drawn carriage."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "AURA",
+      "clue": "Glow, like the northern lights",
+      "explanation": "An aura is a glow around something; the aurora is a glow in the polar sky."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "GOAL",
+      "clue": "Aim of an experiment",
+      "explanation": "A goal is an aim or target."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "LEVY",
+      "clue": "Tax",
+      "explanation": "A levy is a charge."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "AUDIENCES",
+      "clue": "Theatre crowds",
+      "explanation": "An audience is the group of people watching a show or listening to a talk."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look through a microscope",
+      "explanation": "To see is to look at or notice."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "BRAT",
+      "clue": "Badly behaved child",
+      "explanation": "A brat is a spoilt or badly behaved child."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "EVE",
+      "clue": "Night before a holiday",
+      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "SAYS",
+      "clue": "Speaks words",
+      "explanation": "To say something is to speak it."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "DYE",
+      "clue": "Colouring for a slide under a microscope",
+      "explanation": "Scientists stain cells with dye so their parts show up under a microscope."
+    }
+  ]
+}

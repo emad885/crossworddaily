@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "animals-hard-2",
+  "title": "Animals · Hard 2",
+  "difficulty": "HARD",
+  "category": "animals",
+  "author": "Crossword Daily",
+  "grid": [
+    "##MYSTIC##BAH",
+    "SCIATICA#TACO",
+    "PACKAGED#ONCE",
+    "ATE#YES#DATED",
+    "###HER#AIDED#",
+    "OARED#AIM#RID",
+    "LION#BRR#MENU",
+    "DRY#HUM#JUDGE",
+    "#SARIS#PIG###",
+    "ATLAS#LOG#POI",
+    "URIC#SERGEANT",
+    "RISE#ENCLAVES",
+    "APT##ADHERE##"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "MYSTIC",
+      "clue": "Seeker of spiritual truths",
+      "explanation": "A mystic seeks spiritual truth through meditation or prayer."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "MICE",
+      "clue": "What a barn owl hunts",
+      "explanation": "Barn owls hunt mice and voles at night."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "YAK",
+      "clue": "Shaggy Tibetan ox",
+      "explanation": "A yak is a long-haired ox of the Himalayas."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "STAYED",
+      "clue": "Remained",
+      "explanation": "Stayed means stopped."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "TIGER",
+      "clue": "Striped big cat",
+      "explanation": "A tiger has orange and black stripes."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ICES",
+      "clue": "Frosts, as a cake",
+      "explanation": "To ice is to cover with icing."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "CAD",
+      "clue": "Ungentlemanly man",
+      "explanation": "A cad is a man who behaves dishonourably."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "BAH",
+      "clue": "\"Humbug!\"",
+      "explanation": "Bah expresses scorn."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "BANTERED",
+      "clue": "Exchanged playful teasing",
+      "explanation": "To banter is to joke and tease in a friendly way."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ACCEDING",
+      "clue": "Agreeing to a request",
+      "explanation": "To accede is to agree to a demand or request."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "HOED",
+      "clue": "Weeded the garden",
+      "explanation": "To hoe is to loosen soil and remove weeds."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "SCIATICA",
+      "clue": "Back-of-the-leg nerve pain",
+      "explanation": "Sciatica is pain along the sciatic nerve, which runs from the lower back down the leg."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "SPA",
+      "clue": "Place to unwind",
+      "explanation": "A spa is a place for relaxing treatments like massages and saunas."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "CAT",
+      "clue": "Purring pet",
+      "explanation": "A cat is a small furry pet."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "TACO",
+      "clue": "Mexican shell",
+      "explanation": "A taco is a folded tortilla."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "TOAD",
+      "clue": "Warty amphibian",
+      "explanation": "A toad is like a frog."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "PACKAGED",
+      "clue": "Wrapped up for sale",
+      "explanation": "Packaged goods come boxed or wrapped, ready to sell."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ONCE",
+      "clue": "Formerly",
+      "explanation": "Once means at one time."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "DATED",
+      "clue": "Old-fashioned",
+      "explanation": "Dated means no longer fashionable."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "DIM",
+      "clue": "Not bright",
+      "explanation": "Dim means faintly lit; also slow-witted."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her is a pronoun."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "HEN",
+      "clue": "Female chicken",
+      "explanation": "A hen is a female bird, especially a chicken."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "AIDED",
+      "clue": "Helped",
+      "explanation": "Aided means gave help to."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "AIR",
+      "clue": "Where swallows feed",
+      "explanation": "Swallows catch flying insects in the air."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "OARED",
+      "clue": "Rowed",
+      "explanation": "Oared means propelled with oars."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "AIRSTRIP",
+      "clue": "Runway where a flying vet might land",
+      "explanation": "An airstrip is a basic runway; in the Australian outback vets and doctors fly between farms."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "ROYALIST",
+      "clue": "Supporter of the monarchy",
+      "explanation": "A royalist supports a king or queen; in the English Civil War royalists backed Charles I."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ARM",
+      "clue": "Octopus has eight",
+      "explanation": "An octopus has eight arms lined with suckers."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "RID",
+      "clue": "Free (of)",
+      "explanation": "To be rid of something is to be free of it."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "DUE",
+      "clue": "Owed",
+      "explanation": "Due means payable or expected."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "LION",
+      "clue": "King of the jungle",
+      "explanation": "The lion is a big cat called the king of the jungle."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "BRR",
+      "clue": "\"It's freezing!\"",
+      "explanation": "Brr expresses feeling cold."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "BUS",
+      "clue": "Double-decker, for one",
+      "explanation": "A bus is a large road vehicle for passengers."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "MENU",
+      "clue": "Restaurant list",
+      "explanation": "A menu lists the dishes available."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "MUG",
+      "clue": "Puppy's sweet face, informally",
+      "explanation": "Mug is a slang word for a face."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "DRY",
+      "clue": "Like a camel's desert home",
+      "explanation": "Camels live in dry deserts and can go days without water."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "HUM",
+      "clue": "Sound of bees in clover",
+      "explanation": "A hum is a low continuous buzz, like a hive or hummingbird's wings."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His is a possessive."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "JUDGE",
+      "clue": "Talent-show panellist",
+      "explanation": "A judge decides a case in court, or scores contestants in a show."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "JIGGLE",
+      "clue": "Move like a jellyfish's bell",
+      "explanation": "To jiggle is to wobble with small quick movements."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "SARIS",
+      "clue": "Indian wraps",
+      "explanation": "Saris are long cloth garments worn in South Asia."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "RACE",
+      "clue": "Hare's contest with a tortoise",
+      "explanation": "In Aesop's fable the tortoise beats the hare in a race."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "PIG",
+      "clue": "Hog",
+      "explanation": "A pig is a farm animal."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "PORCH",
+      "clue": "Where the cat waits to be let in",
+      "explanation": "A porch is a covered entrance to a house."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "ATLAS",
+      "clue": "Book where you might find a tiger's homeland",
+      "explanation": "An atlas is a book of maps; tigers live in Asia, from India to Siberia."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "AURA",
+      "clue": "Distinctive air",
+      "explanation": "An aura is a subtle atmosphere around someone."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "LOG",
+      "clue": "Where a frog might sunbathe",
+      "explanation": "A log is a fallen piece of tree trunk, a favourite basking spot for frogs and turtles."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "LEND",
+      "clue": "Loan",
+      "explanation": "To lend is to give temporarily."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "POI",
+      "clue": "Hawaiian taro paste",
+      "explanation": "Poi is a Hawaiian food made from taro root."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "PAVE",
+      "clue": "Cover with flagstones",
+      "explanation": "To pave is to cover ground with stones or slabs to make a path or road."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ITS",
+      "clue": "Belonging to it",
+      "explanation": "Its (no apostrophe) means belonging to it."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "URIC",
+      "clue": "___ acid",
+      "explanation": "Uric acid is found in the body."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "SERGEANT",
+      "clue": "NCO",
+      "explanation": "A sergeant is a military rank."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "SEA",
+      "clue": "Home of the walrus",
+      "explanation": "Walruses live in the cold seas of the Arctic."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "EAR",
+      "clue": "Hare's long feature",
+      "explanation": "Hares and rabbits have long ears to listen for danger."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "RISE",
+      "clue": "Go up",
+      "explanation": "To rise is to move upward."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "ENCLAVES",
+      "clue": "Areas surrounded by foreign territory",
+      "explanation": "An enclave is a small area entirely surrounded by a larger, different one."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "ADHERE",
+      "clue": "Stick (to)",
+      "explanation": "To adhere is to stick fast or follow rules."
+    }
+  ]
+}

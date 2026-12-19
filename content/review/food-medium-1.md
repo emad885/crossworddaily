@@ -18,7 +18,7 @@ O D E █ █ S E E █
 
 | # | Answer | Clue | Explanation |
 |---|---|---|---|
-| 1 | TEA | Afternoon brew | Tea is a drink made from leaves. |
+| 1 | TEA | Brew with milk, for many Brits | Tea is a drink made by brewing leaves in hot water. |
 | 4 | RUN | Jog off a big dinner | To run is to jog or move quickly on foot. |
 | 7 | BERRY | Small juicy fruit | A berry is a small juicy fruit. |
 | 9 | ERA | Historical period | An era is a long period of history, like the Victorian era. |

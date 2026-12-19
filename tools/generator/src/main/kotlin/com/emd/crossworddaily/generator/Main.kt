@@ -31,7 +31,8 @@ Commands:
             and write them to content/clues/needed.txt.
   assemble  [--allow-unreviewed]
             Add clues from content/clues/bank.jsonl to each draft. Complete, valid puzzles go
-            to content/puzzles/, with a Markdown review sheet in content/review/.
+            to content/puzzles/, with a Markdown review sheet in content/review/. Daily
+            puzzles dated today or earlier that already exist are left untouched.
   validate  Check every puzzle in content/puzzles/ against the parser and quality rules.
   publish   [--out build/feed]
             Write the remote feed: manifest.json plus puzzles/<id>.json, ready to upload to
@@ -191,7 +192,16 @@ private fun assemble(allowUnreviewed: Boolean) {
     PUZZLES.mkdirs()
     REVIEW.mkdirs()
     var ready = 0
+    var kept = 0
+    val today = LocalDate.now()
     for (draft in drafts()) {
+        // A daily that has already been released is never rewritten (players may have it
+        // half-solved or remember its clues), even if the clue bank has changed since.
+        val released = draft.date?.let { LocalDate.parse(it) }?.let { !it.isAfter(today) } == true
+        if (released && File(PUZZLES, "${draft.id}.json").exists()) {
+            kept++
+            continue
+        }
         when (val result = assembler.assemble(draft, allowUnreviewed)) {
             is Assembler.Result.Ready -> {
                 File(PUZZLES, "${draft.id}.json").writeText(Assembler.json.encodeToString(result.file) + "\n")
@@ -205,7 +215,7 @@ private fun assemble(allowUnreviewed: Boolean) {
                 println("INVALID  ${draft.id}:\n" + result.problems.joinToString("\n") { "           - $it" })
         }
     }
-    println("$ready puzzle(s) written to $PUZZLES")
+    println("$ready puzzle(s) written to $PUZZLES; $kept released daily puzzle(s) left as they are")
 }
 
 private fun validate() {

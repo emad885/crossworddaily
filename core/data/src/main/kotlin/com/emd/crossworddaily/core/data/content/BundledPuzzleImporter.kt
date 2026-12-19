@@ -85,6 +85,9 @@ class BundledPuzzleImporter @Inject constructor(
             // Puzzles that can be shown now (packs, past and current dailies) go in first, so
             // the screens waiting on this call open quickly. Future dailies follow straight
             // after; the screens' queries pick them up when they land.
+            // Packs dropped from the app go, with their progress, so they don't linger as
+            // leftover packs on phones that had an earlier version.
+            RETIRED_CATEGORIES.forEach { puzzleDao.deleteCategory(it) }
             val (later, now) = manifest.files.partition { isFutureDaily(it) }
             puzzleDao.upsert(now.mapNotNull(::parse))
             checked = true
@@ -120,6 +123,9 @@ class BundledPuzzleImporter @Inject constructor(
 
     private companion object {
         const val TAG = "BundledPuzzleImporter"
+
+        /** Pack ids no longer offered (Geography was dropped in December 2026). */
+        val RETIRED_CATEGORIES = listOf("geography")
         val DAILY_DATE = Regex("""^daily-(\d{4}-\d{2}-\d{2})-""")
     }
 }

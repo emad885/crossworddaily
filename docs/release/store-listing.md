@@ -14,7 +14,7 @@ break, a satisfying Medium and a properly challenging Hard. Solve one each day t
 streak.
 
 • Daily puzzles in three difficulties
-• Themed packs: Animals, Food & Drink, Science, Geography, Sports & Games, Music & Arts
+• Themed packs: Animals, Food & Drink, Science, Sports & Games, Music & Arts
 • A clean grid made for phones and tablets, with a keyboard built for crosswords
 • Hints when you need them: check a square, a word or the whole grid, or reveal a letter
 • Every answer explained once you've solved it

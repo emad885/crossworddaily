@@ -10,7 +10,6 @@ private val CATEGORY_COLORS = mapOf(
     "animals" to Color(0xFF6F8F5E), // moss
     "food" to Color(0xFFD08A2E), // ochre
     "science" to Color(0xFF4F7397), // slate blue
-    "geography" to Color(0xFF3F8A86), // teal
     "sports" to Color(0xFFC0583E), // terracotta
     "music" to Color(0xFF8A5C86), // plum
 )

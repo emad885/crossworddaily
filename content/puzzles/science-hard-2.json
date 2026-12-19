@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "science-hard-2",
+  "title": "Science · Hard 2",
+  "difficulty": "HARD",
+  "category": "science",
+  "author": "Crossword Daily",
+  "grid": [
+    "ICE###WAS#AHA",
+    "LUNG#MORTARED",
+    "LEVY#YODELERS",
+    "##ERAS#OWL###",
+    "SPLATTERS#CAM",
+    "PROTEIN##BONE",
+    "RIPE#CAN#LAGS",
+    "ACES##CEDILLA",
+    "YES#DETAINEES",
+    "###GAL#REDS##",
+    "ARTERIAL#ECHO",
+    "GEOMETRY#READ",
+    "EVE#SET###DYE"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Solid H2O",
+      "explanation": "Ice is water frozen solid at 0°C."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ILL",
+      "clue": "Unwell",
+      "explanation": "Ill means sick."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CUE",
+      "clue": "Snooker stick",
+      "explanation": "A cue is a stick in snooker, or a signal."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "ENVELOPES",
+      "clue": "Gas layers round planets",
+      "explanation": "A planet's envelope is its outer layer of gas."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "WAS",
+      "clue": "Existed",
+      "explanation": "Was is a past form of be."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "WOO",
+      "clue": "Court",
+      "explanation": "To woo is to try to win someone's love."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ARDOR",
+      "clue": "Great enthusiasm or passion",
+      "explanation": "Ardor (ardour in British spelling) means strong feeling or eagerness."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "STEWS",
+      "clue": "Frets",
+      "explanation": "To stew is to worry or to simmer."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "HER",
+      "clue": "That woman",
+      "explanation": "Her is a pronoun."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "LUNG",
+      "clue": "Breathing organ",
+      "explanation": "A lung takes in air."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "GYRATES",
+      "clue": "Spins",
+      "explanation": "To gyrate is to rotate."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "MORTARED",
+      "clue": "Cemented",
+      "explanation": "Mortared means bonded with mortar."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "MYSTIC",
+      "clue": "Seeker of spiritual truths",
+      "explanation": "A mystic seeks spiritual truth through meditation or prayer."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "ALL",
+      "clue": "Every single one",
+      "explanation": "All means the whole quantity."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "LEVY",
+      "clue": "Tax",
+      "explanation": "A levy is a charge."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "YODELERS",
+      "clue": "Alpine singers (US spelling)",
+      "explanation": "Yodellers (US yodelers) sing with quick jumps between low and high notes."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ERAS",
+      "clue": "Historical periods",
+      "explanation": "An era is a period of history."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "ATE is the past tense of 'eat'."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "OWL",
+      "clue": "Bird with excellent night vision",
+      "explanation": "Owls have huge eyes adapted to see in very dim light."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SPLATTERS",
+      "clue": "Splashes",
+      "explanation": "Splatters are spots."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "SPRAY",
+      "clue": "Fine mist from an aerosol",
+      "explanation": "A spray is a mist of tiny droplets."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "PRICE",
+      "clue": "Cost",
+      "explanation": "A price is what you pay."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ENACT",
+      "clue": "Pass, as a law",
+      "explanation": "To enact is to make law."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "CAM",
+      "clue": "Webcam, for short",
+      "explanation": "Cam is short for camera."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "COALESCED",
+      "clue": "Merged, as droplets in a cloud",
+      "explanation": "Cloud droplets coalesce into bigger drops until they fall as rain."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ANGLE",
+      "clue": "Corner measured in degrees",
+      "explanation": "An angle is the space between two meeting lines."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "MESAS",
+      "clue": "Flat-topped hills",
+      "explanation": "Mesas are tablelands."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "PROTEIN",
+      "clue": "Molecule built from amino acids",
+      "explanation": "Proteins are long chains of amino acids."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "BONE",
+      "clue": "Dog's chew",
+      "explanation": "A bone is part of a skeleton."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "BLINDER",
+      "clue": "Brilliant performance, in British slang",
+      "explanation": "To play a blinder is to play outstandingly well."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "RIPE",
+      "clue": "Ready to eat, as ethylene-treated fruit",
+      "explanation": "Ethylene gas helps fruit such as bananas ripen."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "CAN",
+      "clue": "Tin for soup",
+      "explanation": "A can is a sealed metal container."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "NEARLY",
+      "clue": "Almost",
+      "explanation": "Nearly means not quite."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "LAGS",
+      "clue": "Insulates, as pipes",
+      "explanation": "To lag pipes is to wrap them to stop heat escaping."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "ACES",
+      "clue": "Top cards in a deck",
+      "explanation": "Aces are the highest-ranking cards in many card games."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "CEDILLA",
+      "clue": "Mark under a C",
+      "explanation": "A cedilla softens a C."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "DIE",
+      "clue": "Cube for probability experiments",
+      "explanation": "A die is a six-sided cube; rolling one is a classic probability example."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "DETAINEES",
+      "clue": "People held in custody",
+      "explanation": "A detainee is someone held by the authorities."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "DARES",
+      "clue": "Challenges",
+      "explanation": "Dares are challenges."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "ELITE",
+      "clue": "The very best group",
+      "explanation": "The elite are the most skilled or powerful members of a group."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "GAL",
+      "clue": "Girl, informally",
+      "explanation": "Gal is a casual word for a woman."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "GEM",
+      "clue": "Crystal like a ruby",
+      "explanation": "A gem is a precious stone, often a crystal."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "REDS",
+      "clue": "Wines like claret",
+      "explanation": "Reds are red wines."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "ARTERIAL",
+      "clue": "Like blood carried from the heart",
+      "explanation": "Arterial blood flows away from the heart through the arteries."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "AGE",
+      "clue": "Ice ___ (glacial period)",
+      "explanation": "An ice age is a long cold period when glaciers spread."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "REV",
+      "clue": "Rouse an engine",
+      "explanation": "To rev is to speed up an engine."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "TOE",
+      "clue": "Foot digit",
+      "explanation": "Your toes are at the end of your feet."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ART",
+      "clue": "Gallery display",
+      "explanation": "Art is painting, sculpture and other creative work."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ECHO",
+      "clue": "Sound wave bounced back",
+      "explanation": "An echo is sound reflected off a surface; bats and dolphins use echoes to find food."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "HAY",
+      "clue": "Dried grass",
+      "explanation": "Hay is grass cut and dried for animal feed."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "GEOMETRY",
+      "clue": "Maths of angles and shapes",
+      "explanation": "Geometry is the branch of maths dealing with shapes, lines and angles."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "READ",
+      "clue": "Interpret",
+      "explanation": "To read is to look at text."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "EVE",
+      "clue": "Night before a holiday",
+      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "SET",
+      "clue": "Put down",
+      "explanation": "To set is to place something somewhere."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "DYE",
+      "clue": "Colouring for a slide under a microscope",
+      "explanation": "Scientists stain cells with dye so their parts show up under a microscope."
+    }
+  ]
+}

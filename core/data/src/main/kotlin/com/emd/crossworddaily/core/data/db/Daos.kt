@@ -83,6 +83,19 @@ interface PuzzleDao {
     )
     suspend fun deleteUnfinishedPracticePuzzles(difficulty: String)
 
+    /** Removes every puzzle in [category] and its progress: used for packs the app has dropped. */
+    @Transaction
+    suspend fun deleteCategory(category: String) {
+        deleteCategoryProgress(category)
+        deleteCategoryPuzzles(category)
+    }
+
+    @Query("DELETE FROM progress WHERE puzzleId IN (SELECT id FROM puzzles WHERE category = :category)")
+    suspend fun deleteCategoryProgress(category: String)
+
+    @Query("DELETE FROM puzzles WHERE category = :category")
+    suspend fun deleteCategoryPuzzles(category: String)
+
     /** The most recent date that has daily puzzles, on or before [date]. */
     @Query("SELECT MAX(date) FROM puzzles WHERE date IS NOT NULL AND date <= :date")
     fun observeLatestDateOnOrBefore(date: String): Flow<String?>

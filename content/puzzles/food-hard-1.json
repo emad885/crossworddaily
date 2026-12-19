@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "food-hard-1",
+  "title": "Food · Hard 1",
+  "difficulty": "HARD",
+  "category": "food",
+  "author": "Crossword Daily",
+  "grid": [
+    "FISH#DOS##RYE",
+    "IMPERIAL#POOL",
+    "GARLICKY#EMUS",
+    "#GEODE##STARE",
+    "FIAT#SUNTANS#",
+    "ENDS##NOEL###",
+    "YES#CHIRP#BAR",
+    "###MEAT##PINE",
+    "#COUNSEL#ARID",
+    "TOAST##EASES#",
+    "HURT#ADMITTED",
+    "APES#GEOMETER",
+    "WED##OWN#LADY"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "FISH",
+      "clue": "Salmon or trout",
+      "explanation": "Salmon and trout are both kinds of fish."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "FIG",
+      "clue": "Sweet fruit, often dried",
+      "explanation": "A fig is a soft, sweet fruit full of tiny seeds."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IMAGINE",
+      "clue": "Picture",
+      "explanation": "To imagine is to envisage."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "SPREADS",
+      "clue": "Butter and jam, for toast",
+      "explanation": "Spreads are soft foods spread on bread, like butter, jam or peanut butter."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "HELOTS",
+      "clue": "Serfs",
+      "explanation": "Helots were Spartan slaves."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "DOS",
+      "clue": "Parties",
+      "explanation": "Dos are parties or celebrations."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "DICES",
+      "clue": "Cuts into small cubes",
+      "explanation": "To dice food is to chop it into small cubes."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "OAK",
+      "clue": "Wood for wine barrels",
+      "explanation": "Wine is often aged in oak barrels, which adds flavour."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "SLY",
+      "clue": "Cunning, like a fox",
+      "explanation": "Foxes are traditionally described as sly, meaning cunning."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RYE",
+      "clue": "Grain for dark bread",
+      "explanation": "Rye is a cereal grain used in bread and whisky."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ROMAN",
+      "clue": "___ lettuce, used in a Caesar salad",
+      "explanation": "Cos lettuce is also called romaine, or Roman lettuce."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "YOURS",
+      "clue": "Belonging to you",
+      "explanation": "Yours is a possessive."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "IMPERIAL",
+      "clue": "Of an empire",
+      "explanation": "Imperial means relating to an empire or an emperor. It's also the old system of pounds and pints."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "RID",
+      "clue": "Free (of)",
+      "explanation": "To be rid of something is to be free of it."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "POOL",
+      "clue": "Billiards game",
+      "explanation": "Pool is a cue game, or a swimming bath."
+    },
+    {
+      "number": 13,
+      "direction": "DOWN",
+      "answer": "PETAL",
+      "clue": "Part of an edible flower",
+      "explanation": "A petal is one of the coloured parts of a flower; some, like rose, are used in baking."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "GARLICKY",
+      "clue": "Like strongly seasoned bread",
+      "explanation": "Garlicky food is strongly flavoured with garlic, like garlic bread."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "EMUS",
+      "clue": "Outback runners",
+      "explanation": "Emus are large flightless birds."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "GEODE",
+      "clue": "Crystal-lined rock",
+      "explanation": "A geode is a hollow rock lined with crystals."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "STARE",
+      "clue": "Gaze",
+      "explanation": "To stare is to look fixedly."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "STEP",
+      "clue": "Stair",
+      "explanation": "A step is a single stair, or a pace."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "FIAT",
+      "clue": "Decree",
+      "explanation": "A fiat is an official order; also an Italian car brand."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "FEY",
+      "clue": "Otherworldly",
+      "explanation": "Fey means whimsical or unworldly."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SUNTANS",
+      "clue": "Holiday browns",
+      "explanation": "A suntan is the brown colour skin goes in the sun."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "UNITE",
+      "clue": "Join forces",
+      "explanation": "To unite is to come together."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "ENDS",
+      "clue": "Finishes",
+      "explanation": "The end is the final part."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "NOEL",
+      "clue": "Christmas carol",
+      "explanation": "Noel means Christmas."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "YES",
+      "clue": "Answer to \"More cake?\"",
+      "explanation": "Yes is the opposite of no."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "CHIRP",
+      "clue": "Tweet",
+      "explanation": "A chirp is a bird call."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "CENT",
+      "clue": "Hundredth of a dollar",
+      "explanation": "A cent is a coin."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "HAS",
+      "clue": "Owns",
+      "explanation": "Has is a form of have."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "BAR",
+      "clue": "Snack or chocolate shape",
+      "explanation": "Chocolate and cereal snacks often come as a bar."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "BIRETTA",
+      "clue": "Square cap worn by Catholic clergy",
+      "explanation": "A biretta is a stiff square cap with three or four ridges on top, worn by priests."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ANISEED",
+      "clue": "Liquorice-flavoured seed",
+      "explanation": "Aniseed tastes like liquorice and flavours sweets and drinks."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "RED",
+      "clue": "Colour of a strawberry",
+      "explanation": "Red is the colour of ripe strawberries."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "MEAT",
+      "clue": "Roast centrepiece",
+      "explanation": "Meat is the flesh of animals eaten as food; a roast is often the main event of a meal."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "MUSTS",
+      "clue": "Necessities",
+      "explanation": "Musts are essential things."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "PINE",
+      "clue": "___ nut (pesto ingredient)",
+      "explanation": "Pine nuts, from pine cones, are blended into pesto."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "PASTEL",
+      "clue": "Soft, pale colour",
+      "explanation": "Pastel shades are soft and pale, like baby pink or mint green."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "COUNSEL",
+      "clue": "Advice, or a barrister",
+      "explanation": "Counsel means advice; in court, a barrister is called counsel."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "COUPE",
+      "clue": "Two-door car",
+      "explanation": "A coupe is a sporty two-door car."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "OARED",
+      "clue": "Rowed",
+      "explanation": "Oared means propelled with oars."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "LEMON",
+      "clue": "Sour fruit",
+      "explanation": "A lemon is a yellow citrus."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "ARID",
+      "clue": "Very dry",
+      "explanation": "Arid means having little or no rain."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "TOAST",
+      "clue": "Raise a glass to",
+      "explanation": "A toast is a tribute, or grilled bread."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "THAW",
+      "clue": "Defrost, as a frozen chicken",
+      "explanation": "To thaw is to let something frozen warm up and soften."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "EASES",
+      "clue": "Slides gently, as a cake from a tin",
+      "explanation": "To ease something is to move it slowly and carefully."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "HURT",
+      "clue": "Injured",
+      "explanation": "Hurt means harmed."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ADMITTED",
+      "clue": "Confessed",
+      "explanation": "Admitted means owned up, or let in."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "AGO",
+      "clue": "Back in time",
+      "explanation": "AGO means before now, as in 'two years ago'."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "DEW",
+      "clue": "Honey ___ (melon)",
+      "explanation": "The honeydew is a melon with pale green flesh."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "DRY",
+      "clue": "Not sweet, as a wine",
+      "explanation": "A dry wine has little sugar left in it."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "APES",
+      "clue": "Copycats",
+      "explanation": "To ape is to imitate; apes are primates."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "GEOMETER",
+      "clue": "Shape mathematician",
+      "explanation": "A geometer studies geometry."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "WED",
+      "clue": "Tie the knot",
+      "explanation": "To wed is to marry."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "OWN",
+      "clue": "Possess",
+      "explanation": "To own is to have something as yours."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "LADY",
+      "clue": "Gentlewoman",
+      "explanation": "A lady is a polite word for a woman."
+    }
+  ]
+}

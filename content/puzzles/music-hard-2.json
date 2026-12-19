@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "music-hard-2",
+  "title": "Music · Hard 2",
+  "difficulty": "HARD",
+  "category": "music",
+  "author": "Crossword Daily",
+  "grid": [
+    "#SAFER###FOBS",
+    "LACUNA#GLOBAL",
+    "OPENER#EUREKA",
+    "WIT#MEANT#YEP",
+    "#EASY#DUET###",
+    "ANTI#CHI#APPS",
+    "ICES#HEN#BLUE",
+    "MESA#ARE#LANE",
+    "###LYRE#BETS#",
+    "BOA#EASEL#ETA",
+    "UPLOAD#LOLLED",
+    "NATURE#SNEERS",
+    "SLOT###EDITS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "SAFER",
+      "clue": "Less risky",
+      "explanation": "Safer means more secure."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "SAPIENCE",
+      "clue": "Great wisdom",
+      "explanation": "Sapience is wisdom; Homo sapiens means 'wise human'."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ACETATES",
+      "clue": "Film materials",
+      "explanation": "Acetates are plastics or salts of acetic acid."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "FUN",
+      "clue": "Enjoyment",
+      "explanation": "Fun is amusement."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ENEMY",
+      "clue": "Foe",
+      "explanation": "An enemy is someone who opposes you."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "RARE",
+      "clue": "Uncommon",
+      "explanation": "Rare means unusual; rare steak is lightly cooked."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "FOBS",
+      "clue": "Key-ring attachments",
+      "explanation": "A fob is a small tag or electronic key on a key ring."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "FOR",
+      "clue": "In favour of",
+      "explanation": "If you're for an idea, you support it."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "OBEY",
+      "clue": "Follow orders",
+      "explanation": "To obey is to do as you are told."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "BAKE",
+      "clue": "Cook in an oven",
+      "explanation": "To bake is to cook with dry heat."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "SLAP",
+      "clue": "___ bass (funky playing style)",
+      "explanation": "Slap bass is a funky style of hitting and plucking bass strings."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "LACUNA",
+      "clue": "Gap",
+      "explanation": "A lacuna is a missing part."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "LOW",
+      "clue": "Not high",
+      "explanation": "Low means near the ground; also sad."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "GLOBAL",
+      "clue": "Worldwide",
+      "explanation": "Global means covering the whole world."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "GENUINE",
+      "clue": "Real, not fake",
+      "explanation": "Genuine means truly what it seems."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "LUTE",
+      "clue": "Pear-shaped Renaissance string instrument",
+      "explanation": "The lute is a plucked instrument with a rounded back, popular in Shakespeare's time."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "OPENER",
+      "clue": "First song of a set",
+      "explanation": "The opener is the first number in a concert."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "EUREKA",
+      "clue": "\"I've found it!\"",
+      "explanation": "Eureka was Archimedes' cry."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "WIT",
+      "clue": "Humour",
+      "explanation": "Wit is clever humour."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "MEANT",
+      "clue": "Intended",
+      "explanation": "Meant means intended."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "ADHERES",
+      "clue": "Sticks",
+      "explanation": "To adhere is to cling."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "YEP",
+      "clue": "Informal yes",
+      "explanation": "Yep is casual for yes."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "EASY",
+      "clue": "Not difficult",
+      "explanation": "Easy means simple to do, like this puzzle!"
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "SISAL",
+      "clue": "Rope fibre",
+      "explanation": "Sisal is from agave."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "DUET",
+      "clue": "Song for two",
+      "explanation": "A duet is a piece performed by two singers or players."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "TABLE",
+      "clue": "Chart",
+      "explanation": "A table is furniture, or data grid."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "ANTI",
+      "clue": "Opposed",
+      "explanation": "Anti means against."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "AIM",
+      "clue": "Target",
+      "explanation": "An aim is a goal; to aim is to point at a target."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "CHI",
+      "clue": "Greek letter that looks like X",
+      "explanation": "Chi is the 22nd letter of the Greek alphabet."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "CHARADE",
+      "clue": "Party-game mime",
+      "explanation": "Charades is a party game of miming words for others to guess."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "APPS",
+      "clue": "Phone programs",
+      "explanation": "Apps are applications."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "PLATELET",
+      "clue": "Blood-clotting cell",
+      "explanation": "Platelets help blood clot."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "PUNSTERS",
+      "clue": "Wordplay-loving comedians",
+      "explanation": "Punsters are people who love making puns."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "SEE",
+      "clue": "Look at",
+      "explanation": "To see is to notice with your eyes."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "ICES",
+      "clue": "Frosts, as a cake",
+      "explanation": "To ice is to cover with icing."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "HEN",
+      "clue": "Female chicken",
+      "explanation": "A hen is a female bird, especially a chicken."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "BLUE",
+      "clue": "Picasso's colourful period",
+      "explanation": "Picasso's Blue Period (1901-04) used sombre blues."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "MESA",
+      "clue": "Flat-topped hill",
+      "explanation": "A mesa is a hill with a flat top."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "Exist",
+      "explanation": "'We are' means 'we exist'; ARE is a form of 'to be'."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "LANE",
+      "clue": "Narrow road",
+      "explanation": "A lane is a narrow road or a section of a motorway."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "LYRE",
+      "clue": "Small harp of ancient Greece",
+      "explanation": "The lyre is a U-shaped string instrument played in ancient Greece."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "YEAR",
+      "clue": "365 days",
+      "explanation": "A year has 365 days (366 in a leap year)."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "BETS",
+      "clue": "Wagers",
+      "explanation": "A bet is money risked on an outcome."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "BLOND",
+      "clue": "Fair-haired",
+      "explanation": "Blond describes pale yellow hair."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "BOA",
+      "clue": "Feathery scarf, or a big snake",
+      "explanation": "A boa is a large constricting snake, or a fluffy scarf."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "BUNS",
+      "clue": "Rolls",
+      "explanation": "Buns are bread rolls."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "OPAL",
+      "clue": "Iridescent gem",
+      "explanation": "An opal is a gemstone with shifting colours."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ALTO",
+      "clue": "Voice below soprano",
+      "explanation": "The alto is the lower female (or high male) singing voice."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "EASEL",
+      "clue": "Painter's stand",
+      "explanation": "An easel holds a canvas upright while an artist paints."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ELSE",
+      "clue": "Otherwise",
+      "explanation": "Else means in addition or instead."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "UPLOAD",
+      "clue": "Post online, as a new track",
+      "explanation": "To upload is to send a file to the internet."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "OUT",
+      "clue": "Not at home",
+      "explanation": "Out means away; in cricket, dismissed."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "LOLLED",
+      "clue": "Lounged lazily",
+      "explanation": "To loll is to lie or sit in a relaxed, lazy way."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "LEI",
+      "clue": "Hawaiian garland",
+      "explanation": "A lei is a flower necklace."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "NATURE",
+      "clue": "Landscape painter's subject",
+      "explanation": "Nature, like hills and rivers, is the subject of landscape painting."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "SNEERS",
+      "clue": "Scoffs",
+      "explanation": "Sneers show contempt."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "SLOT",
+      "clue": "Coin opening",
+      "explanation": "A slot is a narrow opening."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "EDITS",
+      "clue": "Cuts a film",
+      "explanation": "To edit a film is to cut and arrange its shots."
+    }
+  ]
+}

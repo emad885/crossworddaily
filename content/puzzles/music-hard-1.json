@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "music-hard-1",
+  "title": "Music · Hard 1",
+  "difficulty": "HARD",
+  "category": "music",
+  "author": "Crossword Daily",
+  "grid": [
+    "ACT##DATA#RUB",
+    "NOR#ROPED#OVA",
+    "TRIFECTAS#BUN",
+    "HOARD####HULA",
+    "ENDOW#ARTISAN",
+    "MAS#ORCHESTRA",
+    "####OUTER####",
+    "SPEEDBOAT#AMP",
+    "COARSER#IDEAL",
+    "ROTE####AORTA",
+    "IRE#ADVERSARY",
+    "PER#DOILY#TOE",
+    "TRY#DEAF##END"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts, which are divided into scenes."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "ANTHEM",
+      "clue": "Stadium-rock singalong",
+      "explanation": "An anthem is a rousing song everyone sings along to."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "CORONA",
+      "clue": "Sun's halo",
+      "explanation": "A corona is a ring of light."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "TRIADS",
+      "clue": "Three-note chords",
+      "explanation": "A triad is a chord of three notes, like C, E and G."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "DATA",
+      "clue": "Figures to analyse",
+      "explanation": "Data are facts and statistics."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "DOC",
+      "clue": "Medic",
+      "explanation": "Doc is short for doctor."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "APT",
+      "clue": "Fitting",
+      "explanation": "Apt means suitable."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Afternoon brew",
+      "explanation": "Tea is a drink made from leaves."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "RUB",
+      "clue": "Massage",
+      "explanation": "To rub is to move a hand back and forth on something."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "ROBUST",
+      "clue": "Sturdy and strong",
+      "explanation": "Robust means strong and healthy, or able to take rough handling."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "UVULAR",
+      "clue": "Of the throat's dangly bit",
+      "explanation": "Uvular relates to the uvula."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "BANANA",
+      "clue": "Fruit in a bunch",
+      "explanation": "A banana is a curved yellow fruit."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "ROPED",
+      "clue": "Lassoed",
+      "explanation": "Roped means tied."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "REDWOODS",
+      "clue": "Giant Californian trees",
+      "explanation": "Redwoods are huge conifers; the tallest trees on Earth are coast redwoods."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "OVA",
+      "clue": "Eggs, scientifically",
+      "explanation": "Ova is the plural of ovum, an egg cell."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "TRIFECTAS",
+      "clue": "Three big wins in a row",
+      "explanation": "A trifecta is a run of three successes; the word comes from a bet on the first three finishers."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "FRO",
+      "clue": "To and ___",
+      "explanation": "To and fro means backwards and forwards."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "BUN",
+      "clue": "Bread roll, or hair knot",
+      "explanation": "A bun is a small bread roll or a hairstyle."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "HOARD",
+      "clue": "Secret stash",
+      "explanation": "A hoard is a hidden store of money, food or treasure."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "HULA",
+      "clue": "Hawaiian dance",
+      "explanation": "The hula is a traditional Hawaiian dance telling a story through movement."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His is a possessive."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "ENDOW",
+      "clue": "Fund",
+      "explanation": "To endow is to provide money."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "ARTISAN",
+      "clue": "Potter or glassblower",
+      "explanation": "An artisan is a skilled craftsperson."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "ACTOR",
+      "clue": "Player on stage",
+      "explanation": "An actor performs in plays or films."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "RHEA",
+      "clue": "Flightless bird",
+      "explanation": "A rhea is a South American bird."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "TERTIARY",
+      "clue": "Third in order",
+      "explanation": "Tertiary means third; tertiary education comes after school."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "MAS",
+      "clue": "Mums, informally",
+      "explanation": "Mas is the plural of ma."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "ORCHESTRA",
+      "clue": "Symphony group",
+      "explanation": "An orchestra plays music."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "RUBE",
+      "clue": "Country bumpkin, in US slang",
+      "explanation": "A rube is an unsophisticated person from the countryside."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "OUTER",
+      "clue": "External",
+      "explanation": "Outer means on the outside."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "SPEEDBOAT",
+      "clue": "Fast motor launch",
+      "explanation": "A speedboat is a small, fast motorboat."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "SCRIPT",
+      "clue": "Pages an actor learns",
+      "explanation": "A script is the written text of a play or film."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "POORER",
+      "clue": "Less wealthy",
+      "explanation": "Poorer means having less money."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "EATERY",
+      "clue": "Café",
+      "explanation": "An eatery is a restaurant."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "AMP",
+      "clue": "Guitarist's speaker box",
+      "explanation": "An amp (amplifier) makes an electric guitar loud enough to hear."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "AERATE",
+      "clue": "Add bubbles to",
+      "explanation": "To aerate is to introduce air into."
+    },
+    {
+      "number": 32,
+      "direction": "DOWN",
+      "answer": "MATRON",
+      "clue": "Senior nurse",
+      "explanation": "A matron runs a ward."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "PLAYED",
+      "clue": "Performed on stage, or on a violin",
+      "explanation": "Played means performed, as a role or an instrument."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "COARSER",
+      "clue": "Rougher in texture",
+      "explanation": "Coarse means rough or made of large grains; coarser is rougher still."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "IDEAL",
+      "clue": "Perfect, as a casting choice",
+      "explanation": "Ideal means perfect for the purpose."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "DOS",
+      "clue": "Parties",
+      "explanation": "Dos are parties or celebrations."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "ROTE",
+      "clue": "Learning lines by ___",
+      "explanation": "Rote is learning by repetition."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "AORTA",
+      "clue": "Main artery from the heart",
+      "explanation": "The aorta is the body's largest artery, carrying blood from the heart."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "ADVERSARY",
+      "clue": "Opponent",
+      "explanation": "An adversary is an enemy or rival."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ELF",
+      "clue": "Christmas panto character",
+      "explanation": "Elves appear in Christmas shows and pantomimes."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "PER",
+      "clue": "For each",
+      "explanation": "Per means for every, as in per hour."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "DOILY",
+      "clue": "Lace mat, a craft project",
+      "explanation": "A doily is a small lace or paper mat."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "TOE",
+      "clue": "Foot digit",
+      "explanation": "Your toes are at the end of your feet."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "TRY",
+      "clue": "Have a go",
+      "explanation": "To have a go at something is to try it."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "DEAF",
+      "clue": "Like Beethoven in later life",
+      "explanation": "Beethoven kept composing even after he went deaf."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "END",
+      "clue": "Finish",
+      "explanation": "The end of something is where it finishes."
+    }
+  ]
+}

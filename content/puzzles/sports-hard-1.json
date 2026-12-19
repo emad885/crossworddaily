@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "sports-hard-1",
+  "title": "Sports · Hard 1",
+  "difficulty": "HARD",
+  "category": "sports",
+  "author": "Crossword Daily",
+  "grid": [
+    "#SOFAS##PAWL#",
+    "DIRECT#ORCHID",
+    "AZALEA#NOTICE",
+    "YELL#DOE##TEN",
+    "###SAIL#PAIN#",
+    "OHO#MUD#RINSE",
+    "PODIUM#LODGER",
+    "TRIMS#AIM#SEA",
+    "#MOPE#SMOG###",
+    "YOU##SKI#AWAY",
+    "UNSTOP#TAMALE",
+    "MALADY#EYELET",
+    "#LYRE##DESKS#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "SOFAS",
+      "clue": "Where armchair fans watch the match",
+      "explanation": "Sofas are where fans settle to watch on television."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "SIZE",
+      "clue": "Dimensions",
+      "explanation": "Size is how big."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ORAL",
+      "clue": "Spoken rather than written",
+      "explanation": "An oral exam is spoken, not written."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "FELLS",
+      "clue": "Hills for a mountain race",
+      "explanation": "Fell running is racing over hills in northern England."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ACE",
+      "clue": "Unreturnable serve",
+      "explanation": "In tennis, an ace is a serve the opponent cannot touch."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "STADIUM",
+      "clue": "Wembley, for one",
+      "explanation": "A stadium is a large sports ground with tiered seats."
+    },
+    {
+      "number": 6,
+      "direction": "ACROSS",
+      "answer": "PAWL",
+      "clue": "Catch that stops a ratchet slipping back",
+      "explanation": "A pawl is a hinged catch that lets a ratchet wheel turn only one way."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "PRO",
+      "clue": "Tennis coach at a club",
+      "explanation": "A club pro is a professional who coaches and plays."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "ACT",
+      "clue": "Part of a play",
+      "explanation": "A play is divided into acts; to act is also to perform."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "WHITINGS",
+      "clue": "Small sea fish of the cod family",
+      "explanation": "The whiting is a small fish related to cod."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "LICENSEE",
+      "clue": "Pub's legal holder",
+      "explanation": "A licensee holds a licence, such as the landlord licensed to sell alcohol."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "DIRECT",
+      "clue": "___ free kick",
+      "explanation": "A direct free kick can be shot straight at goal."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "DAY",
+      "clue": "Twenty-four hours",
+      "explanation": "A day is 24 hours."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "ORCHID",
+      "clue": "Exotic bloom",
+      "explanation": "An orchid is an elegant flower."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "DEN",
+      "clue": "Lion's home",
+      "explanation": "A den is a wild animal's lair, or a cosy room."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "AZALEA",
+      "clue": "Flowering shrub",
+      "explanation": "The azalea is a showy rhododendron."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "NOTICE",
+      "clue": "Team sheet on the board",
+      "explanation": "A notice is a written announcement pinned up."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "YELL",
+      "clue": "Shout from the touchline",
+      "explanation": "A yell is a loud shout."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "DOE",
+      "clue": "Female deer",
+      "explanation": "A doe is a female deer or rabbit."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "OLD",
+      "clue": "Not new",
+      "explanation": "Old means having lived or existed for a long time."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "TEN",
+      "clue": "Perfect score in gymnastics, once",
+      "explanation": "For years a perfect gymnastics score was ten."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "SAIL",
+      "clue": "Boat's canvas",
+      "explanation": "A sail catches the wind to move a boat."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "AMUSE",
+      "clue": "Make laugh",
+      "explanation": "To amuse is to entertain."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "PAIN",
+      "clue": "No ___, no gain",
+      "explanation": "\"No pain, no gain\" is a training motto."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "PROMO",
+      "clue": "Advert",
+      "explanation": "A promo is a promotion."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "AID",
+      "clue": "Relief",
+      "explanation": "Aid is help, especially for people in need."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "OHO",
+      "clue": "\"Caught you!\"",
+      "explanation": "Oho expresses surprise or triumph."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "OPT",
+      "clue": "Choose to bat or bowl",
+      "explanation": "To opt is to choose."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "HORMONAL",
+      "clue": "Moody, like a teenager, it's said",
+      "explanation": "Hormonal describes moods put down to the body's hormones."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "ODIOUSLY",
+      "clue": "Hatefully",
+      "explanation": "Odiously means repulsively."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "MUD",
+      "clue": "Cross-country runner's hazard",
+      "explanation": "Cross-country races are often run through deep mud."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "RINSE",
+      "clue": "Wash lightly",
+      "explanation": "To rinse is to wash with clean water."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ERA",
+      "clue": "Golden age of a team",
+      "explanation": "An era is a period of time, like a club's glory years."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "PODIUM",
+      "clue": "Medal-winners' platform",
+      "explanation": "Winners stand on a podium to receive medals, gold in the middle."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "IMP",
+      "clue": "Little devil",
+      "explanation": "An imp is a mischievous sprite or child."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "LODGER",
+      "clue": "Boarder",
+      "explanation": "A lodger rents a room."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "LIMITED",
+      "clue": "___-overs cricket",
+      "explanation": "Limited-overs cricket gives each side a fixed number of overs."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "TRIMS",
+      "clue": "Cuts a little off",
+      "explanation": "To trim is to cut slightly to tidy something."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "AIM",
+      "clue": "Archer's concern",
+      "explanation": "To aim is to point at a target, as an archer does."
+    },
+    {
+      "number": 33,
+      "direction": "DOWN",
+      "answer": "ASK",
+      "clue": "Pose a question",
+      "explanation": "To ask is to request information."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SEA",
+      "clue": "Where surfers ride the waves",
+      "explanation": "Surfers ride the waves of the sea."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "MOPE",
+      "clue": "Sulk",
+      "explanation": "To mope is to be listless and sad."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "SMOG",
+      "clue": "Polluted haze",
+      "explanation": "Smog is smoky fog."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "GAMES",
+      "clue": "Olympics, informally",
+      "explanation": "The Olympics are often just called the Games."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "YOU",
+      "clue": "The reader",
+      "explanation": "You refers to the person being addressed."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "YUM",
+      "clue": "Delicious!",
+      "explanation": "Yum expresses enjoyment."
+    },
+    {
+      "number": 39,
+      "direction": "ACROSS",
+      "answer": "SKI",
+      "clue": "Slalom need",
+      "explanation": "A ski glides over snow."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "SPY",
+      "clue": "Secret agent",
+      "explanation": "A spy gathers secret information."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "AWAY",
+      "clue": "Not at home, as a fixture",
+      "explanation": "An away match is played at the opposing team's ground."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "WALK",
+      "clue": "Race on foot without running",
+      "explanation": "Race walkers must keep one foot on the ground at all times."
+    },
+    {
+      "number": 42,
+      "direction": "DOWN",
+      "answer": "ALES",
+      "clue": "Pub orders",
+      "explanation": "Ales are types of beer."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "YET",
+      "clue": "So far",
+      "explanation": "Yet means up until now."
+    },
+    {
+      "number": 44,
+      "direction": "ACROSS",
+      "answer": "UNSTOP",
+      "clue": "Unclog",
+      "explanation": "To unstop is to clear."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "TAR",
+      "clue": "Sticky black road material",
+      "explanation": "Tar is a thick, black, sticky substance used to surface roads."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "ODE",
+      "clue": "Poem of praise",
+      "explanation": "An ode is a poem addressed to a person or thing."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "TAMALE",
+      "clue": "Corn-husk dish",
+      "explanation": "A tamale is a Mexican food."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "AYE",
+      "clue": "Yes, in a vote",
+      "explanation": "Aye is an old word for yes, used in parliaments."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "MALADY",
+      "clue": "Ailment",
+      "explanation": "A malady is an illness or disease."
+    },
+    {
+      "number": 50,
+      "direction": "ACROSS",
+      "answer": "EYELET",
+      "clue": "Lace hole",
+      "explanation": "An eyelet is a small hole."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "LYRE",
+      "clue": "Ancient harp",
+      "explanation": "A lyre is a stringed instrument."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "DESKS",
+      "clue": "Office furniture",
+      "explanation": "A desk is a table for writing or working."
+    }
+  ]
+}

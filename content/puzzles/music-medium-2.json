@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "music-medium-2",
+  "title": "Music · Medium 2",
+  "difficulty": "MEDIUM",
+  "category": "music",
+  "author": "Crossword Daily",
+  "grid": [
+    "#ARIA#ODD",
+    "FRONT#MOO",
+    "RECKONING",
+    "YAK#NOTE#",
+    "###FEW###",
+    "#POEM#SPA",
+    "PONDEROUS",
+    "OUT#NORTH",
+    "PRO#TEES#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "AREA",
+      "clue": "Length times width",
+      "explanation": "Area is the size of a surface, found by multiplying length by width."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ROCK",
+      "clue": "Stone",
+      "explanation": "Rock is stone, or a music style."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "INK",
+      "clue": "Pen fluid",
+      "explanation": "Ink is used for writing."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "ATONEMENT",
+      "clue": "Making amends",
+      "explanation": "Atonement is making up for a wrong you have done."
+    },
+    {
+      "number": 5,
+      "direction": "ACROSS",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "OMIT",
+      "clue": "Leave out",
+      "explanation": "To omit is to exclude."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "DONE",
+      "clue": "Finished",
+      "explanation": "Done means completed."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "DOG",
+      "clue": "Man's best friend",
+      "explanation": "The dog is a loyal pet."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "FRONT",
+      "clue": "Where the lead singer stands",
+      "explanation": "The front of the stage is where the lead singer usually performs."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "FRY",
+      "clue": "Cook in hot oil",
+      "explanation": "To fry is to cook food in hot fat or oil."
+    },
+    {
+      "number": 9,
+      "direction": "ACROSS",
+      "answer": "MOO",
+      "clue": "Cow's call",
+      "explanation": "A moo is the sound a cow makes."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "RECKONING",
+      "clue": "Calculation",
+      "explanation": "A reckoning is a count, or judgement."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "NOW",
+      "clue": "At this moment",
+      "explanation": "Now means at present."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "YAK",
+      "clue": "Shaggy Tibetan ox",
+      "explanation": "A yak is a long-haired ox of the Himalayas."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "NOTE",
+      "clue": "Crotchet or quaver",
+      "explanation": "A note is a single musical sound; crotchets and quavers are note lengths."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "FEW",
+      "clue": "Not many",
+      "explanation": "Few means a small number."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "FED",
+      "clue": "Gave a meal to",
+      "explanation": "FED is the past tense of 'feed'."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "POEM",
+      "clue": "Ode or sonnet",
+      "explanation": "A poem is a piece of verse; odes and sonnets are kinds of poem."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "POUR",
+      "clue": "Rain hard",
+      "explanation": "To pour is to flow."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "ONTO",
+      "clue": "Up and on top of",
+      "explanation": "Onto means moving to a position on something."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "SPA",
+      "clue": "Health resort",
+      "explanation": "A spa offers treatments and relaxation."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "SORE",
+      "clue": "Painful",
+      "explanation": "Sore means aching."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "PUTS",
+      "clue": "Places",
+      "explanation": "To put something is to place it somewhere."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "ASH",
+      "clue": "Wood for some electric guitar bodies",
+      "explanation": "Ash is a hardwood used for guitar bodies."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "PONDEROUS",
+      "clue": "Heavy and slow, like a dirge",
+      "explanation": "Ponderous means slow and heavy; a dirge is a slow mournful song."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "POP",
+      "clue": "Chart music",
+      "explanation": "Pop is popular music, the kind that fills the charts."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ROE",
+      "clue": "Fish eggs",
+      "explanation": "Roe is the mass of eggs in a fish."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "OUT",
+      "clue": "Not at home",
+      "explanation": "Out means away; in cricket, dismissed."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "NORTH",
+      "clue": "Compass point",
+      "explanation": "North is the direction of the North Pole."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "PRO",
+      "clue": "Professional musician, for short",
+      "explanation": "A pro is a professional, paid for their work."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "TEES",
+      "clue": "Band merch, often",
+      "explanation": "Bands sell T-shirts (tees) at concerts."
+    }
+  ]
+}

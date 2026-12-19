@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "food-hard-2",
+  "title": "Food · Hard 2",
+  "difficulty": "HARD",
+  "category": "food",
+  "author": "Crossword Daily",
+  "grid": [
+    "#PEPPER##OPAL",
+    "LINEAGE##VASE",
+    "ENTANGLE#ACID",
+    "ATE#SNIVELING",
+    "NOR##OVEN#FIE",
+    "###SAGE#THINS",
+    "#SPAS###RICE#",
+    "CARDS#DAYS###",
+    "ONE#EARN##OHO",
+    "ADDITIONS#COW",
+    "SLAT#ROULETTE",
+    "TOTE##LAURELS",
+    "STEM##SLEETY#"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "PEPPER",
+      "clue": "Pelt",
+      "explanation": "To pepper is to shower with."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "PINTO",
+      "clue": "Speckled bean",
+      "explanation": "Pinto beans are mottled beans used in chilli and refried beans."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ENTER",
+      "clue": "Go in",
+      "explanation": "To enter is to come or go into a place."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "PEA",
+      "clue": "Pod resident",
+      "explanation": "Peas grow in pods."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "PANS",
+      "clue": "Frying and sauce kitchenware",
+      "explanation": "Pans are cooking pots, like frying pans and saucepans."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "EGGNOG",
+      "clue": "Creamy festive drink",
+      "explanation": "Eggnog is a sweet drink of milk, cream, sugar and whipped eggs, popular at Christmas."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "RELIVE",
+      "clue": "Experience again",
+      "explanation": "To relive is to go through again."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "OPAL",
+      "clue": "Iridescent gem",
+      "explanation": "An opal is a gemstone with shifting colours."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "OVAL",
+      "clue": "Shape of an egg, roughly",
+      "explanation": "An oval is a rounded, egg-like shape."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "PACIFIC",
+      "clue": "Largest ocean",
+      "explanation": "The Pacific is the largest and deepest of the world's oceans."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "ASININE",
+      "clue": "Foolish",
+      "explanation": "Asinine means stupid."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "LEDGES",
+      "clue": "Narrow shelves on a cliff",
+      "explanation": "A ledge is a narrow flat shelf sticking out from a wall or rock face."
+    },
+    {
+      "number": 11,
+      "direction": "ACROSS",
+      "answer": "LINEAGE",
+      "clue": "Ancestry",
+      "explanation": "Lineage is descent."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "LEAN",
+      "clue": "Low-fat, as meat",
+      "explanation": "Lean meat has very little fat."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "VASE",
+      "clue": "Table centrepiece with flowers",
+      "explanation": "A vase holds cut flowers."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ENTANGLE",
+      "clue": "Ensnare",
+      "explanation": "To entangle is to tangle."
+    },
+    {
+      "number": 14,
+      "direction": "DOWN",
+      "answer": "EVE",
+      "clue": "Night before a holiday",
+      "explanation": "An eve is the evening or day before an event, like Christmas Eve."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "ACID",
+      "clue": "Sharp taste of lemon juice",
+      "explanation": "Lemons taste sour because of citric acid."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ATE",
+      "clue": "Had dinner",
+      "explanation": "Ate is the past tense of eat."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "SNIVELING",
+      "clue": "Whining tearfully (US spelling)",
+      "explanation": "Snivelling (US sniveling) is crying and complaining in a feeble way."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "ENTRY",
+      "clue": "Way in",
+      "explanation": "An entry is a way in, or an item in a list or diary."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "NOR",
+      "clue": "Neither's partner",
+      "explanation": "\"Neither ... nor\" joins two negatives."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "OVEN",
+      "clue": "Baker's appliance",
+      "explanation": "An oven cooks food with heat."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "FIE",
+      "clue": "\"For shame!\"",
+      "explanation": "Fie is an old cry of disapproval."
+    },
+    {
+      "number": 22,
+      "direction": "ACROSS",
+      "answer": "SAGE",
+      "clue": "Wise person",
+      "explanation": "A sage is wise; sage is also a herb."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "SAD",
+      "clue": "Blue",
+      "explanation": "Sad means unhappy."
+    },
+    {
+      "number": 23,
+      "direction": "DOWN",
+      "answer": "ASSET",
+      "clue": "Valuable resource",
+      "explanation": "An asset is something useful or valuable."
+    },
+    {
+      "number": 24,
+      "direction": "ACROSS",
+      "answer": "THINS",
+      "clue": "Waters down, as gravy",
+      "explanation": "To thin a sauce is to make it runnier by adding liquid."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "HIS",
+      "clue": "Belonging to him",
+      "explanation": "His is a possessive."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "SPAS",
+      "clue": "Mineral-water resorts",
+      "explanation": "Spa towns grew up around springs whose water people drank and bathed in."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "SANDLOT",
+      "clue": "Vacant patch for kids' baseball, in the US",
+      "explanation": "A sandlot is an empty plot where American children play informal games."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "PREDATE",
+      "clue": "Come before",
+      "explanation": "To predate is to precede."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "RICE",
+      "clue": "Paddy crop",
+      "explanation": "Rice is a cereal grain."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "CARDS",
+      "clue": "Birthday greetings",
+      "explanation": "Cards are greetings, or a pack for games."
+    },
+    {
+      "number": 29,
+      "direction": "DOWN",
+      "answer": "COASTS",
+      "clue": "Freewheels downhill",
+      "explanation": "To coast is to move along without effort, like a bike freewheeling downhill."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "DAYS",
+      "clue": "Times",
+      "explanation": "Days are periods of 24 hours."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "DROOLS",
+      "clue": "Salivates over a dessert",
+      "explanation": "To drool is to let saliva run, as when food looks delicious."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "ANNUAL",
+      "clue": "Like a yearly harvest festival",
+      "explanation": "Annual means happening once a year."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "EARN",
+      "clue": "Make money",
+      "explanation": "To earn is to be paid for work."
+    },
+    {
+      "number": 34,
+      "direction": "DOWN",
+      "answer": "AIR",
+      "clue": "What whisking adds to egg whites",
+      "explanation": "Whisking traps air in egg whites, which makes meringues and soufflés rise."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "OHO",
+      "clue": "\"Caught you!\"",
+      "explanation": "Oho expresses surprise or triumph."
+    },
+    {
+      "number": 35,
+      "direction": "DOWN",
+      "answer": "OCTET",
+      "clue": "Group of eight",
+      "explanation": "An octet is eight musicians or eight bits."
+    },
+    {
+      "number": 36,
+      "direction": "DOWN",
+      "answer": "HOTLY",
+      "clue": "Fiercely, as a contested match",
+      "explanation": "Hotly means with strong feeling, as in a hotly disputed decision."
+    },
+    {
+      "number": 37,
+      "direction": "DOWN",
+      "answer": "OWES",
+      "clue": "Is in debt",
+      "explanation": "To owe is to be obliged to pay."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "ADDITIONS",
+      "clue": "Extra toppings",
+      "explanation": "Additions are things added on, like extra toppings on a pizza."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "ITEM",
+      "clue": "Article",
+      "explanation": "An item is a single thing."
+    },
+    {
+      "number": 40,
+      "direction": "DOWN",
+      "answer": "SLUE",
+      "clue": "Swing round",
+      "explanation": "To slue is to turn."
+    },
+    {
+      "number": 41,
+      "direction": "ACROSS",
+      "answer": "COW",
+      "clue": "Dairy farmer's animal",
+      "explanation": "Cows give the milk used for butter, cheese and cream."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "SLAT",
+      "clue": "Blind strip",
+      "explanation": "A slat is a thin strip of wood or metal."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "ROULETTE",
+      "clue": "Casino wheel game",
+      "explanation": "Roulette has a spinning ball."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "ERE",
+      "clue": "Before, poetically",
+      "explanation": "Ere means before."
+    },
+    {
+      "number": 45,
+      "direction": "ACROSS",
+      "answer": "TOTE",
+      "clue": "Shopping bag for the market",
+      "explanation": "A tote is a large open bag for carrying shopping."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "LAURELS",
+      "clue": "Honours",
+      "explanation": "Laurels are wreaths of victory."
+    },
+    {
+      "number": 47,
+      "direction": "ACROSS",
+      "answer": "STEM",
+      "clue": "Part of a cherry you don't eat",
+      "explanation": "A stem is the stalk of a plant or fruit."
+    },
+    {
+      "number": 48,
+      "direction": "ACROSS",
+      "answer": "SLEETY",
+      "clue": "Like weather for hot soup",
+      "explanation": "Sleety weather has sleet: half-melted snow and rain."
+    }
+  ]
+}

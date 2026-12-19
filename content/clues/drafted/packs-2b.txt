@@ -1,0 +1,66 @@
+# Pack clues, batch B: animals-hard-2, science-hard-1, music-medium-2.
+# --- general ---
+HARD|ACCEDING|Agreeing to a request|To accede is to agree to a demand or request.
+HARD|AIRSTRIP|Simple runway for light planes|An airstrip is a basic strip of ground where small aircraft take off and land.
+HARD|BANTERED|Exchanged playful teasing|To banter is to joke and tease in a friendly way.
+HARD|ENCLAVES|Areas surrounded by foreign territory|An enclave is a small area entirely surrounded by a larger, different one.
+HARD|JIGGLE|Shake up and down quickly|To jiggle is to move with small quick jerks.
+HARD|JUDGE|Talent-show panellist|A judge decides a case in court, or scores contestants in a show.
+HARD|MYSTIC|Seeker of spiritual truths|A mystic seeks spiritual truth through meditation or prayer.
+HARD|PACKAGED|Wrapped up for sale|Packaged goods come boxed or wrapped, ready to sell.
+HARD|PAVE|Cover with flagstones|To pave is to cover ground with stones or slabs to make a path or road.
+HARD|ROYALIST|Supporter of the monarchy|A royalist supports a king or queen; in the English Civil War royalists backed Charles I.
+HARD|SCIATICA|Back-of-the-leg nerve pain|Sciatica is pain along the sciatic nerve, which runs from the lower back down the leg.
+HARD|BANDAGE|First-aid wrapping|A bandage is a strip of cloth wrapped round a wound or injury.
+HARD|BOTTLES|Milk containers on a doorstep|Milk was delivered to doorsteps in glass bottles.
+HARD|DRYER|Machine for damp laundry|A dryer tumbles wet clothes in warm air until they're dry.
+HARD|HOODOO|Bad-luck charm, or a rock spire|A hoodoo is a jinx; it's also a tall spire of rock shaped by erosion.
+HARD|ORBIT|Path of a planet round the sun|An orbit is the curved path of one body round another, like the Earth round the Sun.
+HARD|WHALE|Largest creature of the oceans|The blue whale is the largest animal that has ever lived.
+MEDIUM|FRONT|Leading edge, or a weather boundary|A front is the forward part; a weather front is the boundary between two air masses.
+MEDIUM|POEM|Verse composition|A poem is a piece of writing in verse, often with rhythm and rhyme.
+MEDIUM|PONDEROUS|Slow and heavy|Ponderous means slow and clumsy because of great weight, or dull and laboured.
+MEDIUM|PUTS|Places|To put something is to place it somewhere.
+# --- animals ---
+HARD|AIRSTRIP|Runway where a flying vet might land|An airstrip is a basic runway; in the Australian outback vets and doctors fly between farms.|animals
+HARD|JIGGLE|Move like a jellyfish's bell|To jiggle is to wobble with small quick movements.|animals
+HARD|ATLAS|Book where you might find a tiger's homeland|An atlas is a book of maps; tigers live in Asia, from India to Siberia.|animals
+HARD|HUM|Sound of bees in clover|A hum is a low continuous buzz, like a hive or hummingbird's wings.|animals
+HARD|EAR|Hare's long feature|Hares and rabbits have long ears to listen for danger.|animals
+HARD|MUG|Puppy's sweet face, informally|Mug is a slang word for a face.|animals
+HARD|MICE|What a barn owl hunts|Barn owls hunt mice and voles at night.|animals
+HARD|PORCH|Where the cat waits to be let in|A porch is a covered entrance to a house.|animals
+HARD|RACE|Hare's contest with a tortoise|In Aesop's fable the tortoise beats the hare in a race.|animals
+HARD|SEA|Home of the walrus|Walruses live in the cold seas of the Arctic.|animals
+HARD|AIR|Where swallows feed|Swallows catch flying insects in the air.|animals
+HARD|ARM|Octopus has eight|An octopus has eight arms lined with suckers.|animals
+HARD|DRY|Like a camel's desert home|Camels live in dry deserts and can go days without water.|animals
+# --- science ---
+HARD|BANDAGE|First-aid wrap after a lab mishap|A bandage is a strip of cloth wrapped round a wound.|science
+HARD|ORBIT|Satellite's path|An orbit is the curved path of one body round another.|science
+HARD|WHALE|Mammal studied by marine biologists|Whales are mammals: they breathe air and feed their young milk.|science
+HARD|SCAN|MRI image|A scan, like an MRI, makes images of the inside of the body.|science
+HARD|ATRIA|Upper chambers of the heart|The atria (singular atrium) are the heart's two upper chambers.|science
+HARD|ORGANS|Heart and lungs, for example|Organs are body parts with particular jobs, like the heart or lungs.|science
+HARD|UREA|Nitrogen compound made in the liver|Urea is a waste compound made in the liver and removed by the kidneys.|science
+HARD|ENERGY|It can't be created or destroyed|The law of conservation of energy: energy only changes form.|science
+HARD|PRESS|Hydraulic machine|A hydraulic press uses fluid pressure to crush or shape things.|science
+HARD|AIR|Mixture that's mostly nitrogen|Air is about 78% nitrogen and 21% oxygen.|science
+HARD|DEW|Condensation on morning grass|Dew is water vapour condensed onto cool surfaces overnight.|science
+HARD|EAST|Where the sun rises|The Earth spins eastward, so the sun appears to rise in the east.|science
+HARD|TOOL|Microscope or Bunsen burner|A tool is a piece of equipment used for a job.|science
+HARD|EXAM|Physics paper|An exam is a test, like a physics paper.|science
+HARD|SEA|It's salty because of dissolved minerals|Rivers wash minerals into the sea, making it salty.|science
+HARD|TREE|Evolutionary diagram with branches|An evolutionary tree shows how species branched from common ancestors.|science
+HARD|DRYER|Machine using hot air to evaporate water|A dryer evaporates water from wet clothes with warm air.|science
+HARD|WET|Covered in H2O|Wet means covered or soaked in water.|science
+HARD|BOTTLES|Flasks and phials|Bottles in a lab store liquids and chemicals.|science
+# --- music ---
+MEDIUM|POEM|Ode or sonnet|A poem is a piece of verse; odes and sonnets are kinds of poem.|music
+MEDIUM|FRONT|Where the lead singer stands|The front of the stage is where the lead singer usually performs.|music
+MEDIUM|PONDEROUS|Heavy and slow, like a dirge|Ponderous means slow and heavy; a dirge is a slow mournful song.|music
+MEDIUM|POP|Chart music|Pop is popular music, the kind that fills the charts.|music
+MEDIUM|NOTE|Crotchet or quaver|A note is a single musical sound; crotchets and quavers are note lengths.|music
+MEDIUM|PRO|Professional musician, for short|A pro is a professional, paid for their work.|music
+MEDIUM|ASH|Wood for some electric guitar bodies|Ash is a hardwood used for guitar bodies.|music
+MEDIUM|TEES|Band merch, often|Bands sell T-shirts (tees) at concerts.|music

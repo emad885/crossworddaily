@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "animals-hard-1",
+  "title": "Animals · Hard 1",
+  "difficulty": "HARD",
+  "category": "animals",
+  "author": "Crossword Daily",
+  "grid": [
+    "RABBIT#IMPALA",
+    "ERRATA#MOANED",
+    "DIETER#POTTED",
+    "SAD#MAN#SHE##",
+    "####SNORE#LAY",
+    "#ICE#TIE#LOGE",
+    "IDOL#USE#OPUS",
+    "SLUM#LOX#GEE#",
+    "MEN#MAMAS####",
+    "##TOO#EMU#AHA",
+    "AVENUE#IPECAC",
+    "MISUSE#NETTLE",
+    "PASSEL#ERASES"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "RABBIT",
+      "clue": "Bunny",
+      "explanation": "A rabbit hops; to rabbit is to chatter."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "REDS",
+      "clue": "Wines like claret",
+      "explanation": "Reds are red wines."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "ARIA",
+      "clue": "Operatic showpiece",
+      "explanation": "An aria is a solo song in an opera."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "BRED",
+      "clue": "Raised, as puppies or ponies",
+      "explanation": "To breed animals is to raise them to have young; bred is the past tense."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BAT",
+      "clue": "Cricket club",
+      "explanation": "A bat hits the ball; it's also a flying mammal."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ITEMS",
+      "clue": "Things on a list",
+      "explanation": "Each thing on a list is an item."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "TARANTULA",
+      "clue": "Big hairy spider",
+      "explanation": "Tarantulas are large, hairy spiders; some are kept as pets."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "IMPALA",
+      "clue": "Leaping African antelope",
+      "explanation": "The impala is an African antelope that can leap up to three metres high."
+    },
+    {
+      "number": 7,
+      "direction": "DOWN",
+      "answer": "IMP",
+      "clue": "Little rascal, like a cheeky monkey",
+      "explanation": "An imp is a mischievous little creature or child."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "MOOSE",
+      "clue": "Antlered giant of Canadian forests",
+      "explanation": "The moose is the largest deer, found in the forests of Canada, Alaska and Scandinavia."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "PATH",
+      "clue": "Badger's regular route",
+      "explanation": "Badgers use the same paths night after night, wearing tracks through woods."
+    },
+    {
+      "number": 10,
+      "direction": "DOWN",
+      "answer": "ANTELOPE",
+      "clue": "Gazelle, e.g.",
+      "explanation": "An antelope is a swift deer-like animal."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "LEE",
+      "clue": "Sheltered side",
+      "explanation": "The lee is the side away from the wind."
+    },
+    {
+      "number": 12,
+      "direction": "DOWN",
+      "answer": "ADD",
+      "clue": "Tot up",
+      "explanation": "To add is to put numbers together to find a total."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "ERRATA",
+      "clue": "List of corrections",
+      "explanation": "Errata is a list of errors in a printed book."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "MOANED",
+      "clue": "Lowed like a cow, perhaps",
+      "explanation": "To moan is to make a long low sound, like a cow's low."
+    },
+    {
+      "number": 15,
+      "direction": "ACROSS",
+      "answer": "DIETER",
+      "clue": "One counting calories",
+      "explanation": "A dieter is someone eating less to lose weight."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "POTTED",
+      "clue": "Abridged",
+      "explanation": "Potted means summarised, or planted."
+    },
+    {
+      "number": 17,
+      "direction": "ACROSS",
+      "answer": "SAD",
+      "clue": "Blue",
+      "explanation": "Sad means unhappy."
+    },
+    {
+      "number": 18,
+      "direction": "ACROSS",
+      "answer": "MAN",
+      "clue": "Crew",
+      "explanation": "To man is to staff."
+    },
+    {
+      "number": 19,
+      "direction": "DOWN",
+      "answer": "NOISOME",
+      "clue": "Smelly",
+      "explanation": "Noisome means offensive."
+    },
+    {
+      "number": 20,
+      "direction": "ACROSS",
+      "answer": "SHE",
+      "clue": "That woman",
+      "explanation": "She is a pronoun for a female."
+    },
+    {
+      "number": 21,
+      "direction": "ACROSS",
+      "answer": "SNORE",
+      "clue": "Sound of a sleeping bulldog",
+      "explanation": "A snore is the rough breathing sound of a sleeper; flat-faced dogs snore a lot."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "REEXAMINE",
+      "clue": "Look at again closely",
+      "explanation": "To re-examine is to inspect or question something a second time."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "LAY",
+      "clue": "Put down",
+      "explanation": "To lay is to place."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "AGUE",
+      "clue": "Fever with shivers",
+      "explanation": "Ague is a fever."
+    },
+    {
+      "number": 25,
+      "direction": "DOWN",
+      "answer": "YES",
+      "clue": "Opposite of no",
+      "explanation": "Yes means agreement."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ICE",
+      "clue": "Frozen water",
+      "explanation": "Ice is water that has frozen solid."
+    },
+    {
+      "number": 26,
+      "direction": "DOWN",
+      "answer": "IDLE",
+      "clue": "Inactive",
+      "explanation": "Idle means not working or doing nothing."
+    },
+    {
+      "number": 27,
+      "direction": "DOWN",
+      "answer": "COUNTESS",
+      "clue": "Earl's wife",
+      "explanation": "In Britain a countess is the wife of an earl (or a woman with that rank)."
+    },
+    {
+      "number": 28,
+      "direction": "DOWN",
+      "answer": "ELM",
+      "clue": "Tree whose seeds feed finches",
+      "explanation": "The elm is a tall tree; finches and other birds eat its winged seeds."
+    },
+    {
+      "number": 29,
+      "direction": "ACROSS",
+      "answer": "TIE",
+      "clue": "Draw",
+      "explanation": "A tie is a draw, or a neckpiece."
+    },
+    {
+      "number": 30,
+      "direction": "ACROSS",
+      "answer": "LOGE",
+      "clue": "Theatre box",
+      "explanation": "A loge is a private box."
+    },
+    {
+      "number": 30,
+      "direction": "DOWN",
+      "answer": "LOG",
+      "clue": "Where a frog might sunbathe",
+      "explanation": "A log is a fallen piece of tree trunk, a favourite basking spot for frogs and turtles."
+    },
+    {
+      "number": 31,
+      "direction": "ACROSS",
+      "answer": "IDOL",
+      "clue": "Pop star",
+      "explanation": "An idol is someone greatly admired."
+    },
+    {
+      "number": 31,
+      "direction": "DOWN",
+      "answer": "ISM",
+      "clue": "Doctrine",
+      "explanation": "An ism is a belief system."
+    },
+    {
+      "number": 32,
+      "direction": "ACROSS",
+      "answer": "USE",
+      "clue": "Employ",
+      "explanation": "To use is to put to work."
+    },
+    {
+      "number": 33,
+      "direction": "ACROSS",
+      "answer": "OPUS",
+      "clue": "Musical work",
+      "explanation": "An opus is a numbered work by a composer."
+    },
+    {
+      "number": 34,
+      "direction": "ACROSS",
+      "answer": "SLUM",
+      "clue": "Run-down area",
+      "explanation": "A slum is overcrowded poor housing."
+    },
+    {
+      "number": 35,
+      "direction": "ACROSS",
+      "answer": "LOX",
+      "clue": "Smoked salmon on a New York bagel",
+      "explanation": "Lox is salt-cured salmon, famously served on bagels with cream cheese."
+    },
+    {
+      "number": 36,
+      "direction": "ACROSS",
+      "answer": "GEE",
+      "clue": "Exclamation of surprise",
+      "explanation": "Gee! expresses mild surprise."
+    },
+    {
+      "number": 37,
+      "direction": "ACROSS",
+      "answer": "MEN",
+      "clue": "Frog___ (divers in flippers)",
+      "explanation": "Frogmen are divers, named for their flippers and swimming style."
+    },
+    {
+      "number": 38,
+      "direction": "ACROSS",
+      "answer": "MAMAS",
+      "clue": "Mothers",
+      "explanation": "Mamas are mums."
+    },
+    {
+      "number": 38,
+      "direction": "DOWN",
+      "answer": "MOUSE",
+      "clue": "Computer pointer",
+      "explanation": "A mouse is a rodent or a pointing device."
+    },
+    {
+      "number": 39,
+      "direction": "DOWN",
+      "answer": "SUPER",
+      "clue": "Excellent",
+      "explanation": "Super means great."
+    },
+    {
+      "number": 40,
+      "direction": "ACROSS",
+      "answer": "TOO",
+      "clue": "Also",
+      "explanation": "Too means as well, or excessively."
+    },
+    {
+      "number": 41,
+      "direction": "DOWN",
+      "answer": "ONUS",
+      "clue": "Responsibility",
+      "explanation": "The onus is the burden or duty."
+    },
+    {
+      "number": 42,
+      "direction": "ACROSS",
+      "answer": "EMU",
+      "clue": "Big flightless bird",
+      "explanation": "The emu is a large Australian bird."
+    },
+    {
+      "number": 43,
+      "direction": "ACROSS",
+      "answer": "AHA",
+      "clue": "\"Eureka!\"",
+      "explanation": "Aha! is what you say when you suddenly understand something."
+    },
+    {
+      "number": 43,
+      "direction": "DOWN",
+      "answer": "ACTS",
+      "clue": "Parts of a play",
+      "explanation": "Plays are divided into acts, which are split into scenes."
+    },
+    {
+      "number": 44,
+      "direction": "DOWN",
+      "answer": "HALE",
+      "clue": "Healthy",
+      "explanation": "Hale means strong and well."
+    },
+    {
+      "number": 45,
+      "direction": "DOWN",
+      "answer": "ACES",
+      "clue": "Top cards in a deck",
+      "explanation": "Aces are the highest-ranking cards in many card games."
+    },
+    {
+      "number": 46,
+      "direction": "ACROSS",
+      "answer": "AVENUE",
+      "clue": "Boulevard",
+      "explanation": "An avenue is a wide street."
+    },
+    {
+      "number": 46,
+      "direction": "DOWN",
+      "answer": "AMP",
+      "clue": "Electric current unit",
+      "explanation": "The amp (ampere) measures current."
+    },
+    {
+      "number": 47,
+      "direction": "DOWN",
+      "answer": "VIA",
+      "clue": "By way of",
+      "explanation": "Via means through."
+    },
+    {
+      "number": 48,
+      "direction": "DOWN",
+      "answer": "EEL",
+      "clue": "Slippery fish",
+      "explanation": "An eel is a long, snake-like fish."
+    },
+    {
+      "number": 49,
+      "direction": "ACROSS",
+      "answer": "IPECAC",
+      "clue": "Emetic root",
+      "explanation": "Ipecac is a plant remedy."
+    },
+    {
+      "number": 50,
+      "direction": "DOWN",
+      "answer": "ETA",
+      "clue": "Greek H",
+      "explanation": "Eta is a Greek letter; ETA is also estimated time of arrival."
+    },
+    {
+      "number": 51,
+      "direction": "ACROSS",
+      "answer": "MISUSE",
+      "clue": "Abuse",
+      "explanation": "To misuse is to use wrongly."
+    },
+    {
+      "number": 52,
+      "direction": "ACROSS",
+      "answer": "NETTLE",
+      "clue": "Stinging plant loved by caterpillars",
+      "explanation": "Nettles sting people but feed the caterpillars of many butterflies."
+    },
+    {
+      "number": 53,
+      "direction": "ACROSS",
+      "answer": "PASSEL",
+      "clue": "Large group, as of puppies",
+      "explanation": "A passel is an informal word for a large group or number."
+    },
+    {
+      "number": 54,
+      "direction": "ACROSS",
+      "answer": "ERASES",
+      "clue": "Wipes",
+      "explanation": "To erase is to rub out."
+    }
+  ]
+}

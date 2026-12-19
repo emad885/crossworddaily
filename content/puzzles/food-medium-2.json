@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "food-medium-2",
+  "title": "Food · Medium 2",
+  "difficulty": "MEDIUM",
+  "category": "food",
+  "author": "Crossword Daily",
+  "grid": [
+    "PIE##BAD#",
+    "ODD#SALAD",
+    "REITERATE",
+    "EATEN#SEW",
+    "###ADD###",
+    "ADS#IOTAS",
+    "RECONNECT",
+    "CLANG#ARE",
+    "#IRE##MEW"
+  ],
+  "clues": [
+    {
+      "number": 1,
+      "direction": "ACROSS",
+      "answer": "PIE",
+      "clue": "Pastry-topped dish",
+      "explanation": "A pie is a dish with a pastry crust, filled with meat or fruit."
+    },
+    {
+      "number": 1,
+      "direction": "DOWN",
+      "answer": "PORE",
+      "clue": "Study (over)",
+      "explanation": "To pore over is to read closely."
+    },
+    {
+      "number": 2,
+      "direction": "DOWN",
+      "answer": "IDEA",
+      "clue": "Bright thought",
+      "explanation": "An idea is a plan or thought."
+    },
+    {
+      "number": 3,
+      "direction": "DOWN",
+      "answer": "EDIT",
+      "clue": "Revise a text",
+      "explanation": "To edit is to correct and improve writing."
+    },
+    {
+      "number": 4,
+      "direction": "ACROSS",
+      "answer": "BAD",
+      "clue": "Gone off, like old milk",
+      "explanation": "Food that has gone bad is spoilt and unsafe to eat."
+    },
+    {
+      "number": 4,
+      "direction": "DOWN",
+      "answer": "BAR",
+      "clue": "Chocolate shape",
+      "explanation": "Chocolate often comes in a bar, sometimes broken into squares."
+    },
+    {
+      "number": 5,
+      "direction": "DOWN",
+      "answer": "ALAS",
+      "clue": "\"Sadly...\"",
+      "explanation": "Alas expresses sorrow."
+    },
+    {
+      "number": 6,
+      "direction": "DOWN",
+      "answer": "DATE",
+      "clue": "Sweet fruit of a palm",
+      "explanation": "Dates are sticky, sweet fruit that grow in bunches on date palms."
+    },
+    {
+      "number": 7,
+      "direction": "ACROSS",
+      "answer": "ODD",
+      "clue": "Strange, or like 3 or 5",
+      "explanation": "Odd means peculiar; odd numbers can't be halved evenly."
+    },
+    {
+      "number": 8,
+      "direction": "ACROSS",
+      "answer": "SALAD",
+      "clue": "Bowl of greens",
+      "explanation": "A salad is a dish of mixed raw vegetables such as lettuce, tomato and cucumber."
+    },
+    {
+      "number": 8,
+      "direction": "DOWN",
+      "answer": "SENDING",
+      "clue": "Posting or emailing",
+      "explanation": "Sending is making something go to someone, by post, email or message."
+    },
+    {
+      "number": 9,
+      "direction": "DOWN",
+      "answer": "DEW",
+      "clue": "Honey ___ (green-fleshed melon)",
+      "explanation": "The honeydew is a melon with pale green flesh."
+    },
+    {
+      "number": 10,
+      "direction": "ACROSS",
+      "answer": "REITERATE",
+      "clue": "Say again",
+      "explanation": "To reiterate is to repeat."
+    },
+    {
+      "number": 11,
+      "direction": "DOWN",
+      "answer": "TEA",
+      "clue": "Brew with milk, for many Brits",
+      "explanation": "Tea is a drink made by brewing leaves in hot water."
+    },
+    {
+      "number": 12,
+      "direction": "ACROSS",
+      "answer": "EATEN",
+      "clue": "Finished off, as a meal",
+      "explanation": "Eaten means having been eaten up."
+    },
+    {
+      "number": 13,
+      "direction": "ACROSS",
+      "answer": "SEW",
+      "clue": "Stitch",
+      "explanation": "To sew is to join fabric with a needle and thread."
+    },
+    {
+      "number": 14,
+      "direction": "ACROSS",
+      "answer": "ADD",
+      "clue": "Put in, as an extra egg",
+      "explanation": "To add is to put something in with the rest."
+    },
+    {
+      "number": 15,
+      "direction": "DOWN",
+      "answer": "DON",
+      "clue": "Put on",
+      "explanation": "To don is to wear; a don is a lecturer."
+    },
+    {
+      "number": 16,
+      "direction": "ACROSS",
+      "answer": "ADS",
+      "clue": "Commercials",
+      "explanation": "Ads are advertisements."
+    },
+    {
+      "number": 16,
+      "direction": "DOWN",
+      "answer": "ARC",
+      "clue": "Curved line",
+      "explanation": "An arc is part of the curve of a circle."
+    },
+    {
+      "number": 17,
+      "direction": "DOWN",
+      "answer": "DELI",
+      "clue": "Shop for cold meats and cheeses",
+      "explanation": "A deli (delicatessen) sells cooked meats, cheeses and ready dishes."
+    },
+    {
+      "number": 18,
+      "direction": "DOWN",
+      "answer": "SCAR",
+      "clue": "Mark from a healed wound",
+      "explanation": "A scar remains after a cut heals."
+    },
+    {
+      "number": 19,
+      "direction": "ACROSS",
+      "answer": "IOTAS",
+      "clue": "Jots",
+      "explanation": "Iotas are tiny amounts."
+    },
+    {
+      "number": 20,
+      "direction": "DOWN",
+      "answer": "TEAM",
+      "clue": "Kitchen crew",
+      "explanation": "A team is a group working together, like the chefs in a restaurant kitchen."
+    },
+    {
+      "number": 21,
+      "direction": "DOWN",
+      "answer": "ACRE",
+      "clue": "Unit of farmland",
+      "explanation": "An acre is a unit of land, about 4,047 square metres."
+    },
+    {
+      "number": 22,
+      "direction": "DOWN",
+      "answer": "STEW",
+      "clue": "Slow-cooked casserole",
+      "explanation": "A stew is meat and vegetables cooked slowly in liquid."
+    },
+    {
+      "number": 23,
+      "direction": "ACROSS",
+      "answer": "RECONNECT",
+      "clue": "Get back in touch",
+      "explanation": "To reconnect is to join up again, or get back in touch with someone."
+    },
+    {
+      "number": 24,
+      "direction": "DOWN",
+      "answer": "ONE",
+      "clue": "Single unit",
+      "explanation": "One is the first number."
+    },
+    {
+      "number": 25,
+      "direction": "ACROSS",
+      "answer": "CLANG",
+      "clue": "Loud ring of metal on metal",
+      "explanation": "A clang is the loud ringing sound of metal being struck."
+    },
+    {
+      "number": 26,
+      "direction": "ACROSS",
+      "answer": "ARE",
+      "clue": "\"You ___ here\" (map sign)",
+      "explanation": "Are is a form of the verb \"to be\"."
+    },
+    {
+      "number": 27,
+      "direction": "ACROSS",
+      "answer": "IRE",
+      "clue": "Anger",
+      "explanation": "Ire is wrath."
+    },
+    {
+      "number": 28,
+      "direction": "ACROSS",
+      "answer": "MEW",
+      "clue": "Kitten's cry",
+      "explanation": "A mew is a soft cat's cry."
+    }
+  ]
+}
