@@ -65,7 +65,7 @@ class MainActivity : ComponentActivity() {
         introPending = savedInstanceState == null
         // Keep the splash screen up until settings have loaded (theme, onboarding state),
         // so the first frame is already the right screen in the right colours. On a fresh
-        // launch it also stays for a short minimum so the "from EmdByteForge" mark can be
+        // launch it also stays for a short minimum so the PixelJunkyard studio mark can be
         // read, then fades out rather than cutting.
         val splashShownAt = SystemClock.uptimeMillis()
         val minSplashMillis = if (savedInstanceState == null) MIN_SPLASH_MILLIS else 0L

@@ -1,6 +1,6 @@
 <resources>
     <!-- Android 12+: the grid logo's tiles pop in one by one, and a branding image near the
-         bottom shows the "from EmdByteForge" studio mark. Older versions get the still logo. -->
+         bottom shows the PixelJunkyard studio mark. Older versions get the still logo. -->
     <style name="Theme.CrosswordDaily.Starting" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">@color/splash_background</item>
         <item name="windowSplashScreenAnimatedIcon">@drawable/splash_logo_animated</item>
