@@ -55,7 +55,7 @@ public class Logo {
                 .append(" android:scaleX=\"0\" android:scaleY=\"0\">\n").append(paths.replace("        <path", "            <path"))
                 .append("        </group>\n");
             // Across tiles left to right, then down the D column: like letters being typed in.
-            long delay = 40L * k;
+            long delay = 30L * k;
             targets.append("    <target android:name=\"t").append(k).append("\">\n")
                 .append("        <aapt:attr name=\"android:animation\">\n")
                 .append("            <set>\n");
@@ -75,7 +75,7 @@ public class Logo {
         Files.writeString(Path.of(a[1], "splash_logo.xml"),
             "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n" + header + vecOpen + groups + "</vector>\n");
         Files.writeString(Path.of(a[1], "splash_logo_animated.xml"),
-            "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n" + header.replace("-->", "\n     Tiles pop in one by one (about 0.8 s); used on Android 12+. -->")
+            "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n" + header.replace("-->", "\n     Tiles pop in one by one (about 0.65 s); used on Android 12+. -->")
             + "<animated-vector xmlns:android=\"http://schemas.android.com/apk/res/android\"\n"
             + "    xmlns:aapt=\"http://schemas.android.com/aapt\">\n"
             + "    <aapt:attr name=\"android:drawable\">\n"

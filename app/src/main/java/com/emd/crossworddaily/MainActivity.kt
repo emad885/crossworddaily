@@ -1,5 +1,14 @@
 package com.emd.crossworddaily
 
+import androidx.core.splashscreen.SplashScreenViewProvider
+import android.os.Build
+import kotlinx.coroutines.withTimeoutOrNull
+import kotlinx.coroutines.flow.first
+import androidx.compose.runtime.snapshotFlow
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.foundation.layout.Box
+import android.animation.ValueAnimator
 import android.content.Intent
 import android.os.Bundle
 import android.os.SystemClock
@@ -45,7 +54,15 @@ class MainActivity : ComponentActivity() {
     @Inject lateinit var consent: ConsentManager
     @Inject lateinit var billing: BillingManager
 
+    /** Set when the system splash hands over to the bigger launch intro; null once it's done. */
+    private var intro by mutableStateOf<SplashIcon?>(null)
+    /** True on a fresh launch until the intro has played (or been skipped); holds back the consent form. */
+    private var introPending by mutableStateOf(false)
+    /** The system splash, kept on screen until the intro underneath it has drawn. */
+    private var splashToRemove: SplashScreenViewProvider? = null
+
     override fun onCreate(savedInstanceState: Bundle?) {
+        introPending = savedInstanceState == null
         // Keep the splash screen up until settings have loaded (theme, onboarding state),
         // so the first frame is already the right screen in the right colours. On a fresh
         // launch it also stays for a short minimum so the "from EmdByteForge" mark can be
@@ -57,11 +74,25 @@ class MainActivity : ComponentActivity() {
                 viewModel.settings.value == null || SystemClock.uptimeMillis() - splashShownAt < minSplashMillis
             }
             setOnExitAnimationListener { splash ->
-                splash.view.animate()
-                    .alpha(0f)
-                    .setDuration(SPLASH_FADE_MILLIS)
-                    .withEndAction { splash.remove() }
-                    .start()
+                // On a fresh launch, hand over to the bigger in-app intro (LaunchIntro): it draws
+                // the logo exactly where the splash had it, so the swap can't be seen. The splash
+                // fades only once the intro has drawn its first frame (see onIntroShown).
+                if (savedInstanceState == null && ValueAnimator.areAnimatorsEnabled()) {
+                    intro = runCatching {
+                        val icon = splash.iconView
+                        val at = IntArray(2).also(icon::getLocationInWindow)
+                        // Android 12+ shows the 288 dp logo canvas through a 192 dp icon window;
+                        // the compat splash on older versions draws it at the view's own size.
+                        val canvas = if (Build.VERSION.SDK_INT >= 31) icon.width * 288f / 192f else icon.width.toFloat()
+                        SplashIcon(at[0] + icon.width / 2f, at[1] + icon.height / 2f, canvas)
+                    }.getOrNull()
+                }
+                if (intro != null) {
+                    splashToRemove = splash
+                } else {
+                    introPending = false
+                    fadeOut(splash, SPLASH_FADE_MILLIS)
+                }
             }
         }
         super.onCreate(savedInstanceState)
@@ -96,7 +127,12 @@ class MainActivity : ComponentActivity() {
             val showOnboarding = rememberSaveable { !loaded.onboardingComplete }
             // First launch: onboarding, then the ad-consent form (where required). Returning
             // players see the consent form (only if needed) straight away.
-            LaunchedEffect(Unit) { if (!showOnboarding) consent.gatherConsent(this@MainActivity) }
+            LaunchedEffect(Unit) {
+                if (showOnboarding) return@LaunchedEffect
+                // Let the launch intro finish first (with a cap, in case it never starts).
+                withTimeoutOrNull(INTRO_MAX_MILLIS) { snapshotFlow { introPending }.first { !it } }
+                consent.gatherConsent(this@MainActivity)
+            }
             // Asked once, after the first solve; turning reminders on in Settings asks again.
             val requestNotificationsOnce = rememberNotificationPermissionRequest(onlyOnce = true)
             val requestNotifications = rememberNotificationPermissionRequest(onlyOnce = false)
@@ -132,9 +168,32 @@ class MainActivity : ComponentActivity() {
                 onOnboardingFinished = { consent.gatherConsent(this) },
             )
             CrosswordDailyTheme(darkTheme = dark) {
-                CrosswordNavHost(showOnboarding = showOnboarding, services = services)
+                Box {
+                    CrosswordNavHost(showOnboarding = showOnboarding, services = services)
+                    intro?.let { from ->
+                        LaunchIntro(from = from, onShown = ::onIntroShown, onFinished = {
+                            onIntroShown() // never leave the system splash behind
+                            intro = null
+                            introPending = false
+                        })
+                    }
+                }
             }
         }
+    }
+
+    /** The intro is on screen underneath the system splash: fade the splash away to reveal it. */
+    private fun onIntroShown() {
+        splashToRemove?.let { fadeOut(it, INTRO_HANDOFF_MILLIS) }
+        splashToRemove = null
+    }
+
+    private fun fadeOut(splash: SplashScreenViewProvider, millis: Long) {
+        splash.view.animate()
+            .alpha(0f)
+            .setDuration(millis)
+            .withEndAction { splash.remove() }
+            .start()
     }
 
     private fun openPrivacyPolicy() {
@@ -143,7 +202,10 @@ class MainActivity : ComponentActivity() {
 
     private companion object {
         /** Long enough to read the studio name on the splash; short enough not to feel slow. */
-        const val MIN_SPLASH_MILLIS = 800L
+        const val MIN_SPLASH_MILLIS = 700L
         const val SPLASH_FADE_MILLIS = 250L
+        /** Matches LaunchIntro's hand-off: the splash fades out over the intro's first frames. */
+        const val INTRO_HANDOFF_MILLIS = 120L
+        const val INTRO_MAX_MILLIS = 3_000L
     }
 }
